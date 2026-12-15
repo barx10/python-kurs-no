@@ -11,16 +11,16 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.CreatingKeyValuePairs.steps.avocado_or_lawyer.text"
 msgstr ""
-"Magnificent!\n"
+"Strålende!\n"
 "\n"
-"Jokes aside, it's important to remember how exactly this can go wrong. Just like multiple items in the store\n"
-"can have the same price, multiple words in English can have the same translation in French. If the original dictionary\n"
-"has duplicate *values*, what happens when you try to swap keys and values? Since dictionary keys must be unique,\n"
-"some data will be lost.\n"
+"Fra spøk til alvor: det er viktig å huske akkurat hvordan dette kan gå galt. Akkurat som flere varer i butikken\n"
+"kan ha samme pris, kan flere ord på engelsk ha samme oversettelse på fransk. Hvis den opprinnelige ordboken\n"
+"har like *verdier*, hva skjer da når du prøver å bytte om nøkler og verdier? Siden nøkler i en ordbok må være unike,\n"
+"går noen data tapt.\n"
 "\n"
-"For example, 'avocat' in French can mean either 'avocado' and 'lawyer'. So it's easy to translate\n"
-"'avocado' from English to French, but it's not so clear how to translate 'avocat' back to English.\n"
-"Try to guess what the following code will print:\n"
+"For eksempel kan «avocat» på fransk bety både «avokado» («avocado») og «advokat» («lawyer»). Så det er lett å oversette\n"
+"«avocado» fra engelsk til fransk, men ikke like tydelig hvordan «avocat» skal oversettes tilbake til engelsk.\n"
+"Prøv å gjette hva denne koden skriver ut:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -28,71 +28,71 @@ msgstr ""
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.hints.0.text"
-msgstr "The body of `buy_quantity` only needs one simple line of code."
+msgstr "Funksjonskroppen til `buy_quantity` trenger bare én enkel kodelinje."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.hints.1.text"
-msgstr "It's similar to some of the lines in the previous step, but with variables instead of hardcoded values."
+msgstr "Den ligner på noen av linjene i forrige steg, men med variabler i stedet for faste verdier."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.hints.10.text"
-msgstr "Replace `'dog'` with `item`."
+msgstr "Bytt ut `'dog'` med `item`."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.hints.11.text"
-msgstr "Replace `500` with `quantity`."
+msgstr "Bytt ut `500` med `quantity`."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.hints.12.text"
-msgstr "Don't use `'item'` or `'quantity'`, use the variables `item` and `quantity` directly."
+msgstr "Ikke bruk `'item'` eller `'quantity'`, bruk variablene `item` og `quantity` direkte."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.hints.2.text"
-msgstr "Be careful with quotes!"
+msgstr "Vær forsiktig med anførselstegn!"
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.hints.3.text"
-msgstr "`'dog'` is an example of a value for `item`."
+msgstr "`'dog'` er et eksempel på en verdi for `item`."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.hints.4.text"
-msgstr "What would be an example of a value for `quantity`?"
+msgstr "Hva ville vært et eksempel på en verdi for `quantity`?"
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.hints.5.text"
-msgstr "For `'dog'`, it was `500` above."
+msgstr "For `'dog'` var det `500` over."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.hints.6.text"
-msgstr "You're making a generic version of `quantities['dog'] = 500`."
+msgstr "Du lager en generell versjon av `quantities['dog'] = 500`."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.hints.7.text"
-msgstr "The `quantities` part is fine as is."
+msgstr "`quantities`-delen er fin som den er."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.hints.8.text"
-msgstr "Also keep the `[]` and `=`."
+msgstr "Behold også `[]` og `=`."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.hints.9.text"
-msgstr "Remember that `item` is a variable, `'item'` is a string literal."
+msgstr "Husk at `item` er en variabel, mens `'item'` er en streng."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.requirements"
-msgstr "Your function should modify the `quantities` argument. It doesn't need to `return` or `print` anything."
+msgstr "Funksjonen din skal endre argumentet `quantities`. Den trenger ikke å bruke `return` eller `print`."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #.     # __code0__:
@@ -115,16 +115,16 @@ msgstr "Your function should modify the `quantities` argument. It doesn't need t
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.test
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.text"
 msgstr ""
-"That's exactly what we need. Whether the customer says they want 500 or 5 million dogs,\n"
-"we can just put that information directly into our dictionary. So as an exercise, let's make a generic version of that.\n"
-"Write a function `buy_quantity(quantities, item, quantity)` which adds a new key-value pair to the `quantities` dictionary.\n"
-"Here's some starting code:\n"
+"Det er akkurat det vi trenger. Enten kunden sier at de vil ha 500 eller 5 millioner hunder,\n"
+"kan vi bare legge den informasjonen rett inn i ordboken vår. Som oppgave skal vi lage en generell versjon av dette.\n"
+"Skriv en funksjon `buy_quantity(quantities, item, quantity)` som legger til et nytt nøkkel-verdi-par i ordboken `quantities`.\n"
+"Her er litt startkode:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"Note that `buy_quantity` should *modify* the dictionary that's passed in, and doesn't need to `return` or `print` anything.\n"
-"You can assume that `item` isn't already in `quantities`."
+"Legg merke til at `buy_quantity` skal *endre* ordboken som sendes inn, og ikke trenger å bruke `return` eller `print`.\n"
+"Du kan anta at `item` ikke allerede finnes i `quantities`."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #.     # __code0__:
@@ -132,13 +132,13 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.CreatingKeyValuePairs.steps.buy_quantity_input_test.text"
 msgstr ""
-"Well done! Try it out interactively:\n"
+"Bra jobbet! Prøv det interaktivt:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"Note the `int(input())` part, because `input()` returns a string, and `quantity` should be an integer\n"
-"(a whole number). This'll break if you enter something that isn't a number, but that's OK for now."
+"Legg merke til `int(input())`, siden `input()` returnerer en streng, mens `quantity` skal være et heltall.\n"
+"Programmet feiler hvis du skriver inn noe som ikke er et tall, men det går fint foreløpig."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #.     # __code0__:
@@ -146,13 +146,13 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.CreatingKeyValuePairs.steps.dict_assignment_valid.text"
 msgstr ""
-"Sorry, that's not allowed. For lists, subscript assignment only works for existing valid indices.\n"
-"But that's not true for dictionaries! Try this:\n"
+"Beklager, det er ikke lov. For lister virker tilordning med indeks bare for gyldige indekser som allerede finnes.\n"
+"Men slik er det ikke for ordbøker! Prøv dette:\n"
 "\n"
 "__code0__\n"
 "\n"
-"Note that `{}` means an empty dictionary, i.e. a dictionary with no key-value pairs.\n"
-"This is similar to `[]` meaning an empty list or `\"\"` meaning an empty string."
+"Legg merke til at `{}` betyr en tom ordbok, altså en ordbok uten noen nøkkel-verdi-par.\n"
+"Dette ligner på hvordan `[]` betyr en tom liste og `\"\"` betyr en tom streng."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #.     # __code0__:
@@ -162,11 +162,11 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.swap_keys_values
 msgid "pages.CreatingKeyValuePairs.steps.final_text.text"
 msgstr ""
-"The result depends on the order of the keys in the original dictionary!\n"
-"If you're not sure why, try running the code with `snoop` or another debugger.\n"
+"Resultatet avhenger av rekkefølgen på nøklene i den opprinnelige ordboken!\n"
+"Hvis du er usikker på hvorfor, prøv å kjøre koden med `snoop` eller et annet feilsøkingsverktøy.\n"
 "\n"
-"But there are many situations where you can be sure that the values in a dictionary *are* unique and that this\n"
-"'inversion' makes sense. For example, we saw this code [earlier in the chapter](#UsingDictionaries):\n"
+"Men det finnes mange situasjoner der du vet sikkert at verdiene i en ordbok *er* unike, og at en slik\n"
+"«snuing» gir god mening. For eksempel så vi denne koden [tidligere i kapitlet](#UsingDictionaries):\n"
 "\n"
 "    __copyable__\n"
 "    __no_auto_translate__\n"
@@ -183,15 +183,15 @@ msgstr ""
 "    assert_equal(substitute(plaintext, letters), encrypted)\n"
 "    assert_equal(substitute(encrypted, reverse), plaintext)\n"
 "\n"
-"Now we can construct the `reverse` dictionary automatically:\n"
+"Nå kan vi lage ordboken `reverse` automatisk:\n"
 "\n"
 "__code0__\n"
 "\n"
-"For this to work, we just have to make sure that all the values in `letters` are unique.\n"
-"Otherwise it would be impossible to decrypt messages properly. If both `'h'` and `'j'` got replaced with `'q'`\n"
-"during encryption, there would be no way to know whether `'qpeef'` means `'hello'` or `'jello'`!\n"
+"For at dette skal fungere, må vi bare passe på at alle verdiene i `letters` er unike.\n"
+"Ellers ville det vært umulig å dekryptere meldinger riktig. Hvis både `'h'` og `'j'` ble byttet ut med `'q'`\n"
+"under kryptering, ville det ikke gått an å vite om `'qpeef'` betyr `'hello'` eller `'jello'`!\n"
 "\n"
-"Congratulations! You've reached the end of the course so far. More is on the way!"
+"Gratulerer! Du har nådd slutten av kurset så langt. Mer er på vei!"
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #.     # __code0__:
@@ -199,9 +199,9 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.CreatingKeyValuePairs.steps.list_append_reminder.text"
 msgstr ""
-"Now we'll learn how to add key-value pairs to a dictionary,\n"
-"e.g. so that we can keep track of what the customer is buying.\n"
-"Before looking at dictionaries, let's remind ourselves how to add items to a list. Run this program:\n"
+"Nå skal vi lære hvordan vi legger til nøkkel-verdi-par i en ordbok,\n"
+"for eksempel for å holde oversikt over hva kunden kjøper.\n"
+"Før vi ser på ordbøker, la oss repetere hvordan vi legger til elementer i en liste. Kjør dette programmet:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -212,8 +212,8 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.CreatingKeyValuePairs.steps.list_assign_invalid.text"
 msgstr ""
-"What if we used that idea to create our list in the first place?\n"
-"We know we want a list where `cart[0]` is `'dog'` and `cart[1]` is `'box'`, so let's just say that:\n"
+"Hva om vi brukte den ideen til å lage listen vår fra starten av?\n"
+"Vi vet at vi vil ha en liste der `cart[0]` er `'dog'` og `cart[1]` er `'box'`, så la oss bare skrive det:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -224,7 +224,7 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.CreatingKeyValuePairs.steps.list_assign_reminder.text"
 msgstr ""
-"Pretty simple. We can also change the value at an index, replacing it with a different one:\n"
+"Ganske enkelt. Vi kan også endre verdien på en indeks og bytte den ut med en annen:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -232,82 +232,82 @@ msgstr ""
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.0.text"
-msgstr "You need to create a new dictionary and fill it with key-value pairs depending on the two input dictionaries."
+msgstr "Du må lage en ny ordbok og fylle den med nøkkel-verdi-par basert på de to ordbøkene som sendes inn."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.1.text"
-msgstr "You've seen code that does this before."
+msgstr "Du har sett kode som gjør dette tidligere."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.10.text"
-msgstr "The values should be German words, so they should come from the second dictionary."
+msgstr "Verdiene skal være tyske ord, så de må komme fra den andre ordboken."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.11.text"
-msgstr "Specifically the keys of your dictionary should be the keys of the first dictionary."
+msgstr "Nærmere bestemt skal nøklene i ordboken din være nøklene fra den første ordboken."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.12.text"
-msgstr "And the values of your dictionary should be the values of the second dictionary."
+msgstr "Og verdiene i ordboken din skal være verdiene fra den andre ordboken."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.13.text"
-msgstr "What about the values of the first dictionary and the keys of the second dictionary? They're important."
+msgstr "Hva med verdiene i den første ordboken og nøklene i den andre ordboken? De er viktige."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.14.text"
-msgstr "Look at the French words `'pomme'` and `'boite'` in the example test."
+msgstr "Se på de franske ordene `'pomme'` og `'boite'` i testen."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.15.text"
-msgstr "The values of the first input dictionary are the keys of the second input dictionary."
+msgstr "Verdiene i den første ordboken er nøklene i den andre ordboken."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.2.text"
-msgstr "Specifically the previous step. The overall structure you want is similar to `total_cost_per_item`."
+msgstr "Nærmere bestemt i forrige steg. Den overordnede strukturen du trenger ligner på `total_cost_per_item`."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.3.text"
-msgstr "Start by creating a new empty dictionary."
+msgstr "Start med å lage en ny, tom ordbok."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.4.text"
-msgstr "Return the dictionary at the end. Then fill in the code in between."
+msgstr "Returner ordboken til slutt. Fyll deretter inn koden mellom."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.5.text"
-msgstr "You need a `for` loop."
+msgstr "Du trenger en `for`-løkke."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.6.text"
-msgstr "The line `totals[item] = quantities[item] * prices[item]` from the previous step is close to what you need."
+msgstr "Linjen `totals[item] = quantities[item] * prices[item]` fra forrige steg er nær det du trenger."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.7.text"
-msgstr "You don't need to multiply anything with `*`, the names are different, and there's another difference in logic."
+msgstr "Du trenger ikke å gange noe med `*`, navnene er annerledes, og det er en annen forskjell i logikken."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.8.text"
-msgstr "Think about what the keys and values of the new dictionary should be."
+msgstr "Tenk gjennom hva nøklene og verdiene i den nye ordboken skal være."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.hints.9.text"
-msgstr "The keys should be English words, so they should come from the first dictionary."
+msgstr "Nøklene skal være engelske ord, så de må komme fra den første ordboken."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #.     # __code0__:
@@ -332,11 +332,11 @@ msgstr "The keys should be English words, so they should come from the first dic
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.make_english_to_german
 msgid "pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise.text"
 msgstr ""
-"Perfect! This is like having a nice receipt full of useful information.\n"
+"Perfekt! Dette er som å ha en fin kvittering full av nyttig informasjon.\n"
 "\n"
-"Let's come back to the example of using dictionaries for translation. Suppose we have one dictionary\n"
-"for translating from English to French, and another for translating from French to German.\n"
-"Let's use that to create a dictionary that translates from English to German:\n"
+"La oss gå tilbake til eksemplet med å bruke ordbøker til oversettelse. Tenk deg at vi har én ordbok\n"
+"som oversetter fra engelsk til fransk, og en annen som oversetter fra fransk til tysk.\n"
+"La oss bruke dem til å lage en ordbok som oversetter fra engelsk til tysk:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -344,42 +344,42 @@ msgstr ""
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise
 msgid "pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise.hints.0.text"
-msgstr "Don't modify the input dictionary `d`."
+msgstr "Ikke endre ordboken `d` som sendes inn."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise
 msgid "pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise.hints.1.text"
-msgstr "You need to create a new dictionary and fill it with key-value pairs depending on the input dictionary."
+msgstr "Du må lage en ny ordbok og fylle den med nøkkel-verdi-par ut fra ordboken som sendes inn."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise
 msgid "pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise.hints.2.text"
-msgstr "You've done this in the previous exercise. The overall structure you want is similar to `make_english_to_german`."
+msgstr "Du gjorde dette i forrige oppgave. Den overordnede strukturen du trenger ligner på `make_english_to_german`."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise
 msgid "pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise.hints.3.text"
-msgstr "It's actually even simpler, it just might feel weird."
+msgstr "Det er faktisk enda enklere, det kan bare føles litt uvant."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise
 msgid "pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise.hints.4.text"
-msgstr "Start by creating a new empty dictionary. Return the dictionary at the end. Put a `for` loop in between."
+msgstr "Start med å lage en ny, tom ordbok. Returner ordboken til slutt. Legg en `for`-løkke imellom."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise
 msgid "pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise.hints.5.text"
-msgstr "Think about what the keys and values of the new dictionary should be."
+msgstr "Tenk gjennom hva nøklene og verdiene i den nye ordboken skal være."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise
 msgid "pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise.hints.6.text"
-msgstr "There's only one possible thing for you to loop over."
+msgstr "Det finnes bare én ting du kan gå gjennom i løkken."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise
 msgid "pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise.hints.7.text"
-msgstr "Use each key in the input dictionary `d` to get the corresponding value."
+msgstr "Bruk hver nøkkel i ordboken `d` for å hente den tilhørende verdien."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #.     # __code0__:
@@ -397,12 +397,12 @@ msgstr "Use each key in the input dictionary `d` to get the corresponding value.
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.swap_keys_values
 msgid "pages.CreatingKeyValuePairs.steps.swap_keys_values_exercise.text"
 msgstr ""
-"Great job!\n"
+"Bra jobbet!\n"
 "\n"
-"Of course, language isn't so simple, and there are many ways that using a dictionary like this could go wrong.\n"
-"So...let's do something even worse! Let's use an English-to-French dictionary to create a French-to-English dictionary.\n"
-"Write a function which takes a dictionary returns a new dictionary where the keys and values are swapped,\n"
-"so `a: b` becomes `b: a`.\n"
+"Språk er selvfølgelig ikke så enkelt, og det er mange måter en slik ordbok kan slå feil på.\n"
+"Så... la oss gjøre noe enda verre! La oss bruke en engelsk-til-fransk-ordbok for å lage en fransk-til-engelsk-ordbok.\n"
+"Skriv en funksjon som tar en ordbok og returnerer en ny ordbok der nøkler og verdier har byttet plass,\n"
+"slik at `a: b` blir til `b: a`.\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -410,76 +410,76 @@ msgstr ""
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.hints.0.text"
-msgstr "You only need to fill in the `___` part."
+msgstr "Du trenger bare å fylle ut `___`-delen."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.hints.1.text"
-msgstr "But if you want, you could also just put a variable name there, and then add a new line below it."
+msgstr "Men hvis du vil, kan du også sette et variabelnavn der og legge til en ny linje under."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.hints.10.text"
-msgstr "The dictionary is the thing that this function creates, builds, and returns."
+msgstr "Ordboken er den som denne funksjonen lager, bygger opp og returnerer."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.hints.11.text"
-msgstr "i.e. `totals`."
+msgstr "Altså `totals`."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.hints.12.text"
-msgstr "Note how `'apple'` is a key in all three dictionaries in that test."
+msgstr "Legg merke til at `'apple'` er en nøkkel i alle de tre ordbøkene i den testen."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.hints.13.text"
-msgstr "i.e. the dictionaries `quantities`, `prices`, and `totals`."
+msgstr "Altså ordbøkene `quantities`, `prices` og `totals`."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.hints.2.text"
-msgstr "Look at the tests with `assert_equal`. In the first example, the expected output is `{'apple': 6}`. Why?"
+msgstr "Se på testene med `assert_equal`. I det første eksemplet er forventet resultat `{'apple': 6}`. Hvorfor?"
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.hints.3.text"
-msgstr "Because the customer bought 2 apples, and each apple costs 3, so the total cost is `2 * 3 = 6`."
+msgstr "Fordi kunden kjøpte 2 epler, og hvert eple koster 3, så totalprisen blir `2 * 3 = 6`."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.hints.4.text"
-msgstr "The `'box': 5` part is ignored because the customer didn't buy any boxes. It just means that the price of a box is 5."
+msgstr "Delen `'box': 5` hoppes over fordi kunden ikke kjøpte noen esker. Det betyr bare at prisen for en eske er 5."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.hints.5.text"
-msgstr "You need to add a new key-value pair to a dictionary."
+msgstr "Du må legge til et nytt nøkkel-verdi-par i en ordbok."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.hints.6.text"
-msgstr "Identify the dictionary, the key, and the value."
+msgstr "Finn ut hva som er ordboken, nøkkelen og verdien."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.hints.7.text"
-msgstr "They are all present in the given code already."
+msgstr "Alle sammen finnes allerede i koden som er gitt."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.hints.8.text"
-msgstr "The value is the total cost for that item, which is the quantity multiplied by the price."
+msgstr "Verdien er totalprisen for den varen, altså antallet ganget med prisen."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.hints.9.text"
-msgstr "i.e. `quantities[item] * prices[item]`."
+msgstr "Altså `quantities[item] * prices[item]`."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.requirements"
-msgstr "Run the program above, but replace the `___` with the correct code."
+msgstr "Kjør programmet over, men bytt ut `___` med riktig kode."
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 #.     # __code0__:
@@ -508,38 +508,38 @@ msgstr "Run the program above, but replace the `___` with the correct code."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.totals
 msgid "pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.text"
 msgstr ""
-"Thanks for shopping with us! Let's see how much you just spent on each item.\n"
+"Takk for handelen! La oss se hvor mye du nettopp brukte på hver vare.\n"
 "\n"
-"Earlier we defined a function `total_cost(quantities, prices)` which returned a single number\n"
-"with a grand total of all the items in the cart. Now let's make a function `total_cost_per_item(quantities, prices)`\n"
-"which returns a new dictionary with the total cost for each item:\n"
+"Tidligere laget vi en funksjon `total_cost(quantities, prices)` som returnerte ett enkelt tall\n"
+"med totalsummen for alle varene i handlekurven. Nå skal vi lage en funksjon `total_cost_per_item(quantities, prices)`\n"
+"som returnerer en ny ordbok med totalprisen for hver vare:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#CreatingKeyValuePairs
 msgid "pages.CreatingKeyValuePairs.title"
-msgstr "Creating Key-Value Pairs"
+msgstr "Lage nøkkel-verdi-par"
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.cleanup_shopping_cart
 msgid "pages.DictionaryKeysAndValues.steps.cleanup_shopping_cart.hints.0.text"
-msgstr "Remember that we previously had `for item in cart` in the function, but `cart` is no longer an argument."
+msgstr "Husk at vi tidligere hadde `for item in cart` i funksjonen, men `cart` er ikke lenger et argument."
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.cleanup_shopping_cart
 msgid "pages.DictionaryKeysAndValues.steps.cleanup_shopping_cart.hints.1.text"
-msgstr "Now `quantities` is the only argument that defines what the customer is buying."
+msgstr "Nå er `quantities` det eneste argumentet som sier hva kunden kjøper."
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.cleanup_shopping_cart
 msgid "pages.DictionaryKeysAndValues.steps.cleanup_shopping_cart.hints.2.text"
-msgstr "You need to iterate over the keys of `quantities` instead. Remember that 'iterate' here means 'loop over' with a `for` loop."
+msgstr "Du må iterere over nøklene i `quantities` i stedet. Husk at «iterere» her betyr å gå gjennom med en `for`-løkke."
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.cleanup_shopping_cart
 msgid "pages.DictionaryKeysAndValues.steps.cleanup_shopping_cart.hints.3.text"
-msgstr "You can use `.keys()`, but you don't have to."
+msgstr "Du kan bruke `.keys()`, men du trenger ikke."
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #.     # __code0__:
@@ -571,7 +571,7 @@ msgstr "You can use `.keys()`, but you don't have to."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.total_cost
 msgid "pages.DictionaryKeysAndValues.steps.cleanup_shopping_cart.text"
 msgstr ""
-"Now you can use this to modify our function on the previous page to remove the `cart` argument:\n"
+"Nå kan du bruke dette til å endre funksjonen fra forrige side, slik at vi fjerner argumentet `cart`:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -579,17 +579,17 @@ msgstr ""
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.english_to_french
 msgid "pages.DictionaryKeysAndValues.steps.english_to_french.hints.0.text"
-msgstr "You will need to iterate (loop) over the dictionary."
+msgstr "Du må iterere (gå gjennom i en løkke) over ordboken."
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.english_to_french
 msgid "pages.DictionaryKeysAndValues.steps.english_to_french.hints.1.text"
-msgstr "You need to print both the key (English word) and the value (French word) of each dictionary entry."
+msgstr "Du må skrive ut både nøkkelen (det engelske ordet) og verdien (det franske ordet) for hvert innslag i ordboken."
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.english_to_french
 msgid "pages.DictionaryKeysAndValues.steps.english_to_french.hints.2.text"
-msgstr "You can get the value using the key in the same way as always."
+msgstr "Du kan hente verdien ved å bruke nøkkelen på samme måte som vanlig."
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #.     # __code0__:
@@ -604,16 +604,16 @@ msgstr "You can get the value using the key in the same way as always."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.print_words
 msgid "pages.DictionaryKeysAndValues.steps.english_to_french.text"
 msgstr ""
-"That looks nice! We've fully solved the problem of adding up the total cost.\n"
+"Det ser flott ut! Vi har helt løst oppgaven med å regne ut totalkostnaden.\n"
 "\n"
-"Coming back to our first example: write a function\n"
-"which prints out each word in an English-to-French dictionary and its translation, labeling them with their languages.\n"
-"Here's your starting code:\n"
+"La oss gå tilbake til det første eksempelet vårt: skriv en funksjon\n"
+"som skriver ut hvert ord i en engelsk-til-fransk ordbok sammen med oversettelsen, merket med språkene.\n"
+"Her er startkoden din:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"For example, the last line of code above should print:\n"
+"For eksempel skal den siste linjen over skrive ut:\n"
 "\n"
 "    English: apple\n"
 "    French: pomme\n"
@@ -625,17 +625,17 @@ msgstr ""
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.english_to_german
 msgid "pages.DictionaryKeysAndValues.steps.english_to_german.hints.0.text"
-msgstr "This is still very similar to the previous exercise, nothing special yet."
+msgstr "Denne oppgaven ligner fortsatt veldig på den forrige, ikke noe spesielt nytt ennå."
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.english_to_german
 msgid "pages.DictionaryKeysAndValues.steps.english_to_german.hints.1.text"
-msgstr "You can reuse your previous solution, just add another argument and a tiny bit of code inside."
+msgstr "Du kan gjenbruke den forrige løsningen din, bare legg til et ekstra argument og litt ekstra kode inni."
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.english_to_german
 msgid "pages.DictionaryKeysAndValues.steps.english_to_german.hints.2.text"
-msgstr "You now have to print one dictionary key and two dictionary values."
+msgstr "Nå må du skrive ut én ordboknøkkel og to ordbokverdier."
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #.     # __code0__:
@@ -656,12 +656,12 @@ msgstr "You now have to print one dictionary key and two dictionary values."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.print_words
 msgid "pages.DictionaryKeysAndValues.steps.english_to_german.text"
 msgstr ""
-"Great! Now let's add a German dictionary as well:\n"
+"Supert! Nå legger vi til en tysk ordbok også:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"That should print:\n"
+"Det skal skrive ut:\n"
 "\n"
 "    English: apple\n"
 "    French: pomme\n"
@@ -672,18 +672,18 @@ msgstr ""
 "    German: kasten\n"
 "    ---\n"
 "\n"
-"The two dictionaries will always have the same keys, just different values."
+"De to ordbøkene vil alltid ha de samme nøklene, bare forskjellige verdier."
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 msgid "pages.DictionaryKeysAndValues.steps.final_text.text"
 msgstr ""
 "👌\n"
 "\n"
-"Now that you can *get* values from a dictionary, you'll soon learn how to *set* values in a dictionary."
+"Nå som du kan *hente* verdier fra en ordbok, skal du snart lære hvordan du *setter* verdier i en ordbok."
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 msgid "pages.DictionaryKeysAndValues.steps.introducing_keys.requirements"
-msgstr "Run `print(quantities.keys())` where `quantities` is a dictionary."
+msgstr "Kjør `print(quantities.keys())` der `quantities` er en ordbok."
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #.     # __code0__:
@@ -694,12 +694,12 @@ msgstr "Run `print(quantities.keys())` where `quantities` is a dictionary."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.quantities
 msgid "pages.DictionaryKeysAndValues.steps.introducing_keys.text"
 msgstr ""
-"Copy this code into the editor:\n"
+"Kopier denne koden inn i editoren:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"Then change `print(quantities)` to `print(quantities.keys())`, and run the whole program."
+"Endre så `print(quantities)` til `print(quantities.keys())`, og kjør hele programmet."
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #.     # __code0__:
@@ -707,22 +707,22 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.DictionaryKeysAndValues.steps.keys_are_iterable.text"
 msgstr ""
-"The `.keys()` method of `dict` does basically what you'd expect. You can iterate over the value it returns\n"
-"just like you'd iterate over a list:\n"
+"Metoden `.keys()` på `dict` gjør stort sett det du forventer. Du kan iterere over verdien den returnerer,\n"
+"akkurat som du ville iterert over en liste:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 msgid "pages.DictionaryKeysAndValues.steps.keys_are_iterable2.requirements"
-msgstr "Run the same code as the previous step, but without `.keys()` after `quantities`, so the middle line is `for key in quantities:`"
+msgstr "Kjør den samme koden som i forrige steg, men uten `.keys()` etter `quantities`, slik at den midterste linjen er `for key in quantities:`"
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 msgid "pages.DictionaryKeysAndValues.steps.keys_are_iterable2.text"
 msgstr ""
-"Actually, you don't even need `.keys()`. Iterating directly over a dictionary automatically iterates over its keys.\n"
-"Sometimes it's nice to write `.keys()` to make your code more readable, but you don't have to.\n"
-"Remove the `.keys()` and run the code again."
+"Egentlig trenger du ikke `.keys()` engang. Når du itererer direkte over en ordbok, går løkken automatisk over nøklene.\n"
+"Noen ganger er det fint å skrive `.keys()` for å gjøre koden lettere å lese, men du må ikke.\n"
+"Fjern `.keys()` og kjør koden på nytt."
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #.     # __code0__:
@@ -730,89 +730,89 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.DictionaryKeysAndValues.steps.nested_dictionaries.text"
 msgstr ""
-"Beautiful! There's a pattern emerging here. The two languages could be merged into one big nested dictionary:\n"
+"Nydelig! Her ser vi et mønster. De to språkene kan slås sammen til én stor nøstet ordbok:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 msgid "pages.DictionaryKeysAndValues.title"
-msgstr "Iterating over Dictionary Keys"
+msgstr "Iterere over nøkler i en ordbok"
 
 #. https://futurecoder.io/course/#IntroducingDictionaries
 msgid "pages.IntroducingDictionaries.steps.dict_access.special_messages.bad_french_value.text"
-msgstr "Oops, you need to set `french = {'apple': 'pomme', 'box': 'boite'}` before we can continue."
+msgstr "Oisann, du må sette `french = {'apple': 'pomme', 'box': 'boite'}` før vi kan gå videre."
 
 #. https://futurecoder.io/course/#IntroducingDictionaries
 msgid "pages.IntroducingDictionaries.steps.dict_access.text"
 msgstr ""
-"`french` is a dictionary with two key-value pairs:\n"
+"`french` er en ordbok med to nøkkel-verdi-par:\n"
 "\n"
-"- `'apple': 'pomme'` where `'apple'` is the key and `'pomme'` is the value.\n"
-"- `'box': 'boite'` where `'box'` is the key and `'boite'` is the value.\n"
+"- `'apple': 'pomme'` der `'apple'` er nøkkelen og `'pomme'` er verdien.\n"
+"- `'box': 'boite'` der `'box'` er nøkkelen og `'boite'` er verdien.\n"
 "\n"
-"Like lists, a comma (`,`) is used to separate items (key-value pairs) from each other. A colon (`:`) separates the keys from the values.\n"
-"Note that curly brackets (`{}`) are used to create the dictionary instead of the square brackets (`[]`) used when writing lists.\n"
+"Akkurat som i lister brukes komma (`,`) for å skille elementene (nøkkel-verdi-parene) fra hverandre. Et kolon (`:`) skiller nøklene fra verdiene.\n"
+"Legg merke til at krøllparenteser (`{}`) brukes for å lage en ordbok, i stedet for hakeparenteser (`[]`) som brukes når vi skriver lister.\n"
 "\n"
-"Remember that with lists, you get values based on their *index*, i.e. their position in the list.\n"
-"So if `words = ['apple', 'box']`, then `words[0]` is `'apple'` and `words[1]` is `'box'`.\n"
-"Try this in the shell:\n"
+"Husk at med lister henter du verdier ut fra *indeksen*, altså posisjonen i listen.\n"
+"Så hvis `words = ['apple', 'box']`, er `words[0]` lik `'apple'` og `words[1]` lik `'box'`.\n"
+"Prøv dette i skallet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingDictionaries
 msgid "pages.IntroducingDictionaries.steps.dict_access2.special_messages.bad_french_value.text"
-msgstr "Oops, you need to set `french = {'apple': 'pomme', 'box': 'boite'}` before we can continue."
+msgstr "Oisann, du må sette `french = {'apple': 'pomme', 'box': 'boite'}` før vi kan gå videre."
 
 #. https://futurecoder.io/course/#IntroducingDictionaries
 msgid "pages.IntroducingDictionaries.steps.dict_access2.text"
 msgstr ""
-"That doesn't work because the position of items in a dictionary usually doesn't matter.\n"
-"You don't usually care what's the 2nd or 5th or 100th word of the dictionary,\n"
-"you just want to find a specific word like 'apple'. So try that instead:\n"
+"Det fungerer ikke, fordi rekkefølgen på elementene i en ordbok vanligvis ikke spiller noen rolle.\n"
+"Du bryr deg vanligvis ikke om hva som er det 2., 5. eller 100. ordet i ordboken,\n"
+"du vil bare finne et bestemt ord som «apple». Så prøv det i stedet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingDictionaries
 msgid "pages.IntroducingDictionaries.steps.dict_access3.requirements"
-msgstr "Run the same code as the previous step (`french['apple']`) in the shell, but replace `'apple'` with `'box'`."
+msgstr "Kjør den samme koden som i forrige steg (`french['apple']`) i skallet, men bytt ut `'apple'` med `'box'`."
 
 #. https://futurecoder.io/course/#IntroducingDictionaries
 msgid "pages.IntroducingDictionaries.steps.dict_access3.special_messages.bad_french_value.text"
-msgstr "Oops, you need to set `french = {'apple': 'pomme', 'box': 'boite'}` before we can continue."
+msgstr "Oisann, du må sette `french = {'apple': 'pomme', 'box': 'boite'}` før vi kan gå videre."
 
 #. https://futurecoder.io/course/#IntroducingDictionaries
 msgid "pages.IntroducingDictionaries.steps.dict_access3.text"
 msgstr ""
-"That's better!\n"
+"Mye bedre!\n"
 "\n"
-"Now run a similar line in the shell to look up the translation for `'box'`."
+"Kjør nå en lignende linje i skallet for å slå opp oversettelsen for `'box'`."
 
 #. https://futurecoder.io/course/#IntroducingDictionaries
 msgid "pages.IntroducingDictionaries.steps.dict_access4.special_messages.bad_french_value.text"
-msgstr "Oops, you need to set `french = {'apple': 'pomme', 'box': 'boite'}` before we can continue."
+msgstr "Oisann, du må sette `french = {'apple': 'pomme', 'box': 'boite'}` før vi kan gå videre."
 
 #. https://futurecoder.io/course/#IntroducingDictionaries
 msgid "pages.IntroducingDictionaries.steps.dict_access4.text"
 msgstr ""
-"And now you know both Python and French!\n"
+"Og nå kan du både Python og fransk!\n"
 "\n"
-"Now let's translate from French to English:\n"
+"La oss nå oversette fra fransk til engelsk:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingDictionaries
 msgid "pages.IntroducingDictionaries.steps.final_text.text"
 msgstr ""
-"Sorry, you can't do that either. You can only look up a key to get its value, not the other way around.\n"
-"The dictionary `french` only has 2 keys: `'apple'` and `'box'`. `'pomme'` is a value, not a key.\n"
-"We'll soon learn why you can't just look up values directly, and what you can do about it.\n"
+"Beklager, det går heller ikke. Du kan bare slå opp en nøkkel for å få verdien, ikke omvendt.\n"
+"Ordboken `french` har bare to nøkler: `'apple'` og `'box'`. `'pomme'` er en verdi, ikke en nøkkel.\n"
+"Vi skal snart lære hvorfor du ikke bare kan slå opp verdier direkte, og hva du kan gjøre med det.\n"
 "\n"
-"Note that both `french[0]` and `french['pomme']` raised the same type of error: a `KeyError`.\n"
-"This error means that the provided key (`0` or `'pomme'` in this case) wasn't found in the dictionary.\n"
-"It's not that `french[0]` isn't *allowed*, it's just that it means the same thing as always:\n"
-"find the value associated with the key `0`. In this case it finds that no such key exists.\n"
-"But `0` *could* be a key, because many types of keys are allowed, including strings and numbers."
+"Legg merke til at både `french[0]` og `french['pomme']` ga den samme typen feil: en `KeyError`.\n"
+"Denne feilen betyr at nøkkelen du oppga (`0` eller `'pomme'` i dette tilfellet) ikke ble funnet i ordboken.\n"
+"Det er ikke sånn at `french[0]` ikke er *lov*, men det betyr det samme som alltid:\n"
+"finn verdien som hører til nøkkelen `0`. Her finner Python ingen slik nøkkel.\n"
+"Men `0` *kunne* vært en nøkkel, for mange typer nøkler er tillatt, inkludert strenger og tall."
 
 #. https://futurecoder.io/course/#IntroducingDictionaries
 #.     # __code0__:
@@ -820,22 +820,22 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.IntroducingDictionaries.steps.first_dict.text"
 msgstr ""
-"We've seen several types: `str`, `int`, `float`, `bool`, and `list`.\n"
-"Only one of these types can contain multiple values: `list`.\n"
-"Now we're going to learn about another container type: `dict`, short for ***dictionary***.\n"
+"Vi har sett flere typer: `str`, `int`, `float`, `bool` og `list`.\n"
+"Bare én av disse typene kan inneholde flere verdier: `list`.\n"
+"Nå skal vi lære om en annen beholder-type: `dict`, kort for ***ordbok*** (dictionary).\n"
 "\n"
-"Think of the familiar kind of dictionary where you look up a word to find its definition or a translation in another language.\n"
-"Dictionaries in Python are similar, but more general. You look up a *key* (e.g. a word) to get the associated *value* (e.g. a definition or translation).\n"
+"Tenk på en vanlig ordbok der du slår opp et ord for å finne forklaringen eller en oversettelse til et annet språk.\n"
+"Ordbøker i Python fungerer på lignende måte, men er mer generelle. Du slår opp en *nøkkel* (for eksempel et ord) for å få den tilhørende *verdien* (for eksempel en forklaring eller oversettelse).\n"
 "\n"
-"For example, here's a little dictionary translating English words to French:\n"
+"Her er for eksempel en liten ordbok som oversetter engelske ord til fransk:\n"
 "\n"
 "__code0__\n"
 "\n"
-"Run the line above in the shell."
+"Kjør linjen over i skallet."
 
 #. https://futurecoder.io/course/#IntroducingDictionaries
 msgid "pages.IntroducingDictionaries.title"
-msgstr "Introducing Dictionaries"
+msgstr "Introduksjon til ordbøker"
 
 #. https://futurecoder.io/course/#UsingDictionaries
 #.     # __code0__:
@@ -843,16 +843,16 @@ msgstr "Introducing Dictionaries"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.UsingDictionaries.steps.dna_part1.text"
 msgstr ""
-"Not bad! But you may have noticed that it looks a bit awkward. Why do we have to specify `'dog'` and `'box'` in both the `cart` and the `quantities`?\n"
-"On the next page we'll look at how to loop directly over the keys of a dictionary,\n"
-"so we can get rid of the `cart` argument.\n"
+"Ikke verst! Men du la kanskje merke til at det ser litt klønete ut. Hvorfor må vi oppgi `'dog'` og `'box'` i både `cart` og `quantities`?\n"
+"På neste side skal vi se hvordan du kan gå i løkke direkte over nøklene i en ordbok,\n"
+"slik at vi blir kvitt argumentet `cart`.\n"
 "\n"
-"But first, let's practice what we've learned a bit more.\n"
+"Men først skal vi øve litt mer på det vi har lært.\n"
 "\n"
-"[Earlier in the course](#IntroducingElif) we looked at converting one strand of DNA\n"
-"into a new strand with matching nucleotides.\n"
-"Here's a version of that code using a function. It substitutes each letter in the input `string`\n"
-"with a different one.\n"
+"[Tidligere i kurset](#IntroducingElif) så vi på hvordan man gjør om en DNA-tråd\n"
+"til en ny tråd med matchende nukleotider.\n"
+"Her er en versjon av den koden med en funksjon. Den bytter ut hver bokstav i strengen `string`\n"
+"med en annen bokstav.\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -860,32 +860,32 @@ msgstr ""
 #. https://futurecoder.io/course/#UsingDictionaries
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingDictionaries.steps.dna_part2
 msgid "pages.UsingDictionaries.steps.dna_part2.hints.0.text"
-msgstr "This is still very similar to the previous exercises, but with strings instead of numbers."
+msgstr "Dette ligner fortsatt veldig på de forrige oppgavene, bare med strenger i stedet for tall."
 
 #. https://futurecoder.io/course/#UsingDictionaries
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingDictionaries.steps.dna_part2
 msgid "pages.UsingDictionaries.steps.dna_part2.hints.1.text"
-msgstr "You just have to think about the keys and values of `d`."
+msgstr "Du må bare tenke over hva som er nøkler og hva som er verdier i `d`."
 
 #. https://futurecoder.io/course/#UsingDictionaries
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingDictionaries.steps.dna_part2
 msgid "pages.UsingDictionaries.steps.dna_part2.hints.2.text"
-msgstr "You need to obtain the correct values to build up a string to return."
+msgstr "Du må hente de riktige verdiene for å bygge opp en streng som skal returneres."
 
 #. https://futurecoder.io/course/#UsingDictionaries
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingDictionaries.steps.dna_part2
 msgid "pages.UsingDictionaries.steps.dna_part2.hints.3.text"
-msgstr "You can basically replace the whole `if/elif` chain with a single line."
+msgstr "Du kan egentlig bytte ut hele `if/elif`-kjeden med én enkelt linje."
 
 #. https://futurecoder.io/course/#UsingDictionaries
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingDictionaries.steps.dna_part2
 msgid "pages.UsingDictionaries.steps.dna_part2.hints.4.text"
-msgstr "That line simply needs to use `d` to get the correct value."
+msgstr "Den linjen trenger bare å bruke `d` til å hente den riktige verdien."
 
 #. https://futurecoder.io/course/#UsingDictionaries
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingDictionaries.steps.dna_part2
 msgid "pages.UsingDictionaries.steps.dna_part2.hints.5.text"
-msgstr "Remember that the keys of `d` are the characters in `string`."
+msgstr "Husk at nøklene i `d` er tegnene i `string`."
 
 #. https://futurecoder.io/course/#UsingDictionaries
 #.     # __code0__:
@@ -903,23 +903,23 @@ msgstr "Remember that the keys of `d` are the characters in `string`."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.substitute
 msgid "pages.UsingDictionaries.steps.dna_part2.text"
 msgstr ""
-"Now we can use dictionaries to make this code both shorter and more general so it can be used for other purposes.\n"
+"Nå kan vi bruke ordbøker til å gjøre koden både kortere og mer generell, slik at den kan brukes til andre ting også.\n"
 "\n"
-"Your job is to add another argument to the `substitute` function: a dictionary called `d`.\n"
-"The keys of `d` represent characters\n"
-"in the first argument `string` that should be replaced by the corresponding values of `d`. For example, `'A': 'T'`\n"
-"means that `'A'` should be replaced by `'T'`:\n"
+"Din oppgave er å legge til et ekstra argument i funksjonen `substitute`: en ordbok som heter `d`.\n"
+"Nøklene i `d` er tegn\n"
+"i det første argumentet `string` som skal byttes ut med de tilhørende verdiene i `d`. For eksempel betyr `'A': 'T'`\n"
+"at `'A'` skal byttes ut med `'T'`:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"This version of `substitute` should work for any arguments where all the characters in `string` are keys in `d`.\n"
-"No more `if` statements needed!"
+"Denne versjonen av `substitute` skal virke for alle argumenter der alle tegnene i `string` finnes som nøkler i `d`.\n"
+"Ingen flere `if`-setninger trengs!"
 
 #. https://futurecoder.io/course/#UsingDictionaries
 msgid "pages.UsingDictionaries.steps.final_text.text"
 msgstr ""
-"Nice! Here's an example of how this function can also be used to encrypt and decrypt secret messages:\n"
+"Bra! Her er et eksempel på hvordan denne funksjonen også kan brukes til å kryptere og dekryptere hemmelige meldinger:\n"
 "\n"
 "    __copyable__\n"
 "    __no_auto_translate__\n"
@@ -936,35 +936,35 @@ msgstr ""
 "    assert_equal(substitute(plaintext, letters), encrypted)\n"
 "    assert_equal(substitute(encrypted, reverse), plaintext)\n"
 "\n"
-"The same function works in both directions, we just need to pass it different dictionaries.\n"
+"Den samme funksjonen virker begge veier, vi trenger bare å sende inn forskjellige ordbøker.\n"
 "\n"
-"The two dictionaries are almost the same, we just swap around the key and value in each pair.\n"
-"So to encrypt, we replace `e` with `p`, and to decrypt we change `p` back to `e`.\n"
+"De to ordbøkene er nesten like, vi har bare byttet om på nøkkel og verdi i hvert par.\n"
+"Så for å kryptere bytter vi ut `e` med `p`, og for å dekryptere gjør vi `p` tilbake til `e`.\n"
 "\n"
-"Note that `'e'` is both a key and a value in `letters`.\n"
+"Legg merke til at `'e'` er både en nøkkel og en verdi i `letters`.\n"
 "\n"
-"Looking up `letters['e']` means that we're asking about `'e'` as a *key*, so it gives `'p'`.\n"
-"Remember, we can't use `letters` to ask which key is associated with `'e'` as a *value*.\n"
-"But in this case we can use the other dictionary for that: `reverse['e']` gives `'l'`,\n"
-"and `letters['l']` gives `'e'` again.\n"
+"Når vi slår opp `letters['e']`, spør vi om `'e'` som en *nøkkel*, så det gir `'p'`.\n"
+"Husk at vi ikke kan bruke `letters` til å spørre hvilken nøkkel som hører til `'e'` som en *verdi*.\n"
+"Men i dette tilfellet kan vi bruke den andre ordboken til det: `reverse['e']` gir `'l'`,\n"
+"og `letters['l']` gir `'e'` igjen.\n"
 "\n"
-"Soon you'll write a function to create a dictionary like `reverse` automatically,\n"
-"i.e. `reverse = swap_keys_values(letters)`."
+"Snart skal du skrive en funksjon som lager en ordbok som `reverse` automatisk,\n"
+"altså `reverse = swap_keys_values(letters)`."
 
 #. https://futurecoder.io/course/#UsingDictionaries
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingDictionaries.steps.shopping_cart1
 msgid "pages.UsingDictionaries.steps.shopping_cart1.hints.0.text"
-msgstr "Remember that `prices` is a dictionary."
+msgstr "Husk at `prices` er en ordbok."
 
 #. https://futurecoder.io/course/#UsingDictionaries
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingDictionaries.steps.shopping_cart1
 msgid "pages.UsingDictionaries.steps.shopping_cart1.hints.1.text"
-msgstr "To access a value in a dictionary, you need a key."
+msgstr "For å hente en verdi i en ordbok trenger du en nøkkel."
 
 #. https://futurecoder.io/course/#UsingDictionaries
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingDictionaries.steps.shopping_cart1
 msgid "pages.UsingDictionaries.steps.shopping_cart1.hints.2.text"
-msgstr "The keys for `prices` are the items in the `cart`."
+msgstr "Nøklene i `prices` er varene i `cart`."
 
 #. https://futurecoder.io/course/#UsingDictionaries
 #.     # __code2__:
@@ -998,27 +998,27 @@ msgstr "The keys for `prices` are the items in the `cart`."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.total_cost
 msgid "pages.UsingDictionaries.steps.shopping_cart1.text"
 msgstr ""
-"Let's see dictionaries in a real life problem. Imagine you're building an online shopping website.\n"
-"You keep the prices of all your items in a dictionary:\n"
+"La oss se på ordbøker i et problem fra virkeligheten. Tenk deg at du bygger en nettbutikk.\n"
+"Du lagrer prisene på alle varene dine i en ordbok:\n"
 "\n"
 "__code0__\n"
 "\n"
-"Here you can see one reason why looking up values in a dictionary could be a problem.\n"
-"What would `prices[100]` be? `'dog'`? `'cat'`? `['dog', 'cat']`?\n"
-"The same value can be repeated any number of times in a dictionary.\n"
-"On the other hand, keys have to be unique. Imagine if your prices started like this:\n"
+"Her ser du én grunn til at det kan bli et problem å slå opp verdier i en ordbok.\n"
+"Hva skulle `prices[100]` vært? `'dog'`? `'cat'`? `['dog', 'cat']`?\n"
+"Den samme verdien kan gjentas så mange ganger som helst i en ordbok.\n"
+"Nøkler, derimot, må være unike. Tenk deg at prislisten din startet slik:\n"
 "\n"
 "__code1__\n"
 "\n"
-"How much does an apple cost? We know it's `prices['apple']`, but is that `2` or `3`?\n"
-"Clearly there should only be one price, so duplicate keys aren't allowed.\n"
+"Hvor mye koster et eple? Vi vet at det er `prices['apple']`, men er det `2` eller `3`?\n"
+"Det bør tydeligvis bare finnes én pris, så duplikate nøkler er ikke tillatt.\n"
 "\n"
-"Anyway, this is a normal shop where things have one price.\n"
-"This normal shop has normal customers with normal shopping lists like `['apple', 'box', 'cat']`.\n"
-"And even though your customers have calculators in their pockets, they still expect you to add up all the prices\n"
-"yourself and tell them how much this will all cost, because that's what normal shops do.\n"
+"Uansett, dette er en helt vanlig butikk der hver vare har én pris.\n"
+"Denne vanlige butikken har vanlige kunder med vanlige handlelister som `['apple', 'box', 'cat']`.\n"
+"Og selv om kundene dine har kalkulator i lommen, forventer de likevel at du legger sammen alle prisene\n"
+"selv og forteller dem hvor mye alt koster, for det er sånn vanlige butikker fungerer.\n"
 "\n"
-"So let's write a function that does that. Complete the function below, particularly the line `price = ...`\n"
+"Så la oss skrive en funksjon som gjør det. Fullfør funksjonen under, spesielt linjen `price = ...`\n"
 "\n"
 "    __copyable__\n"
 "__code2__"
@@ -1026,22 +1026,22 @@ msgstr ""
 #. https://futurecoder.io/course/#UsingDictionaries
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingDictionaries.steps.shopping_cart4
 msgid "pages.UsingDictionaries.steps.shopping_cart4.hints.0.text"
-msgstr "Remember that the keys for `prices` and `quantities` are the same."
+msgstr "Husk at nøklene for `prices` og `quantities` er de samme."
 
 #. https://futurecoder.io/course/#UsingDictionaries
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingDictionaries.steps.shopping_cart4
 msgid "pages.UsingDictionaries.steps.shopping_cart4.hints.1.text"
-msgstr "This is very similar to the previous exercise, we're just practicing."
+msgstr "Denne oppgaven ligner veldig på den forrige, vi bare øver litt til."
 
 #. https://futurecoder.io/course/#UsingDictionaries
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingDictionaries.steps.shopping_cart4
 msgid "pages.UsingDictionaries.steps.shopping_cart4.hints.2.text"
-msgstr "`price` should be a value from `prices`, and similarly for `quantity`."
+msgstr "`price` skal være en verdi fra `prices`, og tilsvarende for `quantity`."
 
 #. https://futurecoder.io/course/#UsingDictionaries
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingDictionaries.steps.shopping_cart4
 msgid "pages.UsingDictionaries.steps.shopping_cart4.hints.3.text"
-msgstr "What key should be used to obtain each value?"
+msgstr "Hvilken nøkkel skal brukes for å hente hver verdi?"
 
 #. https://futurecoder.io/course/#UsingDictionaries
 #.     # __code0__:
@@ -1075,24 +1075,24 @@ msgstr "What key should be used to obtain each value?"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.total_cost
 msgid "pages.UsingDictionaries.steps.shopping_cart4.text"
 msgstr ""
-"Perfect! You publish your website and start dreaming about how rich you're going to be.\n"
+"Perfekt! Du legger ut nettsiden din og begynner å drømme om hvor rik du skal bli.\n"
 "\n"
-"But soon you get a complaint from a customer who wants to buy 5 million dogs...and 2 boxes to put them in.\n"
+"Men snart får du en klage fra en kunde som vil kjøpe 5 millioner hunder... og 2 esker å ha dem i.\n"
 "\n"
-"Your website allows buying the same items several times, e.g. `total_cost(['box', 'box'], {...})` works,\n"
-"but they have to add each item one at a time, and for some reason this customer doesn't want to click\n"
-"'Add to Cart' 5 million times. People are so lazy!\n"
+"Nettsiden din lar kundene kjøpe samme vare flere ganger, for eksempel fungerer `total_cost(['box', 'box'], {...})`,\n"
+"men de må legge til én vare om gangen, og av en eller annen grunn har ikke denne kunden lyst til å klikke\n"
+"«Legg i handlekurv» 5 millioner ganger. Folk er så late!\n"
 "\n"
-"Here's the new code for you to fix:\n"
+"Her er den nye koden du skal fikse:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"We've added another parameter called `quantities` to `total_cost`.\n"
-"Now `cart` is still a list of strings, but it doesn't have any duplicates.\n"
-"`quantities` is a dictionary where the keys are the items in `cart` and the corresponding values are the quantity\n"
-"of that item that the customer wants to buy."
+"Vi har lagt til en ny parameter kalt `quantities` i `total_cost`.\n"
+"Nå er `cart` fortsatt en liste med strenger, men den har ingen duplikater.\n"
+"`quantities` er en ordbok der nøklene er varene i `cart` og de tilhørende verdiene er antallet\n"
+"av hver vare som kunden vil kjøpe."
 
 #. https://futurecoder.io/course/#UsingDictionaries
 msgid "pages.UsingDictionaries.title"
-msgstr "Using Dictionaries in Practice"
+msgstr "Bruke ordbøker i praksis"

@@ -8,42 +8,42 @@ msgstr ""
 #. https://futurecoder.io/course/#CombiningAndAndOr
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
 msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.0.text"
-msgstr "How many diagonals are there on the board?"
+msgstr "Hvor mange diagonaler finnes det på brettet?"
 
 #. https://futurecoder.io/course/#CombiningAndAndOr
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
 msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.1.text"
-msgstr "Which entries of the three sublists make up each diagonal? How can you access these entries?"
+msgstr "Hvilke elementer i de tre underlistene utgjør hver diagonal? Hvordan får du tak i disse elementene?"
 
 #. https://futurecoder.io/course/#CombiningAndAndOr
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
 msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.2.text"
-msgstr "Every list always has 3 entries, so no need for a loop."
+msgstr "Hver liste har alltid 3 elementer, så du trenger ikke noen løkke."
 
 #. https://futurecoder.io/course/#CombiningAndAndOr
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
 msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.3.text"
-msgstr "There are two problems to solve here: checking for a win in a specific diagonal, and combining the checks for each diagonal."
+msgstr "Her er det to problemer som må løses: å sjekke om noen har vunnet langs én bestemt diagonal, og å kombinere sjekkene for begge diagonalene."
 
 #. https://futurecoder.io/course/#CombiningAndAndOr
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
 msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.4.text"
-msgstr "One problem can be solved using `and`, the other using `or`."
+msgstr "Det ene problemet kan løses med `and`, og det andre med `or`."
 
 #. https://futurecoder.io/course/#CombiningAndAndOr
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
 msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.5.text"
-msgstr "There's a lot of similarity with the `all_equal` function. You can even call that function to help! But then you have to include its definition."
+msgstr "Dette ligner mye på funksjonen `all_equal`. Du kan til og med kalle den funksjonen for å få hjelp! Men da må du ta med definisjonen av den også."
 
 #. https://futurecoder.io/course/#CombiningAndAndOr
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
 msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.6.text"
-msgstr "Similar to `all_equal`, check that the 3 entries on a diagonal are equal to each other, e.g. by using `and`."
+msgstr "På samme måte som i `all_equal` kan du sjekke at de 3 elementene på en diagonal er like, for eksempel ved å bruke `and`."
 
 #. https://futurecoder.io/course/#CombiningAndAndOr
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
 msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.7.text"
-msgstr "Check the two diagonals together, using `or`."
+msgstr "Sjekk de to diagonalene sammen ved å bruke `or`."
 
 #. https://futurecoder.io/course/#CombiningAndAndOr
 #.     # __code4__:
@@ -96,41 +96,41 @@ msgstr "Check the two diagonals together, using `or`."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.diagonal_winner
 msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.text"
 msgstr ""
-"If you read it casually from left to right, you may think that:\n"
+"Hvis du leser uttrykket rett fram fra venstre til høyre, tror du kanskje at:\n"
 "\n"
 "__code0__\n"
 "\n"
-"is equivalent to\n"
+"er det samme som\n"
 "\n"
 "__code1__\n"
 "\n"
-"but it's actually equivalent to\n"
+"men det er faktisk det samme som\n"
 "\n"
 "__code2__\n"
 "\n"
-"This is because `and` has a higher priority than `or`.\n"
-"This is important because the first interpretation reduces to `True and False` which is `False`, while the second\n"
-"interpretation reduces to `True or False` which is `True`!\n"
-"You can try both options with parentheses in the shell to confirm.\n"
+"Det er fordi `and` har høyere prioritet enn `or`.\n"
+"Dette er viktig fordi den første tolkningen blir til `True and False`, som er `False`, mens den andre\n"
+"tolkningen blir til `True or False`, som er `True`!\n"
+"Du kan prøve begge variantene med parenteser i skallet for å se det selv.\n"
 "\n"
-"**The lesson here is to be extra careful when combining operators.** Either add parentheses to be safe or\n"
-"break up your expression into smaller parts and assign each part to a variable.\n"
-"This will make your code clear, readable, and unambiguous, and will save you from painful mistakes.\n"
+"**Lærdommen her er å være ekstra forsiktig når du kombinerer operatorer.** Bruk enten parenteser for å være sikker, eller\n"
+"del opp uttrykket i mindre deler og tilordne hver del til en variabel.\n"
+"Det gjør koden tydelig, lett å lese og entydig, og det sparer deg for vonde feil.\n"
 "\n"
-"Time for an exercise. Suppose you're writing a program to play tic-tac-toe,\n"
-"also known as noughts and crosses or Xs and Os. If you've never heard of tic-tac-toe, you can read the rules\n"
-"and play a few games [here](https://gametable.org/games/tic-tac-toe/).\n"
+"Tid for en oppgave. Tenk deg at du lager et program som skal spille bondesjakk,\n"
+"også kalt tre på rad. Hvis du aldri har hørt om bondesjakk, kan du lese reglene\n"
+"og spille noen runder [her](https://gametable.org/games/tic-tac-toe/).\n"
 "\n"
-"We need to check if someone has won a game. Our function `all_equal` is already helpful for checking rows.\n"
+"Vi må sjekke om noen har vunnet spillet. Funksjonen vår `all_equal` er allerede nyttig for å sjekke rader.\n"
 "\n"
-"Write a function to check if someone has won a game by placing 3 of the same pieces on one of the diagonal lines.\n"
-"The board is given as a nested list `board` of 3 sublists, each sublist containing 3 strings, representing a row. For example:\n"
+"Skriv en funksjon som sjekker om noen har vunnet ved å ha 3 like brikker på en av diagonalene.\n"
+"Brettet er gitt som en nøstet liste `board` med 3 underlister, der hver underliste inneholder 3 strenger som viser en rad. For eksempel:\n"
 "\n"
 "__code3__\n"
 "\n"
-"The function should return a boolean: `True` if one of the diagonals have 3 of the same pieces, `False` otherwise.\n"
-"Click the Copy button to get started with the code below.\n"
-"We provided some tests for you, your job is to replace the `...` with your code.\n"
+"Funksjonen skal returnere en boolsk verdi: `True` hvis en av diagonalene har 3 like brikker, og `False` ellers.\n"
+"Klikk på Kopier-knappen for å komme i gang med koden under.\n"
+"Vi har laget noen tester for deg, så din jobb er å bytte ut `...` med din egen kode.\n"
 "\n"
 "    __copyable__\n"
 "__code4__"
@@ -138,11 +138,11 @@ msgstr ""
 #. https://futurecoder.io/course/#CombiningAndAndOr
 msgid "pages.CombiningAndAndOr.steps.CombiningAndOr.text"
 msgstr ""
-"If you use both `and` and `or` in a single expression, it's a lot like combining `*` and `+`.\n"
-"The operators are evaluated in a specific order.\n"
+"Når du bruker både `and` og `or` i samme uttrykk, fungerer det omtrent som å kombinere `*` og `+`.\n"
+"Operatorene blir beregnet i en bestemt rekkefølge.\n"
 "\n"
-"For example, try the following code in the shell.\n"
-"What do you expect?\n"
+"Prøv for eksempel denne koden i skallet.\n"
+"Hva tror du resultatet blir?\n"
 "\n"
 "__program_indented__"
 
@@ -166,42 +166,42 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.middle
 msgid "pages.CombiningAndAndOr.steps.final_text.text"
 msgstr ""
-"Well done! This was a hard one. Here are some possible solutions:\n"
+"Bra jobbet! Denne var vanskelig. Her er et par mulige løsninger:\n"
 "\n"
 "__code0__\n"
 "\n"
-"or:\n"
+"eller:\n"
 "\n"
 "__code1__"
 
 #. https://futurecoder.io/course/#CombiningAndAndOr
 msgid "pages.CombiningAndAndOr.title"
-msgstr "Combining `and` and `or`"
+msgstr "Kombinere `and` og `or`"
 
 #. https://futurecoder.io/course/#IntroducingAnd
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.AndExercise
 msgid "pages.IntroducingAnd.steps.AndExercise.hints.0.text"
-msgstr "If you have something like `x < 0 and x > 100`, you're on the wrong track. That's going to be `False` for *any* value of `x`!"
+msgstr "Hvis du har noe slikt som `x < 0 and x > 100`, er du på feil spor. Det blir `False` for *alle* verdier av `x`!"
 
 #. https://futurecoder.io/course/#IntroducingAnd
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.AndExercise
 msgid "pages.IntroducingAnd.steps.AndExercise.hints.1.text"
-msgstr "The solution with `and` is different in several ways from the solution with `or`."
+msgstr "Løsningen med `and` skiller seg fra løsningen med `or` på flere måter."
 
 #. https://futurecoder.io/course/#IntroducingAnd
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.AndExercise
 msgid "pages.IntroducingAnd.steps.AndExercise.hints.2.text"
-msgstr "Our solution with `or` first determines if `x` is an invalid percentage, else concludes validity. Using `and` will do this in reverse."
+msgstr "Løsningen vår med `or` sjekker først om `x` er en ugyldig prosent, og konkluderer ellers med at den er gyldig. Med `and` gjør du det motsatt."
 
 #. https://futurecoder.io/course/#IntroducingAnd
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.AndExercise
 msgid "pages.IntroducingAnd.steps.AndExercise.hints.3.text"
-msgstr "You will have to reverse the `return` statements accordingly."
+msgstr "Du må bytte om på `return`-setningene tilsvarende."
 
 #. https://futurecoder.io/course/#IntroducingAnd
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.AndExercise
 msgid "pages.IntroducingAnd.steps.AndExercise.hints.4.text"
-msgstr "You will have to change the comparison operators too."
+msgstr "Du må endre sammenligningsoperatorene også."
 
 #. https://futurecoder.io/course/#IntroducingAnd
 #.     # __code0__:
@@ -219,45 +219,45 @@ msgstr "You will have to change the comparison operators too."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.is_valid_percentage
 msgid "pages.IntroducingAnd.steps.AndExercise.text"
 msgstr ""
-"Let's practice now. Previously we wrote a function `is_valid_percentage` using `or`. Here's an example\n"
-"solution:\n"
+"Nå skal vi øve. Tidligere skrev vi funksjonen `is_valid_percentage` ved å bruke `or`. Her er en mulig\n"
+"løsning:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"Rewrite this function using `and` instead."
+"Skriv om denne funksjonen slik at den bruker `and` i stedet."
 
 #. https://futurecoder.io/course/#IntroducingAnd
 msgid "pages.IntroducingAnd.steps.FalseAndFalse.text"
 msgstr ""
-"Finally, try:\n"
+"Prøv til slutt:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingAnd
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.TicTacToeWinningRow
 msgid "pages.IntroducingAnd.steps.TicTacToeWinningRow.hints.0.text"
-msgstr "The list will always have 3 elements."
+msgstr "Listen har alltid 3 elementer."
 
 #. https://futurecoder.io/course/#IntroducingAnd
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.TicTacToeWinningRow
 msgid "pages.IntroducingAnd.steps.TicTacToeWinningRow.hints.1.text"
-msgstr "That means you don't need to use a loop."
+msgstr "Det betyr at du ikke trenger å bruke en løkke."
 
 #. https://futurecoder.io/course/#IntroducingAnd
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.TicTacToeWinningRow
 msgid "pages.IntroducingAnd.steps.TicTacToeWinningRow.hints.2.text"
-msgstr "Remember that you can get the first element using `row[0]`."
+msgstr "Husk at du får tak i det første elementet med `row[0]`."
 
 #. https://futurecoder.io/course/#IntroducingAnd
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.TicTacToeWinningRow
 msgid "pages.IntroducingAnd.steps.TicTacToeWinningRow.hints.3.text"
-msgstr "The first element, second element, and third element all need to be equal."
+msgstr "Det første elementet, det andre elementet og det tredje elementet må alle være like."
 
 #. https://futurecoder.io/course/#IntroducingAnd
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.TicTacToeWinningRow
 msgid "pages.IntroducingAnd.steps.TicTacToeWinningRow.hints.4.text"
-msgstr "That means the first element should be equal to the second element and also the third element."
+msgstr "Det betyr at det første elementet må være likt det andre elementet og også det tredje elementet."
 
 #. https://futurecoder.io/course/#IntroducingAnd
 #.     # __code5__:
@@ -288,28 +288,28 @@ msgstr "That means the first element should be equal to the second element and a
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.row
 msgid "pages.IntroducingAnd.steps.TicTacToeWinningRow.text"
 msgstr ""
-"Awesome! Here's one possible solution:\n"
+"Flott! Her er én mulig løsning:\n"
 "\n"
 "__code0__\n"
 "\n"
-"As before, we can simplify this solution to:\n"
+"Som tidligere kan vi forenkle denne løsningen til:\n"
 "\n"
 "__code1__\n"
 "\n"
-"There's another trick to improve this further called comparison chaining. Any condition like this:\n"
+"Det finnes enda et triks som gjør dette kortere, kalt kjedet sammenligning. En betingelse som denne:\n"
 "\n"
 "__code2__\n"
 "\n"
-"can be shortened by removing the extra `and b` into:\n"
+"kan forkortes ved å fjerne den ekstra `and b` til:\n"
 "\n"
 "__code3__\n"
 "\n"
-"This works for any comparison operators, including `==`, and the two operators can even be different.\n"
-"So the solution can be simplified to:\n"
+"Dette fungerer for alle sammenligningsoperatorer, inkludert `==`, og de to operatorene kan til og med være forskjellige.\n"
+"Derfor kan løsningen forenkles til:\n"
 "\n"
 "__code4__\n"
 "\n"
-"Next exercise: given a list of three elements, check if all three elements are equal.\n"
+"Neste oppgave: Gitt en liste med tre elementer, sjekk om alle tre elementene er like.\n"
 "\n"
 "    __copyable__\n"
 "__code5__"
@@ -317,18 +317,18 @@ msgstr ""
 #. https://futurecoder.io/course/#IntroducingAnd
 msgid "pages.IntroducingAnd.steps.TrueAndFalse.text"
 msgstr ""
-"Good, now try:\n"
+"Bra, prøv nå:\n"
 "\n"
 "__program_indented__\n"
 "\n"
-"What do you expect?"
+"Hva tror du resultatet blir?"
 
 #. https://futurecoder.io/course/#IntroducingAnd
 msgid "pages.IntroducingAnd.steps.TrueAndTrue.text"
 msgstr ""
-"Another boolean operator in Python is `and`.\n"
-"The expression `A and B` is `True` only if BOTH `A` and `B` are `True`. Otherwise it's `False`.\n"
-"Try it in the shell:\n"
+"En annen boolsk operator i Python er `and`.\n"
+"Uttrykket `A and B` er `True` bare hvis BÅDE `A` og `B` er `True`. Ellers er det `False`.\n"
+"Prøv det i skallet:\n"
 "\n"
 "__program_indented__"
 
@@ -344,36 +344,36 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.row
 msgid "pages.IntroducingAnd.steps.final_text.text"
 msgstr ""
-"Good job. There are many possible correct solutions here:\n"
+"Godt jobbet. Her finnes det mange riktige løsninger:\n"
 "\n"
 "__code0__\n"
 "\n"
-"or using comparison chaining again:\n"
+"eller med kjedet sammenligning igjen:\n"
 "\n"
 "__code1__\n"
 "\n"
-"or check that it's equal to a list containing the first element three times:\n"
+"eller ved å sjekke om den er lik en liste som inneholder det første elementet tre ganger:\n"
 "\n"
 "__code2__"
 
 #. https://futurecoder.io/course/#IntroducingAnd
 msgid "pages.IntroducingAnd.title"
-msgstr "Introducing `and`"
+msgstr "Innføring i `and`"
 
 #. https://futurecoder.io/course/#IntroducingNotPage
 msgid "pages.IntroducingNotPage.steps.IntroducingNot.text"
 msgstr ""
-"Unlike the other two boolean operators `and` and `or`,\n"
-"which are used in between two booleans (called *binary* operators),\n"
-"`not` is used before only one boolean (called a *unary* operator).\n"
-"It negates the expression to which it is applied, a bit like a minus sign. Try in the shell:\n"
+"I motsetning til de to andre boolske operatorene `and` og `or`,\n"
+"som står mellom to boolske verdier (kalt *binære* operatorer),\n"
+"brukes `not` foran bare én boolsk verdi (kalt en *unær* operator).\n"
+"Den snur verdien av uttrykket den står foran, omtrent som et minustegn. Prøv i skallet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingNotPage
 msgid "pages.IntroducingNotPage.steps.NotFalse.text"
 msgstr ""
-"Now try the following:\n"
+"Prøv nå dette:\n"
 "\n"
 "__program_indented__"
 
@@ -398,19 +398,19 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
 msgid "pages.IntroducingNotPage.steps.NotPriority.hints.0.text"
 msgstr ""
-"What if you were instead asked to simplify this related but opposite function?\n"
+"Hva om du i stedet ble bedt om å forenkle denne lignende, men motsatte funksjonen?\n"
 "\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#IntroducingNotPage
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
 msgid "pages.IntroducingNotPage.steps.NotPriority.hints.1.text"
-msgstr "In that case there is a standard simplification trick you can apply that we discussed a few pages ago."
+msgstr "Da kan du bruke det vanlige forenklingstrikset vi snakket om for noen sider siden."
 
 #. https://futurecoder.io/course/#IntroducingNotPage
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
 msgid "pages.IntroducingNotPage.steps.NotPriority.hints.2.text"
-msgstr "In particular the `returns` are redundant because `filename.endswith(\".png\") or filename.endswith(\".jpg\")` is already the desired boolean."
+msgstr "Nærmere bestemt er `returns` overflødige fordi `filename.endswith(\".png\") or filename.endswith(\".jpg\")` allerede er den boolske verdien vi ønsker."
 
 #. https://futurecoder.io/course/#IntroducingNotPage
 #.     # __code0__:
@@ -423,29 +423,29 @@ msgstr "In particular the `returns` are redundant because `filename.endswith(\".
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
 msgid "pages.IntroducingNotPage.steps.NotPriority.hints.3.text"
 msgstr ""
-"So you can just write:\n"
+"Så du kan bare skrive:\n"
 "\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#IntroducingNotPage
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
 msgid "pages.IntroducingNotPage.steps.NotPriority.hints.4.text"
-msgstr "For the real exercise, you can do something similar."
+msgstr "I selve oppgaven kan du gjøre noe lignende."
 
 #. https://futurecoder.io/course/#IntroducingNotPage
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
 msgid "pages.IntroducingNotPage.steps.NotPriority.hints.5.text"
-msgstr "The difference in the real exercise is that the result is reversed."
+msgstr "Forskjellen i selve oppgaven er at resultatet er motsatt."
 
 #. https://futurecoder.io/course/#IntroducingNotPage
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
 msgid "pages.IntroducingNotPage.steps.NotPriority.hints.6.text"
-msgstr "That is, `invalid_image` returns `True` when `valid_image` returns `False` and vice versa."
+msgstr "Det vil si at `invalid_image` returnerer `True` når `valid_image` returnerer `False`, og omvendt."
 
 #. https://futurecoder.io/course/#IntroducingNotPage
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
 msgid "pages.IntroducingNotPage.steps.NotPriority.hints.7.text"
-msgstr "Remember what `not` does?"
+msgstr "Husker du hva `not` gjør?"
 
 #. https://futurecoder.io/course/#IntroducingNotPage
 #.     # __code7__:
@@ -483,47 +483,47 @@ msgstr "Remember what `not` does?"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.invalid_image
 msgid "pages.IntroducingNotPage.steps.NotPriority.text"
 msgstr ""
-"You can see in `birdseye` that\n"
+"Du kan se i `birdseye` at\n"
 "\n"
 "__code0__\n"
 "\n"
-"is interpreted by Python as\n"
+"tolkes av Python som\n"
 "\n"
 "__code1__\n"
 "\n"
-"rather than:\n"
+"i stedet for:\n"
 "\n"
 "__code2__\n"
 "\n"
-"So, `not` has higher priority than `or` if there are no parentheses. It's the same as how\n"
+"Altså har `not` høyere prioritet enn `or` når det ikke er parenteser. Det er akkurat som hvordan\n"
 "\n"
 "__code3__\n"
 "\n"
-"means:\n"
+"betyr:\n"
 "\n"
 "__code4__\n"
 "\n"
-"rather than\n"
+"i stedet for\n"
 "\n"
 "__code5__\n"
 "\n"
-"`not` also has higher priority than `and`.\n"
+"`not` har også høyere prioritet enn `and`.\n"
 "\n"
-"Again, the main thing to remember is to use parentheses or extra variables when in doubt.\n"
+"Igjen er det viktigste å huske at du bør bruke parenteser eller ekstra variabler når du er i tvil.\n"
 "\n"
-"Exercise: Suppose you're writing a program which processes images. Only certain types of file can be processed.\n"
-"If the user gives you a file that can't be processed, you want to show an error:\n"
+"Oppgave: Tenk deg at du skriver et program som behandler bilder. Bare enkelte filtyper kan behandles.\n"
+"Hvis brukeren gir deg en fil som ikke kan behandles, vil du vise en feil:\n"
 "\n"
 "__code6__\n"
 "\n"
-"Suppose that .png and .jpg files can be processed, but other file types cannot.\n"
-"Here's an example function to do that:\n"
+"Anta at .png- og .jpg-filer kan behandles, mens andre filtyper ikke kan det.\n"
+"Her er et eksempel på en funksjon som gjør dette:\n"
 "\n"
 "    __copyable__\n"
 "__code7__\n"
 "\n"
-"This is longer than it needs to be. Rewrite `invalid_image` so that the body is a single line `return <expression>`,\n"
-"i.e. no `if` statement. It should pass the same tests."
+"Dette er lengre enn nødvendig. Skriv om `invalid_image` slik at funksjonskroppen bare er én linje `return <expression>`,\n"
+"altså uten noen `if`-setning. Den skal bestå de samme testene."
 
 #. https://futurecoder.io/course/#IntroducingNotPage
 #.     # __code0__:
@@ -531,7 +531,7 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.IntroducingNotPage.steps.NotTrueOrTrue.text"
 msgstr ""
-"What is the priority of `not` compared to `and` and `or`? Try the following in `birdseye`:\n"
+"Hvilken prioritet har `not` sammenlignet med `and` og `or`? Prøv dette i `birdseye`:\n"
 "\n"
 "__code0__"
 
@@ -554,23 +554,23 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.invalid_image
 msgid "pages.IntroducingNotPage.steps.final_text.text"
 msgstr ""
-"Well done! Here are two valid solutions:\n"
+"Bra jobbet! Her er to gyldige løsninger:\n"
 "\n"
 "__code0__\n"
 "\n"
-"(if you're curious, these are equivalent because of something called De Morgan's law)\n"
+"(hvis du er nysgjerrig, er disse likeverdige på grunn av noe som kalles De Morgans lover)\n"
 "\n"
-"Also notice that this is another general pattern that can be simplified: if your code has the form:\n"
+"Legg også merke til at dette er et annet vanlig mønster som kan forenkles. Hvis koden din har formen:\n"
 "\n"
 "__code1__\n"
 "\n"
-"where `x` itself is a boolean, then it can be simplified to:\n"
+"der `x` selv er en boolsk verdi, kan den forenkles til:\n"
 "\n"
 "__code2__"
 
 #. https://futurecoder.io/course/#IntroducingNotPage
 msgid "pages.IntroducingNotPage.title"
-msgstr "Introducing `not`"
+msgstr "Innføring i `not`"
 
 #. https://futurecoder.io/course/#IntroducingOr
 #.     # __code0__:
@@ -582,11 +582,11 @@ msgstr "Introducing `not`"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
 msgid "pages.IntroducingOr.steps.ACommonMistake.requirements"
 msgstr ""
-"Run the program from the previous step, but replace:\n"
+"Kjør programmet fra forrige steg, men bytt ut:\n"
 "\n"
 "__code0__\n"
 "\n"
-"with:\n"
+"med:\n"
 "\n"
 "__code1__"
 
@@ -600,59 +600,59 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
 msgid "pages.IntroducingOr.steps.ACommonMistake.text"
 msgstr ""
-"Take careful note of how we wrote the condition:\n"
+"Legg godt merke til hvordan vi skrev betingelsen:\n"
 "\n"
 "__code0__\n"
 "\n"
-"A common mistake is to write this instead:\n"
+"En vanlig feil er å skrive dette i stedet:\n"
 "\n"
 "__code1__\n"
 "\n"
-"It makes sense if you read it like English:\n"
+"Det gir mening hvis du leser det som vanlig språk:\n"
 "\n"
-"> `return` whether `name` is equal to either `\"Alice\"` or `\"Bob\"`\n"
+"> `return` om `name` er lik enten `\"Alice\"` eller `\"Bob\"`\n"
 "\n"
-"But Python is not English, and that's not how `or` works.\n"
+"Men Python er ikke vanlig språk, og det er ikke slik `or` fungerer.\n"
 "\n"
-"Replace the `return` line in the code with the above line, and try running it again."
+"Bytt ut `return`-linjen i koden med linjen over, og prøv å kjøre den på nytt."
 
 msgid "pages.IntroducingOr.steps.AnExercise.disallowed.3.label"
-msgstr "comparison chaining"
+msgstr "kjedet sammenligning"
 
 #. https://futurecoder.io/course/#IntroducingOr
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingOr.steps.AnExercise
 msgid "pages.IntroducingOr.steps.AnExercise.hints.0.text"
-msgstr "Remember, you can use comparison operators `<, >, <=, >=, ==` to produce booleans."
+msgstr "Husk at du kan bruke sammenligningsoperatorer `<, >, <=, >=, ==` for å lage boolske verdier."
 
 #. https://futurecoder.io/course/#IntroducingOr
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingOr.steps.AnExercise
 msgid "pages.IntroducingOr.steps.AnExercise.hints.1.text"
-msgstr "You need to check how `x` compares to 0 and how it compares to 100."
+msgstr "Du må sjekke hvordan `x` forholder seg til 0 og hvordan den forholder seg til 100."
 
 #. https://futurecoder.io/course/#IntroducingOr
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingOr.steps.AnExercise
 msgid "pages.IntroducingOr.steps.AnExercise.hints.2.text"
-msgstr "You need to combine the two comparisons into one boolean using `or`."
+msgstr "Du må kombinere de to sammenligningene til én boolsk verdi ved å bruke `or`."
 
 #. https://futurecoder.io/course/#IntroducingOr
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingOr.steps.AnExercise
 msgid "pages.IntroducingOr.steps.AnExercise.hints.3.text"
-msgstr "Above we used a trick so that the whole function body was just `return <comparison> or <comparison>`. But that won't work here!"
+msgstr "Over brukte vi et triks slik at hele funksjonskroppen bare var `return <comparison> or <comparison>`. Men det fungerer ikke her!"
 
 #. https://futurecoder.io/course/#IntroducingOr
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingOr.steps.AnExercise
 msgid "pages.IntroducingOr.steps.AnExercise.hints.4.text"
-msgstr "You need to use an `if` statement."
+msgstr "Du må bruke en `if`-setning."
 
 #. https://futurecoder.io/course/#IntroducingOr
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingOr.steps.AnExercise
 msgid "pages.IntroducingOr.steps.AnExercise.hints.5.text"
-msgstr "You need to have a `return False` and a `return True`."
+msgstr "Du trenger både en `return False` og en `return True`."
 
 #. https://futurecoder.io/course/#IntroducingOr
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingOr.steps.AnExercise
 msgid "pages.IntroducingOr.steps.AnExercise.hints.6.text"
-msgstr "If you have something like `x >= 0 or x <= 100`, you're on the wrong track. That's going to be true for *any* value of `x`. After all, 101 is greater than 0!"
+msgstr "Hvis du har noe slikt som `x >= 0 or x <= 100`, er du på feil spor. Det blir sant for *alle* verdier av `x`. 101 er jo større enn 0!"
 
 #. https://futurecoder.io/course/#IntroducingOr
 #.     # __code4__:
@@ -677,55 +677,55 @@ msgstr "If you have something like `x >= 0 or x <= 100`, you're on the wrong tra
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
 msgid "pages.IntroducingOr.steps.AnExercise.text"
 msgstr ""
-"When we inspect it with `birdseye`, we can see that:\n"
+"Når vi undersøker koden med `birdseye`, ser vi at:\n"
 "\n"
 "__code0__\n"
 "\n"
-"is not translated into\n"
+"ikke tolkes som\n"
 "\n"
 "__code1__\n"
 "\n"
-"the way we think in English, but rather:\n"
+"slik vi tenker på vanlig språk, men heller som:\n"
 "\n"
 "__code2__\n"
 "\n"
-"which evaluates to `\"Bob\"` when `name == \"Alice\"` is `False`.\n"
+"som gir verdien `\"Bob\"` når `name == \"Alice\"` er `False`.\n"
 "\n"
-"Perhaps you feel like this:\n"
+"Kanskje du føler deg litt slik nå:\n"
 "\n"
-"[![I now have additional questions](https://i.imgur.com/jN57tGt.png)](https://imgur.com/a/icKzI)\n"
+"[![Nå har jeg enda flere spørsmål](https://i.imgur.com/jN57tGt.png)](https://imgur.com/a/icKzI)\n"
 "\n"
-"The only thing you really need to know is this: Until you know what you're doing, always\n"
-"make sure you put booleans on both sides of `or`, because it's a boolean operator.\n"
-"`name == \"Alice\" or \"Bob\"` breaks that rule.\n"
+"Det eneste du egentlig trenger å vite, er dette: Helt til du vet nøyaktig hva du gjør, må du alltid\n"
+"sørge for å ha boolske verdier på begge sider av `or`, fordi det er en boolsk operator.\n"
+"`name == \"Alice\" or \"Bob\"` bryter den regelen.\n"
 "\n"
-"If you're curious, the answers are below, but you can skip them if you want and move onto the exercise below.\n"
+"Hvis du er nysgjerrig, finner du svarene nedenfor, men du kan hoppe over dem hvis du vil og gå rett til oppgaven under.\n"
 "\n"
 "----\n"
 "\n"
-"> Why does `(name == \"Alice\") or (\"Bob\")` equal `\"Bob\"`? Why does it equal anything? `\"Bob\"` isn't even a boolean!\n"
+"> Hvorfor blir `(name == \"Alice\") or (\"Bob\")` lik `\"Bob\"`? Hvorfor blir det lik noe som helst? `\"Bob\"` er jo ikke engang en boolsk verdi!\n"
 "\n"
-"The definition \"`A or B` is `True` if either `A` or `B` is `True`\" was a simplification. It's the easiest\n"
-"way to think about `or` most of the time, especially for writing `if` statements.\n"
-"The real definition is that if `A` is true then `A or B` is just `A` (in fact `B` is not even evaluated),\n"
-"otherwise it's `B`.\n"
-"You can see for yourself that if `A` and `B` are booleans then the two definitions are equivalent.\n"
-"In this example `A` is `name == \"Alice\"` which is `False`, so `A or B` is `B` which is `\"Bob\"`.\n"
+"Forklaringen «`A or B` er `True` hvis enten `A` eller `B` er `True`» var en forenkling. Det er den enkleste\n"
+"måten å tenke på `or` på som regel, særlig når du skriver `if`-setninger.\n"
+"Den egentlige regelen er at hvis `A` er sann, så er `A or B` bare `A` (faktisk blir ikke `B` beregnet engang),\n"
+"ellers er det `B`.\n"
+"Du kan se selv at hvis `A` og `B` er boolske verdier, gir de to reglene akkurat samme resultat.\n"
+"I dette eksemplet er `A` lik `name == \"Alice\"`, som er `False`, så `A or B` blir `B`, som er `\"Bob\"`.\n"
 "\n"
-"> Is there a better way to write the condition without repeating `name ==` each time?\n"
+"> Finnes det en bedre måte å skrive betingelsen på uten å gjenta `name ==` hver gang?\n"
 "\n"
-"Yes! In [Functions and Methods for Lists](#FunctionsAndMethodsForLists) we mentioned the `in`\n"
-"operator, which you can use with a list like this:\n"
+"Ja! I [Funksjoner og metoder for lister](#FunctionsAndMethodsForLists) nevnte vi operatoren `in`,\n"
+"som du kan bruke sammen med en liste slik:\n"
 "\n"
 "__code3__\n"
 "\n"
-"But you can't always get rid of `or` like that.\n"
+"Men du kan ikke alltid kvitte deg med `or` på den måten.\n"
 "\n"
 "----\n"
 "\n"
-"Exercise: Write a function named `is_valid_percentage`, accepting one numerical argument `x`.\n"
-"It should return `True` if `x` is between 0 and 100 (inclusive), and return `False` otherwise.\n"
-"Your function should use `or`, and pass these tests:\n"
+"Oppgave: Skriv en funksjon som heter `is_valid_percentage`, og som tar imot ett tallargument `x`.\n"
+"Den skal returnere `True` hvis `x` er mellom 0 og 100 (til og med), og returnere `False` ellers.\n"
+"Funksjonen din skal bruke `or`, og bestå disse testene:\n"
 "\n"
 "    __copyable__\n"
 "__code4__"
@@ -733,7 +733,7 @@ msgstr ""
 #. https://futurecoder.io/course/#IntroducingOr
 msgid "pages.IntroducingOr.steps.FalseOrFalse.text"
 msgstr ""
-"Finally, try:\n"
+"Prøv til slutt:\n"
 "\n"
 "__program_indented__"
 
@@ -750,11 +750,11 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
 msgid "pages.IntroducingOr.steps.FurtherImprovement.requirements"
 msgstr ""
-"Run the program from the previous step, but replace:\n"
+"Kjør programmet fra forrige steg, men bytt ut:\n"
 "\n"
 "__code0__\n"
 "\n"
-"with:\n"
+"med:\n"
 "\n"
 "__code1__"
 
@@ -773,31 +773,31 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
 msgid "pages.IntroducingOr.steps.FurtherImprovement.text"
 msgstr ""
-"We can do even better. Notice that\n"
+"Vi kan gjøre det enda bedre. Legg merke til at\n"
 "\n"
 "__code0__\n"
 "\n"
-"is a boolean, and both `return` statements are returning booleans `True` or `False`.\n"
-"The function:\n"
+"er en boolsk verdi, og at begge `return`-setningene returnerer de boolske verdiene `True` eller `False`.\n"
+"Funksjonen:\n"
 "\n"
-" - returns `True` when `name == \"Alice\" or name == \"Bob\"` is `True`, and\n"
-" - returns `False` when `name == \"Alice\" or name == \"Bob\"` is `False`.\n"
+" - returnerer `True` når `name == \"Alice\" or name == \"Bob\"` er `True`, og\n"
+" - returnerer `False` når `name == \"Alice\" or name == \"Bob\"` er `False`.\n"
 "\n"
-"So we could simply return the boolean `name == \"Alice\" or name == \"Bob\"` itself in both cases!\n"
+"Så vi kan rett og slett returnere den boolske verdien `name == \"Alice\" or name == \"Bob\"` direkte i begge tilfeller!\n"
 "\n"
-"This is a common pattern for simplifying your code. If you ever find yourself writing code like:\n"
+"Dette er et vanlig mønster for å forenkle koden din. Hvis du noen gang skriver kode som dette:\n"
 "\n"
 "__code1__\n"
 "\n"
-"where `x` itself is a boolean, you can always simplify this block of code to:\n"
+"der `x` selv er en boolsk verdi, kan du alltid forenkle denne kodeblokken til:\n"
 "\n"
 "__code2__\n"
 "\n"
-"Apply this simplification to the code yourself, and run it again."
+"Bruk denne forenklingen på koden selv, og kjør den på nytt."
 
 #. https://futurecoder.io/course/#IntroducingOr
 msgid "pages.IntroducingOr.steps.ImprovingWithOr.requirements"
-msgstr "Copy the program from the top of the page, then change the first four lines of the function to use `or` as suggested."
+msgstr "Kopier programmet fra toppen av siden, og endre de fire første linjene i funksjonen til å bruke `or` som foreslått."
 
 #. https://futurecoder.io/course/#IntroducingOr
 #.     # __code0__:
@@ -813,16 +813,16 @@ msgstr "Copy the program from the top of the page, then change the first four li
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
 msgid "pages.IntroducingOr.steps.ImprovingWithOr.text"
 msgstr ""
-"In the editor, replace:\n"
+"I editoren, bytt ut:\n"
 "\n"
 "__code0__\n"
 "\n"
-"with:\n"
+"med:\n"
 "\n"
 "__code1__\n"
 "\n"
-"As you can see, `is_friend` will return `True` only when `name` is Alice or Bob.\n"
-"The `or` is used in between the two booleans `name == \"Alice\"` and `name == \"Bob\"`."
+"Som du ser vil `is_friend` bare returnere `True` når `name` er Alice eller Bob.\n"
+"Operatoren `or` står mellom de to boolske verdiene `name == \"Alice\"` og `name == \"Bob\"`."
 
 #. https://futurecoder.io/course/#IntroducingOr
 #.     # __code0__:
@@ -830,69 +830,69 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.IntroducingOr.steps.InputAliceBob.text"
 msgstr ""
-"We learned about *booleans* (`True` and `False`) when we introduced If statements.\n"
-"We also learned about comparison operators `==`, `<`, `>`, `<=`, `>=` which return booleans.\n"
-"Now we want to combine booleans to check for more complex conditions.\n"
+"Vi lærte om *boolske verdier* (`True` og `False`) da vi gikk gjennom if-setninger.\n"
+"Vi lærte også om sammenligningsoperatorene `==`, `<`, `>`, `<=`, `>=` som returnerer boolske verdier.\n"
+"Nå vil vi kombinere boolske verdier for å sjekke mer sammensatte betingelser.\n"
 "\n"
-"Here's a simple example: imagine you have two friends, Alice and Bob.\n"
-"The function below accepts one parameter, `name`, and checks if the person with the given name is among your friends.\n"
-"Copy and run the code in the editor:\n"
+"Her er et enkelt eksempel: Tenk deg at du har to venner, Alice og Bob.\n"
+"Funksjonen under tar én parameter, `name`, og sjekker om personen med det navnet er blant vennene dine.\n"
+"Kopier og kjør koden i editoren:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#IntroducingOr
 msgid "pages.IntroducingOr.steps.InspectWithBirdseye.requirements"
-msgstr "Run the same code as in the previous step, but with `birdseye`."
+msgstr "Kjør den samme koden som i forrige steg, men med `birdseye`."
 
 #. https://futurecoder.io/course/#IntroducingOr
 msgid "pages.IntroducingOr.steps.InspectWithBirdseye.text"
 msgstr ""
-"The second and third tests fail! Our function seems to be doing the wrong thing:\n"
-"it returns `\"Bob\"` (a string, not a boolean!) when `name` is `\"Bob\"` or `\"Charlie\"`. What is going on?\n"
-"Run the same problematic code again with `birdseye`. Inspect the `return` statements of each `is_friend` call carefully.\n"
-"(Use the blue arrow buttons)"
+"Den andre og tredje testen feiler! Funksjonen vår gjør tydeligvis feil:\n"
+"den returnerer `\"Bob\"` (en streng, ikke en boolsk verdi!) når `name` er `\"Bob\"` eller `\"Charlie\"`. Hva er det som skjer?\n"
+"Kjør den samme feilaktige koden på nytt med `birdseye`. Se nøye på `return`-setningene for hvert kall til `is_friend`.\n"
+"(Bruk de blå pilknappene)"
 
 #. https://futurecoder.io/course/#IntroducingOr
 msgid "pages.IntroducingOr.steps.TrueOrFalse.text"
 msgstr ""
-"Good, now try:\n"
+"Bra, prøv nå:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingOr
 msgid "pages.IntroducingOr.steps.TrueOrTrue.text"
 msgstr ""
-"Let's see if we can do better.\n"
-"We can combine the `if` and `elif` statements using **`or`**. `or` is a *boolean operator*,\n"
-"meaning it's an operator (like `+` or `-`) which combines two booleans (`True` or `False`).\n"
+"La oss se om vi kan gjøre det bedre.\n"
+"Vi kan kombinere `if`- og `elif`-setningene med **`or`**. `or` er en *boolsk operator*,\n"
+"som betyr at det er en operator (på samme måte som `+` eller `-`) som kombinerer to boolske verdier (`True` eller `False`).\n"
 "\n"
-"The expression `A or B` is `True` if either `A` or `B` is `True`, i.e. if `A` is `True` or `B` is `True`, or both.\n"
-"It's only `False` if neither `A` nor `B` is `True`, i.e. both are `False`.\n"
+"Uttrykket `A or B` er `True` hvis enten `A` eller `B` er `True`, altså hvis `A` er `True` eller `B` er `True`, eller begge.\n"
+"Det er bare `False` hvis verken `A` eller `B` er `True`, altså når begge er `False`.\n"
 "\n"
-"Try the following in the shell.\n"
+"Prøv dette i skallet.\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingOr
 msgid "pages.IntroducingOr.steps.final_text.text"
-msgstr "Good job!"
+msgstr "Godt jobbet!"
 
 #. https://futurecoder.io/course/#IntroducingOr
 msgid "pages.IntroducingOr.title"
-msgstr "Introducing `or`"
+msgstr "Innføring i `or`"
 
 #. https://futurecoder.io/course/#MultiLineExpressions
 msgid "pages.MultiLineExpressions.steps.final_text.text"
-msgstr "So if you get a mysterious `SyntaxError`, make sure that you haven't improperly broken up any lines!"
+msgstr "Så hvis du får en mystisk `SyntaxError`, sjekk at du ikke har delt opp noen linjer på feil måte!"
 
 #. https://futurecoder.io/course/#MultiLineExpressions
 msgid "pages.MultiLineExpressions.steps.invalid_multiline.text"
 msgstr ""
-"Our code lines are starting to get quite long.\n"
-"Thankfully Python offers a few ways to spread out one statement across many lines,\n"
-"but it's not automatic. You have to make sure Python understands that's what you're doing.\n"
-"For example, this code is invalid syntax and will give you an error:\n"
+"Kodelinjene våre begynner å bli ganske lange.\n"
+"Heldigvis gir Python oss noen måter å fordele én setning over flere linjer på,\n"
+"men det skjer ikke automatisk. Du må passe på at Python forstår at det er det du gjør.\n"
+"For eksempel har denne koden ugyldig syntaks og gir en feil:\n"
 "\n"
 "__program_indented__"
 
@@ -902,22 +902,22 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.MultiLineExpressions.steps.valid_multiline.text"
 msgstr ""
-"Python tries to interpret this as two separate lines of code and gets confused. You need to tell it that\n"
-"the first line is continuing onto the second line.\n"
+"Python prøver å tolke dette som to separate kodelinjer og blir forvirret. Du må fortelle Python at\n"
+"den første linjen fortsetter på den neste linjen.\n"
 "\n"
-"One way to do this is by adding `\\` at the end of the line to 'escape' the line break.\n"
+"Én måte å gjøre dette på er å sette `\\` på slutten av linjen for å oppheve linjeskiftet.\n"
 "\n"
-"Another way is to ensure that the line break is contained within some kind of brackets. Then the line\n"
-"continuation is implied because Python will wait till all brackets have been closed before\n"
-"considering a line to be complete. If you already have brackets because for example you're calling a function\n"
-"or making a list, you may not need to do anything! Otherwise you can add brackets to any expression\n"
-"to imply the line continuation.\n"
+"En annen måte er å sørge for at linjeskiftet står inne i en eller annen type parenteser eller klammer. Da er\n"
+"linjefortsettelsen underforstått fordi Python venter til alle parenteser og klammer er lukket før\n"
+"en linje regnes som ferdig. Hvis du allerede har parenteser eller klammer, for eksempel fordi du kaller en funksjon\n"
+"eller lager en liste, trenger du kanskje ikke gjøre noe ekstra! Ellers kan du sette parenteser rundt et uttrykk\n"
+"for å la det fortsette over flere linjer.\n"
 "\n"
-"Here are some examples. Pay close attention to the details.\n"
+"Her er noen eksempler. Legg godt merke til detaljene.\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#MultiLineExpressions
 msgid "pages.MultiLineExpressions.title"
-msgstr "Multi-line statements"
+msgstr "Setninger over flere linjer"
