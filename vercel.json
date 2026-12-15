@@ -1,19 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "services": {
-    "site": {
-      "root": ".",
-      "framework": null,
-      "installCommand": "bash scripts/vercel-install.sh",
-      "buildCommand": "bash scripts/vercel-build.sh",
-      "outputDirectory": "dist",
-      "trailingSlash": true
-    }
-  },
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": { "service": "site" }
-    }
-  ]
+  "framework": null,
+  "installCommand": "bash scripts/vercel-install.sh",
+  "buildCommand": "bash scripts/vercel-build.sh",
+  "outputDirectory": "dist",
+  "trailingSlash": true
 }
