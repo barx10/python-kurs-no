@@ -10,6 +10,7 @@ import localforage from "localforage";
 
 const initialState = {
   error: null,
+  savedAt: null,
   route: "main",
   previousRoute: "main",
   pages: {
@@ -379,6 +380,67 @@ export const revealSolutionToken = makeAction(
 export const setDeveloperMode = (value) => {
   setUserState("developerMode", value);
 }
+
+const PROGRESS_FORMAT = "python-kurs-no";
+const SAVED_KEY = "python-kurs-no.sist_lagret";
+
+// Det som lagres i fremgangsfilen
+export const progressSnapshot = (state = localState) => ({
+  pageSlug: state.user.pageSlug,
+  pagesProgress: state.user.pagesProgress,
+  editorContent: state.editorContent || "",
+});
+
+export const progressHash = (state = localState) => {
+  const text = JSON.stringify(progressSnapshot(state));
+  let hash = 0;
+  for (let i = 0; i < text.length; i++) {
+    hash = (hash * 31 + text.charCodeAt(i)) | 0;
+  }
+  return String(hash);
+};
+
+export const lastSavedHash = () => window.localStorage.getItem(SAVED_KEY);
+
+export const saveProgressToFile = () => {
+  const data = {format: PROGRESS_FORMAT, version: 1, savedAt: new Date().toISOString(), ...progressSnapshot()};
+  const blob = new Blob([JSON.stringify(data, null, 2)], {type: "application/json"});
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = `python-fremgang-${data.savedAt.slice(0, 10)}.json`;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  window.localStorage.setItem(SAVED_KEY, progressHash());
+  // Utløser ny rendering slik at knappen viser at alt er lagret
+  setState("savedAt", data.savedAt);
+};
+
+const importProgress = makeAction(
+  "IMPORT_PROGRESS",
+  (state, {value: {editorContent, ...user}}) => {
+    state = iset(state, "editorContent", editorContent || "");
+    return loadUserAndPages({...state, user: {...initialState.user, ...initialUser, ...user}}, {});
+  },
+);
+
+export const loadProgressFromFile = async (file) => {
+  let data;
+  try {
+    data = JSON.parse(await file.text());
+  } catch {
+    throw new Error(terms.load_progress_invalid);
+  }
+  if (data?.format !== PROGRESS_FORMAT || typeof data.pagesProgress !== "object" || !data.pagesProgress) {
+    throw new Error(terms.load_progress_invalid);
+  }
+  const {pageSlug, pagesProgress, editorContent} = data;
+  importProgress({pageSlug, pagesProgress, editorContent});
+  window.localStorage.setItem(SAVED_KEY, progressHash());
+  setState("savedAt", new Date().toISOString());
+};
 
 export const reorderSolutionLines = makeAction(
   "REORDER_SOLUTION_LINES",

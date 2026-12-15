@@ -165,6 +165,15 @@ msgstr "Shown ${numHints} of ${totalHints} hints"
 msgid "frontend.internal_error_start"
 msgstr "Oops, something went wrong! ${maybeErrorReported} Here's what you can do:"
 
+msgid "frontend.load_progress"
+msgstr "Load progress"
+
+msgid "frontend.load_progress_confirm"
+msgstr "Loading a file replaces the progress stored in this browser. Continue?"
+
+msgid "frontend.load_progress_invalid"
+msgstr "This is not a valid progress file."
+
 msgid "frontend.loading_wait"
 msgstr "Loading..."
 
@@ -224,6 +233,12 @@ msgstr "Previous"
 msgid "frontend.program_in_text"
 msgstr "The exact code that you need to run is shown in the text above, in one piece."
 
+msgid "frontend.progress_only_in_browser"
+msgstr "Your progress is only stored in this browser. Save it to a file regularly so you don't lose it."
+
+msgid "frontend.progress_saved"
+msgstr "Progress saved"
+
 msgid "frontend.question_wizard"
 msgstr "Question Wizard"
 
@@ -253,6 +268,12 @@ msgstr "Requirements"
 msgid "frontend.requirements_description"
 msgstr "You need to run some code according to the instructions above. In case those aren't clear enough, here's some extra clarification:"
 
+msgid "frontend.reset_progress"
+msgstr "Delete progress"
+
+msgid "frontend.reset_progress_confirm"
+msgstr "This deletes all progress in this browser. Save a file first if you want to keep it. Delete progress?"
+
 msgid "frontend.reveal"
 msgstr "Reveal"
 
@@ -261,6 +282,9 @@ msgstr "Reverse step"
 
 msgid "frontend.run"
 msgstr "Run"
+
+msgid "frontend.save_progress"
+msgstr "Save progress"
 
 msgid "frontend.send_email_to"
 msgstr "Email"
@@ -309,6 +333,9 @@ msgstr "Try running the code again."
 
 msgid "frontend.try_using_different_browser"
 msgstr "Try using a different browser."
+
+msgid "frontend.unsaved_changes"
+msgstr "Unsaved changes"
 
 msgid "frontend.verbatim"
 msgstr "This step has only one correct answer. You must run exactly the correct code, so check your spelling carefully. Only a few kinds of details (such as spaces in certain places) will be ignored, as they don't make any difference to the program."

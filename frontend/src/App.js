@@ -19,6 +19,7 @@ import {
   postCodeEntry,
   setDeveloperMode,
   setEditorContent,
+  signOut,
   specialHash,
 } from "./book/store";
 import Popup from "reactjs-popup";
@@ -39,6 +40,7 @@ import {
   faPlay,
   faQuestionCircle,
   faStop,
+  faTrash,
   faUserGraduate
 } from '@fortawesome/free-solid-svg-icons'
 import {HintsAssistant} from "./Hints";
@@ -48,6 +50,7 @@ import {ErrorBoundary} from "./Feedback";
 import birdseyeIcon from "./img/birdseye_icon.png";
 import {interrupt, runCode, terminalRef} from "./RunCode";
 import {TableOfContents} from "./TableOfContents";
+import {LoadProgressButton, SaveProgressButton} from "./ProgressButtons";
 import terms from "./terms.json"
 import _ from "lodash";
 
@@ -457,7 +460,8 @@ function NavBar({user}) {
           <MenuPopup user={user}/>
         </span>
     <span className="nav-item navbar-text">
-        </span>
+      <SaveProgressButton/>
+    </span>
     <a className="nav-item nav-link" href="#toc">
       <FontAwesomeIcon icon={faListOl}/> {terms.table_of_contents}
     </a>
@@ -589,6 +593,20 @@ const MenuPopup = ({user}) =>
         </button>}
     >
       {close => <div className="menu-popup">
+        <p><LoadProgressButton/></p>
+        <p>
+          <button
+            className="btn btn-danger"
+            onClick={() => {
+              close();
+              if (window.confirm(terms.reset_progress_confirm)) {
+                signOut();
+              }
+            }}
+          >
+            <FontAwesomeIcon icon={faTrash}/> {terms.reset_progress}
+          </button>
+        </p>
         <p>
           <Popup
             trigger={
