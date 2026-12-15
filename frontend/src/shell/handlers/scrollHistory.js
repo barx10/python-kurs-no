@@ -38,6 +38,8 @@ export default function scrollHistory (direction, commandHistory, historyPositio
           termNode.value = history[position - 1]
           return { historyPosition: position - 1, previousHistoryPosition: position }
         }
+      default:
+        break
     }
   }
 }

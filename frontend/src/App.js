@@ -34,8 +34,6 @@ import {
   faCog,
   faCompress,
   faExpand,
-  faLightbulb,
-  faListCheck,
   faListOl,
   faPlay,
   faQuestionCircle,

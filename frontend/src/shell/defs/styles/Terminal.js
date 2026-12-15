@@ -1,5 +1,5 @@
 
-export default {
+const terminalStyles = {
   container: {
     minWidth: '500px',
     minHeight: '300px',
@@ -39,3 +39,5 @@ export default {
     outline: 'none' // Fix for outline showing up on some browsers
   }
 }
+
+export default terminalStyles

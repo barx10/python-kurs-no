@@ -204,7 +204,7 @@ export const initialUser = {uid: "__futurecoder_offline__"}
 
 export const localStore = localforage.createInstance({name: "futurecoder"});
 
-const loadUserFromLocalStorePromise = localStore.getItem("user").then(user => {
+localStore.getItem("user").then(user => {
   loadUser(user || initialUser);
 });
 
