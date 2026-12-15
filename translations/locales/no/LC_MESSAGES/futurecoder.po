@@ -559,7 +559,7 @@ msgid "pages.IntroducingTheShell.steps.first_expression.text"
 msgstr ""
 "Til høyre ser du *skallet* (engelsk: shell). Det er et sted der du kan kjøre små biter med Python-kode. Skriv inn litt kode, trykk Enter, så kjøres den! Prøv nå:\n"
 "\n"
-"1. Klikk et sted i skallet (det svarte området).\n"
+"1. Klikk et sted i skallet (kodevinduet med `>>>`).\n"
 "2. Skriv `__program__`\n"
 "3. Trykk på Enter-tasten på tastaturet."
 

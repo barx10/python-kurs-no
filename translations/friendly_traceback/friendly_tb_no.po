@@ -1,0 +1,5496 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: friendly_traceback\n"
+"Language: no\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: __init__.py:274 __main__.py:171
+msgid "The file {filename} does not exist."
+msgstr "Filen {filename} finnes ikke."
+
+#: __init__.py:357
+msgid "The available languages are:"
+msgstr "Tilgjengelige språk er:"
+
+#: __init__.py:385
+msgid "{include}: Unrecognized value."
+msgstr "{include}: Ukjent verdi."
+
+#: __init__.py:386
+msgid "The allowed values are:"
+msgstr "Tillatte verdier er:"
+
+#: about_warnings.py:88
+msgid "Warning issued on line `{line}` of code block {filename}."
+msgstr "Advarsel gitt på linje `{line}` i kodeblokken {filename}."
+
+#: about_warnings.py:92
+msgid "Warning issued on line `{line}` of file '{filename}'."
+msgstr "Advarsel gitt på linje `{line}` i filen '{filename}'."
+
+#: about_warnings.py:137
+msgid ""
+"The source is unavailable.\n"
+"If you used `exec`, consider using `friendly_exec` instead."
+msgstr ""
+"Kildekoden er ikke tilgjengelig.\n"
+"Hvis du brukte `exec`, kan du prøve `friendly_exec` i stedet."
+
+#: base_formatters.py:194 base_formatters.py:200
+msgid "I have no suggestion to offer."
+msgstr "Jeg har ingen forslag."
+
+#: base_formatters.py:198
+msgid "I have no suggestion to offer; try `why()`."
+msgstr "Jeg har ingen forslag. Prøv `why()`."
+
+#: config.py:42
+msgid ""
+"Are you using a regular Python console instead of a Friendly console?\n"
+"If so, to continue, try: `start_console(local_vars=locals())`.\n"
+"You will need to import `start_console` if you have not already done so.\n"
+msgstr ""
+"Bruker du en vanlig Python-konsoll i stedet for en Friendly-konsoll?\n"
+"I så fall kan du fortsette med: `start_console(local_vars=locals())`.\n"
+"Du må importere `start_console` hvis du ikke allerede har gjort det.\n"
+
+#: config.py:76 config.py:189 console_helpers.py:43
+msgid "Nothing to show: no exception recorded."
+msgstr "Ingenting å vise: ingen unntak er registrert."
+
+#: config.py:81 console_helpers.py:306
+msgid "Invalid index value."
+msgstr "Ugyldig indeks."
+
+#: config.py:315
+msgid ""
+"An exception occurred before friendly-traceback was imported.\n"
+"Some information is available."
+msgstr ""
+"Et unntak skjedde før friendly-traceback ble importert.\n"
+"Noe informasjon er tilgjengelig."
+
+#: console_helpers.py:49
+msgid "Friendly-traceback is already disabled."
+msgstr "Friendly-traceback er allerede slått av."
+
+#: console_helpers.py:59
+msgid "Friendly-traceback is already enabled."
+msgstr "Friendly-traceback er allerede slått på."
+
+#: console_helpers.py:109 functions_help.py:15
+msgid "Shows a list of recorded traceback messages."
+msgstr "Viser en liste over registrerte feilmeldinger."
+
+#: console_helpers.py:111 functions_help.py:17
+msgid "You can also use `history.clear()` and `history.pop()`."
+msgstr "Du kan også bruke `history.clear()` og `history.pop()`."
+
+#: console_helpers.py:121
+msgid "Nothing to delete: no exception recorded."
+msgstr "Ingenting å slette: ingen unntak er registrert."
+
+#: console_helpers.py:128
+msgid "There is no such history item."
+msgstr "Dette elementet finnes ikke i historikken."
+
+#: console_helpers.py:172 console_helpers.py:176
+msgid "{exception} is not an exception."
+msgstr "{exception} er ikke et unntak."
+
+#: console_helpers.py:270
+msgid "The default web browser cannot be used for searching."
+msgstr "Standardnettleseren kan ikke brukes til å søke."
+
+#: console_helpers.py:280
+msgid ""
+"Invalid argument for `www()`.\n"
+"Valid arguments are integer values or one of `{sites}`.\n"
+msgstr ""
+"Ugyldig argument til `www()`.\n"
+"Gyldige argumenter er heltall eller ett av `{sites}`.\n"
+
+#: console_helpers.py:478
+msgid ""
+"The following methods of the Friendly object should also be available as "
+"functions."
+msgstr ""
+"Disse metodene i Friendly-objektet skal også være tilgjengelige som "
+"funksjoner."
+
+#: core.py:125
+msgid "More lines not shown."
+msgstr "Flere linjer vises ikke."
+
+#: core.py:127 core.py:166
+msgid "Python exception:"
+msgstr "Python-unntak:"
+
+#: core.py:180
+msgid "The exception includes the following note:\n"
+msgstr "Unntaket har denne merknaden:\n"
+
+#: core.py:184
+msgid "The exception includes the following notes:\n"
+msgstr "Unntaket har disse merknadene:\n"
+
+#: core.py:204
+msgid ""
+"Warning: improperly formed exception.\n"
+"I suspect that a custom exception has been raised\n"
+"with a non-string value used as a message.\n"
+"This can occur if a `__repr__` or a `__str__` method\n"
+"raises an exception or does not return a string.\n"
+msgstr ""
+"Advarsel: unntaket er feil utformet.\n"
+"Jeg mistenker at et egendefinert unntak er utløst\n"
+"med en meldingsverdi som ikke er en streng.\n"
+"Dette kan skje hvis en `__repr__`- eller `__str__`-metode\n"
+"utløser et unntak eller ikke returnerer en streng.\n"
+
+#: core.py:255
+msgid "The encoding of the file was not valid.\n"
+msgstr "Tegnkodingen i filen var ikke gyldig.\n"
+
+#: core.py:335 core.py:356
+msgid ""
+"{filename} is not a regular Python file whose contents can be analyzed.\n"
+msgstr "{filename} er ikke en vanlig Python-fil som kan analyseres.\n"
+
+#: core.py:339
+msgid "If you used `exec`, consider using `friendly_exec` instead.\n"
+msgstr "Hvis du brukte `exec`, kan du prøve `friendly_exec` i stedet.\n"
+
+#: core.py:344
+msgid "Exception raised on line `{linenumber}` of code block {filename}.\n"
+msgstr "Unntak utløst på linje `{linenumber}` i kodeblokken {filename}.\n"
+
+#: core.py:348
+msgid "Exception raised on line `{linenumber}` of file '{filename}'.\n"
+msgstr "Unntak utløst på linje `{linenumber}` i filen '{filename}'.\n"
+
+#: core.py:384
+msgid "Execution stopped on line `{linenumber}` of code block {filename}.\n"
+msgstr "Kjøringen stoppet på linje `{linenumber}` i kodeblokken {filename}.\n"
+
+#: core.py:388
+msgid "Execution stopped on line `{linenumber}` of file '{filename}'.\n"
+msgstr "Kjøringen stoppet på linje `{linenumber}` i filen '{filename}'.\n"
+
+#: core.py:412
+msgid "Code block {filename}, line `{line}`"
+msgstr "Kodeblokk {filename}, linje `{line}`"
+
+#: core.py:416
+msgid "File '{filename}', line `{line}`"
+msgstr "Fil '{filename}', linje `{line}`"
+
+#: core.py:430
+msgid "The entire content of `{filename}` is not available.\n"
+msgstr "Hele innholdet i `{filename}` er ikke tilgjengelig.\n"
+
+#: core.py:444
+msgid "Python could not understand the code in the code block {filename}\n"
+msgstr "Python forsto ikke koden i kodeblokken {filename}\n"
+
+#: core.py:448
+msgid ""
+"Python could not understand the code in the file\n"
+"'{filename}'\n"
+msgstr ""
+"Python forsto ikke koden i filen\n"
+"'{filename}'\n"
+
+#: core.py:453
+msgid "at the location indicated.\n"
+msgstr "på stedet som er markert.\n"
+
+#: core.py:689
+msgid ""
+"Unfortunately, no additional information is available:\n"
+"the content of file '<stdin>' is not accessible.\n"
+msgstr ""
+"Dessverre finnes det ikke mer informasjon:\n"
+"innholdet i filen '<stdin>' er ikke tilgjengelig.\n"
+
+#: debug_helper.py:41
+msgid "Fatal error - aborting"
+msgstr "Alvorlig feil. Avbryter."
+
+#: debug_helper.py:42
+msgid "Please report this issue."
+msgstr "Rapporter gjerne dette problemet."
+
+#: frame_info.py:85
+msgid "Problem: source of `{filename}` is not available\n"
+msgstr "Problem: kildekoden til `{filename}` er ikke tilgjengelig\n"
+
+#: ft_console.py:30
+msgid "Use exit() or Ctrl-Z plus Return to exit."
+msgstr "Bruk exit() eller Ctrl-Z og Enter for å avslutte."
+
+#: ft_console.py:32
+msgid "Use exit() or Ctrl-D to exit."
+msgstr "Bruk exit() eller Ctrl-D for å avslutte."
+
+#: ft_console.py:33
+msgid "Type 'Friendly' for help on special functions/methods."
+msgstr "Skriv 'Friendly' for å få hjelp med spesialfunksjoner og -metoder."
+
+#: ft_gettext.py:82
+msgid ""
+"Please report this example to\n"
+"https://github.com/friendly-traceback/friendly-traceback/issues/new\n"
+"If you are using a REPL, use `www('bug')` to do so.\n"
+"\n"
+msgstr ""
+"Rapporter gjerne dette eksempelet til\n"
+"https://github.com/friendly-traceback/friendly-traceback/issues/new\n"
+"Hvis du bruker en REPL, kan du gjøre det med `www('bug')`.\n"
+"\n"
+
+#: ft_gettext.py:90
+msgid "Friendly-traceback does not know the cause of this error.\n"
+msgstr "Friendly-traceback vet ikke hva som forårsaket denne feilen.\n"
+
+#: ft_gettext.py:96
+msgid "No information is known about this exception.\n"
+msgstr "Det finnes ingen informasjon om dette unntaket.\n"
+
+#: ft_gettext.py:98
+msgid ""
+"If you are using the Friendly console, use `www()` to\n"
+"do an Internet search for this particular case.\n"
+msgstr ""
+"Hvis du bruker Friendly-konsollen, kan du bruke `www()` til\n"
+"å søke på nettet etter akkurat dette tilfellet.\n"
+
+#: ft_gettext.py:107
+msgid "Internal error for Friendly.\n"
+msgstr "Intern feil i Friendly.\n"
+
+#: functions_help.py:10
+msgid "Disable friendly-traceback and restore previous exception hook."
+msgstr ""
+"Slå av friendly-traceback og bruk den forrige unntaksbehandleren igjen."
+
+#: functions_help.py:13
+msgid "Enable friendly-traceback as an exception hook"
+msgstr "Slå på friendly-traceback som unntaksbehandler"
+
+#: functions_help.py:14
+msgid "Shows all the information about the last traceback."
+msgstr "Viser all informasjon om den siste feilmeldingen."
+
+#: functions_help.py:18
+msgid "Sets the language to be used."
+msgstr "Velger språket som skal brukes."
+
+#: functions_help.py:19
+msgid "Shows the paths corresponding to synonyms used."
+msgstr "Viser stiene som tilsvarer synonymene som brukes."
+
+#: functions_help.py:20
+msgid "Shows the generic meaning of a given exception."
+msgstr "Viser den generelle betydningen av et unntak."
+
+#: functions_help.py:21
+msgid "Shows where an exception was raised."
+msgstr "Viser hvor et unntak ble utløst."
+
+#: functions_help.py:22
+msgid "Shows the likely cause of the exception."
+msgstr "Viser den sannsynlige årsaken til unntaket."
+
+#: functions_help.py:23
+msgid "Opens a web browser at a useful location."
+msgstr "Åpner en nettleser på et nyttig sted."
+
+#: functions_help.py:24
+msgid "Suggestion sometimes added to a friendly traceback."
+msgstr "Forslag som noen ganger legges til i en vennlig feilmelding."
+
+#: functions_help.py:25
+msgid "Shows a normal Python traceback."
+msgstr "Viser en vanlig feilmelding fra Python."
+
+#: functions_help.py:26
+msgid "Shows a simplified Python traceback."
+msgstr "Viser en forenklet feilmelding fra Python."
+
+#: functions_help.py:27
+msgid "Returns the current value used for items to include by default."
+msgstr "Returnerer hva som tas med som standard."
+
+#: functions_help.py:30
+msgid "Sets the items to show by default when an exception is raised."
+msgstr "Velger hva som skal vises som standard når et unntak utløses."
+
+#: functions_help.py:33
+msgid "Returns the language currently used."
+msgstr "Returnerer språket som brukes nå."
+
+#: functions_help.py:34
+msgid "Sets the formatter to use for display."
+msgstr "Velger hvordan visningen skal formateres."
+
+#: functions_help.py:35
+msgid "Use True (default) or False to enable debugging methods."
+msgstr "Bruk True (standard) eller False for å slå på feilsøkingsmetoder."
+
+#: info_generic.py:43
+msgid "A warning of type `{name}` is a subclass of `{parent}`.\n"
+msgstr "En advarsel av typen `{name}` er en underklasse av `{parent}`.\n"
+
+#: info_generic.py:47
+msgid "An exception of type `{name}` is a subclass of `{parent}`.\n"
+msgstr "Et unntak av typen `{name}` er en underklasse av `{parent}`.\n"
+
+#: info_generic.py:50
+msgid "Nothing more specific is known about `{name}`."
+msgstr "Ingenting mer spesifikt er kjent om `{name}`."
+
+#: info_generic.py:54
+msgid ""
+"The inheritance is as follows:\n"
+"\n"
+"    {tree}\n"
+msgstr ""
+"Arven er slik:\n"
+"\n"
+"    {tree}\n"
+
+#: info_generic.py:97
+msgid ""
+"Most built-in exceptions defined by Python are derived from `Exception`.\n"
+"All user-defined exceptions should also be derived from this class.\n"
+msgstr ""
+"De fleste innebygde unntakene i Python er avledet fra `Exception`.\n"
+"Alle egendefinerte unntak bør også avledes fra denne klassen.\n"
+
+#: info_generic.py:105
+msgid ""
+"`BaseException` is the base class for all built-in exceptions.\n"
+"It is not meant to be directly inherited by user-defined classes.\n"
+msgstr ""
+"`BaseException` er grunnklassen for alle innebygde unntak.\n"
+"Den er ikke ment å arves direkte av egendefinerte klasser.\n"
+
+#: info_generic.py:113
+msgid ""
+"`ArithmeticError` is the base class for those built-in exceptions\n"
+"that are raised for various arithmetic errors.\n"
+msgstr ""
+"`ArithmeticError` er grunnklassen for de innebygde unntakene\n"
+"som utløses ved ulike regnefeil.\n"
+
+#: info_generic.py:121
+msgid ""
+"In Python, the keyword `assert` is used in statements of the form\n"
+"`assert condition`, to confirm that `condition` is not `False`,\n"
+"nor equivalent to `False` such as an empty list, etc.\n"
+"\n"
+"If `condition` is `False` or equivalent, an `AssertionError` is raised.\n"
+msgstr ""
+"I Python brukes nøkkelordet `assert` i setninger av formen\n"
+"`assert betingelse`, for å bekrefte at `betingelse` ikke er `False`,\n"
+"og heller ikke tilsvarer `False`, som en tom liste og lignende.\n"
+"\n"
+"Hvis `betingelse` er `False` eller tilsvarende, utløses en `AssertionError`.\n"
+
+#: info_generic.py:131
+msgid ""
+"An `AttributeError` occurs when the code contains something like\n"
+"    `object.x`\n"
+"and `x` is not a method or attribute (variable) belonging to `object`.\n"
+msgstr ""
+"En `AttributeError` skjer når koden inneholder noe som\n"
+"    `objekt.x`\n"
+"og `x` ikke er en metode eller et attributt (en variabel) som hører til `objekt`.\n"
+
+#: info_generic.py:140
+msgid ""
+"An `EOFError` is raised when the `input()` function hits\n"
+"an end-of-file condition (EOF) without reading any data.\n"
+msgstr ""
+"En `EOFError` utløses når funksjonen `input()` når slutten\n"
+"av inndataene (EOF) uten å ha lest noe.\n"
+
+#: info_generic.py:148
+msgid ""
+"A `FileNotFoundError` exception indicates that you\n"
+"are trying to open a file that cannot be found by Python.\n"
+"This could be because you misspelled the name of the file.\n"
+msgstr ""
+"Et `FileNotFoundError`-unntak betyr at du\n"
+"prøver å åpne en fil som Python ikke finner.\n"
+"Det kan skje fordi du har stavet filnavnet feil.\n"
+
+#: info_generic.py:157
+msgid ""
+"An `ImportError` exception indicates that a certain object could not\n"
+"be imported from a module or package. Most often, this is\n"
+"because the name of the object is not spelled correctly.\n"
+msgstr ""
+"Et `ImportError`-unntak betyr at et objekt ikke kunne\n"
+"importeres fra en modul eller en pakke. Som oftest\n"
+"skyldes det at navnet på objektet er stavet feil.\n"
+
+#: info_generic.py:166
+msgid ""
+"An `IndentationError` occurs when a given line of code is\n"
+"not indented (aligned vertically with other lines) as expected.\n"
+msgstr ""
+"En `IndentationError` skjer når en kodelinje ikke har\n"
+"det innrykket (den loddrette plasseringen i forhold til andre linjer) som Python forventer.\n"
+
+#: info_generic.py:174
+msgid ""
+"An `IndexError` occurs when you try to get an item from a list,\n"
+"a tuple, or a similar object (sequence), and use an index which\n"
+"does not exist; typically, this happens because the index you give\n"
+"is greater than the length of the sequence.\n"
+msgstr ""
+"En `IndexError` skjer når du prøver å hente et element fra en liste,\n"
+"en tuppel eller et lignende objekt (en sekvens) med en indeks som\n"
+"ikke finnes. Som regel skjer dette fordi indeksen du oppgir,\n"
+"er større enn eller lik lengden på sekvensen.\n"
+
+#: info_generic.py:184
+msgid ""
+"A `KeyError` is raised when a value is not found as a\n"
+"key in a Python dict or in a similar object.\n"
+msgstr ""
+"En `KeyError` utløses når en verdi ikke finnes som\n"
+"nøkkel i en Python-ordbok eller i et lignende objekt.\n"
+
+#: info_generic.py:192
+msgid ""
+"`LookupError` is the base class for the exceptions that are raised\n"
+"when a key or index used on a mapping or sequence is invalid.\n"
+"It can also be raised directly by codecs.lookup().\n"
+msgstr ""
+"`LookupError` er grunnklassen for unntakene som utløses\n"
+"når en nøkkel eller indeks i en ordbok eller en sekvens er ugyldig.\n"
+"Den kan også utløses direkte av codecs.lookup().\n"
+
+#: info_generic.py:201
+msgid ""
+"Like the name indicates, a `MemoryError` occurs when Python\n"
+"runs out of memory. This can happen if you create an object\n"
+"that is too big, like a list with too many items.\n"
+msgstr ""
+"Som navnet sier, skjer en `MemoryError` når Python\n"
+"går tom for minne. Det kan skje hvis du lager et objekt\n"
+"som er for stort, for eksempel en liste med altfor mange elementer.\n"
+
+#: info_generic.py:210
+msgid ""
+"A `ModuleNotFoundError` exception indicates that you\n"
+"are trying to import a module that cannot be found by Python.\n"
+"This could be because you misspelled the name of the module\n"
+"or because it is not installed on your computer.\n"
+msgstr ""
+"Et `ModuleNotFoundError`-unntak betyr at du\n"
+"prøver å importere en modul som Python ikke finner.\n"
+"Det kan være fordi du har stavet modulnavnet feil,\n"
+"eller fordi modulen ikke er installert på datamaskinen.\n"
+
+#: info_generic.py:220
+msgid ""
+"A `NameError` exception indicates that a variable or\n"
+"function name is not known to Python.\n"
+"Most often, this is because there is a spelling mistake.\n"
+"However, sometimes it is because the name is used\n"
+"before being defined or given a value.\n"
+msgstr ""
+"Et `NameError`-unntak betyr at Python ikke kjenner\n"
+"navnet på en variabel eller funksjon.\n"
+"Som oftest skyldes det en skrivefeil.\n"
+"Noen ganger er det fordi navnet brukes\n"
+"før det er definert eller har fått en verdi.\n"
+
+#: info_generic.py:231
+msgid ""
+"An `OSError` exception is usually raised by the Operating System\n"
+"to indicate that an operation is not allowed or that\n"
+"a resource is not available.\n"
+msgstr ""
+"Et `OSError`-unntak utløses vanligvis av operativsystemet\n"
+"for å vise at en handling ikke er tillatt, eller at\n"
+"en ressurs ikke er tilgjengelig.\n"
+
+#: info_generic.py:240
+msgid ""
+"An `OverflowError` is raised when the result of an arithmetic operation\n"
+"is too large to be handled by the computer's processor.\n"
+msgstr ""
+"En `OverflowError` utløses når resultatet av en regneoperasjon\n"
+"er for stort til at datamaskinens prosessor kan håndtere det.\n"
+
+#: info_generic.py:248
+msgid ""
+"A `RecursionError` is raised when a function calls itself,\n"
+"directly or indirectly, too many times.\n"
+"It almost always indicates that you made an error in your code\n"
+"and that your program would never stop.\n"
+msgstr ""
+"En `RecursionError` utløses når en funksjon kaller seg selv,\n"
+"direkte eller indirekte, altfor mange ganger.\n"
+"Det betyr nesten alltid at koden din har en feil,\n"
+"og at programmet aldri ville stoppet.\n"
+
+#: info_generic.py:258
+msgid ""
+"A `RuntimeError` is raised when an error is detected that doesn't fall in any\n"
+"of the more specific exception types defined by Python.\n"
+msgstr ""
+"En `RuntimeError` utløses når det oppdages en feil som ikke passer\n"
+"inn i noen av de mer spesifikke unntakstypene i Python.\n"
+
+#: info_generic.py:266
+msgid ""
+"`StopIteration` is raised to indicate that an iterator has no more\n"
+"item to provide when its `__next__` method is called by\n"
+"the `next()` builtin function.\n"
+msgstr ""
+"`StopIteration` utløses for å vise at en iterator ikke har flere\n"
+"elementer å gi når metoden `__next__` kalles av\n"
+"den innebygde funksjonen `next()`.\n"
+
+#: info_generic.py:275
+msgid "A `SyntaxError` occurs when Python cannot understand your code.\n"
+msgstr "En `SyntaxError` skjer når Python ikke forstår koden din.\n"
+
+#: info_generic.py:280
+msgid ""
+"A `TabError` indicates that you have used both spaces\n"
+"and tab characters to indent your code.\n"
+"This is not allowed in Python.\n"
+"Indenting your code means to have block of codes aligned vertically\n"
+"by inserting either spaces or tab characters at the beginning of lines.\n"
+"Python's recommendation is to always use spaces to indent your code.\n"
+msgstr ""
+"En `TabError` betyr at du har brukt både mellomrom\n"
+"og tabulatortegn til innrykk i koden.\n"
+"Det er ikke tillatt i Python.\n"
+"Innrykk betyr at kodeblokker står rett under hverandre\n"
+"fordi du har satt inn mellomrom eller tabulatortegn først på linjene.\n"
+"Python anbefaler at du alltid bruker mellomrom til innrykk.\n"
+
+#: info_generic.py:292
+msgid ""
+"A `TypeError` is usually caused by trying\n"
+"to combine two incompatible types of objects,\n"
+"by calling a function with the wrong type of object,\n"
+"or by trying to do an operation not allowed on a given type of object.\n"
+msgstr ""
+"En `TypeError` skyldes vanligvis at du prøver\n"
+"å kombinere to typer objekter som ikke passer sammen,\n"
+"kaller en funksjon med feil type objekt,\n"
+"eller prøver å gjøre en operasjon som ikke er tillatt for en type objekt.\n"
+
+#: info_generic.py:302
+msgid ""
+"A `ValueError` indicates that a function or an operation\n"
+"received an argument of the right type, but an inappropriate value.\n"
+msgstr ""
+"En `ValueError` betyr at en funksjon eller en operasjon\n"
+"fikk et argument av riktig type, men med en verdi som ikke passer.\n"
+
+#: info_generic.py:310
+msgid ""
+"In Python, variables that are used inside a function are known as \n"
+"local variables. Before they are used, they must be assigned a value.\n"
+"A variable that is used before it is assigned a value is assumed to\n"
+"be defined outside that function; it is known as a `global`\n"
+"(or sometimes `nonlocal`) variable. You cannot assign a value to such\n"
+"a global variable inside a function without first indicating to\n"
+"Python that this is a global variable, otherwise you will see\n"
+"an `UnboundLocalError`.\n"
+msgstr ""
+"I Python kalles variabler som brukes inne i en funksjon,\n"
+"lokale variabler. De må få en verdi før de brukes.\n"
+"En variabel som brukes før den har fått en verdi, antas å\n"
+"være definert utenfor funksjonen. Den kalles da en `global`\n"
+"(eller noen ganger `nonlocal`) variabel. Du kan ikke tilordne en verdi\n"
+"til en slik global variabel inne i en funksjon uten først å fortelle\n"
+"Python at det er en global variabel. Ellers får du\n"
+"en `UnboundLocalError`.\n"
+
+#: info_generic.py:324
+msgid ""
+"A `ZeroDivisionError` occurs when you are attempting to divide a value\n"
+"by zero either directly or by using some other mathematical operation.\n"
+msgstr ""
+"En `ZeroDivisionError` skjer når du prøver å dele en verdi\n"
+"på null, enten direkte eller gjennom en annen matematisk operasjon.\n"
+
+#: info_generic.py:332
+msgid "`UserWarning` is the default class for `warnings.warn()`.\n"
+msgstr "`UserWarning` er standardklassen for `warnings.warn()`.\n"
+
+#: info_generic.py:337
+msgid ""
+"`SyntaxWarning` often indicates that your code will likely not give the "
+"result you expect.\n"
+msgstr ""
+"`SyntaxWarning` betyr ofte at koden din sannsynligvis ikke gir det "
+"resultatet du forventer.\n"
+
+#: info_generic.py:344
+msgid ""
+"`DeprecationWarning` indicates that some feature will not be available in a "
+"future version.\n"
+msgstr ""
+"`DeprecationWarning` betyr at en funksjon ikke vil være tilgjengelig i en "
+"fremtidig versjon.\n"
+
+#: info_generic.py:351
+msgid ""
+"`RuntimeWarning` often indicates some not recommended runtime features.\n"
+msgstr ""
+"`RuntimeWarning` betyr ofte at koden bruker noe som ikke anbefales under "
+"kjøring.\n"
+
+#: info_generic.py:358
+msgid ""
+"`FutureWarning` is the base category for features that will likely be deprecated\n"
+"in future Python versions.\n"
+msgstr ""
+"`FutureWarning` er grunnkategorien for funksjoner som sannsynligvis blir faset ut\n"
+"i fremtidige versjoner av Python.\n"
+
+#: info_generic.py:366
+msgid "`UnicodeWarning` is the base category for warnings related to unicode.\n"
+msgstr "`UnicodeWarning` er grunnkategorien for advarsler om unicode.\n"
+
+#: info_generic.py:371
+msgid ""
+"`BytesWarning` is the base category for warnings related to bytes and "
+"bytearray.\n"
+msgstr ""
+"`BytesWarning` er grunnkategorien for advarsler om bytes og bytearray.\n"
+
+#: info_generic.py:378
+msgid "`Warning` is the base class of all warning category classes.\n"
+msgstr "`Warning` er grunnklassen for alle advarselskategorier.\n"
+
+#: info_variables.py:69
+msgid "a complex number"
+msgstr "et komplekst tall"
+
+#: info_variables.py:70
+msgid "a dictionary (`dict`)"
+msgstr "en ordbok (`dict`)"
+
+#: info_variables.py:71
+msgid "a number (`float`)"
+msgstr "et tall (`float`)"
+
+#: info_variables.py:72
+msgid "a `frozenset`"
+msgstr "en `frozenset`"
+
+#: info_variables.py:73
+msgid "an integer (`int`)"
+msgstr "et heltall (`int`)"
+
+#: info_variables.py:74
+msgid "a `list`"
+msgstr "en liste (`list`)"
+
+#: info_variables.py:75
+msgid "a variable equal to `None` (`NoneType`)"
+msgstr "en variabel lik `None` (`NoneType`)"
+
+#: info_variables.py:76
+msgid "a `set`"
+msgstr "en mengde (`set`)"
+
+#: info_variables.py:77 info_variables.py:78
+msgid "a string (`str`)"
+msgstr "en streng (`str`)"
+
+#: info_variables.py:79
+msgid "a `tuple`"
+msgstr "en tuppel (`tuple`)"
+
+#: info_variables.py:357
+msgid "Friendly warning: you have redefined the python builtin `{name}`.\n"
+msgstr ""
+"Vennlig advarsel: du har definert den innebygde Python-funksjonen `{name}` "
+"på nytt.\n"
+
+#: info_variables.py:531
+msgid "Object too large to be processed by Python."
+msgstr "Objektet er for stort til at Python kan behandle det."
+
+#: info_variables.py:535
+msgid "Unable to compute."
+msgstr "Kan ikke regne ut."
+
+#: info_variables.py:594
+msgid ""
+"A type hint found for `{name}` in the {scope} scope.\n"
+"Perhaps you had used a colon instead of an equal sign and wrote\n"
+"\n"
+"    {name} : {hint}\n"
+"\n"
+"instead of\n"
+"\n"
+"    {name} = {hint}\n"
+msgstr ""
+"Fant en typeangivelse for `{name}` i virkeområdet {scope}.\n"
+"Kanskje du brukte kolon i stedet for likhetstegn og skrev\n"
+"\n"
+"    {name} : {hint}\n"
+"\n"
+"i stedet for\n"
+"\n"
+"    {name} = {hint}\n"
+
+#: path_info.py:213
+msgid "The default directory is {dirname}."
+msgstr "Standardmappen er {dirname}."
+
+#: runtime_errors\attribute_error.py:32 runtime_errors\attribute_error.py:79
+#: runtime_errors\attribute_error.py:117
+msgid "Did you give your program the same name as a Python module?\n"
+msgstr "Ga du programmet ditt samme navn som en Python-modul?\n"
+
+#: runtime_errors\attribute_error.py:33 runtime_errors\attribute_error.py:80
+msgid ""
+"I suspect that you used the name `{module}.py` for your program\n"
+"and that you also wanted to import a module with the same name\n"
+"from Python's standard library.\n"
+"If so, you should use a different name for your program.\n"
+msgstr ""
+"Jeg mistenker at du kalte programmet ditt `{module}.py`,\n"
+"og at du også ville importere en modul med samme navn\n"
+"fra Pythons standardbibliotek.\n"
+"I så fall bør du gi programmet ditt et annet navn.\n"
+
+#: runtime_errors\attribute_error.py:42 runtime_errors\import_error.py:63
+msgid "You have a circular import.\n"
+msgstr "Du har en sirkulær import.\n"
+
+#: runtime_errors\attribute_error.py:46 runtime_errors\attribute_error.py:88
+msgid "You likely have a circular import.\n"
+msgstr "Du har sannsynligvis en sirkulær import.\n"
+
+#: runtime_errors\attribute_error.py:47
+msgid "Python indicated that the module `{module}` was not fully imported.\n"
+msgstr "Python sier at modulen `{module}` ikke ble ferdig importert.\n"
+
+#: runtime_errors\attribute_error.py:48 runtime_errors\attribute_error.py:89
+msgid ""
+"This can occur if, during the execution of the code in module `{module}`\n"
+"an attempt is made to import the same module again.\n"
+msgstr ""
+"Dette kan skje hvis koden i modulen `{module}`\n"
+"prøver å importere den samme modulen på nytt mens den kjører.\n"
+
+#: runtime_errors\attribute_error.py:72
+msgid ""
+"This should not happen:\n"
+"Python tells us that module `{module}` does not have an attribute named `{attribute}`.\n"
+"However, it does not appear that module `{module}` was imported.\n"
+msgstr ""
+"Dette skal ikke skje:\n"
+"Python sier at modulen `{module}` ikke har noe attributt som heter `{attribute}`.\n"
+"Men det ser ikke ut til at modulen `{module}` er importert.\n"
+
+#: runtime_errors\attribute_error.py:98 runtime_errors\attribute_error.py:106
+#: runtime_errors\attribute_error.py:139 runtime_errors\attribute_error.py:405
+#: runtime_errors\import_error.py:106 runtime_errors\key_error.py:184
+#: runtime_errors\key_error.py:191
+#: runtime_errors\module_not_found_error.py:136
+#: runtime_errors\name_error.py:130 runtime_errors\unbound_local_error.py:54
+#: syntax_errors\message_analyzer.py:459
+#: syntax_errors\message_analyzer.py:1151
+#: syntax_errors\statement_analyzer.py:1417
+msgid "Did you mean `{name}`?\n"
+msgstr "Mente du `{name}`?\n"
+
+#: runtime_errors\attribute_error.py:99
+msgid ""
+"Perhaps you meant to write `{module}.{correct}` instead of "
+"`{module}.{typo}`\n"
+msgstr ""
+"Kanskje du mente å skrive `{module}.{correct}` i stedet for "
+"`{module}.{typo}`\n"
+
+#: runtime_errors\attribute_error.py:107
+msgid ""
+"Instead of writing `{module}.{typo}`, perhaps you meant to write one of \n"
+"the following names which are attributes of module `{module}`:\n"
+"`{names}`\n"
+msgstr ""
+"I stedet for å skrive `{module}.{typo}` mente du kanskje ett av\n"
+"disse navnene, som er attributter i modulen `{module}`:\n"
+"`{names}`\n"
+
+#: runtime_errors\attribute_error.py:118
+msgid ""
+"You imported a module named `{module}` from `{mod_path}`.\n"
+"There is also a module named `{module}` in Python's standard library.\n"
+"Perhaps you need to rename your module.\n"
+msgstr ""
+"Du importerte en modul som heter `{module}` fra `{mod_path}`.\n"
+"Det finnes også en modul som heter `{module}` i Pythons standardbibliotek.\n"
+"Kanskje du må gi modulen din et nytt navn.\n"
+
+#: runtime_errors\attribute_error.py:140
+msgid ""
+"Perhaps you meant to use the attribute `{attribute}` of \n"
+"module `{mod_name}` instead of module `{module}`.\n"
+msgstr ""
+"Kanskje du mente å bruke attributtet `{attribute}` i\n"
+"modulen `{mod_name}` i stedet for modulen `{module}`.\n"
+
+#: runtime_errors\attribute_error.py:146
+msgid "Did you mean one of the following modules: `{names}`?"
+msgstr "Mente du en av disse modulene: `{names}`?"
+
+#: runtime_errors\attribute_error.py:149
+msgid ""
+"Instead of the module `{module}`, perhaps you wanted to use\n"
+"the attribute `{attribute}` of one of the following modules:\n"
+"`{names}`.\n"
+msgstr ""
+"I stedet for modulen `{module}` ville du kanskje bruke\n"
+"attributtet `{attribute}` i en av disse modulene:\n"
+"`{names}`.\n"
+
+#: runtime_errors\attribute_error.py:158
+msgid ""
+"Python tells us that no object with name `{attribute}` is\n"
+"found in module `{module}`.\n"
+msgstr ""
+"Python sier at det ikke finnes noe objekt som heter `{attribute}`\n"
+"i modulen `{module}`.\n"
+
+#: runtime_errors\attribute_error.py:179
+msgid "`add_note()` is only allowed for Python version 3.11 and newer.\n"
+msgstr "`add_note()` er bare tillatt i Python 3.11 og nyere.\n"
+
+#: runtime_errors\attribute_error.py:180
+msgid "You are using Python version {version}.\n"
+msgstr "Du bruker Python versjon {version}.\n"
+
+#: runtime_errors\attribute_error.py:197
+msgid ""
+"You are attempting to access the attribute `{attr}`\n"
+"for a variable whose value is `None`."
+msgstr ""
+"Du prøver å bruke attributtet `{attr}`\n"
+"på en variabel som har verdien `None`."
+
+#: runtime_errors\attribute_error.py:222
+msgid ""
+"The value of attribute `{attribute}` of objects of type `{obj_type}`\n"
+"cannot be changed.\n"
+"I have no further information.\n"
+msgstr ""
+"Verdien til attributtet `{attribute}` i objekter av typen `{obj_type}`\n"
+"kan ikke endres.\n"
+"Jeg har ingen mer informasjon.\n"
+
+#: runtime_errors\attribute_error.py:241
+msgid ""
+"Object `{name}` uses an empty `__slots__` to prevent the modification\n"
+"of any of its attributes.\n"
+msgstr ""
+"Objektet `{name}` bruker en tom `__slots__` for å hindre at\n"
+"noen av attributtene endres.\n"
+
+#: runtime_errors\attribute_error.py:247
+msgid ""
+"Object `{name}` uses `__slots__` to specify which attributes can\n"
+"be changed. The value of attribute `{name}.{attribute}` cannot be changed.\n"
+msgstr ""
+"Objektet `{name}` bruker `__slots__` til å bestemme hvilke attributter som kan\n"
+"endres. Verdien til attributtet `{name}.{attribute}` kan ikke endres.\n"
+
+#: runtime_errors\attribute_error.py:272
+msgid ""
+"`{obj_name}` is a function. Perhaps you meant to write\n"
+"`{obj_name}({attribute})`\n"
+msgstr ""
+"`{obj_name}` er en funksjon. Kanskje du mente å skrive\n"
+"`{obj_name}({attribute})`\n"
+
+#: runtime_errors\attribute_error.py:276
+msgid "Did you mean `{obj_name}({attribute})`?\n"
+msgstr "Mente du `{obj_name}({attribute})`?\n"
+
+#: runtime_errors\attribute_error.py:281
+msgid ""
+"`{obj_name}` is a Python built-in function or method\n"
+"which does not have an attribute named `{attribute}.`\n"
+msgstr ""
+"`{obj_name}` er en innebygd funksjon eller metode i Python\n"
+"som ikke har noe attributt som heter `{attribute}.`\n"
+
+#: runtime_errors\attribute_error.py:300
+msgid ""
+"An object of type `{obj_type}` has no attribute named `{attr}`.\n"
+"Unfortunately I cannot find such an object on the line where\n"
+"the problem occurs.\n"
+msgstr ""
+"Et objekt av typen `{obj_type}` har ikke noe attributt som heter `{attr}`.\n"
+"Dessverre finner jeg ikke noe slikt objekt på linjen der\n"
+"problemet oppstår.\n"
+
+#: runtime_errors\attribute_error.py:328
+msgid ""
+"An object of type `{obj_type}` has no attribute named `{attr}`.\n"
+"\n"
+"I cannot give additional information:\n"
+"I found one object of this type in the current scope\n"
+"but it does not appear to be the object causing the problem.\n"
+msgstr ""
+"Et objekt av typen `{obj_type}` har ikke noe attributt som heter `{attr}`.\n"
+"\n"
+"Jeg kan ikke gi mer informasjon:\n"
+"Jeg fant ett objekt av denne typen i gjeldende virkeområde,\n"
+"men det ser ikke ut til å være objektet som skaper problemet.\n"
+
+#: runtime_errors\attribute_error.py:337
+msgid ""
+"An object of type `{obj_type}` has no attribute named `{attr}`.\n"
+"\n"
+"The following objects might be the cause of the problem: \n"
+"{names}.\n"
+msgstr ""
+"Et objekt av typen `{obj_type}` har ikke noe attributt som heter `{attr}`.\n"
+"\n"
+"Disse objektene kan være årsaken til problemet:\n"
+"{names}.\n"
+
+#: runtime_errors\attribute_error.py:377
+msgid "The object `{obj}` has no attribute named `{attr}`.\n"
+msgstr "Objektet `{obj}` har ikke noe attributt som heter `{attr}`.\n"
+
+#: runtime_errors\attribute_error.py:381
+msgid ""
+"Note that object `{obj}` uses `__slots__` which prevents\n"
+"the creation of new attributes.\n"
+msgstr ""
+"Merk at objektet `{obj}` bruker `__slots__`, som hindrer\n"
+"at nye attributter lages.\n"
+
+#: runtime_errors\attribute_error.py:389
+msgid ""
+"The following are some of its known attributes:\n"
+"`{names}`."
+msgstr ""
+"Dette er noen av de kjente attributtene:\n"
+"`{names}`."
+
+#: runtime_errors\attribute_error.py:401
+msgid "The object `{obj_name}` has no attribute named `{attribute}`.\n"
+msgstr "Objektet `{obj_name}` har ikke noe attributt som heter `{attribute}`.\n"
+
+#: runtime_errors\attribute_error.py:406
+msgid "Perhaps you meant to write `{obj}.{correct}` instead of `{obj}.{typo}`\n"
+msgstr ""
+"Kanskje du mente å skrive `{obj}.{correct}` i stedet for `{obj}.{typo}`\n"
+
+#: runtime_errors\attribute_error.py:412 runtime_errors\import_error.py:113
+msgid "Did you mean one of the following: `{names}`?\n"
+msgstr "Mente du en av disse: `{names}`?\n"
+
+#: runtime_errors\attribute_error.py:413
+msgid ""
+"Instead of writing `{obj}.{typo}`, perhaps you meant to write one of \n"
+"the following names which are attributes of object `{obj}`:\n"
+"`{names}`\n"
+msgstr ""
+"I stedet for å skrive `{obj}.{typo}` mente du kanskje ett av\n"
+"disse navnene, som er attributter i objektet `{obj}`:\n"
+"`{names}`\n"
+
+#: runtime_errors\attribute_error.py:438
+#: syntax_errors\message_analyzer.py:1837
+#: syntax_errors\message_analyzer.py:1850
+msgid "Did you write a comma by mistake?\n"
+msgstr "Skrev du et komma ved en feil?\n"
+
+#: runtime_errors\attribute_error.py:439
+msgid ""
+"`{obj_name}` is a tuple that contains a single item\n"
+"which does have `'{attribute}'` as an attribute.\n"
+"Perhaps you added a trailing comma by mistake at the end of the line\n"
+"where you defined `{obj_name}`.\n"
+msgstr ""
+"`{obj_name}` er en tuppel med ett enkelt element,\n"
+"og det elementet har `'{attribute}'` som attributt.\n"
+"Kanskje du satte et komma ved en feil på slutten av linjen\n"
+"der du definerte `{obj_name}`.\n"
+
+#: runtime_errors\attribute_error.py:452
+msgid "Did you mean `{str_content}.join({obj_name})`?\n"
+msgstr "Mente du `{str_content}.join({obj_name})`?\n"
+
+#: runtime_errors\attribute_error.py:453
+msgid ""
+"The object `{obj_name}` has no attribute named `join`.\n"
+"Perhaps you wanted something like `{str_content}.join({obj_name})`.\n"
+msgstr ""
+"Objektet `{obj_name}` har ikke noe attributt som heter `join`.\n"
+"Kanskje du ville skrive noe som `{str_content}.join({obj_name})`.\n"
+
+#: runtime_errors\attribute_error.py:476
+msgid "Did you mean `{known_builtin}({obj_name})`?\n"
+msgstr "Mente du `{known_builtin}({obj_name})`?\n"
+
+#: runtime_errors\attribute_error.py:479
+msgid ""
+"The object `{obj_name}` has no attribute named `{attribute}`.\n"
+"Perhaps you can use the Python builtin function `{known_builtin}` instead:\n"
+"`{known_builtin}({obj_name})`."
+msgstr ""
+"Objektet `{obj_name}` har ikke noe attributt som heter `{attribute}`.\n"
+"Kanskje du kan bruke den innebygde funksjonen `{known_builtin}` i stedet:\n"
+"`{known_builtin}({obj_name})`."
+
+#: runtime_errors\attribute_error.py:508
+msgid "Did you mean `{attr}`?\n"
+msgstr "Mente du `{attr}`?\n"
+
+#: runtime_errors\attribute_error.py:509
+msgid "The object `{name}` has no attribute named `{attribute}`.\n"
+msgstr "Objektet `{name}` har ikke noe attributt som heter `{attribute}`.\n"
+
+#: runtime_errors\attribute_error.py:513
+msgid "However, `{attr}` is an attribute of `{name}` with a similar meaning.\n"
+msgstr "Men `{attr}` er et attributt i `{name}` med lignende betydning.\n"
+
+#: runtime_errors\attribute_error.py:517
+msgid ""
+"However, `{name}` has the following attributes with similar meanings:\n"
+"`{attributes}`.\n"
+msgstr ""
+"Men `{name}` har disse attributtene med lignende betydning:\n"
+"`{attributes}`.\n"
+
+#: runtime_errors\attribute_error.py:526
+msgid "Did you mean to separate object names by a comma?\n"
+msgstr "Ville du skille objektnavnene med komma?\n"
+
+#: runtime_errors\attribute_error.py:528
+msgid ""
+"`{second}` is not an attribute of `{first}`.\n"
+"However, both `{first}` and `{second}` are known objects.\n"
+"Perhaps you wrote a period to separate these two objects, \n"
+"instead of using a comma.\n"
+msgstr ""
+"`{second}` er ikke et attributt i `{first}`.\n"
+"Men både `{first}` og `{second}` er kjente objekter.\n"
+"Kanskje du skrev punktum mellom de to objektene\n"
+"i stedet for komma.\n"
+
+#: runtime_errors\file_not_found_error.py:25
+#: runtime_errors\file_not_found_error.py:36
+msgid ""
+"In your program, the name of the\n"
+"file that cannot be found is `{filename}`.\n"
+msgstr ""
+"I programmet ditt er navnet på\n"
+"filen som ikke finnes, `{filename}`.\n"
+
+#: runtime_errors\file_not_found_error.py:32
+msgid ""
+"{directory}\n"
+"is not a valid directory.\n"
+msgstr ""
+"{directory}\n"
+"er ikke en gyldig mappe.\n"
+
+#: runtime_errors\file_not_found_error.py:41
+msgid ""
+"It was expected to be found in the\n"
+"`{directory}` directory.\n"
+msgstr ""
+"Den skulle ligge i\n"
+"mappen `{directory}`.\n"
+
+#: runtime_errors\file_not_found_error.py:45
+msgid "Did you mean `{similar}`?\n"
+msgstr "Mente du `{similar}`?\n"
+
+#: runtime_errors\file_not_found_error.py:47
+msgid "The file `{similar}` has a similar name.\n"
+msgstr "Filen `{similar}` har et lignende navn.\n"
+
+#: runtime_errors\file_not_found_error.py:52
+msgid "Perhaps you meant one of the following files with similar names:\n"
+msgstr "Kanskje du mente en av disse filene med lignende navn:\n"
+
+#: runtime_errors\file_not_found_error.py:59 runtime_errors\name_error.py:157
+msgid "I have no additional information for you.\n"
+msgstr "Jeg har ingen mer informasjon til deg.\n"
+
+#: runtime_errors\import_error.py:66
+msgid ""
+"The object that could not be imported is `{name}`.\n"
+"The module or package where it was \n"
+"expected to be found is `{module}`.\n"
+msgstr ""
+"Objektet som ikke kunne importeres, er `{name}`.\n"
+"Modulen eller pakken der det\n"
+"skulle finnes, er `{module}`.\n"
+
+#: runtime_errors\import_error.py:83
+msgid ""
+"Python indicated that you have a circular import.\n"
+"This can occur if executing the code in module 'A'\n"
+"results in executing the code in module 'B' where\n"
+"an attempt to import a name from module 'A' is made\n"
+"before the execution of the code in module 'A' had been completed.\n"
+msgstr ""
+"Python sier at du har en sirkulær import.\n"
+"Det kan skje hvis koden i modul 'A'\n"
+"fører til at koden i modul 'B' kjøres, og 'B'\n"
+"prøver å importere et navn fra modul 'A'\n"
+"før koden i modul 'A' er ferdig kjørt.\n"
+
+#: runtime_errors\import_error.py:95
+msgid ""
+"Inconsistent state: `'{module}'` was apparently not imported.\n"
+"As a result, no further analysis can be done.\n"
+msgstr ""
+"Uventet tilstand: `'{module}'` ble tilsynelatende ikke importert.\n"
+"Derfor kan jeg ikke analysere mer.\n"
+
+#: runtime_errors\import_error.py:107
+msgid ""
+"Perhaps you meant to import `{correct}` (from `{module}`) instead of "
+"`{typo}`\n"
+msgstr ""
+"Kanskje du mente å importere `{correct}` (fra `{module}`) i stedet for "
+"`{typo}`\n"
+
+#: runtime_errors\import_error.py:116
+msgid ""
+"Instead of trying to import `{typo}` from `{module}`, \n"
+"perhaps you meant to import one of \n"
+"the following names which are found in module `{module}`:\n"
+"`{candidates}`\n"
+msgstr ""
+"I stedet for å importere `{typo}` fra `{module}`\n"
+"mente du kanskje å importere ett av\n"
+"disse navnene, som finnes i modulen `{module}`:\n"
+"`{candidates}`\n"
+
+#: runtime_errors\import_error.py:134
+msgid "The object that could not be imported is `{name}`.\n"
+msgstr "Objektet som ikke kunne importeres, er `{name}`.\n"
+
+#: runtime_errors\import_error.py:186
+msgid ""
+"The problem was likely caused by what is known as a 'circular import'.\n"
+"First, Python imported and started executing the code in file\n"
+"   '{file}'.\n"
+"which imports module `{last_module}`.\n"
+"During this process, the code in another file,\n"
+"   '{last_file}'\n"
+"was executed. However in this last file, an attempt was made\n"
+"to import the original module `{last_module}`\n"
+"a second time, before Python had completed the first import.\n"
+msgstr ""
+"Problemet skyldes sannsynligvis en såkalt «sirkulær import».\n"
+"Først importerte Python filen\n"
+"   '{file}'\n"
+"og begynte å kjøre koden i den. Den filen importerer modulen `{last_module}`.\n"
+"Underveis ble koden i en annen fil kjørt:\n"
+"   '{last_file}'\n"
+"Men i denne siste filen ble det gjort et forsøk på\n"
+"å importere den opprinnelige modulen `{last_module}`\n"
+"en gang til, før Python var ferdig med den første importen.\n"
+
+#: runtime_errors\index_error.py:36
+msgid ""
+"You have tried to assign a value to an item of an object\n"
+"of type `{obj_type}` which I cannot identify.\n"
+"The index you gave was not an allowed value.\n"
+msgstr ""
+"Du har prøvd å tilordne en verdi til et element i et objekt\n"
+"av typen `{obj_type}` som jeg ikke kan identifisere.\n"
+"Indeksen du oppga, var ikke en tillatt verdi.\n"
+
+#: runtime_errors\index_error.py:46
+msgid ""
+"You have tried to assign a value to index `{index}` of `{name}`,\n"
+"{obj_type} of length `{length}`.\n"
+msgstr ""
+"Du har prøvd å tilordne en verdi til indeks `{index}` i `{name}`,\n"
+"{obj_type} med lengde `{length}`.\n"
+
+#: runtime_errors\index_error.py:57 runtime_errors\index_error.py:145
+msgid ""
+"The valid index values of `{name}` are integers ranging from\n"
+"`{min}` to `{max}`.\n"
+msgstr ""
+"Gyldige indekser for `{name}` er heltall fra\n"
+"`{min}` til `{max}`.\n"
+
+#: runtime_errors\index_error.py:62 runtime_errors\index_error.py:150
+msgid ""
+"Remember: the first item of {obj_type} is not at index 1 but at index 0.\n"
+msgstr ""
+"Husk: det første elementet i {obj_type} har ikke indeks 1, men indeks 0.\n"
+
+#: runtime_errors\index_error.py:67 runtime_errors\index_error.py:155
+msgid "`{name}` contains no item.\n"
+msgstr "`{name}` inneholder ingen elementer.\n"
+
+#: runtime_errors\index_error.py:68
+msgid ""
+"You have tried to assign a value to index `{index}` of `{name}`,\n"
+"{obj_type} which contains no item.\n"
+msgstr ""
+"Du har prøvd å tilordne en verdi til indeks `{index}` i `{name}`,\n"
+"{obj_type} uten elementer.\n"
+
+#: runtime_errors\index_error.py:80
+msgid ""
+"You have tried to get an item of an object\n"
+"of type `{obj_type}` which I cannot identify.\n"
+"The index you gave was not an allowed value.\n"
+msgstr ""
+"Du har prøvd å hente et element fra et objekt\n"
+"av typen `{obj_type}` som jeg ikke kan identifisere.\n"
+"Indeksen du oppga, var ikke en tillatt verdi.\n"
+
+#: runtime_errors\index_error.py:125
+msgid ""
+"You have tried to get an item from `{name}`,\n"
+"{obj_type} of length `{length}`, by using a value for the index\n"
+"that I cannot determine but which is not allowed.\n"
+msgstr ""
+"Du har prøvd å hente et element fra `{name}`,\n"
+"{obj_type} med lengde `{length}`, med en indeks\n"
+"som jeg ikke kan finne ut av, men som ikke er tillatt.\n"
+
+#: runtime_errors\index_error.py:134
+msgid ""
+"You have tried to get the item with index `{index}` of `{name}`,\n"
+"{obj_type} of length `{length}`.\n"
+msgstr ""
+"Du har prøvd å hente elementet med indeks `{index}` fra `{name}`,\n"
+"{obj_type} med lengde `{length}`.\n"
+
+#: runtime_errors\index_error.py:156
+msgid ""
+"You have tried to get the item with index `{index}` of `{name}`,\n"
+"{obj_type} which contains no item.\n"
+msgstr ""
+"Du har prøvd å hente elementet med indeks `{index}` fra `{name}`,\n"
+"{obj_type} uten elementer.\n"
+
+#: runtime_errors\key_error.py:23
+msgid ""
+"You tried to retrieve an item from an empty `dict`\n"
+"or a similar object which I cannot identify.\n"
+msgstr ""
+"Du prøvde å hente et element fra en tom `dict`\n"
+"eller et lignende objekt som jeg ikke kan identifisere.\n"
+
+#: runtime_errors\key_error.py:29
+msgid "`{name}` is an empty `dict`.\n"
+msgstr "`{name}` er en tom `dict`.\n"
+
+#: runtime_errors\key_error.py:30
+msgid "You tried to retrieve an item from `{name}` which is an empty `dict`.\n"
+msgstr "Du prøvde å hente et element fra `{name}`, som er en tom `dict`.\n"
+
+#: runtime_errors\key_error.py:49
+msgid ""
+"You tried to retrieve an item from an empty ChainMap\n"
+"or similar object which I cannot identify.\n"
+msgstr ""
+"Du prøvde å hente et element fra en tom ChainMap\n"
+"eller et lignende objekt som jeg ikke kan identifisere.\n"
+
+#: runtime_errors\key_error.py:55
+msgid "`{name}` is an empty `ChainMap`.\n"
+msgstr "`{name}` er en tom `ChainMap`.\n"
+
+#: runtime_errors\key_error.py:56
+msgid ""
+"You tried to retrieve an item from `{name}` which is an empty `ChainMap`.\n"
+msgstr "Du prøvde å hente et element fra `{name}`, som er en tom `ChainMap`.\n"
+
+#: runtime_errors\key_error.py:97
+msgid "Missing key `{key}` in a `ChainMap` or in a similar object.\n"
+msgstr "Nøkkelen `{key}` mangler i en `ChainMap` eller et lignende objekt.\n"
+
+#: runtime_errors\key_error.py:137
+msgid ""
+"A `dict` or a similar object which I cannot identify\n"
+"does not have `{key}` as a key.\n"
+msgstr ""
+"En `dict` eller et lignende objekt som jeg ikke kan identifisere,\n"
+"har ikke `{key}` som nøkkel.\n"
+
+#: runtime_errors\key_error.py:144
+msgid "The key `{key}` cannot be found in the dict `{name}`.\n"
+msgstr "Nøkkelen `{key}` finnes ikke i ordboken `{name}`.\n"
+
+#: runtime_errors\key_error.py:149
+msgid ""
+"The key `{key}` cannot be found in `{name}`, an object of type "
+"`{obj_type}`.\n"
+msgstr ""
+"Nøkkelen `{key}` finnes ikke i `{name}`, som er et objekt av typen "
+"`{obj_type}`.\n"
+
+#: runtime_errors\key_error.py:159
+msgid ""
+"`{name}` contains a string key which is identical to `str({key})`.\n"
+"Perhaps you forgot to convert the key into a string.\n"
+msgstr ""
+"`{name}` har en strengnøkkel som er lik `str({key})`.\n"
+"Kanskje du glemte å gjøre om nøkkelen til en streng.\n"
+
+#: runtime_errors\key_error.py:163
+msgid "Did you forget to convert `{key}` into a string?\n"
+msgstr "Glemte du å gjøre om `{key}` til en streng?\n"
+
+#: runtime_errors\key_error.py:172
+msgid ""
+"`{key}` is a string.\n"
+"There is a key of `{name}` whose string representation\n"
+"is identical to `{key}`.\n"
+msgstr ""
+"`{key}` er en streng.\n"
+"`{name}` har en nøkkel som blir lik\n"
+"`{key}` når den gjøres om til en streng.\n"
+
+#: runtime_errors\key_error.py:177
+msgid "Did you convert `{key}` into a string by mistake?\n"
+msgstr "Gjorde du om `{key}` til en streng ved en feil?\n"
+
+#: runtime_errors\key_error.py:185
+msgid "`{name}` is a key of `{dict_}` which is similar to `{key}`.\n"
+msgstr "`{name}` er en nøkkel i `{dict_}` som ligner på `{key}`.\n"
+
+#: runtime_errors\key_error.py:193
+msgid ""
+"`{name}` has some keys similar to `{key}` including:\n"
+"`{names}`.\n"
+msgstr ""
+"`{name}` har noen nøkler som ligner på `{key}`, blant annet:\n"
+"`{names}`.\n"
+
+#: runtime_errors\module_not_found_error.py:36
+msgid "No additional information available since `{name}` cannot be imported.\n"
+msgstr ""
+"Ingen mer informasjon er tilgjengelig, fordi `{name}` ikke kan importeres.\n"
+
+#: runtime_errors\module_not_found_error.py:47
+msgid "Did you mean `from {name} import {rest}`?\n"
+msgstr "Mente du `from {name} import {rest}`?\n"
+
+#: runtime_errors\module_not_found_error.py:50
+msgid ""
+"`{rest}` is not a separate module but an object that is part of `{name}`.\n"
+msgstr ""
+"`{rest}` er ikke en egen modul, men et objekt som er en del av `{name}`.\n"
+
+#: runtime_errors\module_not_found_error.py:60
+msgid "Did you mean `import {name}.{attr}`?\n"
+msgstr "Mente du `import {name}.{attr}`?\n"
+
+#: runtime_errors\module_not_found_error.py:63
+msgid ""
+"Perhaps you meant `import {name}.{attr}`.\n"
+"`{attr}` is a name similar to `{rest}` and is a module that\n"
+"can be imported from `{name}`.\n"
+msgstr ""
+"Kanskje du mente `import {name}.{attr}`.\n"
+"`{attr}` er et navn som ligner på `{rest}`, og er en modul som\n"
+"kan importeres fra `{name}`.\n"
+
+#: runtime_errors\module_not_found_error.py:71
+msgid "Did you mean `from {name} import {attr}`?\n"
+msgstr "Mente du `from {name} import {attr}`?\n"
+
+#: runtime_errors\module_not_found_error.py:74
+msgid ""
+"Perhaps you meant `from {name} import {attr}`.\n"
+"`{attr}` is a name similar to `{rest}` and is an object that\n"
+"can be imported from `{name}`.\n"
+msgstr ""
+"Kanskje du mente `from {name} import {attr}`.\n"
+"`{attr}` er et navn som ligner på `{rest}`, og er et objekt som\n"
+"kan importeres fra `{name}`.\n"
+
+#: runtime_errors\module_not_found_error.py:81
+msgid ""
+"Other objects with similar names that are part of\n"
+" `{name}` include `{others}`.\n"
+msgstr ""
+"Andre objekter med lignende navn som er en del av\n"
+" `{name}`, er `{others}`.\n"
+
+#: runtime_errors\module_not_found_error.py:87
+msgid "`{rest}` cannot be imported from `{name}`.\n"
+msgstr "`{rest}` kan ikke importeres fra `{name}`.\n"
+
+#: runtime_errors\module_not_found_error.py:96
+msgid "The curses module is rarely installed with Python on Windows.\n"
+msgstr "Modulen curses er sjelden installert sammen med Python på Windows.\n"
+
+#: runtime_errors\module_not_found_error.py:98
+msgid "The curses module is often not installed with Python.\n"
+msgstr "Modulen curses er ofte ikke installert sammen med Python.\n"
+
+#: runtime_errors\module_not_found_error.py:99
+msgid "You have tried to import the curses module.\n"
+msgstr "Du har prøvd å importere modulen curses.\n"
+
+#: runtime_errors\module_not_found_error.py:116
+msgid ""
+"No module named `{name}` can be imported.\n"
+"\n"
+"Note that there is a module named `{name}` that is part of the\n"
+"Python standard library. However, it might not be available\n"
+"for your operating system, or it may to be installed separately.\n"
+msgstr ""
+"Det finnes ingen modul som heter `{name}`, som kan importeres.\n"
+"\n"
+"Merk at det finnes en modul som heter `{name}` i\n"
+"Pythons standardbibliotek. Men den er kanskje ikke tilgjengelig\n"
+"for operativsystemet ditt, eller den må installeres separat.\n"
+
+#: runtime_errors\module_not_found_error.py:129
+msgid ""
+"No module named `{name}` can be imported.\n"
+"Perhaps you need to install it.\n"
+msgstr ""
+"Det finnes ingen modul som heter `{name}`, som kan importeres.\n"
+"Kanskje du må installere den.\n"
+
+#: runtime_errors\module_not_found_error.py:138
+msgid ""
+"The following existing modules have names that are similar \n"
+"to the module you tried to import: `{names}`\n"
+msgstr ""
+"Disse eksisterende modulene har navn som ligner på\n"
+"modulen du prøvde å importere: `{names}`\n"
+
+#: runtime_errors\module_not_found_error.py:143
+msgid "`{name}` is an existing module that has a similar name.\n"
+msgstr "`{name}` er en eksisterende modul med lignende navn.\n"
+
+#: runtime_errors\name_error.py:20
+msgid "You are already using Python!"
+msgstr "Du bruker allerede Python!"
+
+#: runtime_errors\name_error.py:35
+msgid ""
+"`{name}` is a name found in module `{mod}`.\n"
+"Perhaps you forgot to write\n"
+"\n"
+"    from {mod} import {name}\n"
+msgstr ""
+"`{name}` er et navn som finnes i modulen `{mod}`.\n"
+"Kanskje du glemte å skrive\n"
+"\n"
+"    from {mod} import {name}\n"
+
+#: runtime_errors\name_error.py:39
+msgid ""
+"`{name}` is a name found in the following modules:\n"
+"{modules}.\n"
+"Perhaps you forgot to import `{name}` from one of these modules.\n"
+msgstr ""
+"`{name}` er et navn som finnes i disse modulene:\n"
+"{modules}.\n"
+"Kanskje du glemte å importere `{name}` fra en av dem.\n"
+
+#: runtime_errors\name_error.py:62
+msgid ""
+"In your program, `{var_name}` is an unknown name\n"
+"that exists in an enclosing scope,\n"
+"but has not yet been assigned a value.\n"
+msgstr ""
+"I programmet ditt er `{var_name}` et ukjent navn\n"
+"som finnes i et omsluttende virkeområde,\n"
+"men som ennå ikke har fått en verdi.\n"
+
+#: runtime_errors\name_error.py:89 runtime_errors\name_error.py:173
+msgid "In your program, no object with the name `{var_name}` exists.\n"
+msgstr "I programmet ditt finnes det ikke noe objekt som heter `{var_name}`.\n"
+
+#: runtime_errors\name_error.py:126
+msgid " Or did you mean `{name}`?\n"
+msgstr " Eller mente du `{name}`?\n"
+
+#: runtime_errors\name_error.py:132
+msgid "Did you use a colon instead of an equal sign?\n"
+msgstr "Brukte du kolon i stedet for likhetstegn?\n"
+
+#: runtime_errors\name_error.py:153
+msgid "Perhaps you meant to write `{name}` and also forgot to import it.\n"
+msgstr ""
+"Kanskje du mente å skrive `{name}` og i tillegg glemte å importere det.\n"
+
+#: runtime_errors\name_error.py:172
+msgid "Did you mean `1j`?\n"
+msgstr "Mente du `1j`?\n"
+
+#: runtime_errors\name_error.py:176
+msgid ""
+"However, sometimes `{name}` is intended to represent\n"
+"the square root of `-1` which is written as `1j` in Python.\n"
+msgstr ""
+"Men noen ganger skal `{name}` stå for\n"
+"kvadratroten av `-1`, som skrives `1j` i Python.\n"
+
+#: runtime_errors\name_error.py:206
+msgid "Did you mean `{word}`?\n"
+msgstr "Mente du `{word}`?\n"
+
+#: runtime_errors\name_error.py:207
+msgid "I suspect you meant to write the keyword `{word}` and made a typo.\n"
+msgstr ""
+"Jeg mistenker at du mente å skrive nøkkelordet `{word}`, men skrev feil.\n"
+
+#: runtime_errors\name_error.py:215
+msgid "`__debug__` is a constant.\n"
+msgstr "`__debug__` er en konstant.\n"
+
+#: runtime_errors\name_error.py:216
+msgid ""
+"`__debug__` is a constant that cannot be deleted.\n"
+"In future Python versions, attempting to delete it will be a SyntaxError.\n"
+msgstr ""
+"`__debug__` er en konstant som ikke kan slettes.\n"
+"I fremtidige versjoner av Python blir det en SyntaxError å prøve å slette den.\n"
+
+#: runtime_errors\name_error.py:224
+msgid "You must be a fan of PyConAu!\n"
+msgstr "Du må være fan av PyConAu!\n"
+
+#: runtime_errors\name_error.py:225
+msgid ""
+"I am guessing that you tried to use (one of) the flipfloperators\n"
+"shown during the second Lightning Talk session of PyConAu 2018,\n"
+"but that you forgot to install the module from PyPI.\n"
+"\n"
+"#### Note that it is still a bad idea.\n"
+msgstr ""
+"Jeg gjetter at du prøvde å bruke (en av) flipfloperatorene\n"
+"som ble vist i den andre lyntaleøkten på PyConAu 2018,\n"
+"men at du glemte å installere modulen fra PyPI.\n"
+"\n"
+"#### Merk at det fortsatt er en dårlig idé.\n"
+
+#: runtime_errors\name_error.py:240 runtime_errors\name_error.py:286
+msgid "Did you forget to import `{name}`?\n"
+msgstr "Glemte du å importere `{name}`?\n"
+
+#: runtime_errors\name_error.py:243
+msgid ""
+"The name `{name}` is not defined in your program.\n"
+"Perhaps you forgot to import `{lowercase}` which is found\n"
+"in Python's standard library.\n"
+msgstr ""
+"Navnet `{name}` er ikke definert i programmet ditt.\n"
+"Kanskje du glemte å importere `{lowercase}`, som finnes\n"
+"i Pythons standardbibliotek.\n"
+
+#: runtime_errors\name_error.py:252
+msgid "Note that the name of the module is `{lowercase}` and not `{name}`.\n"
+msgstr "Merk at modulen heter `{lowercase}` og ikke `{name}`.\n"
+
+#: runtime_errors\name_error.py:261
+msgid ""
+"There is a module named `{name}` that is part of the\n"
+"Python standard library. However, it might not be available\n"
+"for your operating system, or it may to be installed separately.\n"
+msgstr ""
+"Det finnes en modul som heter `{name}` i\n"
+"Pythons standardbibliotek. Men den er kanskje ikke tilgjengelig\n"
+"for operativsystemet ditt, eller den må installeres separat.\n"
+
+#: runtime_errors\name_error.py:289
+msgid ""
+"The name `{name}` is not defined in your program.\n"
+"Perhaps you forgot to import `{name}` which is a known library.\n"
+msgstr ""
+"Navnet `{name}` er ikke definert i programmet ditt.\n"
+"Kanskje du glemte å importere `{name}`, som er et kjent bibliotek.\n"
+
+#: runtime_errors\name_error.py:299
+msgid "Did you forget to import `{true_name}`?\n"
+msgstr "Glemte du å importere `{true_name}`?\n"
+
+#: runtime_errors\name_error.py:304
+msgid ""
+"The name `{name}` is not defined in your program.\n"
+"Perhaps you forgot to write\n"
+"\n"
+"    import {true_name} as {name}\n"
+msgstr ""
+"Navnet `{name}` er ikke definert i programmet ditt.\n"
+"Kanskje du glemte å skrive\n"
+"\n"
+"    import {true_name} as {name}\n"
+
+#: runtime_errors\name_error.py:323
+msgid "The similar name `{name}` was found in the local scope.\n"
+msgstr "Det lignende navnet `{name}` ble funnet i det lokale virkeområdet.\n"
+
+#: runtime_errors\name_error.py:324
+msgid "The similar name `{name}` was found in the global scope.\n"
+msgstr "Det lignende navnet `{name}` ble funnet i det globale virkeområdet.\n"
+
+#: runtime_errors\name_error.py:325
+msgid "The Python builtin `{name}` has a similar name.\n"
+msgstr "Den innebygde Python-funksjonen `{name}` har et lignende navn.\n"
+
+#: runtime_errors\name_error.py:334 runtime_errors\unbound_local_error.py:124
+msgid "Instead of writing `{name}`, perhaps you meant one of the following:\n"
+msgstr "I stedet for å skrive `{name}` mente du kanskje en av disse:\n"
+
+#: runtime_errors\name_error.py:339 runtime_errors\unbound_local_error.py:128
+msgid "*   Local scope: "
+msgstr "*   Lokalt virkeområde:"
+
+#: runtime_errors\name_error.py:340
+msgid "*   Global scope: "
+msgstr "*   Globalt virkeområde:"
+
+#: runtime_errors\name_error.py:341
+msgid "*   Python builtins: "
+msgstr "*   Innebygd i Python:"
+
+#: runtime_errors\name_error.py:405
+msgid "Did you write `self` at the wrong place?\n"
+msgstr "Skrev du `self` på feil sted?\n"
+
+#: runtime_errors\name_error.py:406
+msgid ""
+"The {scope} object `{obj}`\n"
+"has an attribute named `{unknown_name}`.\n"
+"Perhaps you should have written `self.{unknown_name}(...`\n"
+"instead of `{unknown_name}(self, ...`.\n"
+msgstr ""
+"Objektet `{obj}` (virkeområde: {scope})\n"
+"har et attributt som heter `{unknown_name}`.\n"
+"Kanskje du burde ha skrevet `self.{unknown_name}(...`\n"
+"i stedet for `{unknown_name}(self, ...`.\n"
+
+#: runtime_errors\name_error.py:413
+msgid "Did you forget to add `self.`?\n"
+msgstr "Glemte du å legge til `self.`?\n"
+
+#: runtime_errors\name_error.py:414
+msgid ""
+"A {scope} object, `{obj}`,\n"
+"has an attribute named `{unknown_name}`.\n"
+"Perhaps you should have written `self.{unknown_name}`\n"
+"instead of `{unknown_name}`.\n"
+msgstr ""
+"Et objekt i virkeområdet {scope}, `{obj}`,\n"
+"har et attributt som heter `{unknown_name}`.\n"
+"Kanskje du burde ha skrevet `self.{unknown_name}`\n"
+"i stedet for `{unknown_name}`.\n"
+
+#: runtime_errors\name_error.py:421
+msgid "Did you forget to add `{name}.`?\n"
+msgstr "Glemte du å legge til `{name}.`?\n"
+
+#: runtime_errors\name_error.py:422
+msgid ""
+"The {scope} object `{name}`\n"
+"has an attribute named `{unknown_name}`.\n"
+"Perhaps you should have written `{name}.{unknown_name}`\n"
+"instead of `{unknown_name}`.\n"
+msgstr ""
+"Objektet `{name}` (virkeområde: {scope})\n"
+"har et attributt som heter `{unknown_name}`.\n"
+"Kanskje du burde ha skrevet `{name}.{unknown_name}`\n"
+"i stedet for `{unknown_name}`.\n"
+
+#: runtime_errors\os_error.py:19
+msgid ""
+"I suspect that you are trying to connect to a server and\n"
+"that a connection cannot be made.\n"
+"\n"
+"If that is the case, check for typos in the URL\n"
+"and check your internet connectivity.\n"
+msgstr ""
+"Jeg mistenker at du prøver å koble til en server,\n"
+"og at tilkoblingen ikke kan opprettes.\n"
+"\n"
+"Hvis det stemmer, bør du sjekke om adressen er skrevet riktig,\n"
+"og om du har internettforbindelse.\n"
+
+#: runtime_errors\os_error.py:37 syntax_errors\message_analyzer.py:1922
+msgid "Perhaps you need to double the backslash characters.\n"
+msgstr "Kanskje du må skrive omvendte skråstreker dobbelt.\n"
+
+#: runtime_errors\os_error.py:38
+msgid ""
+"I suspect that you wrote a filename or path that contains\n"
+"at least one backslash character, `\\`.\n"
+"Python likely interpreted this as indicating the beginning of\n"
+"what is known as an escape sequence.\n"
+"To solve the problem, either write a so-called 'raw string'\n"
+"by adding the letter `r` as a prefix in\n"
+"front of the filename or path, or replace all single backslash\n"
+"characters, `\\`, by double ones: `\\\\`.\n"
+msgstr ""
+"Jeg mistenker at du skrev et filnavn eller en sti som inneholder\n"
+"minst én omvendt skråstrek, `\\`.\n"
+"Python tolket dette sannsynligvis som starten på\n"
+"en såkalt escape-sekvens.\n"
+"For å løse problemet kan du enten skrive en såkalt «rå streng»\n"
+"ved å sette bokstaven `r` foran\n"
+"filnavnet eller stien, eller bytte ut hver enkelt omvendte\n"
+"skråstrek, `\\`, med to: `\\\\`.\n"
+
+#: runtime_errors\runtime_error.py:48
+msgid ""
+"While you were iterating over the items of `{name}` ({container_type})\n"
+"in a `{for_while}` loop, you either tried to add or remove items from it.\n"
+"Suggestion: start by making a copy of `{name}` and iterate over the items\n"
+"of that copy if you want to change `{name}` inside a loop.\n"
+"You might want to do this as follows:\n"
+"\n"
+"    my_{name} = {name}.copy()\n"
+"    for item in my_{name}:\n"
+"        # Change {name}\n"
+msgstr ""
+"Mens du gikk gjennom elementene i `{name}` ({container_type})\n"
+"i en `{for_while}`-løkke, prøvde du å legge til eller fjerne elementer.\n"
+"Forslag: lag først en kopi av `{name}`, og gå gjennom elementene\n"
+"i kopien hvis du vil endre `{name}` inne i en løkke.\n"
+"Det kan du for eksempel gjøre slik:\n"
+"\n"
+"    my_{name} = {name}.copy()\n"
+"    for item in my_{name}:\n"
+"        # Endre {name}\n"
+
+#: runtime_errors\runtime_error.py:59
+msgid ""
+"While you were iterating over the items of a container ({container_type})\n"
+"in a `{for_while}` loop, you either tried to add or remove items from it.\n"
+"Suggestion: start by making a copy of the container and iterate over the items\n"
+"of that copy if you want to change that container inside a loop.\n"
+msgstr ""
+"Mens du gikk gjennom elementene i en beholder ({container_type})\n"
+"i en `{for_while}`-løkke, prøvde du å legge til eller fjerne elementer.\n"
+"Forslag: lag først en kopi av beholderen, og gå gjennom elementene\n"
+"i kopien hvis du vil endre beholderen inne i en løkke.\n"
+
+#: runtime_errors\type_error.py:55
+msgid "Did you forget to convert the string `{name}` into {number_type}?\n"
+msgstr "Glemte du å gjøre om strengen `{name}` til {number_type}?\n"
+
+#: runtime_errors\type_error.py:60
+msgid "Perhaps you forgot to convert the string `{name}` into {number_type}.\n"
+msgstr "Kanskje du glemte å gjøre om strengen `{name}` til {number_type}.\n"
+
+#: runtime_errors\type_error.py:72
+msgid "You cannot use complex numbers with the modulo operator `%`.\n"
+msgstr "Du kan ikke bruke komplekse tall med modulo-operatoren `%`.\n"
+
+#: runtime_errors\type_error.py:89 runtime_errors\type_error.py:103
+msgid ""
+"The arguments of `divmod` must be integers (`int`) or real (`float`) "
+"numbers.\n"
+msgstr ""
+"Argumentene til `divmod` må være heltall (`int`) eller flyttall (`float`).\n"
+
+#: runtime_errors\type_error.py:94 runtime_errors\type_error.py:107
+msgid "At least one of the arguments was a complex number.\n"
+msgstr "Minst ett av argumentene var et komplekst tall.\n"
+
+#: runtime_errors\type_error.py:124
+msgid "The second argument of the function `getattr()` must be a string.\n"
+msgstr "Det andre argumentet til funksjonen `getattr()` må være en streng.\n"
+
+#: runtime_errors\type_error.py:129
+msgid "The second argument of the function `hasattr()` must be a string.\n"
+msgstr "Det andre argumentet til funksjonen `hasattr()` må være en streng.\n"
+
+#: runtime_errors\type_error.py:132
+msgid "Some attribute of a function you called is expected to be a string.\n"
+msgstr "Et attributt i en funksjon du kalte, skal være en streng.\n"
+
+#: runtime_errors\type_error.py:153 runtime_errors\type_error.py:176
+msgid ""
+"You tried to concatenate (add) two different types of objects:\n"
+"{first} and {second}.\n"
+msgstr ""
+"Du prøvde å sette sammen (legge sammen) to ulike typer objekter:\n"
+"{first} og {second}.\n"
+
+#: runtime_errors\type_error.py:206
+msgid ""
+"You tried to add two incompatible types of objects:\n"
+"{first} and {second}.\n"
+msgstr ""
+"Du prøvde å legge sammen to typer objekter som ikke passer sammen:\n"
+"{first} og {second}.\n"
+
+#: runtime_errors\type_error.py:214
+msgid ""
+"You tried to subtract two incompatible types of objects:\n"
+"{first} and {second}.\n"
+msgstr ""
+"Du prøvde å trekke fra hverandre to typer objekter som ikke passer sammen:\n"
+"{first} og {second}.\n"
+
+#: runtime_errors\type_error.py:222
+msgid ""
+"You tried to multiply two incompatible types of objects:\n"
+"{first} and {second}.\n"
+msgstr ""
+"Du prøvde å gange sammen to typer objekter som ikke passer sammen:\n"
+"{first} og {second}.\n"
+
+#: runtime_errors\type_error.py:230
+msgid ""
+"You tried to divide two incompatible types of objects:\n"
+"{first} and {second}.\n"
+msgstr ""
+"Du prøvde å dele to typer objekter som ikke passer sammen:\n"
+"{first} og {second}.\n"
+
+#: runtime_errors\type_error.py:238
+msgid ""
+"You tried to perform the bitwise operation {operator}\n"
+"on two incompatible types of objects:\n"
+"{first} and {second}.\n"
+msgstr ""
+"Du prøvde å utføre bitoperasjonen {operator}\n"
+"på to typer objekter som ikke passer sammen:\n"
+"{first} og {second}.\n"
+
+#: runtime_errors\type_error.py:253 runtime_errors\type_error.py:860
+#: runtime_errors\type_error.py:968 syntax_errors\statement_analyzer.py:1287
+#: syntax_errors\statement_analyzer.py:1563
+msgid "Did you mean `{line}`?\n"
+msgstr "Mente du `{line}`?\n"
+
+#: runtime_errors\type_error.py:254
+msgid "Outside of Python, `^` is often used to indicate exponentiation.\n"
+msgstr "Utenfor Python brukes `^` ofte for å vise potens.\n"
+
+#: runtime_errors\type_error.py:257 runtime_errors\type_error.py:863
+msgid "Perhaps you meant `{line}`.\n"
+msgstr "Kanskje du mente `{line}`.\n"
+
+#: runtime_errors\type_error.py:260
+msgid ""
+"You tried to perform the bit shifting operation {operator}\n"
+"on two incompatible types of objects:\n"
+"{first} and {second}.\n"
+msgstr ""
+"Du prøvde å utføre bitforskyvningen {operator}\n"
+"på to typer objekter som ikke passer sammen:\n"
+"{first} og {second}.\n"
+
+#: runtime_errors\type_error.py:270
+msgid ""
+"You tried to exponentiate (raise to a power)\n"
+"using two incompatible types of objects:\n"
+"{first} and {second}.\n"
+msgstr ""
+"Du prøvde å opphøye (regne ut en potens)\n"
+"med to typer objekter som ikke passer sammen:\n"
+"{first} og {second}.\n"
+
+#: runtime_errors\type_error.py:279
+msgid ""
+"You tried to use the operator {operator}\n"
+"using two incompatible types of objects:\n"
+"{first} and {second}.\n"
+"This operator is normally used only\n"
+"for multiplication of matrices.\n"
+msgstr ""
+"Du prøvde å bruke operatoren {operator}\n"
+"med to typer objekter som ikke passer sammen:\n"
+"{first} og {second}.\n"
+"Denne operatoren brukes vanligvis bare\n"
+"til å gange sammen matriser.\n"
+
+#: runtime_errors\type_error.py:314
+msgid "Complex numbers cannot be ordered.\n"
+msgstr "Komplekse tall kan ikke sorteres etter størrelse.\n"
+
+#: runtime_errors\type_error.py:315
+msgid ""
+"You tried to do an order comparison ({operator})\n"
+"between two complex numbers.\n"
+msgstr ""
+"Du prøvde å sammenligne størrelsen ({operator})\n"
+"på to komplekse tall.\n"
+
+#: runtime_errors\type_error.py:321
+msgid ""
+"You tried to do an order comparison ({operator})\n"
+"between two incompatible types of objects:\n"
+"{first} and {second}.\n"
+msgstr ""
+"Du prøvde å sammenligne størrelsen ({operator})\n"
+"på to typer objekter som ikke passer sammen:\n"
+"{first} og {second}.\n"
+
+#: runtime_errors\type_error.py:349
+msgid ""
+"`{iter}` is an iterator. You likely needed to write something like\n"
+"\n"
+"    next({iter}())\n"
+"\n"
+"or use it in a `for` loop to get a number from it\n"
+"before comparing it to {number}.\n"
+msgstr ""
+"`{iter}` er en iterator. Du måtte sannsynligvis skrive noe som\n"
+"\n"
+"    next({iter}())\n"
+"\n"
+"eller bruke den i en `for`-løkke for å hente et tall fra den\n"
+"før du sammenligner det med {number}.\n"
+
+#: runtime_errors\type_error.py:381
+msgid "Perhaps you meant to write `{operator}=` instead of `={operator}`"
+msgstr "Kanskje du mente å skrive `{operator}=` i stedet for `={operator}`"
+
+#: runtime_errors\type_error.py:385
+msgid ""
+"You tried to use the unary operator '{operator}'\n"
+"with the following type of object: {obj}.\n"
+"This operation is not defined for this type of object.\n"
+msgstr ""
+"Du prøvde å bruke den unære operatoren '{operator}'\n"
+"på denne typen objekt: {obj}.\n"
+"Denne operasjonen er ikke definert for denne typen objekt.\n"
+
+#: runtime_errors\type_error.py:411
+msgid ""
+"In Python, some objects are known as immutable:\n"
+"once defined, their value cannot be changed.\n"
+"You tried change part of such an immutable object: {obj},\n"
+"most likely by using an indexing operation.\n"
+msgstr ""
+"I Python er noen objekter uforanderlige:\n"
+"når de først er laget, kan verdien ikke endres.\n"
+"Du prøvde å endre en del av et slikt uforanderlig objekt: {obj},\n"
+"sannsynligvis med en indeks.\n"
+
+#: runtime_errors\type_error.py:418
+msgid "Did you mean to use a list?\n"
+msgstr "Ville du bruke en liste?\n"
+
+#: runtime_errors\type_error.py:419
+msgid "Perhaps you meant to use a list instead.\n"
+msgstr "Kanskje du ville bruke en liste i stedet.\n"
+
+#: runtime_errors\type_error.py:432
+msgid ""
+"Exceptions must be derived from `BaseException`.\n"
+"It is recommended that user-defined exceptions derive from\n"
+"`Exception`, a subclass of `BaseException`.\n"
+msgstr ""
+"Unntak må være avledet fra `BaseException`.\n"
+"Det anbefales at egendefinerte unntak avledes fra\n"
+"`Exception`, som er en underklasse av `BaseException`.\n"
+
+#: runtime_errors\type_error.py:458
+msgid ""
+"In an `except` statement, you must only have classes that derive from "
+"`BaseException`.\n"
+msgstr ""
+"I en `except`-setning kan du bare ha klasser som er avledet fra "
+"`BaseException`.\n"
+
+#: runtime_errors\type_error.py:462
+msgid "The following is not a valid classes: `{not_exception}`.\n"
+msgstr "Dette er ikke en gyldig klasse: `{not_exception}`.\n"
+
+#: runtime_errors\type_error.py:466
+msgid "The following are not valid classes: `{not_exception}`.\n"
+msgstr "Disse er ikke gyldige klasser: `{not_exception}`.\n"
+
+#: runtime_errors\type_error.py:503
+msgid ""
+"You apparently have called the function `{fn_name}` with\n"
+"{nb_given} positional argument(s) while it requires {nb_required}\n"
+"such positional argument(s).\n"
+msgstr ""
+"Det ser ut til at du kalte funksjonen `{fn_name}` med\n"
+"{nb_given} posisjonsargument(er), mens den krever {nb_required}\n"
+"posisjonsargument(er).\n"
+
+#: runtime_errors\type_error.py:509
+msgid "Perhaps you forgot `self` when defining `{fn_name}`.\n"
+msgstr "Kanskje du glemte `self` da du definerte `{fn_name}`.\n"
+
+#: runtime_errors\type_error.py:529
+msgid ""
+"You apparently have called the function '{fn_name}' with\n"
+"fewer positional arguments than it requires ({nb_required} missing).\n"
+msgstr ""
+"Det ser ut til at du kalte funksjonen '{fn_name}' med\n"
+"færre posisjonsargumenter enn den krever ({nb_required} mangler).\n"
+
+#: runtime_errors\type_error.py:546 runtime_errors\type_error.py:934
+#: warning_parsers\syntax_warning.py:21 warning_parsers\syntax_warning.py:69
+msgid ""
+"\n"
+"Note: `NoneType` means that the object has a value of `None`.\n"
+msgstr ""
+"\n"
+"Merk: `NoneType` betyr at objektet har verdien `None`.\n"
+
+#: runtime_errors\type_error.py:553 warning_parsers\syntax_warning.py:27
+msgid ""
+"Python indicates that you have an object of type `{obj_type}`,\n"
+"followed by something surrounded by parentheses, `(...)`,\n"
+"which Python took as an indication of a function call.\n"
+"Either the object of type `{obj_type}` was meant to be a function,\n"
+"or you forgot a comma before `(...)`.\n"
+msgstr ""
+"Python sier at du har et objekt av typen `{obj_type}`\n"
+"etterfulgt av noe i parenteser, `(...)`,\n"
+"som Python tolket som et funksjonskall.\n"
+"Enten skulle objektet av typen `{obj_type}` være en funksjon,\n"
+"eller så har du glemt et komma foran `(...)`.\n"
+
+#: runtime_errors\type_error.py:580
+msgid ""
+"The parenthesis `()` following `{obj_name}` are interpreted\n"
+"by Python as a function call for `{obj_name}`.\n"
+"However, `{obj_name}` is not a function but an object of type `{obj_type}`.\n"
+msgstr ""
+"Parentesene `()` etter `{obj_name}` tolkes\n"
+"av Python som et kall av funksjonen `{obj_name}`.\n"
+"Men `{obj_name}` er ikke en funksjon, det er et objekt av typen `{obj_type}`.\n"
+
+#: runtime_errors\type_error.py:587
+msgid ""
+"Because of the surrounding parenthesis, `{fn_call}` \n"
+"is interpreted by Python as indicating a function call for \n"
+"`{obj_name}`, which is an object of type `{obj_type}`\n"
+"which cannot be called.\n"
+"\n"
+msgstr ""
+"På grunn av parentesene rundt tolker Python `{fn_call}`\n"
+"som et kall av\n"
+"`{obj_name}`, som er et objekt av typen `{obj_type}`\n"
+"og ikke kan kalles.\n"
+"\n"
+
+#: runtime_errors\type_error.py:600
+msgid ""
+"However, `{fn_call}` is a `tuple`.\n"
+"Either the object `{obj_name}` was meant to be a function\n"
+"or you have a missing comma between the object `{obj_name}`\n"
+"and the tuple `{fn_call}` and meant to write\n"
+"`{obj_name}, {fn_call}`.\n"
+msgstr ""
+"Men `{fn_call}` er en `tuple`.\n"
+"Enten skulle objektet `{obj_name}` være en funksjon,\n"
+"eller så mangler det et komma mellom objektet `{obj_name}`\n"
+"og tuppelen `{fn_call}`, og du mente å skrive\n"
+"`{obj_name}, {fn_call}`.\n"
+
+#: runtime_errors\type_error.py:607
+msgid "Did you forget a comma between `{obj_name}` and `{fn_call}`?\n"
+msgstr "Glemte du et komma mellom `{obj_name}` og `{fn_call}`?\n"
+
+#: runtime_errors\type_error.py:613
+msgid ""
+"However, `{obj_name}` is a sequence.\n"
+"Perhaps you meant to use `[]` instead of `()` and write\n"
+"`{obj_name}[{slice}]`\n"
+msgstr ""
+"Men `{obj_name}` er en sekvens.\n"
+"Kanskje du mente å bruke `[]` i stedet for `()` og skrive\n"
+"`{obj_name}[{slice}]`\n"
+
+#: runtime_errors\type_error.py:618
+msgid "Did you mean `{obj_name}[{slice}]`?\n"
+msgstr "Mente du `{obj_name}[{slice}]`?\n"
+
+#: runtime_errors\type_error.py:629
+msgid ""
+"However, both `{obj_name}` and `{fn_call}` are numbers.\n"
+"Perhaps you forgot a multiplication operator, `*`,\n"
+"and meant to write `{obj_name} * {fn_call}`.\n"
+msgstr ""
+"Men både `{obj_name}` og `{fn_call}` er tall.\n"
+"Kanskje du glemte gangetegnet, `*`,\n"
+"og mente å skrive `{obj_name} * {fn_call}`.\n"
+
+#: runtime_errors\type_error.py:634
+msgid "Did you mean `{obj_name} * {fn_call}`?\n"
+msgstr "Mente du `{obj_name} * {fn_call}`?\n"
+
+#: runtime_errors\type_error.py:646
+msgid "Did you forget to convert `{name}` into an integer?\n"
+msgstr "Glemte du å gjøre om `{name}` til et heltall?\n"
+
+#: runtime_errors\type_error.py:647
+msgid "Perhaps you forgot to convert `{name}` into an integer.\n"
+msgstr "Kanskje du glemte å gjøre om `{name}` til et heltall.\n"
+
+#: runtime_errors\type_error.py:659
+msgid ""
+"You can only multiply sequences, such as list, tuples,\n"
+" strings, etc., by integers.\n"
+msgstr ""
+"Du kan bare gange sekvenser, som lister, tupler\n"
+" og strenger, med heltall.\n"
+
+#: runtime_errors\type_error.py:681
+msgid "Did you forget to convert `{name1}` and `{name2}` into integers?\n"
+msgstr "Glemte du å gjøre om `{name1}` og `{name2}` til heltall?\n"
+
+#: runtime_errors\type_error.py:684
+msgid "Perhaps you forgot to convert `{name1}` and `{name2}` into integers.\n"
+msgstr "Kanskje du glemte å gjøre om `{name1}` og `{name2}` til heltall.\n"
+
+#: runtime_errors\type_error.py:720
+msgid ""
+"You wrote an object whose value is `None` where an integer was expected.\n"
+msgstr ""
+"Du skrev et objekt med verdien `None` der det skulle stått et heltall.\n"
+
+#: runtime_errors\type_error.py:730
+msgid "You wrote an object of type `{obj}` where an integer was expected.\n"
+msgstr "Du skrev et objekt av typen `{obj}` der det skulle stått et heltall.\n"
+
+#: runtime_errors\type_error.py:740
+msgid "Did you forget to convert `{names}` into integers?\n"
+msgstr "Glemte du å gjøre om `{names}` til heltall?\n"
+
+#: runtime_errors\type_error.py:743
+msgid "Perhaps you forgot to convert `{names}` into integers."
+msgstr "Kanskje du glemte å gjøre om `{names}` til heltall."
+
+#: runtime_errors\type_error.py:766
+msgid ""
+"In the expression `{line}`\n"
+"what is included between the square brackets, `[...]`,\n"
+"must be either an integer or a slice\n"
+"(`start:stop` or `start:stop:step`) \n"
+"and you have used {obj_type} instead.\n"
+msgstr ""
+"I uttrykket `{line}`\n"
+"må det som står mellom hakeparentesene, `[...]`,\n"
+"være enten et heltall eller et utsnitt\n"
+"(`start:stop` eller `start:stop:step`),\n"
+"men du har brukt {obj_type}.\n"
+
+#: runtime_errors\type_error.py:777
+msgid ""
+"Note: sometimes this exception is raised because what Python\n"
+"interprets as indices was meant to be a separate list, and a comma\n"
+"should have been written before the opening `[` of that list.\n"
+msgstr ""
+"Merk: noen ganger utløses dette unntaket fordi det Python\n"
+"tolker som indekser, skulle vært en egen liste, og det\n"
+"skulle stått et komma foran `[` som starter den listen.\n"
+
+#: runtime_errors\type_error.py:782 syntax_errors\statement_analyzer.py:1187
+#: syntax_errors\statement_analyzer.py:1559
+msgid "Did you forget a comma?\n"
+msgstr "Glemte du et komma?\n"
+
+#: runtime_errors\type_error.py:817
+msgid ""
+"Perhaps you have forgotten a comma between two identical lists\n"
+"`{container}`. The second list had been interpreted as\n"
+"the indexation of the first one by the index `{new_index}`\n"
+msgstr ""
+"Kanskje du har glemt et komma mellom to like lister\n"
+"`{container}`. Den andre listen ble tolket som\n"
+"indeksering av den første med indeksen `{new_index}`\n"
+
+#: runtime_errors\type_error.py:823
+msgid ""
+"Perhaps you have forgotten a comma between the object `{container}`\n"
+"and the list `{index}`.  The list `{index}` had been interpreted as\n"
+"the indexation of object `{container}` by the index `{new_index}`\n"
+msgstr ""
+"Kanskje du har glemt et komma mellom objektet `{container}`\n"
+"og listen `{index}`. Listen `{index}` ble tolket som\n"
+"indeksering av objektet `{container}` med indeksen `{new_index}`\n"
+
+#: runtime_errors\type_error.py:828
+msgid "Did you forget a comma before `{index}`?\n"
+msgstr "Glemte du et komma foran `{index}`?\n"
+
+#: runtime_errors\type_error.py:887
+msgid ""
+"When using a slice to extract a range of elements\n"
+"from a sequence, that is something like\n"
+"`[start:stop]` or `[start:stop:step]`\n"
+"each of `start`, `stop`, `step` must be either an integer, `None`,\n"
+"or possibly some other object having an `__index__` method.\n"
+msgstr ""
+"Når du bruker et utsnitt for å hente ut flere elementer\n"
+"fra en sekvens, altså noe som\n"
+"`[start:stop]` eller `[start:stop:step]`,\n"
+"må `start`, `stop` og `step` hver være et heltall, `None`\n"
+"eller eventuelt et annet objekt som har en `__index__`-metode.\n"
+
+#: runtime_errors\type_error.py:904
+msgid ""
+"Only hashable objects can be used\n"
+"as elements of `set` or keys of `dict`.\n"
+"Hashable objects are objects that do not change value\n"
+"once they have been created."
+msgstr ""
+"Bare hashbare objekter kan brukes\n"
+"som elementer i en `set` eller som nøkler i en `dict`.\n"
+"Hashbare objekter er objekter som ikke endrer verdi\n"
+"etter at de er laget."
+
+#: runtime_errors\type_error.py:914
+msgid "Instead of using {original}, consider using {replacement}.\n"
+msgstr "I stedet for {original} kan du vurdere å bruke {replacement}.\n"
+
+#: runtime_errors\type_error.py:940 warning_parsers\syntax_warning.py:75
+msgid ""
+"Subscriptable objects are typically containers from which\n"
+"you can retrieve item using the notation `[...]`.\n"
+msgstr ""
+"Objekter som kan indekseres, er vanligvis beholdere som\n"
+"du kan hente elementer fra med skrivemåten `[...]`.\n"
+
+#: runtime_errors\type_error.py:952 warning_parsers\syntax_warning.py:79
+msgid ""
+"Using this notation, you attempted to retrieve an item\n"
+"from an object of type `{obj_type}` which is not allowed.\n"
+msgstr ""
+"Med denne skrivemåten prøvde du å hente et element\n"
+"fra et objekt av typen `{obj_type}`, og det er ikke tillatt.\n"
+
+#: runtime_errors\type_error.py:969
+msgid "Perhaps you meant to write `{line}`.\n"
+msgstr "Kanskje du mente å skrive `{line}`.\n"
+
+#: runtime_errors\type_error.py:972
+msgid ""
+"Using this notation, you attempted to retrieve an item\n"
+"from `{name}`, an object of type `{obj_type}`. This is not allowed.\n"
+msgstr ""
+"Med denne skrivemåten prøvde du å hente et element\n"
+"fra `{name}`, som er et objekt av typen `{obj_type}`. Det er ikke tillatt.\n"
+
+#: runtime_errors\type_error.py:1006
+msgid ""
+"An iterable is an object capable of returning its members one at a time.\n"
+"Python containers (`list, tuple, dict`, etc.) are iterables.\n"
+"'{obj_name}' is not a container. A container is required here.\n"
+msgstr ""
+"Et itererbart objekt er et objekt som kan gi fra seg elementene sine ett om gangen.\n"
+"Beholdere i Python (`list, tuple, dict` og så videre) er itererbare.\n"
+"'{obj_name}' er ikke en beholder. Her trengs det en beholder.\n"
+
+#: runtime_errors\type_error.py:1021
+msgid ""
+"An iterable is an object capable of returning its members one at a time.\n"
+"Python containers (`list, tuple, dict`, etc.) are iterables.\n"
+"An iterable is required here.\n"
+msgstr ""
+"Et itererbart objekt er et objekt som kan gi fra seg elementene sine ett om gangen.\n"
+"Beholdere i Python (`list, tuple, dict` og så videre) er itererbare.\n"
+"Her trengs det et itererbart objekt.\n"
+
+#: runtime_errors\type_error.py:1036 runtime_errors\value_error.py:25
+msgid ""
+"Unpacking is a convenient way to assign a name,\n"
+"to each item of an iterable.\n"
+msgstr ""
+"Utpakking er en enkel måte å gi et navn\n"
+"til hvert element i et itererbart objekt.\n"
+
+#: runtime_errors\type_error.py:1040
+msgid ""
+"An iterable is an object capable of returning its members one at a time.\n"
+"Python containers (`list, tuple, dict`, etc.) are iterables,\n"
+"but not objects of type `{obj_type}`.\n"
+msgstr ""
+"Et itererbart objekt er et objekt som kan gi fra seg elementene sine ett om gangen.\n"
+"Beholdere i Python (`list, tuple, dict` og så videre) er itererbare,\n"
+"men det er ikke objekter av typen `{obj_type}`.\n"
+
+#: runtime_errors\type_error.py:1055
+msgid ""
+"{function} does not accept a sequence as an argument.\n"
+"Instead of writing `{line}`\n"
+"perhaps you should use the `dict.fromkeys()` method: `{new_line}`.\n"
+msgstr ""
+"{function} tar ikke imot en sekvens som argument.\n"
+"I stedet for å skrive `{line}`\n"
+"bør du kanskje bruke metoden `dict.fromkeys()`: `{new_line}`.\n"
+
+#: runtime_errors\type_error.py:1060
+msgid "Perhaps you need to use the `dict.fromkeys()` method.\n"
+msgstr "Kanskje du må bruke metoden `dict.fromkeys()`.\n"
+
+#: runtime_errors\type_error.py:1098 runtime_errors\type_error.py:1122
+msgid "Did you forget to call `{name}`?\n"
+msgstr "Glemte du å kalle `{name}`?\n"
+
+#: runtime_errors\type_error.py:1099 runtime_errors\type_error.py:1123
+msgid ""
+"I suspect that you forgot to add parentheses to call `{name}`.\n"
+"You might have meant to write:\n"
+"`{line}`\n"
+msgstr ""
+"Jeg mistenker at du glemte parentesene for å kalle `{name}`.\n"
+"Kanskje du mente å skrive:\n"
+"`{line}`\n"
+
+#: runtime_errors\type_error.py:1137
+msgid ""
+"The function `vars` is used to list the content of the\n"
+"`__dict__` attribute of an object.\n"
+msgstr ""
+"Funksjonen `vars` brukes til å vise innholdet i\n"
+"attributtet `__dict__` i et objekt.\n"
+
+#: runtime_errors\type_error.py:1146
+msgid "Object `{name}` uses `__slots__` instead of `__dict__`.\n"
+msgstr "Objektet `{name}` bruker `__slots__` i stedet for `__dict__`.\n"
+
+#: runtime_errors\type_error.py:1150
+msgid ""
+"`{name}`, the argument of `vars`, is an object without such an attribute.\n"
+msgstr ""
+"`{name}`, argumentet til `vars`, er et objekt uten et slikt attributt.\n"
+
+#: runtime_errors\type_error.py:1171
+msgid ""
+"You have specified the value of argument `{argument}` more than once\n"
+"when calling the function named `{function}`.\n"
+msgstr ""
+"Du har oppgitt verdien til argumentet `{argument}` mer enn én gang\n"
+"da du kalte funksjonen `{function}`.\n"
+
+#: runtime_errors\type_error.py:1192
+msgid "This function has only one argument: `{arguments}`\n"
+msgstr "Denne funksjonen har bare ett argument: `{arguments}`\n"
+
+#: runtime_errors\type_error.py:1196
+msgid ""
+"This function has the following arguments:\n"
+"`{arguments}`\n"
+msgstr ""
+"Denne funksjonen har disse argumentene:\n"
+"`{arguments}`\n"
+
+#: runtime_errors\type_error.py:1206
+msgid ""
+"I am guessing that you were trying to count the number of elements\n"
+"produced by a generator expression. You first need to capture them\n"
+"in a list:\n"
+"\n"
+msgstr ""
+"Jeg gjetter at du prøvde å telle elementene\n"
+"som et generatoruttrykk lager. Da må du først samle dem\n"
+"i en liste:\n"
+"\n"
+
+#: runtime_errors\type_error.py:1228
+msgid "You likely need to build a list first.\n"
+msgstr "Du må sannsynligvis lage en liste først.\n"
+
+#: runtime_errors\type_error.py:1264
+msgid ""
+"You are attempting to subclass a module.\n"
+"You likely forgot to import a class from that module.\n"
+msgstr ""
+"Du prøver å lage en underklasse av en modul.\n"
+"Sannsynligvis glemte du å importere en klasse fra modulen.\n"
+
+#: runtime_errors\type_error.py:1284
+msgid "Did you mean `{new_line}`?\n"
+msgstr "Mente du `{new_line}`?\n"
+
+#: runtime_errors\type_error.py:1285
+msgid ""
+"You are attempting to subclass the module `{mod_name}`.\n"
+"Perhaps you meant:\n"
+"\n"
+"    {new_line}\n"
+"        ...\n"
+"\n"
+msgstr ""
+"Du prøver å lage en underklasse av modulen `{mod_name}`.\n"
+"Kanskje du mente:\n"
+"\n"
+"    {new_line}\n"
+"        ...\n"
+"\n"
+
+#: runtime_errors\unbound_local_error.py:31
+msgid ""
+"You're trying to use the name `{name}` identified by Python as being\n"
+"in the local scope of a function before having assigned it a value.\n"
+msgstr ""
+"Du prøver å bruke navnet `{name}`, som Python mener hører til\n"
+"det lokale virkeområdet i en funksjon, før det har fått en verdi.\n"
+
+#: runtime_errors\unbound_local_error.py:62
+msgid ""
+"The name `{var_name}` exists in both the global and nonlocal scope.\n"
+"This can be rather confusing and is not recommended.\n"
+"Depending on which variable you wanted to refer to, you needed to add either\n"
+"\n"
+"    global {var_name}\n"
+"\n"
+"or\n"
+"\n"
+"    nonlocal {var_name}\n"
+"\n"
+"as the first line inside your function.\n"
+msgstr ""
+"Navnet `{var_name}` finnes både i det globale og i det ikke-lokale virkeområdet.\n"
+"Det kan være ganske forvirrende og anbefales ikke.\n"
+"Avhengig av hvilken variabel du mente, måtte du legge til enten\n"
+"\n"
+"    global {var_name}\n"
+"\n"
+"eller\n"
+"\n"
+"    nonlocal {var_name}\n"
+"\n"
+"som første linje i funksjonen.\n"
+
+#: runtime_errors\unbound_local_error.py:72
+msgid ""
+"Did you forget to add either `global {var_name}` or \n"
+"`nonlocal {var_name}`?\n"
+msgstr ""
+"Glemte du å legge til enten `global {var_name}` eller\n"
+"`nonlocal {var_name}`?\n"
+
+#: runtime_errors\unbound_local_error.py:84
+msgid ""
+"`{name}` is a Python builtin function.\n"
+"You have tried to assign a value to `{name}` inside a function\n"
+"while also using its original meaning in the function.\n"
+"\n"
+"Note that it is generally not a good idea to give a local variable\n"
+"the same name as a Python builtin function (like `{name}`).\n"
+msgstr ""
+"`{name}` er en innebygd funksjon i Python.\n"
+"Du har prøvd å tilordne en verdi til `{name}` inne i en funksjon,\n"
+"samtidig som du bruker den opprinnelige betydningen i funksjonen.\n"
+"\n"
+"Merk at det sjelden er lurt å gi en lokal variabel\n"
+"samme navn som en innebygd funksjon i Python (som `{name}`).\n"
+
+#: runtime_errors\unbound_local_error.py:101
+msgid ""
+"The name `{var_name}` exists in the {scope} scope.\n"
+"Perhaps the statement\n"
+"\n"
+"    {scope} {var_name}\n"
+"\n"
+"should have been included as the first line inside your function.\n"
+msgstr ""
+"Navnet `{var_name}` finnes i virkeområdet {scope}.\n"
+"Kanskje setningen\n"
+"\n"
+"    {scope} {var_name}\n"
+"\n"
+"skulle stått som første linje i funksjonen.\n"
+
+#: runtime_errors\unbound_local_error.py:108
+msgid "Did you forget to add `{scope} {var_name}`?\n"
+msgstr "Glemte du å legge til `{scope} {var_name}`?\n"
+
+#: runtime_errors\unbound_local_error.py:119
+msgid "The similar name `{name}` was found in the local scope. "
+msgstr "Det lignende navnet `{name}` ble funnet i det lokale virkeområdet."
+
+#: runtime_errors\value_error.py:72 runtime_errors\value_error.py:81
+msgid ""
+"In this instance, there are more names ({nb_names})\n"
+"than {length}, the length of the iterable.\n"
+msgstr ""
+"Her er det flere navn ({nb_names})\n"
+"enn {length}, som er lengden på det itererbare objektet.\n"
+
+#: runtime_errors\value_error.py:87
+msgid ""
+"In this instance, there are more names ({nb_names})\n"
+"than the length of the iterable, {iter_type} of length {length}.\n"
+msgstr ""
+"Her er det flere navn ({nb_names})\n"
+"enn lengden på det itererbare objektet, {iter_type} med lengde {length}.\n"
+
+#: runtime_errors\value_error.py:105 runtime_errors\value_error.py:115
+msgid ""
+"In this instance, there are fewer names ({nb_names})\n"
+"than the length of the iterable.\n"
+msgstr ""
+"Her er det færre navn ({nb_names})\n"
+"enn lengden på det itererbare objektet.\n"
+
+#: runtime_errors\value_error.py:121
+msgid ""
+"In this instance, there are fewer names ({nb_names})\n"
+"than the length of the iterable, {iter_type} of length {length}.\n"
+msgstr ""
+"Her er det færre navn ({nb_names})\n"
+"enn lengden på det itererbare objektet, {iter_type} med lengde {length}.\n"
+
+#: runtime_errors\value_error.py:137
+msgid ""
+"`int()` expects an argument that looks like a number in base `{base}`\n"
+"but you gave it an empty string.\n"
+msgstr ""
+"`int()` forventer et argument som ser ut som et tall i tallsystemet med grunntall `{base}`,\n"
+"men du ga den en tom streng.\n"
+
+#: runtime_errors\value_error.py:143
+msgid "`{value}` is an invalid argument for `int()` in base `{base}`.\n"
+msgstr "`{value}` er et ugyldig argument til `int()` med grunntall `{base}`.\n"
+
+#: runtime_errors\value_error.py:159
+msgid "The following characters are not allowed: `{invalid}`.\n"
+msgstr "Disse tegnene er ikke tillatt: `{invalid}`.\n"
+
+#: runtime_errors\value_error.py:171
+msgid ""
+"When base `0` is specified, `int()` expects the argument\n"
+"to be an integer literal, written in\n"
+"base 2 (`0b...`), 8 (`0o...`), 10, or 16 (`0x...`).\n"
+msgstr ""
+"Når grunntallet `0` er oppgitt, forventer `int()` at argumentet\n"
+"er et heltall skrevet i\n"
+"tallsystemet med grunntall 2 (`0b...`), 8 (`0o...`), 10 eller 16 (`0x...`).\n"
+
+#: runtime_errors\value_error.py:177
+msgid ""
+"In base `{base}`, `int()` is most often use to convert a string\n"
+"containing the digits `0` to `{max_n}` into an integer.\n"
+msgstr ""
+"Med grunntall `{base}` brukes `int()` som oftest til å gjøre om en streng\n"
+"med sifrene `0` til `{max_n}` til et heltall.\n"
+
+#: runtime_errors\value_error.py:182
+msgid ""
+"In base `11`, `int()` is most often use to convert a string\n"
+"containing the digits `0` to `9` and the letter `'a'` into an integer.\n"
+msgstr ""
+"Med grunntall `11` brukes `int()` som oftest til å gjøre om en streng\n"
+"med sifrene `0` til `9` og bokstaven `'a'` til et heltall.\n"
+
+#: runtime_errors\value_error.py:187
+msgid ""
+"In base `base`, `int()` is most often use to convert a string\n"
+"containing the digits `0` to `9` and the letters\n"
+"from `'a'` to `'{max_n}'` into an integer.\n"
+msgstr ""
+"Med grunntall `base` brukes `int()` som oftest til å gjøre om en streng\n"
+"med sifrene `0` til `9` og bokstavene\n"
+"fra `'a'` til `'{max_n}'` til et heltall.\n"
+
+#: runtime_errors\value_error.py:203
+msgid "You need to convert `'{value}'` to a float first.\n"
+msgstr "Du må først gjøre om `'{value}'` til et flyttall.\n"
+
+#: runtime_errors\value_error.py:204
+msgid ""
+"The string `'{value}'` needs to be first converted using `float()`\n"
+"before the result can be converted into an integer using `int()`.\n"
+msgstr ""
+"Strengen `'{value}'` må først gjøres om med `float()`\n"
+"før resultatet kan gjøres om til et heltall med `int()`.\n"
+
+#: runtime_errors\value_error.py:216
+msgid ""
+"The argument `base` of `int()` must be either zero\n"
+"or any integer from 2 to 36.\n"
+msgstr ""
+"Argumentet `base` til `int()` må være enten null\n"
+"eller et heltall fra 2 til 36.\n"
+
+#: runtime_errors\value_error.py:224
+msgid "You wrote {base} which is not allowed.\n"
+msgstr "Du skrev {base}, og det er ikke tillatt.\n"
+
+#: runtime_errors\value_error.py:235
+msgid "Did you specify an invalid month?\n"
+msgstr "Oppga du en ugyldig måned?\n"
+
+#: runtime_errors\value_error.py:236
+msgid ""
+"I am guessing that you specify an invalid value for a month\n"
+"in a `date` object. Valid values are integers, from 1 to 12.\n"
+msgstr ""
+"Jeg gjetter at du oppga en ugyldig verdi for måneden\n"
+"i et `date`-objekt. Gyldige verdier er heltall fra 1 til 12.\n"
+
+#: runtime_errors\value_error.py:253
+msgid ""
+"The string `{string}` cannot be converted to a `float`\n"
+"as it does not represent a number.\n"
+msgstr ""
+"Strengen `{string}` kan ikke gjøres om til en `float`,\n"
+"fordi den ikke er et tall.\n"
+
+#: runtime_errors\value_error.py:269
+msgid ""
+"The name `{var}` is used both as the name of a class variable\n"
+"and as a string item in the class `__slots__`;\n"
+"this is not allowed.\n"
+msgstr ""
+"Navnet `{var}` brukes både som navn på en klassevariabel\n"
+"og som en streng i `__slots__` i klassen.\n"
+"Det er ikke tillatt.\n"
+
+#: runtime_errors\value_error.py:281
+msgid "The third argument of the function `pow()` cannot be zero.\n"
+msgstr "Det tredje argumentet til funksjonen `pow()` kan ikke være null.\n"
+
+#: runtime_errors\value_error.py:310
+msgid ""
+"I do not recognize this error message.\n"
+"I am guessing that the problem is with the function `{name}`.\n"
+msgstr ""
+"Jeg kjenner ikke igjen denne feilmeldingen.\n"
+"Jeg gjetter at problemet gjelder funksjonen `{name}`.\n"
+
+#: runtime_errors\value_error.py:316
+msgid ""
+"Its docstring is:\n"
+"\n"
+"{docstring}\n"
+msgstr ""
+"Dokumentasjonsstrengen er:\n"
+"\n"
+"{docstring}\n"
+
+#: runtime_errors\value_error.py:320
+msgid "I have no more information.\n"
+msgstr "Jeg har ingen mer informasjon.\n"
+
+#: runtime_errors\value_error.py:330
+msgid ""
+"The value you gave for the time is not in the format you specified.\n"
+"Make sure to use the same separator between items\n"
+"(for example, between day and month) and keep the order the same\n"
+"in both the data provided and the format you specified.\n"
+"The following table might be useful:\n"
+"https://docs.python.org/3/library/time.html#time.strftime\n"
+"The following site might also be useful: https://www.strfti.me/\n"
+msgstr ""
+"Tidsverdien du oppga, er ikke i formatet du oppga.\n"
+"Pass på å bruke samme skilletegn mellom delene\n"
+"(for eksempel mellom dag og måned), og samme rekkefølge\n"
+"både i dataene og i formatet du oppga.\n"
+"Denne tabellen kan være nyttig:\n"
+"https://docs.python.org/3/library/time.html#time.strftime\n"
+"Denne nettsiden kan også være nyttig: https://www.strfti.me/\n"
+
+#: runtime_errors\value_error.py:365
+msgid ""
+"You have attempted to remove `{item}` from the list `{the_list}`.\n"
+"However, `{the_list}` does not contain `{item}`.\n"
+msgstr ""
+"Du har prøvd å fjerne `{item}` fra listen `{the_list}`.\n"
+"Men `{the_list}` inneholder ikke `{item}`.\n"
+
+#: runtime_errors\value_error.py:370
+msgid ""
+"You have attempted to remove an item from the list `{the_list}`.\n"
+"However, `{the_list}` does not contain that item.\n"
+msgstr ""
+"Du har prøvd å fjerne et element fra listen `{the_list}`.\n"
+"Men `{the_list}` inneholder ikke det elementet.\n"
+
+#: runtime_errors\value_error.py:375
+msgid ""
+"You have attempted to remove an item a list that does not contain such an "
+"item.\n"
+msgstr ""
+"Du har prøvd å fjerne et element fra en liste som ikke inneholder det "
+"elementet.\n"
+
+#: runtime_errors\value_error.py:391
+msgid ""
+"An explanation of `{exception}` already exists.\n"
+"If you think that a better explanation can be given, please file an issue.\n"
+msgstr ""
+"Det finnes allerede en forklaring på `{exception}`.\n"
+"Hvis du mener at forklaringen kan bli bedre, kan du melde fra om det.\n"
+
+#: runtime_errors\zero_division_error.py:20
+msgid "Using the modulo operator, `%`, you are dividing by zero.\n"
+msgstr "Du deler på null med modulo-operatoren, `%`.\n"
+
+#: runtime_errors\zero_division_error.py:21
+msgid "You are dividing by zero.\n"
+msgstr "Du deler på null.\n"
+
+#: runtime_errors\zero_division_error.py:41
+#: runtime_errors\zero_division_error.py:73
+msgid ""
+"You are dividing by the following term\n"
+"\n"
+"    {expression}\n"
+"\n"
+"which is equal to zero.\n"
+msgstr ""
+"Du deler på dette leddet\n"
+"\n"
+"    {expression}\n"
+"\n"
+"som er lik null.\n"
+
+#: runtime_errors\zero_division_error.py:53
+#: runtime_errors\zero_division_error.py:127
+msgid "<'expression not found'>"
+msgstr "<'fant ikke uttrykket'>"
+
+#: runtime_errors\zero_division_error.py:54
+msgid ""
+"The following mathematical expression includes a division by zero:\n"
+"\n"
+"    {expression}\n"
+msgstr ""
+"Dette matematiske uttrykket inneholder en deling på null:\n"
+"\n"
+"    {expression}\n"
+
+#: runtime_errors\zero_division_error.py:85
+#: runtime_errors\zero_division_error.py:120
+msgid ""
+"Using the modulo operator, `%`, you are dividing by the following term\n"
+"\n"
+"    {expression}\n"
+"\n"
+"which is equal to zero.\n"
+msgstr ""
+"Med modulo-operatoren, `%`, deler du på dette leddet\n"
+"\n"
+"    {expression}\n"
+"\n"
+"som er lik null.\n"
+
+#: runtime_errors\zero_division_error.py:93
+msgid "The second argument of the `divmod()` function is zero.\n"
+msgstr "Det andre argumentet til funksjonen `divmod()` er null.\n"
+
+#: runtime_errors\zero_division_error.py:104
+msgid ""
+"You are attempting to raise the number 0 to a negative power\n"
+"which is equivalent to dividing by zero.\n"
+msgstr ""
+"Du prøver å opphøye tallet 0 i en negativ potens,\n"
+"og det er det samme som å dele på null.\n"
+
+#: runtime_errors\zero_division_error.py:128
+msgid ""
+"The following mathematical expression includes a division by zero\n"
+"done using the modulo operator:\n"
+"\n"
+"    {expression}\n"
+msgstr ""
+"Dette matematiske uttrykket inneholder en deling på null\n"
+"med modulo-operatoren:\n"
+"\n"
+"    {expression}\n"
+
+#: runtime_errors\zero_division_error.py:143
+msgid "The second argument of the `divmod()` function is equal to zero.\n"
+msgstr "Det andre argumentet til funksjonen `divmod()` er lik null.\n"
+
+#: syntax_errors\analyze_syntax.py:29
+msgid ""
+"Currently, I cannot guess the likely cause of this error.\n"
+"Try to examine closely the line indicated as well as the line\n"
+"immediately above to see if you can identify some misspelled\n"
+"word, or missing symbols, like (, ), [, ], :, etc.\n"
+"\n"
+"Unless your code uses type annotations, which are beyond our scope,\n"
+"if you think that this is something which should be handled\n"
+"by friendly, please report this case to\n"
+"https://github.com/friendly-traceback/friendly-traceback/issues\n"
+"\n"
+msgstr ""
+"Akkurat nå klarer jeg ikke å gjette den sannsynlige årsaken til feilen.\n"
+"Se nøye på linjen som er markert, og på linjen\n"
+"rett over, og se om du finner et ord som er stavet feil,\n"
+"eller tegn som mangler, som (, ), [, ], : og lignende.\n"
+"\n"
+"Hvis koden din ikke bruker typeannotasjoner, som vi ikke dekker,\n"
+"og du mener at friendly burde håndtere dette,\n"
+"kan du rapportere tilfellet til\n"
+"https://github.com/friendly-traceback/friendly-traceback/issues\n"
+"\n"
+
+#: syntax_errors\analyze_syntax.py:72
+msgid ""
+"Python told us that it expected a colon at the position indicated.\n"
+"However, adding a colon or replacing something else by a colon\n"
+"would not fix the problem.\n"
+msgstr ""
+"Python sa at det forventet et kolon på stedet som er markert.\n"
+"Men det løser ikke problemet å legge til et kolon\n"
+"eller bytte ut noe annet med et kolon.\n"
+
+#: syntax_errors\analyze_syntax.py:86
+msgid ""
+"Python gave us the following informative message\n"
+"about the possible cause of the error:\n"
+"\n"
+"    {message}\n"
+"\n"
+"However, I do not recognize this information and I have\n"
+"to guess what caused the problem, but I might be wrong.\n"
+"\n"
+msgstr ""
+"Python ga denne meldingen\n"
+"om den mulige årsaken til feilen:\n"
+"\n"
+"    {message}\n"
+"\n"
+"Men jeg kjenner ikke igjen denne informasjonen, så jeg må\n"
+"gjette hva som skapte problemet, og jeg kan ta feil.\n"
+"\n"
+
+#: syntax_errors\error_in_def.py:19 syntax_errors\statement_analyzer.py:20
+msgid ""
+"However, making such a change would still not correct\n"
+"all the syntax errors in the code you wrote.\n"
+msgstr ""
+"Men selv om du gjør denne endringen, retter du ikke\n"
+"alle syntaksfeilene i koden du skrev.\n"
+
+#: syntax_errors\error_in_def.py:28
+msgid ""
+"The correct syntax is:\n"
+"\n"
+"    {async_}def name ( ... ):"
+msgstr ""
+"Riktig syntaks er:\n"
+"\n"
+"    {async_}def navn ( ... ):"
+
+#: syntax_errors\error_in_def.py:80
+msgid "A function needs a name.\n"
+msgstr "En funksjon må ha et navn.\n"
+
+#: syntax_errors\error_in_def.py:81
+msgid "You tried to define a function and did not use the correct syntax.\n"
+msgstr "Du prøvde å definere en funksjon, men brukte ikke riktig syntaks.\n"
+
+#: syntax_errors\error_in_def.py:85
+msgid "Functions and methods need a name.\n"
+msgstr "Funksjoner og metoder må ha et navn.\n"
+
+#: syntax_errors\error_in_def.py:86
+msgid ""
+"You tried to define a function or method and did not use the correct "
+"syntax.\n"
+msgstr ""
+"Du prøvde å definere en funksjon eller metode, men brukte ikke riktig "
+"syntaks.\n"
+
+#: syntax_errors\error_in_def.py:116 syntax_errors\error_in_def.py:147
+#: syntax_errors\message_analyzer.py:1111
+#: syntax_errors\message_analyzer.py:1669
+#: syntax_errors\statement_analyzer.py:1340
+#: syntax_errors\statement_analyzer.py:1359
+msgid "Did you forget parentheses?\n"
+msgstr "Glemte du parentesene?\n"
+
+#: syntax_errors\error_in_def.py:117 syntax_errors\error_in_def.py:148
+msgid ""
+"Perhaps you forgot to include parentheses.\n"
+"You might have meant to write\n"
+"\n"
+"    {line}\n"
+msgstr ""
+"Kanskje du glemte å ta med parenteser.\n"
+"Kanskje du mente å skrive\n"
+"\n"
+"    {line}\n"
+
+#: syntax_errors\error_in_def.py:175
+msgid "A function definition statement must end with a colon.\n"
+msgstr "En setning som definerer en funksjon, må slutte med kolon.\n"
+
+#: syntax_errors\error_in_def.py:181 syntax_errors\error_in_def.py:205
+msgid "Did you forget to write a colon?\n"
+msgstr "Glemte du å skrive kolon?\n"
+
+#: syntax_errors\error_in_def.py:182 syntax_errors\message_analyzer.py:765
+msgid "You wrote `{bad}` instead of a colon.\n"
+msgstr "Du skrev `{bad}` i stedet for kolon.\n"
+
+#: syntax_errors\error_in_def.py:191
+msgid "Did you write something by mistake after the colon?\n"
+msgstr "Skrev du noe etter kolonet ved en feil?\n"
+
+#: syntax_errors\error_in_def.py:192
+msgid "A block of code must come after the colon.\n"
+msgstr "Etter kolonet må det komme en kodeblokk.\n"
+
+#: syntax_errors\error_in_def.py:193
+msgid "Removing `{bad}`, might fix the problem.\n"
+msgstr "Hvis du fjerner `{bad}`, kan problemet bli løst.\n"
+
+#: syntax_errors\error_in_def.py:225
+msgid "You cannot use a Python keyword as a function name.\n"
+msgstr "Du kan ikke bruke et nøkkelord i Python som funksjonsnavn.\n"
+
+#: syntax_errors\error_in_def.py:226
+msgid "You tried to use the Python keyword `{kwd}` as a function name.\n"
+msgstr "Du prøvde å bruke nøkkelordet `{kwd}` som funksjonsnavn.\n"
+
+#: syntax_errors\error_in_def.py:234
+msgid "There are more syntax errors later in your code.\n"
+msgstr "Det er flere syntaksfeil lenger ned i koden din.\n"
+
+#: syntax_errors\error_in_def.py:257
+msgid "You wrote an invalid function name.\n"
+msgstr "Du skrev et ugyldig funksjonsnavn.\n"
+
+#: syntax_errors\error_in_def.py:258
+msgid ""
+"The name of a function must be a valid Python identifier,\n"
+"that is a name that begins with a letter or an underscore character, `_`,\n"
+"and which contains only letters, digits or the underscore character.\n"
+msgstr ""
+"Navnet på en funksjon må være et gyldig navn i Python,\n"
+"altså et navn som begynner med en bokstav eller en understrek, `_`,\n"
+"og som bare inneholder bokstaver, sifre og understrek.\n"
+
+#: syntax_errors\error_in_def.py:264
+msgid "You attempted to use a string as a function name.\n"
+msgstr "Du prøvde å bruke en streng som funksjonsnavn.\n"
+
+#: syntax_errors\error_in_def.py:285
+msgid "You forgot to name your function.\n"
+msgstr "Du glemte å gi funksjonen et navn.\n"
+
+#: syntax_errors\error_in_def.py:293
+msgid "However, there are some other syntax errors in your code.\n"
+msgstr "Men det er noen andre syntaksfeil i koden din.\n"
+
+#: syntax_errors\error_in_def.py:314
+msgid ""
+"I am guessing that you tried to use the Python keyword\n"
+"`{kwd}` as an argument in the definition of a function\n"
+"where an identifier (variable name) was expected.\n"
+msgstr ""
+"Jeg gjetter at du prøvde å bruke nøkkelordet\n"
+"`{kwd}` som argument da du definerte en funksjon,\n"
+"der det skulle stått et navn (et variabelnavn).\n"
+
+#: syntax_errors\error_in_def.py:329
+msgid "You cannot use dotted names as function arguments.\n"
+msgstr "Du kan ikke bruke navn med punktum som funksjonsargumenter.\n"
+
+#: syntax_errors\error_in_def.py:331
+msgid "Perhaps you meant to write a comma.\n"
+msgstr "Kanskje du mente å skrive et komma.\n"
+
+#: syntax_errors\error_in_def.py:332 syntax_errors\error_in_def.py:524
+#: syntax_errors\statement_analyzer.py:855 syntax_errors\syntax_utils.py:119
+msgid "Did you mean to write a comma?\n"
+msgstr "Mente du å skrive et komma?\n"
+
+#: syntax_errors\error_in_def.py:336
+msgid "You cannot use dots in function names.\n"
+msgstr "Du kan ikke bruke punktum i funksjonsnavn.\n"
+
+#: syntax_errors\error_in_def.py:345
+msgid ""
+"`/` indicates that the previous arguments in a function definition\n"
+"are positional arguments.\n"
+msgstr ""
+"`/` betyr at argumentene foran i en funksjonsdefinisjon\n"
+"er posisjonsargumenter.\n"
+
+#: syntax_errors\error_in_def.py:351
+msgid ""
+"Function definitions cannot include the symbol `/` in this Python version.\n"
+msgstr ""
+"Funksjonsdefinisjoner kan ikke inneholde tegnet `/` i denne versjonen av "
+"Python.\n"
+
+#: syntax_errors\error_in_def.py:354
+msgid ""
+"This symbol can only be used with Python versions 3.8.0 or newer.\n"
+"You are using Python version {version}.\n"
+msgstr ""
+"Dette tegnet kan bare brukes i Python 3.8.0 eller nyere.\n"
+"Du bruker Python versjon {version}.\n"
+
+#: syntax_errors\error_in_def.py:363
+msgid ""
+"You have unspecified keyword arguments that appear before\n"
+"the symbol `/`.\n"
+msgstr ""
+"Du har nøkkelordargumenter som står foran\n"
+"tegnet `/`.\n"
+
+#: syntax_errors\error_in_def.py:367
+msgid "Keyword arguments must appear after the `/` symbol.\n"
+msgstr "Nøkkelordargumenter må stå etter tegnet `/`.\n"
+
+#: syntax_errors\error_in_def.py:372
+msgid ""
+"However, `*` indicates that the arguments\n"
+"that follow must be keyword arguments.\n"
+"When they are used together, `/` must appear before `*`.\n"
+msgstr ""
+"Men `*` betyr at argumentene\n"
+"som kommer etter, må være nøkkelordargumenter.\n"
+"Når de brukes sammen, må `/` stå foran `*`.\n"
+
+#: syntax_errors\error_in_def.py:377
+msgid "`*` must appear after `/` in a function definition.\n"
+msgstr "`*` må stå etter `/` i en funksjonsdefinisjon.\n"
+
+#: syntax_errors\error_in_def.py:379
+msgid "`*{name}` must appear after `/` in a function definition.\n"
+msgstr "`*{name}` må stå etter `/` i en funksjonsdefinisjon.\n"
+
+#: syntax_errors\error_in_def.py:386
+msgid "You can only use `/` once in a function definition.\n"
+msgstr "Du kan bare bruke `/` én gang i en funksjonsdefinisjon.\n"
+
+#: syntax_errors\error_in_def.py:400
+msgid "You can only use `*` once in a function definition.\n"
+msgstr "Du kan bare bruke `*` én gang i en funksjonsdefinisjon.\n"
+
+#: syntax_errors\error_in_def.py:406
+msgid "You have used it twice, with `*{first}` and `*{second}`.\n"
+msgstr "Du har brukt det to ganger, med `*{first}` og `*{second}`.\n"
+
+#: syntax_errors\error_in_def.py:414
+msgid ""
+"It must either be used by itself, `*`,\n"
+"or in the form `*{args}`, but not both.\n"
+msgstr ""
+"Det må enten brukes alene, `*`,\n"
+"eller i formen `*{args}`, men ikke begge deler.\n"
+
+#: syntax_errors\error_in_def.py:423
+msgid "`*{args}` must appear before `**{kwargs}`.\n"
+msgstr "`*{args}` må stå foran `**{kwargs}`.\n"
+
+#: syntax_errors\error_in_def.py:427
+msgid "`**{kwargs}` must appear after the `*` operator.\n"
+msgstr "`**{kwargs}` må stå etter operatoren `*`.\n"
+
+#: syntax_errors\error_in_def.py:441
+msgid "You cannot use numbers as function arguments.\n"
+msgstr "Du kan ikke bruke tall som funksjonsargumenter.\n"
+
+#: syntax_errors\error_in_def.py:442
+msgid ""
+"You used a number as an argument when defining a function.\n"
+"You can only use identifiers (variable names) as function arguments.\n"
+msgstr ""
+"Du brukte et tall som argument da du definerte en funksjon.\n"
+"Du kan bare bruke navn (variabelnavn) som funksjonsargumenter.\n"
+
+#: syntax_errors\error_in_def.py:454
+msgid "You cannot use strings as function arguments.\n"
+msgstr "Du kan ikke bruke strenger som funksjonsargumenter.\n"
+
+#: syntax_errors\error_in_def.py:455
+msgid ""
+"You used a string as an argument when defining a function.\n"
+"You can only use identifiers (variable names) as function arguments.\n"
+msgstr ""
+"Du brukte en streng som argument da du definerte en funksjon.\n"
+"Du kan bare bruke navn (variabelnavn) som funksjonsargumenter.\n"
+
+#: syntax_errors\error_in_def.py:467
+msgid "You cannot have explicit tuples as function arguments.\n"
+msgstr "Du kan ikke ha tupler skrevet ut som funksjonsargumenter.\n"
+
+#: syntax_errors\error_in_def.py:469
+msgid ""
+"You can only use identifiers (variable names) as function arguments.\n"
+"Assign any tuple to a parameter and unpack it\n"
+"within the body of the function.\n"
+msgstr ""
+"Du kan bare bruke navn (variabelnavn) som funksjonsargumenter.\n"
+"Tilordne tuppelen til en parameter, og pakk den ut\n"
+"inne i funksjonen.\n"
+
+#: syntax_errors\error_in_def.py:482
+msgid "You cannot have explicit lists as function arguments.\n"
+msgstr "Du kan ikke ha lister skrevet ut som funksjonsargumenter.\n"
+
+#: syntax_errors\error_in_def.py:483 syntax_errors\error_in_def.py:495
+msgid "You can only use identifiers (variable names) as function arguments.\n"
+msgstr "Du kan bare bruke navn (variabelnavn) som funksjonsargumenter.\n"
+
+#: syntax_errors\error_in_def.py:494
+msgid "You cannot have any explicit dict or set as function arguments.\n"
+msgstr ""
+"Du kan ikke ha ordbøker eller mengder skrevet ut som funksjonsargumenter.\n"
+
+#: syntax_errors\error_in_def.py:517
+msgid "You cannot have operators as function arguments.\n"
+msgstr "Du kan ikke ha operatorer som funksjonsargumenter.\n"
+
+#: syntax_errors\error_in_def.py:525
+msgid ""
+"I suspect you made a typo and wrote `{op}` instead of a comma.\n"
+"The following statement contains no syntax error:\n"
+"\n"
+"    {new_statement}"
+msgstr ""
+"Jeg mistenker at du skrev `{op}` ved en feil i stedet for et komma.\n"
+"Denne setningen har ingen syntaksfeil:\n"
+"\n"
+"    {new_statement}"
+
+#: syntax_errors\error_in_def.py:537
+msgid "Did you mean to write an equal sign?\n"
+msgstr "Mente du å skrive et likhetstegn?\n"
+
+#: syntax_errors\error_in_def.py:538
+msgid ""
+"I suspect you made a typo and wrote `{op}` instead of an equal sign.\n"
+"The following statement contains no syntax error:\n"
+"\n"
+"    {new_statement}"
+msgstr ""
+"Jeg mistenker at du skrev `{op}` ved en feil i stedet for et likhetstegn.\n"
+"Denne setningen har ingen syntaksfeil:\n"
+"\n"
+"    {new_statement}"
+
+#: syntax_errors\error_in_def.py:550
+msgid "Did you mean to write `{op}`?\n"
+msgstr "Mente du å skrive `{op}`?\n"
+
+#: syntax_errors\error_in_def.py:551
+msgid ""
+"I suspect you made a typo and added `{op}` by mistake.\n"
+"The following statement contains no syntax error:\n"
+"\n"
+"    {new_statement}"
+msgstr ""
+"Jeg mistenker at du la til `{op}` ved en feil.\n"
+"Denne setningen har ingen syntaksfeil:\n"
+"\n"
+"    {new_statement}"
+
+#: syntax_errors\error_in_def.py:567
+msgid "You cannot use `{op}` as an argument.\n"
+msgstr "Du kan ikke bruke `{op}` som argument.\n"
+
+#: syntax_errors\error_in_def.py:571
+msgid ""
+"I suspect you made a typo and wrote `{op}` by mistake.\n"
+"If you replace it by a unique variable name, the result\n"
+"will contain no syntax error.\n"
+msgstr ""
+"Jeg mistenker at du skrev `{op}` ved en feil.\n"
+"Hvis du bytter det ut med et eget variabelnavn,\n"
+"får du ingen syntaksfeil.\n"
+
+#: syntax_errors\error_in_def.py:579
+msgid ""
+"I suspect you made a typo and wrote `{op}` by mistake,\n"
+"perhaps instead of writing an identifier (variable name).\n"
+msgstr ""
+"Jeg mistenker at du skrev `{op}` ved en feil,\n"
+"kanskje i stedet for et navn (et variabelnavn).\n"
+
+#: syntax_errors\error_in_def.py:588
+msgid ""
+"The `**` operator needs to be followed by an identifier (variable name).\n"
+msgstr "Operatoren `**` må etterfølges av et navn (et variabelnavn).\n"
+
+#: syntax_errors\error_in_def.py:611
+msgid "Positional arguments must come before keyword arguments.\n"
+msgstr "Posisjonsargumenter må stå foran nøkkelordargumenter.\n"
+
+#: syntax_errors\error_in_def.py:612
+msgid ""
+"`{arg}` is a positional argument that appears after one or more\n"
+"keyword arguments in your function definition.\n"
+msgstr ""
+"`{arg}` er et posisjonsargument som står etter ett eller flere\n"
+"nøkkelordargumenter i funksjonsdefinisjonen din.\n"
+
+#: syntax_errors\indentation_error.py:11
+msgid "Line `{number}` identified above is more indented than expected.\n"
+msgstr "Linje `{number}`, som er markert over, har mer innrykk enn forventet.\n"
+
+#: syntax_errors\indentation_error.py:15
+msgid ""
+"Line `{number}` identified above was expected to begin a new indented "
+"block.\n"
+msgstr ""
+"Linje `{number}`, som er markert over, skulle startet en ny blokk med "
+"innrykk.\n"
+
+#: syntax_errors\indentation_error.py:20
+msgid "Line `{number}` identified above is less indented than expected.\n"
+msgstr ""
+"Linje `{number}`, som er markert over, har mindre innrykk enn forventet.\n"
+
+#: syntax_errors\indentation_error.py:32
+msgid ""
+"However, line {number}, which is identified as having a problem,\n"
+"consists of a single string which is also the case\n"
+"for the preceding line.\n"
+"Perhaps you meant to include a continuation character, `\\`,\n"
+"at the end of line {preceding}.\n"
+msgstr ""
+"Men linje {number}, som er markert som problemet,\n"
+"består av bare én streng, og det gjør også\n"
+"linjen foran.\n"
+"Kanskje du mente å sette et fortsettelsestegn, `\\`,\n"
+"på slutten av linje {preceding}.\n"
+
+#: syntax_errors\message_analyzer.py:22
+msgid "You can only assign objects to identifiers (variable names).\n"
+msgstr "Du kan bare tilordne objekter til navn (variabelnavn).\n"
+
+#: syntax_errors\message_analyzer.py:26
+#: syntax_errors\statement_analyzer.py:1685
+msgid ""
+"You can only delete names of objects, or items in mutable containers\n"
+"such as `list`, `set`, or `dict`.\n"
+msgstr ""
+"Du kan bare slette navn på objekter eller elementer i endringsbare beholdere\n"
+"som `list`, `set` eller `dict`.\n"
+
+#: syntax_errors\message_analyzer.py:54
+msgid "of type `int`"
+msgstr "av typen `int`"
+
+#: syntax_errors\message_analyzer.py:55
+msgid "of type `complex`"
+msgstr "av typen `complex`"
+
+#: syntax_errors\message_analyzer.py:56
+msgid "of type `float`"
+msgstr "av typen `float`"
+
+#: syntax_errors\message_analyzer.py:57
+msgid "of type `str`"
+msgstr "av typen `str`"
+
+#: syntax_errors\message_analyzer.py:58
+msgid "of type `dict`"
+msgstr "av typen `dict`"
+
+#: syntax_errors\message_analyzer.py:59
+msgid "of type `list`"
+msgstr "av typen `list`"
+
+#: syntax_errors\message_analyzer.py:60
+msgid "of type `set`"
+msgstr "av typen `set`"
+
+#: syntax_errors\message_analyzer.py:61
+msgid "of type `tuple`"
+msgstr "av typen `tuple`"
+
+#: syntax_errors\message_analyzer.py:81 syntax_errors\message_analyzer.py:91
+msgid "Did you mean `{num}`?\n"
+msgstr "Mente du `{num}`?\n"
+
+#: syntax_errors\message_analyzer.py:82
+msgid ""
+"Perhaps you meant to write the octal number `{num}`\n"
+"and forgot the letter 'o', or perhaps you meant to write\n"
+"a decimal integer and did not know that it could not start with zeros.\n"
+msgstr ""
+"Kanskje du mente å skrive oktaltallet `{num}`\n"
+"og glemte bokstaven 'o', eller kanskje du mente å skrive\n"
+"et vanlig heltall og ikke visste at det ikke kan starte med nuller.\n"
+
+#: syntax_errors\message_analyzer.py:92
+msgid ""
+"Perhaps you meant to write the integer `{num}`\n"
+"and did not know that it could not start with zeros.\n"
+msgstr ""
+"Kanskje du mente å skrive heltallet `{num}`\n"
+"og ikke visste at det ikke kan starte med nuller.\n"
+
+#: syntax_errors\message_analyzer.py:131
+msgid ""
+"On the left-hand side of an equal sign, you have a\n"
+"conditional expression instead of the name of a variable.\n"
+"A conditional expression has the following form:\n"
+"\n"
+"    variable = object if condition else other_object\n"
+msgstr ""
+"På venstre side av likhetstegnet har du et\n"
+"betinget uttrykk i stedet for navnet på en variabel.\n"
+"Et betinget uttrykk har denne formen:\n"
+"\n"
+"    variabel = objekt if betingelse else annet_objekt\n"
+
+#: syntax_errors\message_analyzer.py:149
+msgid ""
+"On the left-hand side of an equal sign, you have a\n"
+"conditional expression instead of the name of a variable.\n"
+"    {expression} = ...\n"
+"    {mark}\n"
+msgstr ""
+"På venstre side av likhetstegnet har du et\n"
+"betinget uttrykk i stedet for navnet på en variabel.\n"
+"    {expression} = ...\n"
+"    {mark}\n"
+
+#: syntax_errors\message_analyzer.py:170
+msgid ""
+"On the left-hand side of an equal sign, you have\n"
+"an expression instead of the name of a variable.\n"
+msgstr ""
+"På venstre side av likhetstegnet har du\n"
+"et uttrykk i stedet for navnet på en variabel.\n"
+
+#: syntax_errors\message_analyzer.py:195
+msgid ""
+"You wrote the expression\n"
+"\n"
+"    {fn_call} = ...\n"
+"where `{fn_call}`, on the left-hand side of the equal sign, either is\n"
+"or includes a function call and is not simply the name of a variable.\n"
+msgstr ""
+"Du skrev uttrykket\n"
+"\n"
+"    {fn_call} = ...\n"
+"der `{fn_call}`, på venstre side av likhetstegnet, enten er\n"
+"eller inneholder et funksjonskall, og ikke bare er navnet på en variabel.\n"
+
+#: syntax_errors\message_analyzer.py:207
+msgid ""
+"You wrote the expression\n"
+"\n"
+"    {fn_call} = ...\n"
+"    {mark}\n"
+"where `{fn_call}`, on the left-hand side of the equal sign, either is\n"
+"or includes a function call and is not simply the name of a variable.\n"
+msgstr ""
+"Du skrev uttrykket\n"
+"\n"
+"    {fn_call} = ...\n"
+"    {mark}\n"
+"der `{fn_call}`, på venstre side av likhetstegnet, enten er\n"
+"eller inneholder et funksjonskall, og ikke bare er navnet på en variabel.\n"
+
+#: syntax_errors\message_analyzer.py:228
+msgid ""
+"On the left-hand side of an equal sign, you have a\n"
+"generator expression instead of the name of a variable.\n"
+msgstr ""
+"På venstre side av likhetstegnet har du et\n"
+"generatoruttrykk i stedet for navnet på en variabel.\n"
+
+#: syntax_errors\message_analyzer.py:246 syntax_errors\message_analyzer.py:372
+msgid ""
+"You wrote an expression that has the f-string `{fstring}`\n"
+"on the left-hand side of the equal sign.\n"
+"An f-string should only appear on the right-hand side of an equal sign.\n"
+msgstr ""
+"Du skrev et uttrykk med f-strengen `{fstring}`\n"
+"på venstre side av likhetstegnet.\n"
+"En f-streng skal bare stå på høyre side av et likhetstegn.\n"
+
+#: syntax_errors\message_analyzer.py:290
+#: syntax_errors\message_analyzer.py:1018
+msgid "You cannot assign a value to `{keyword}`.\n"
+msgstr "Du kan ikke tilordne en verdi til `{keyword}`.\n"
+
+#: syntax_errors\message_analyzer.py:293
+msgid "You cannot assign a value to the ellipsis symbol [`...`].\n"
+msgstr "Du kan ikke tilordne en verdi til tre prikker [`...`].\n"
+
+#: syntax_errors\message_analyzer.py:294
+msgid ""
+"The ellipsis symbol `...` is a constant in Python;you cannot assign it a "
+"different value.\n"
+msgstr ""
+"Tre prikker, `...`, er en konstant i Python. Du kan ikke gi den en annen "
+"verdi.\n"
+
+#: syntax_errors\message_analyzer.py:299
+msgid ""
+"`{keyword}` is a constant in Python; you cannot assign it a different "
+"value.\n"
+msgstr ""
+"`{keyword}` er en konstant i Python. Du kan ikke gi den en annen verdi.\n"
+
+#: syntax_errors\message_analyzer.py:304
+#: syntax_errors\statement_analyzer.py:1049
+msgid ""
+"You were trying to assign a value to the Python keyword `{keyword}`.\n"
+"This is not allowed.\n"
+"\n"
+msgstr ""
+"Du prøvde å tilordne en verdi til nøkkelordet `{keyword}`.\n"
+"Det er ikke tillatt.\n"
+"\n"
+
+#: syntax_errors\message_analyzer.py:324
+msgid ""
+"A for loop must have the form:\n"
+"\n"
+"    for ... in sequence:\n"
+"\n"
+"where `...` must contain only identifiers (variable names)\n"
+"and not literals like `{bad_token}`.\n"
+msgstr ""
+"En for-løkke må ha formen:\n"
+"\n"
+"    for ... in sekvens:\n"
+"\n"
+"der `...` bare kan inneholde navn (variabelnavn)\n"
+"og ikke verdier som `{bad_token}`.\n"
+
+#: syntax_errors\message_analyzer.py:381
+msgid "variable_name"
+msgstr "variabelnavn"
+
+#: syntax_errors\message_analyzer.py:385
+msgid ""
+"Perhaps you meant to write:\n"
+"\n"
+"    {name} = {literal}\n"
+"\n"
+msgstr ""
+"Kanskje du mente å skrive:\n"
+"\n"
+"    {name} = {literal}\n"
+"\n"
+
+#: syntax_errors\message_analyzer.py:391
+msgid "Perhaps you meant to write `{name} = {literal}`"
+msgstr "Kanskje du mente å skrive `{name} = {literal}`"
+
+#: syntax_errors\message_analyzer.py:410
+msgid ""
+"You wrote an expression like\n"
+"\n"
+"    {literal} = {name}\n"
+"where `{literal}`, on the left-hand side of the equal sign,\n"
+"is or includes an actual object {of_type}\n"
+"and is not simply the name of a variable.\n"
+msgstr ""
+"Du skrev et uttrykk som\n"
+"\n"
+"    {literal} = {name}\n"
+"der `{literal}`, på venstre side av likhetstegnet,\n"
+"er eller inneholder et faktisk objekt {of_type}\n"
+"og ikke bare er navnet på en variabel.\n"
+
+#: syntax_errors\message_analyzer.py:420
+msgid ""
+"It is possible that you used an equal sign `=` instead of a colon `:`\n"
+"to assign values to keys in a dict.\n"
+msgstr ""
+"Kanskje du brukte likhetstegn `=` i stedet for kolon `:`\n"
+"for å gi nøklene i en ordbok verdier.\n"
+
+#: syntax_errors\message_analyzer.py:438
+msgid ""
+"You wrote an expression that includes some mathematical operations\n"
+"on the left-hand side of the equal sign which should be\n"
+"only used to assign a value to a variable.\n"
+msgstr ""
+"Du skrev et uttrykk med regneoperasjoner\n"
+"på venstre side av likhetstegnet. Den siden skal\n"
+"bare brukes til å gi en variabel en verdi.\n"
+
+#: syntax_errors\message_analyzer.py:460
+msgid "Perhaps you meant to write `{name}` instead of `{original}`\n"
+msgstr "Kanskje du mente å skrive `{name}` i stedet for `{original}`\n"
+
+#: syntax_errors\message_analyzer.py:465 syntax_errors\message_analyzer.py:603
+#: syntax_errors\statement_analyzer.py:635
+msgid "Perhaps you needed `==` instead of `=`.\n"
+msgstr "Kanskje du trengte `==` i stedet for `=`.\n"
+
+#: syntax_errors\message_analyzer.py:477
+msgid ""
+"You wrote an expression that includes the `yield` keyword\n"
+"on the left-hand side of the equal sign.\n"
+"You cannot assign a value to such an expression.\n"
+"Note that, like the keyword `return`,\n"
+"`yield` can only be used inside a function.\n"
+msgstr ""
+"Du skrev et uttrykk med nøkkelordet `yield`\n"
+"på venstre side av likhetstegnet.\n"
+"Du kan ikke tilordne en verdi til et slikt uttrykk.\n"
+"Merk at `yield`, akkurat som nøkkelordet `return`,\n"
+"bare kan brukes inne i en funksjon.\n"
+
+#: syntax_errors\message_analyzer.py:496 syntax_errors\message_analyzer.py:518
+msgid ""
+"You are using the augmented assignment operator `:=` inside\n"
+"a comprehension to assign a value to the iteration variable `{var}`.\n"
+"This variable is meant to be used only inside the comprehension.\n"
+"The augmented assignment operator is normally used to assign a value\n"
+"to a variable so that the variable can be reused later.\n"
+"This is not possible for variable `{var}`.\n"
+msgstr ""
+"Du bruker tilordningsoperatoren `:=` inne i\n"
+"en listebygger for å gi løkkevariabelen `{var}` en verdi.\n"
+"Denne variabelen skal bare brukes inne i listebyggeren.\n"
+"Tilordningsoperatoren brukes vanligvis til å gi en variabel en verdi\n"
+"slik at variabelen kan brukes igjen senere.\n"
+"Det er ikke mulig for variabelen `{var}`.\n"
+
+#: syntax_errors\message_analyzer.py:535
+msgid ""
+"The object named `{name}` is defined with type annotation\n"
+"as a local variable. It cannot be declared to be a global variable.\n"
+msgstr ""
+"Objektet `{name}` er definert med typeannotasjon\n"
+"som en lokal variabel. Det kan ikke erklæres som en global variabel.\n"
+
+#: syntax_errors\message_analyzer.py:550
+msgid ""
+"You cannot use the augmented assignment operator `:=`,\n"
+"sometimes called the walrus operator, with literals like `{bad_token}`.\n"
+"You can only assign objects to identifiers (variable names).\n"
+msgstr ""
+"Du kan ikke bruke tilordningsoperatoren `:=`,\n"
+"som noen ganger kalles hvalrossoperatoren, med verdier som `{bad_token}`.\n"
+"Du kan bare tilordne objekter til navn (variabelnavn).\n"
+
+#: syntax_errors\message_analyzer.py:561
+msgid ""
+"You declared `{name}` as being both a global and nonlocal variable.\n"
+"A variable can be global, or nonlocal, but not both at the same time.\n"
+msgstr ""
+"Du erklærte `{name}` som både en global og en ikke-lokal variabel.\n"
+"En variabel kan være global eller ikke-lokal, men ikke begge deler samtidig.\n"
+
+#: syntax_errors\message_analyzer.py:576
+msgid "Python tells us that the {bracket} was never closed.\n"
+msgstr "Python sier at {bracket} aldri ble lukket.\n"
+
+#: syntax_errors\message_analyzer.py:579
+msgid "The {bracket} was never closed.\n"
+msgstr "Du lukket aldri {bracket}.\n"
+
+#: syntax_errors\message_analyzer.py:591
+msgid ""
+"The Python keyword `break` can only be used inside a `for` loop or inside a "
+"`while` loop.\n"
+msgstr ""
+"Nøkkelordet `break` kan bare brukes inne i en `for`-løkke eller en "
+"`while`-løkke.\n"
+
+#: syntax_errors\message_analyzer.py:604
+#: syntax_errors\statement_analyzer.py:636
+msgid ""
+"You likely used an assignment operator `=` instead of an equality operator "
+"`==`.\n"
+msgstr ""
+"Du brukte sannsynligvis tilordningsoperatoren `=` i stedet for "
+"sammenligningsoperatoren `==`.\n"
+
+#: syntax_errors\message_analyzer.py:612
+msgid ""
+"The following statement would not contain a syntax error:\n"
+"\n"
+"    {new_statement}\n"
+msgstr ""
+"Denne setningen ville ikke hatt noen syntaksfeil:\n"
+"\n"
+"    {new_statement}\n"
+
+#: syntax_errors\message_analyzer.py:632
+msgid "You cannot delete the constant `{constant}`.\n"
+msgstr "Du kan ikke slette konstanten `{constant}`.\n"
+
+#: syntax_errors\message_analyzer.py:652 syntax_errors\message_analyzer.py:706
+msgid "You cannot delete a Python expression.\n"
+msgstr "Du kan ikke slette et Python-uttrykk.\n"
+
+#: syntax_errors\message_analyzer.py:655
+msgid "You cannot delete the expression `{expression}`.\n"
+msgstr "Du kan ikke slette uttrykket `{expression}`.\n"
+
+#: syntax_errors\message_analyzer.py:672
+msgid ""
+"You attempted to delete a function call\n"
+"\n"
+"    {line}\n"
+"instead of deleting the function's name\n"
+"\n"
+"    {correct}\n"
+msgstr ""
+"Du prøvde å slette et funksjonskall\n"
+"\n"
+"    {line}\n"
+"i stedet for å slette navnet på funksjonen\n"
+"\n"
+"    {correct}\n"
+
+#: syntax_errors\message_analyzer.py:690
+msgid "You cannot delete the literal `{literal}`.\n"
+msgstr "Du kan ikke slette verdien `{literal}`.\n"
+
+#: syntax_errors\message_analyzer.py:709
+msgid "You cannot delete the named expression `{expression}`.\n"
+msgstr "Du kan ikke slette det navngitte uttrykket `{expression}`.\n"
+
+#: syntax_errors\message_analyzer.py:725
+msgid ""
+"The star operator `*` is interpreted to mean that\n"
+"iterable unpacking is to be used to assign a name\n"
+"to each item of an iterable, which does not make sense here.\n"
+msgstr ""
+"Stjerneoperatoren `*` tolkes slik at\n"
+"utpakking skal brukes for å gi et navn\n"
+"til hvert element i et itererbart objekt, og det gir ikke mening her.\n"
+
+#: syntax_errors\message_analyzer.py:739
+msgid ""
+"It looks like you surrounded a starred name by parentheses.\n"
+"This was not considered a SyntaxError before Python version 3.9.\n"
+msgstr ""
+"Det ser ut som du satte parenteser rundt et navn med stjerne.\n"
+"Dette ble ikke regnet som en SyntaxError før Python 3.9.\n"
+
+#: syntax_errors\message_analyzer.py:758
+msgid "Did you forget a colon?\n"
+msgstr "Glemte du et kolon?\n"
+
+#: syntax_errors\message_analyzer.py:759
+msgid "Python expected a colon at the position indicated.\n"
+msgstr "Python forventet et kolon på stedet som er markert.\n"
+
+#: syntax_errors\message_analyzer.py:787
+msgid ""
+"It looks like the error occurred as you were writing a Python dict.\n"
+"Perhaps you wrote a dict key without writing the corresponding value.\n"
+msgstr ""
+"Det ser ut som feilen skjedde mens du skrev en ordbok.\n"
+"Kanskje du skrev en nøkkel uten å skrive verdien som hører til.\n"
+
+#: syntax_errors\message_analyzer.py:791
+#: syntax_errors\message_analyzer.py:1049
+#: syntax_errors\statement_analyzer.py:1753
+msgid "Did you forget to write a dict value?\n"
+msgstr "Glemte du å skrive en verdi i ordboken?\n"
+
+#: syntax_errors\message_analyzer.py:798
+msgid ""
+"The Python keyword `continue` can only be used inside a `for` loop or inside"
+" a `while` loop.\n"
+msgstr ""
+"Nøkkelordet `continue` kan bare brukes inne i en `for`-løkke eller en "
+"`while`-løkke.\n"
+
+#: syntax_errors\message_analyzer.py:810
+msgid ""
+"You have defined a function repeating the argument\n"
+"\n"
+"    {name}\n"
+"Each argument should appear only once in a function definition.\n"
+msgstr ""
+"Du har definert en funksjon der dette argumentet står flere ganger:\n"
+"\n"
+"    {name}\n"
+"Hvert argument skal bare stå én gang i en funksjonsdefinisjon.\n"
+
+#: syntax_errors\message_analyzer.py:850
+msgid "Did you forget to add `else`?\n"
+msgstr "Glemte du å legge til `else`?\n"
+
+#: syntax_errors\message_analyzer.py:851
+msgid "An `else some_value` clause was expected after the `if` expression.\n"
+msgstr "Det skulle kommet en `else noe`-del etter `if`-uttrykket.\n"
+
+#: syntax_errors\message_analyzer.py:863
+msgid ""
+"You started writing a triple-quoted string but never wrote\n"
+"the triple quotes needed to end the string.\n"
+msgstr ""
+"Du begynte å skrive en streng med tre anførselstegn, men skrev aldri\n"
+"de tre anførselstegnene som avslutter strengen.\n"
+
+#: syntax_errors\message_analyzer.py:880
+msgid "Did you forget a closing quote?\n"
+msgstr "Glemte du et avsluttende anførselstegn?\n"
+
+#: syntax_errors\message_analyzer.py:881
+msgid ""
+"You started writing a string with a single or double quote\n"
+"but never ended the string with another quote on that line.\n"
+msgstr ""
+"Du begynte å skrive en streng med et enkelt eller dobbelt anførselstegn,\n"
+"men avsluttet aldri strengen med et nytt anførselstegn på den linjen.\n"
+
+#: syntax_errors\message_analyzer.py:894
+msgid ""
+"Perhaps you meant to write the backslash character, `\\`\n"
+"as the last character in the string and forgot that you\n"
+"needed to escape it by writing two `\\` in a row.\n"
+msgstr ""
+"Kanskje du ville at omvendt skråstrek, `\\`, skulle være\n"
+"det siste tegnet i strengen, og glemte at du\n"
+"måtte skrive to `\\` etter hverandre.\n"
+
+#: syntax_errors\message_analyzer.py:899
+msgid "Did you forget to escape a backslash character?\n"
+msgstr "Glemte du å skrive den omvendte skråstreken dobbelt?\n"
+
+#: syntax_errors\message_analyzer.py:934
+#: syntax_errors\statement_analyzer.py:403
+msgid "Perhaps you forgot to escape a quote character.\n"
+msgstr ""
+"Kanskje du glemte å sette en omvendt skråstrek foran et anførselstegn.\n"
+
+#: syntax_errors\message_analyzer.py:935
+#: syntax_errors\statement_analyzer.py:404
+msgid ""
+"I suspect that you were trying to use a quote character inside a string\n"
+"that was enclosed in quotes of the same kind.\n"
+"Perhaps you should have escaped the inner quote character:\n"
+"\n"
+"    {new_line}\n"
+"    {mark}\n"
+msgstr ""
+"Jeg mistenker at du prøvde å bruke et anførselstegn inne i en streng\n"
+"som står i anførselstegn av samme slag.\n"
+"Kanskje du burde satt en omvendt skråstrek foran det indre anførselstegnet:\n"
+"\n"
+"    {new_line}\n"
+"    {mark}\n"
+
+#: syntax_errors\message_analyzer.py:950
+msgid ""
+"You wrote a `try` block which did not include an `except` nor a `finally` "
+"block.\n"
+msgstr "Du skrev en `try`-blokk uten en `except`- eller `finally`-blokk.\n"
+
+#: syntax_errors\message_analyzer.py:965 syntax_errors\message_analyzer.py:982
+msgid ""
+"Perhaps you meant to write\n"
+"\n"
+"    {new_statement}"
+msgstr ""
+"Kanskje du mente å skrive\n"
+"\n"
+"    {new_statement}"
+
+#: syntax_errors\message_analyzer.py:968 syntax_errors\message_analyzer.py:985
+msgid "Did you mean `{new_statement}`?"
+msgstr "Mente du `{new_statement}`?"
+
+#: syntax_errors\message_analyzer.py:975
+msgid ""
+"Perhaps you meant to write either\n"
+"\n"
+"    {new_statement}\n"
+"\n"
+"or\n"
+"\n"
+"    {new_statement2}"
+msgstr ""
+"Kanskje du mente å skrive enten\n"
+"\n"
+"    {new_statement}\n"
+"\n"
+"eller\n"
+"\n"
+"    {new_statement2}"
+
+#: syntax_errors\message_analyzer.py:1020
+msgid ""
+"You likely called a function using the Python keyword `{keyword}` as an argument:\n"
+"\n"
+"    a_function({keyword}=something) \n"
+"\n"
+"which Python interpreted as trying to assign a value to a Python keyword.\n"
+"\n"
+msgstr ""
+"Du kalte sannsynligvis en funksjon med nøkkelordet `{keyword}` som argument:\n"
+"\n"
+"    en_funksjon({keyword}=noe)\n"
+"\n"
+"og det tolket Python som et forsøk på å gi et nøkkelord en verdi.\n"
+"\n"
+
+#: syntax_errors\message_analyzer.py:1031
+msgid ""
+"You likely called a function with a named argument:\n"
+"\n"
+"    a_function(invalid=something) \n"
+"\n"
+"where `invalid` is not a valid variable name in Python\n"
+"either because it starts with a number, or is a string,\n"
+"or contains a period, etc.\n"
+msgstr ""
+"Du kalte sannsynligvis en funksjon med et navngitt argument:\n"
+"\n"
+"    en_funksjon(ugyldig=noe)\n"
+"\n"
+"der `ugyldig` ikke er et gyldig variabelnavn i Python,\n"
+"for eksempel fordi det starter med et tall, er en streng\n"
+"eller inneholder et punktum.\n"
+
+#: syntax_errors\message_analyzer.py:1045
+#: syntax_errors\statement_analyzer.py:1744
+msgid ""
+"It looks like the error occurred as you were writing a Python dict.\n"
+"Perhaps you forgot to write a value after a colon.\n"
+msgstr ""
+"Det ser ut som feilen skjedde mens du skrev en ordbok.\n"
+"Kanskje du glemte å skrive en verdi etter et kolon.\n"
+
+#: syntax_errors\message_analyzer.py:1058
+msgid ""
+"You have written an f-string whose content `{...}`\n"
+"includes a backslash; this is not allowed.\n"
+"Perhaps you can replace the part that contains a backslash by\n"
+"some variable. For example, suppose that you have an f-string like:\n"
+"\n"
+"    f\"{... 'hello\\n' ...}\"\n"
+"\n"
+"you could write this as\n"
+"\n"
+"    hello = 'hello\\n'\n"
+"    f\"{... hello ...}\"\n"
+msgstr ""
+"Du har skrevet en f-streng der innholdet `{...}`\n"
+"inneholder en omvendt skråstrek. Det er ikke tillatt.\n"
+"Kanskje du kan bytte ut delen med omvendt skråstrek med\n"
+"en variabel. Si for eksempel at du har en f-streng som:\n"
+"\n"
+"    f\"{... 'hello\\n' ...}\"\n"
+"\n"
+"Da kan du skrive\n"
+"\n"
+"    hello = 'hello\\n'\n"
+"    f\"{... hello ...}\"\n"
+
+#: syntax_errors\message_analyzer.py:1075
+msgid ""
+"You have written an f-string which has an unmatched `}`.\n"
+"If you want to print a single `}`, you need to write `}}` in the f-string;\n"
+"otherwise, you need to add an opening `{`.\n"
+msgstr ""
+"Du har skrevet en f-streng med en `}` som ikke hører sammen med noe.\n"
+"Hvis du vil skrive ut én `}`, må du skrive `}}` i f-strengen.\n"
+"Ellers må du legge til en åpnende `{`.\n"
+
+#: syntax_errors\message_analyzer.py:1087
+msgid ""
+"You have written an f-string which has an unmatched `{`.\n"
+"If you want to print a single `{`, you need to write `{{` in the f-string;\n"
+"otherwise, you need to add a closing `}`.\n"
+msgstr ""
+"Du har skrevet en f-streng med en `{` som ikke hører sammen med noe.\n"
+"Hvis du vil skrive ut én `{`, må du skrive `{{` i f-strengen.\n"
+"Ellers må du legge til en avsluttende `}`.\n"
+
+#: syntax_errors\message_analyzer.py:1103
+#: syntax_errors\statement_analyzer.py:1312
+msgid ""
+"I am guessing that you were writing a comprehension or a generator expression\n"
+"and forgot to include parentheses around tuples.\n"
+"As an example, instead of writing\n"
+"\n"
+"    [i, i**2 for i in range(10)]\n"
+"\n"
+"you would need to write\n"
+"\n"
+"    [(i, i**2) for i in range(10)]\n"
+"\n"
+msgstr ""
+"Jeg gjetter at du skrev en listebygger eller et generatoruttrykk\n"
+"og glemte parentesene rundt tupler.\n"
+"I stedet for å skrive\n"
+"\n"
+"    [i, i**2 for i in range(10)]\n"
+"\n"
+"må du for eksempel skrive\n"
+"\n"
+"    [(i, i**2) for i in range(10)]\n"
+"\n"
+
+#: syntax_errors\message_analyzer.py:1120
+msgid ""
+"A `from __future__ import` statement changes the way Python\n"
+"interprets the code in a file.\n"
+"It must appear at the beginning of the file."
+msgstr ""
+"En `from __future__ import`-setning endrer hvordan Python\n"
+"tolker koden i en fil.\n"
+"Den må stå først i filen."
+
+#: syntax_errors\message_analyzer.py:1136
+msgid "The available features are `{names}`.\n"
+msgstr "Tilgjengelige funksjoner er `{names}`.\n"
+
+#: syntax_errors\message_analyzer.py:1141
+msgid ""
+"When using a `from __future__ import` statement,\n"
+"you must import specific named features.\n"
+msgstr ""
+"Når du bruker en `from __future__ import`-setning,\n"
+"må du importere bestemte funksjoner ved navn.\n"
+
+#: syntax_errors\message_analyzer.py:1152
+msgid "Instead of `{feature}`, perhaps you meant to import `{name}`.\n"
+msgstr "I stedet for `{feature}` mente du kanskje å importere `{name}`.\n"
+
+#: syntax_errors\message_analyzer.py:1157
+msgid "`{feature}` is not a valid feature of module `__future__`.\n"
+msgstr "`{feature}` er ikke en gyldig funksjon i modulen `__future__`.\n"
+
+#: syntax_errors\message_analyzer.py:1182
+msgid ""
+"You are using a generator expression, something of the form\n"
+"\n"
+"    x for x in thing\n"
+"\n"
+"You must add parentheses enclosing that expression.\n"
+msgstr ""
+"Du bruker et generatoruttrykk, altså noe på formen\n"
+"\n"
+"    x for x in ting\n"
+"\n"
+"Du må sette parenteser rundt uttrykket.\n"
+
+#: syntax_errors\message_analyzer.py:1195
+msgid ""
+"I suspect you wrote `from __future__ import braces` following\n"
+"someone else's suggestion. This will never work.\n"
+"\n"
+"Unlike other programming languages, Python's code block are defined by\n"
+"their indentation level, and not by using some curly braces, like `{...}`.\n"
+msgstr ""
+"Jeg mistenker at du skrev `from __future__ import braces` etter\n"
+"et forslag fra noen andre. Det vil aldri virke.\n"
+"\n"
+"I motsetning til andre programmeringsspråk avgjøres kodeblokker i Python av\n"
+"innrykket, og ikke av krøllparenteser som `{...}`.\n"
+
+#: syntax_errors\message_analyzer.py:1210
+#: syntax_errors\statement_analyzer.py:214
+msgid "Did you use copy-paste?\n"
+msgstr "Brukte du kopier og lim inn?\n"
+
+#: syntax_errors\message_analyzer.py:1211
+msgid ""
+"Python indicates that you used the unicode character `{bad_character}`\n"
+"which is not allowed.\n"
+msgstr ""
+"Python sier at du brukte unicode-tegnet `{bad_character}`,\n"
+"som ikke er tillatt.\n"
+
+#: syntax_errors\message_analyzer.py:1237
+msgid "Python tells us that you have written an invalid number."
+msgstr "Python sier at du har skrevet et ugyldig tall."
+
+#: syntax_errors\message_analyzer.py:1238
+msgid "However, I think that the problem might be the following."
+msgstr "Men jeg tror problemet kan være dette."
+
+#: syntax_errors\message_analyzer.py:1272
+msgid "I have no suggestion to offer to fix this problem.\n"
+msgstr "Jeg har ingen forslag til hvordan du løser dette problemet.\n"
+
+#: syntax_errors\message_analyzer.py:1281
+#: syntax_errors\statement_analyzer.py:768
+msgid ""
+"The double star operator `**` is likely interpreted to mean that\n"
+"dict unpacking is to be used which is not allowed or does not make sense here.\n"
+msgstr ""
+"Den doble stjerneoperatoren `**` tolkes sannsynligvis som\n"
+"utpakking av en ordbok, og det er ikke tillatt eller gir ikke mening her.\n"
+
+#: syntax_errors\message_analyzer.py:1339
+msgid ""
+"You cannot use the `*` operator to unpack the iteration variable\n"
+"in a comprehension.\n"
+msgstr ""
+"Du kan ikke bruke operatoren `*` til å pakke ut løkkevariabelen\n"
+"i en listebygger.\n"
+
+#: syntax_errors\message_analyzer.py:1351
+#: syntax_errors\message_analyzer.py:1761
+#: syntax_errors\statement_analyzer.py:552
+msgid ""
+"The following statement has no syntax error:\n"
+"\n"
+"    {statement}\n"
+msgstr ""
+"Denne setningen har ingen syntaksfeil:\n"
+"\n"
+"    {statement}\n"
+
+#: syntax_errors\message_analyzer.py:1372
+msgid ""
+"You have called a function repeating the same keyword argument (`{arg}`).\n"
+"Each keyword argument should appear only once in a function call.\n"
+msgstr ""
+"Du har kalt en funksjon med det samme nøkkelordargumentet flere ganger (`{arg}`).\n"
+"Hvert nøkkelordargument skal bare stå én gang i et funksjonskall.\n"
+
+#: syntax_errors\message_analyzer.py:1435
+msgid ""
+"Python tells us that the closing `{closing}` on the last line shown\n"
+"does not match the opening `{opening}` on line {lineno}.\n"
+"\n"
+msgstr ""
+"Python sier at den avsluttende `{closing}` på den siste linjen som vises,\n"
+"ikke passer til den åpnende `{opening}` på linje {lineno}.\n"
+"\n"
+
+#: syntax_errors\message_analyzer.py:1440
+msgid ""
+"Python tells us that the closing `{closing}` on the last line shown\n"
+"does not match the opening `{opening}`.\n"
+"\n"
+msgstr ""
+"Python sier at den avsluttende `{closing}` på den siste linjen som vises,\n"
+"ikke passer til den åpnende `{opening}`.\n"
+"\n"
+
+#: syntax_errors\message_analyzer.py:1454
+msgid "Did you forget something after `*`?\n"
+msgstr "Glemte du noe etter `*`?\n"
+
+#: syntax_errors\message_analyzer.py:1455
+msgid ""
+"Assuming you were defining a function, you need\n"
+"to replace `*` by either `*arguments` or\n"
+"by `*, named_argument=value`.\n"
+msgstr ""
+"Hvis du holdt på å definere en funksjon, må du\n"
+"bytte ut `*` med enten `*argumenter` eller\n"
+"`*, navngitt_argument=verdi`.\n"
+
+#: syntax_errors\message_analyzer.py:1470
+msgid ""
+"You assigned a value to the variable `{name}`\n"
+"before declaring it as a global variable.\n"
+msgstr ""
+"Du ga variabelen `{name}` en verdi\n"
+"før du erklærte den som en global variabel.\n"
+
+#: syntax_errors\message_analyzer.py:1494
+msgid "Did you forget to add `nonlocal`?\n"
+msgstr "Glemte du å legge til `nonlocal`?\n"
+
+#: syntax_errors\message_analyzer.py:1495
+msgid ""
+"You assigned a value to the variable `{name}`\n"
+"before declaring it as a nonlocal variable.\n"
+msgstr ""
+"Du ga variabelen `{name}` en verdi\n"
+"før du erklærte den som en ikke-lokal variabel.\n"
+
+#: syntax_errors\message_analyzer.py:1526
+msgid ""
+"You are including the statement\n"
+"\n"
+"    {newline}\n"
+"\n"
+"indicating that `{name}` is a variable defined outside a function.\n"
+"You are also using the same `{name}` as an argument for that\n"
+"function, thus indicating that it should be variable known only\n"
+"inside that function, which is the contrary of what `global` implied.\n"
+msgstr ""
+"Du har med setningen\n"
+"\n"
+"    {newline}\n"
+"\n"
+"som sier at `{name}` er en variabel definert utenfor en funksjon.\n"
+"Du bruker også den samme `{name}` som argument til\n"
+"funksjonen, og sier dermed at den er en variabel som bare er kjent\n"
+"inne i funksjonen. Det er det motsatte av det `global` betyr.\n"
+
+#: syntax_errors\message_analyzer.py:1543
+msgid ""
+"You used `{name}` as a parameter for a function\n"
+"before declaring it also as a nonlocal variable:\n"
+"`{name}` cannot be both at the same time.\n"
+msgstr ""
+"Du brukte `{name}` som parameter i en funksjon\n"
+"før du også erklærte den som en ikke-lokal variabel:\n"
+"`{name}` kan ikke være begge deler samtidig.\n"
+
+#: syntax_errors\message_analyzer.py:1558
+msgid ""
+"You used the variable `{name}`\n"
+"before declaring it as a global variable.\n"
+msgstr ""
+"Du brukte variabelen `{name}`\n"
+"før du erklærte den som en global variabel.\n"
+
+#: syntax_errors\message_analyzer.py:1581
+msgid "Did you forget to write `nonlocal` first?\n"
+msgstr "Glemte du å skrive `nonlocal` først?\n"
+
+#: syntax_errors\message_analyzer.py:1583
+msgid ""
+"You used the variable `{name}`\n"
+"before declaring it as a nonlocal variable.\n"
+msgstr ""
+"Du brukte variabelen `{name}`\n"
+"før du erklærte den som en ikke-lokal variabel.\n"
+
+#: syntax_errors\message_analyzer.py:1607
+msgid ""
+"You declared the variable `{name}` as being a\n"
+"nonlocal variable but it cannot be found.\n"
+msgstr ""
+"Du erklærte variabelen `{name}` som\n"
+"en ikke-lokal variabel, men den finnes ikke.\n"
+
+#: syntax_errors\message_analyzer.py:1618
+msgid ""
+"You used the nonlocal keyword at a module level.\n"
+"The nonlocal keyword refers to a variable inside a function\n"
+"given a value outside that function."
+msgstr ""
+"Du brukte nøkkelordet nonlocal utenfor en funksjon.\n"
+"Nøkkelordet nonlocal viser til en variabel inne i en funksjon\n"
+"som har fått en verdi utenfor funksjonen."
+
+#: syntax_errors\message_analyzer.py:1633
+msgid ""
+"In Python, you can define functions with only positional arguments\n"
+"\n"
+"    def test(a, b, c): ...\n"
+"\n"
+"or only keyword arguments\n"
+"\n"
+"    def test(a=1, b=2, c=3): ...\n"
+"\n"
+"or a combination of the two\n"
+"\n"
+"    def test(a, b, c=3): ...\n"
+"\n"
+"but with the keyword arguments appearing after all the positional ones.\n"
+"According to Python, you used positional arguments after keyword ones.\n"
+msgstr ""
+"I Python kan du definere funksjoner med bare posisjonsargumenter\n"
+"\n"
+"    def test(a, b, c): ...\n"
+"\n"
+"eller bare nøkkelordargumenter\n"
+"\n"
+"    def test(a=1, b=2, c=3): ...\n"
+"\n"
+"eller en blanding av de to\n"
+"\n"
+"    def test(a, b, c=3): ...\n"
+"\n"
+"men da må nøkkelordargumentene stå etter alle posisjonsargumentene.\n"
+"Ifølge Python brukte du posisjonsargumenter etter nøkkelordargumenter.\n"
+
+#: syntax_errors\message_analyzer.py:1670
+#: syntax_errors\statement_analyzer.py:1360
+msgid ""
+"I am guessing that you wanted to use an `except` statement\n"
+"with multiple exception types. If that is the case, you must\n"
+"surround them with parentheses.\n"
+msgstr ""
+"Jeg gjetter at du ville bruke en `except`-setning\n"
+"med flere unntakstyper. I så fall må du\n"
+"sette parenteser rundt dem.\n"
+
+#: syntax_errors\message_analyzer.py:1682
+msgid ""
+"In Python, you can call functions with only positional arguments\n"
+"\n"
+"    test(1, 2, 3)\n"
+"\n"
+"or only keyword arguments\n"
+"\n"
+"    test(a=1, b=2, c=3)\n"
+"\n"
+"or a combination of the two\n"
+"\n"
+"    test(1, 2, c=3)\n"
+"\n"
+"but with the keyword arguments appearing after all the positional ones.\n"
+"According to Python, you used positional arguments after keyword ones.\n"
+msgstr ""
+"I Python kan du kalle funksjoner med bare posisjonsargumenter\n"
+"\n"
+"    test(1, 2, 3)\n"
+"\n"
+"eller bare nøkkelordargumenter\n"
+"\n"
+"    test(a=1, b=2, c=3)\n"
+"\n"
+"eller en blanding av de to\n"
+"\n"
+"    test(1, 2, c=3)\n"
+"\n"
+"men da må nøkkelordargumentene stå etter alle posisjonsargumentene.\n"
+"Ifølge Python brukte du posisjonsargumenter etter nøkkelordargumenter.\n"
+
+#: syntax_errors\message_analyzer.py:1709
+#: syntax_errors\statement_analyzer.py:686
+msgid ""
+"Perhaps you need to type\n"
+"\n"
+"     print({message})\n"
+"\n"
+"In older version of Python, `print` was a keyword.\n"
+"Now, `print` is a function; you need to use parentheses to call it.\n"
+msgstr ""
+"Kanskje du må skrive\n"
+"\n"
+"     print({message})\n"
+"\n"
+"I eldre versjoner av Python var `print` et nøkkelord.\n"
+"Nå er `print` en funksjon, og du må bruke parenteser for å kalle den.\n"
+
+#: syntax_errors\message_analyzer.py:1716
+#: syntax_errors\statement_analyzer.py:693
+msgid "Note that arguments of `print` must be separated by commas.\n"
+msgstr "Merk at argumentene til `print` må skilles med komma.\n"
+
+#: syntax_errors\message_analyzer.py:1717
+#: syntax_errors\statement_analyzer.py:694
+msgid "Did you mean `print({message})`?\n"
+msgstr "Mente du `print({message})`?\n"
+
+#: syntax_errors\message_analyzer.py:1726
+msgid "You can only use a `return` statement inside a function or method.\n"
+msgstr ""
+"Du kan bare bruke en `return`-setning inne i en funksjon eller metode.\n"
+
+#: syntax_errors\message_analyzer.py:1735
+msgid ""
+"A star assignment must be of the form:\n"
+"\n"
+"    ... *name = list_or_tuple\n"
+"\n"
+msgstr ""
+"En tilordning med stjerne må ha formen:\n"
+"\n"
+"    ... *navn = liste_eller_tuppel\n"
+"\n"
+
+#: syntax_errors\message_analyzer.py:1745
+msgid ""
+"It looks like you tried to use a starred expression as a dict value;\n"
+"this is not allowed.\n"
+msgstr ""
+"Det ser ut som du prøvde å bruke et uttrykk med stjerne som verdi i en ordbok.\n"
+"Det er ikke tillatt.\n"
+
+#: syntax_errors\message_analyzer.py:1772
+msgid ""
+"Your code is too complex for Python:\n"
+"you need to reduce the number of indented code blocks\n"
+"contained inside other code blocks.\n"
+msgstr ""
+"Koden din er for komplisert for Python:\n"
+"du må ha færre kodeblokker med innrykk\n"
+"inne i andre kodeblokker.\n"
+
+#: syntax_errors\message_analyzer.py:1785
+msgid ""
+"Your code is too complex for Python:\n"
+"you need to reduce the number of parentheses\n"
+"contained inside other parentheses.\n"
+msgstr ""
+"Koden din er for komplisert for Python:\n"
+"du må ha færre parenteser\n"
+"inne i andre parenteser.\n"
+
+#: syntax_errors\message_analyzer.py:1800
+msgid ""
+"Python indicates that you need to surround an expression\n"
+"ending with a comma by parentheses.\n"
+msgstr ""
+"Python sier at du må sette parenteser rundt et uttrykk\n"
+"som slutter med komma.\n"
+
+#: syntax_errors\message_analyzer.py:1804
+msgid ""
+"I have no additional suggestion to offer.\n"
+"Please feel free to report this case.\n"
+msgstr ""
+"Jeg har ingen flere forslag.\n"
+"Du må gjerne rapportere dette tilfellet.\n"
+
+#: syntax_errors\message_analyzer.py:1814
+msgid ""
+"Perhaps you meant to write\n"
+"\n"
+"`{new_statement}`\n"
+msgstr ""
+"Kanskje du mente å skrive\n"
+"\n"
+"`{new_statement}`\n"
+
+#: syntax_errors\message_analyzer.py:1822
+msgid "However, I suspect that you wrote the keyword `{boolean}` by mistake.\n"
+msgstr "Men jeg mistenker at du skrev nøkkelordet `{boolean}` ved en feil.\n"
+
+#: syntax_errors\message_analyzer.py:1826
+msgid ""
+"The Python keyword `{boolean}` can only be used for boolean expressions.\n"
+msgstr "Nøkkelordet `{boolean}` kan bare brukes i boolske uttrykk.\n"
+
+#: syntax_errors\message_analyzer.py:1838
+#: syntax_errors\message_analyzer.py:1851
+msgid "However, if you remove the last comma, there will be no syntax error.\n"
+msgstr "Men hvis du fjerner det siste kommaet, blir det ingen syntaksfeil.\n"
+
+#: syntax_errors\message_analyzer.py:1866
+msgid ""
+"You are using the continuation character `\\` outside of a string,\n"
+"and it is followed by some other character(s).\n"
+msgstr ""
+"Du bruker fortsettelsestegnet `\\` utenfor en streng,\n"
+"og det står ett eller flere andre tegn etter det.\n"
+
+#: syntax_errors\message_analyzer.py:1889
+msgid ""
+"I am guessing that you wanted to divide by the number {number} \n"
+"and wrote \\ instead of /."
+msgstr ""
+"Jeg gjetter at du ville dele på tallet {number}\n"
+"og skrev \\ i stedet for /."
+
+#: syntax_errors\message_analyzer.py:1893
+msgid "Did you mean to divide by {number}?\n"
+msgstr "Mente du å dele på {number}?\n"
+
+#: syntax_errors\message_analyzer.py:1896
+msgid "I am guessing that you forgot to enclose some content in a string.\n"
+msgstr "Jeg gjetter at du glemte å sette noe av innholdet i en streng.\n"
+
+#: syntax_errors\message_analyzer.py:1905
+msgid ""
+"Python tells us that it reached the end of the file\n"
+"and expected more content.\n"
+"\n"
+msgstr ""
+"Python sier at det kom til slutten av filen\n"
+"og forventet mer innhold.\n"
+"\n"
+
+#: syntax_errors\message_analyzer.py:1912
+msgid ""
+"I will attempt to be give a bit more information.\n"
+"\n"
+msgstr ""
+"Jeg skal prøve å gi litt mer informasjon.\n"
+"\n"
+
+#: syntax_errors\message_analyzer.py:1923
+msgid ""
+"I suspect that you wrote a string that contains\n"
+"one backslash character, `\\` followed by an uppercase `U`\n"
+"and some more characters.\n"
+"Python likely interpreted this as indicating the beginning of\n"
+"what is known as an escape sequence for special unicode characters.\n"
+"To solve the problem, either write a so-called 'raw string'\n"
+"by adding the letter `r` as a prefix in\n"
+"front of the string, or replace `\\U`, by `\\\\U`.\n"
+msgstr ""
+"Jeg mistenker at du skrev en streng som inneholder\n"
+"én omvendt skråstrek, `\\`, etterfulgt av en stor `U`\n"
+"og noen flere tegn.\n"
+"Python tolket sannsynligvis dette som starten på\n"
+"en såkalt escape-sekvens for spesielle unicode-tegn.\n"
+"For å løse problemet kan du enten skrive en såkalt rå streng\n"
+"ved å sette bokstaven `r` foran\n"
+"strengen, eller bytte ut `\\U` med `\\\\U`.\n"
+
+#: syntax_errors\message_analyzer.py:1947
+#: syntax_errors\statement_analyzer.py:151
+msgid "The closing {bracket} on line {linenumber} does not match anything.\n"
+msgstr "Den avsluttende {bracket} på linje {linenumber} passer ikke til noe.\n"
+
+#: syntax_errors\message_analyzer.py:1958
+msgid "Perhaps you forgot a closing quote.\n"
+msgstr "Kanskje du glemte et avsluttende anførselstegn.\n"
+
+#: syntax_errors\message_analyzer.py:1971
+msgid ""
+"Inside the f-string `{fstring}`, \n"
+"you have another string, which starts with either a\n"
+"single quote (') or double quote (\"), without a matching closing one.\n"
+msgstr ""
+"Inne i f-strengen `{fstring}`\n"
+"har du en annen streng som starter med enten et\n"
+"enkelt anførselstegn (') eller et dobbelt anførselstegn (\"), uten et tilsvarende avsluttende tegn.\n"
+
+#: syntax_errors\message_analyzer.py:1984
+msgid "You can only use a `yield` statement inside a function.\n"
+msgstr "Du kan bare bruke en `yield`-setning inne i en funksjon.\n"
+
+#: syntax_errors\message_analyzer.py:1993
+msgid ""
+"This is a message that was added in Python 3.9\n"
+"to prevent redefining `__peg_parser__`.\n"
+"It should not be present in other versions.\n"
+msgstr ""
+"Denne meldingen ble lagt til i Python 3.9\n"
+"for å hindre at `__peg_parser__` blir definert på nytt.\n"
+"Den skal ikke finnes i andre versjoner.\n"
+
+#: syntax_errors\message_analyzer.py:2055
+msgid ""
+"Friendly-traceback cannot identify the non-printable character.\n"
+"This should not happen. Please report this case"
+msgstr ""
+"Friendly-traceback klarer ikke å finne ut hvilket usynlig tegn det er.\n"
+"Dette skal ikke skje. Rapporter gjerne dette tilfellet"
+
+#: syntax_errors\message_analyzer.py:2069
+#: syntax_errors\statement_analyzer.py:107
+msgid "Your code contains the invalid non-printable character {char}.\n"
+msgstr "Koden din inneholder det ugyldige usynlige tegnet {char}.\n"
+
+#: syntax_errors\message_analyzer.py:2091
+#: syntax_errors\statement_analyzer.py:360
+msgid "Did you mean `from {module} import {function}`?\n"
+msgstr "Mente du `from {module} import {function}`?\n"
+
+#: syntax_errors\message_analyzer.py:2094
+#: syntax_errors\statement_analyzer.py:363
+msgid ""
+"You wrote something like\n"
+"\n"
+"    import {function} from {module}\n"
+"\n"
+"instead of\n"
+"\n"
+"    from {module} import {function}\n"
+"\n"
+msgstr ""
+"Du skrev noe som\n"
+"\n"
+"    import {function} from {module}\n"
+"\n"
+"i stedet for\n"
+"\n"
+"    from {module} import {function}\n"
+"\n"
+
+#: syntax_errors\message_analyzer.py:2113
+msgid ""
+"The statement `{line}` is not valid.\n"
+"\n"
+msgstr ""
+"Setningen `{line}` er ikke gyldig.\n"
+"\n"
+
+#: syntax_errors\message_analyzer.py:2117
+#: syntax_errors\message_analyzer.py:2125
+msgid "I don't have any additional information"
+msgstr "Jeg har ingen mer informasjon"
+
+#: syntax_errors\statement_analyzer.py:129
+msgid "Did you forget to add an index?\n"
+msgstr "Glemte du å skrive en indeks?\n"
+
+#: syntax_errors\statement_analyzer.py:130
+msgid ""
+"It looks like you forgot to add an index.\n"
+"Perhaps you meant to write something like:\n"
+"\n"
+"    {new_line}"
+msgstr ""
+"Det ser ut som du glemte å skrive en indeks.\n"
+"Kanskje du mente å skrive noe som:\n"
+"\n"
+"    {new_line}"
+
+#: syntax_errors\statement_analyzer.py:186
+msgid ""
+"The closing {bracket} on line {close_lineno} does not match the opening "
+"{open_bracket} on line {open_lineno}.\n"
+msgstr ""
+"Den avsluttende {bracket} på linje {close_lineno} passer ikke til den "
+"åpnende {open_bracket} på linje {open_lineno}.\n"
+
+#: syntax_errors\statement_analyzer.py:208
+msgid "Did you mean to write `...`?\n"
+msgstr "Mente du å skrive `...`?\n"
+
+#: syntax_errors\statement_analyzer.py:209
+msgid ""
+"It looks like you meant to write `...` but added an extra `.` by mistake.\n"
+msgstr ""
+"Det ser ut som du mente å skrive `...`, men la til et ekstra `.` ved en "
+"feil.\n"
+
+#: syntax_errors\statement_analyzer.py:223
+msgid ""
+"It looks like you copy-pasted code from an interactive interpreter.\n"
+"The Python prompt, `>>>`, should not be included in your code.\n"
+msgstr ""
+"Det ser ut som du kopierte kode fra et Python-skall.\n"
+"Ledeteksten `>>>` skal ikke være med i koden din.\n"
+
+#: syntax_errors\statement_analyzer.py:233
+msgid ""
+"It looks like you copy-pasted code from an interactive interpreter.\n"
+"The Python prompt, `...`, should not be included in your code.\n"
+msgstr ""
+"Det ser ut som du kopierte kode fra et Python-skall.\n"
+"Ledeteksten `...` skal ikke være med i koden din.\n"
+
+#: syntax_errors\statement_analyzer.py:247
+msgid "You should not use the backquote character.\n"
+msgstr "Du skal ikke bruke tegnet bakoverapostrof.\n"
+
+#: syntax_errors\statement_analyzer.py:248
+msgid ""
+"You are using the backquote character.\n"
+"Either you meant to write a single quote, ', or copied Python 2 code;\n"
+"in this latter case, use the function `repr(x)`."
+msgstr ""
+"Du bruker tegnet bakoverapostrof.\n"
+"Enten mente du å skrive et enkelt anførselstegn, ', eller så kopierte du Python 2-kode.\n"
+"I det siste tilfellet bruker du funksjonen `repr(x)`."
+
+#: syntax_errors\statement_analyzer.py:269
+msgid "You forgot to add a condition.\n"
+msgstr "Du glemte å skrive en betingelse.\n"
+
+#: syntax_errors\statement_analyzer.py:271
+msgid ""
+"An `if` statement requires a condition:\n"
+"\n"
+"    if condition:\n"
+"        ...\n"
+"\n"
+msgstr ""
+"En `if`-setning må ha en betingelse:\n"
+"\n"
+"    if betingelse:\n"
+"        ...\n"
+"\n"
+
+#: syntax_errors\statement_analyzer.py:277
+msgid ""
+"A `while` loop requires a condition:\n"
+"\n"
+"    while condition:\n"
+"        ...\n"
+"\n"
+msgstr ""
+"En `while`-løkke må ha en betingelse:\n"
+"\n"
+"    while betingelse:\n"
+"        ...\n"
+"\n"
+
+#: syntax_errors\statement_analyzer.py:283
+msgid "A `for` loop requires at least 3 more terms.\n"
+msgstr "En `for`-løkke trenger minst tre ledd til.\n"
+
+#: syntax_errors\statement_analyzer.py:284
+msgid ""
+"A `for` loop is an iteration over a sequence:\n"
+"\n"
+"    for element in sequence:\n"
+"        ...\n"
+"\n"
+msgstr ""
+"En `for`-løkke går gjennom en sekvens:\n"
+"\n"
+"    for element in sekvens:\n"
+"        ...\n"
+"\n"
+
+#: syntax_errors\statement_analyzer.py:290
+msgid "A class needs a name.\n"
+msgstr "En klasse må ha et navn.\n"
+
+#: syntax_errors\statement_analyzer.py:291
+msgid ""
+"A `class` statement requires a name:\n"
+"\n"
+"    class SomeName:\n"
+"        ...\n"
+"\n"
+msgstr ""
+"En `class`-setning må ha et navn:\n"
+"\n"
+"    class EtNavn:\n"
+"        ...\n"
+"\n"
+
+#: syntax_errors\statement_analyzer.py:308
+msgid ""
+"You cannot use the Python keyword `{word}` as an attribute.\n"
+"\n"
+msgstr ""
+"Du kan ikke bruke Python-nøkkelordet `{word}` som attributt.\n"
+"\n"
+
+#: syntax_errors\statement_analyzer.py:314
+msgid "`{word}` cannot be used as an attribute.\n"
+msgstr "`{word}` kan ikke brukes som attributt.\n"
+
+#: syntax_errors\statement_analyzer.py:336
+msgid "Perhaps you meant to write `elif`.\n"
+msgstr "Kanskje du mente å skrive `elif`.\n"
+
+#: syntax_errors\statement_analyzer.py:337
+msgid ""
+"You likely meant to use Python's `elif` keyword\n"
+"but wrote `{name}` instead.\n"
+"\n"
+msgstr ""
+"Du mente sannsynligvis å bruke Python-nøkkelordet `elif`,\n"
+"men skrev `{name}` i stedet.\n"
+"\n"
+
+#: syntax_errors\statement_analyzer.py:434
+msgid ""
+"The augmented assignment operator is not allowed in Python version "
+"{version}.\n"
+msgstr ""
+"Den utvidede tilordningsoperatoren er ikke tillatt i Python versjon "
+"{version}.\n"
+
+#: syntax_errors\statement_analyzer.py:437
+msgid ""
+"You appear to be using the operator `:=`, sometimes called\n"
+"the walrus operator. This operator requires the use of\n"
+"Python 3.8 or newer. You are using version {version}.\n"
+msgstr ""
+"Det ser ut som du bruker operatoren `:=`, som noen ganger kalles\n"
+"hvalrossoperatoren. Denne operatoren krever\n"
+"Python 3.8 eller nyere. Du bruker versjon {version}.\n"
+
+#: syntax_errors\statement_analyzer.py:481
+msgid "Did you write operators in an incorrect order?\n"
+msgstr "Skrev du operatorer i feil rekkefølge?\n"
+
+#: syntax_errors\statement_analyzer.py:482
+msgid ""
+"It looks like you wrote two operators (`{first}` and `{second}`)\n"
+"in the wrong order: `{wrong}` instead of `{correct}`.\n"
+msgstr ""
+"Det ser ut som du skrev to operatorer (`{first}` og `{second}`)\n"
+"i feil rekkefølge: `{wrong}` i stedet for `{correct}`.\n"
+
+#: syntax_errors\statement_analyzer.py:518
+msgid ""
+"You wrote three equal signs in a row which is allowed in some\n"
+"programming languages, but not in Python. To check if two objects\n"
+"are equal, use two equal signs, `==`; to see if two names represent\n"
+"the exact same object, use the operator `is`.\n"
+msgstr ""
+"Du skrev tre likhetstegn etter hverandre. Det er tillatt i noen\n"
+"programmeringsspråk, men ikke i Python. For å sjekke om to objekter\n"
+"er like, bruker du to likhetstegn, `==`. For å se om to navn viser til\n"
+"nøyaktig det samme objektet, bruker du operatoren `is`.\n"
+
+#: syntax_errors\statement_analyzer.py:524
+msgid "Did you mean to use `is` instead of `===`?\n"
+msgstr "Mente du å bruke `is` i stedet for `===`?\n"
+
+#: syntax_errors\statement_analyzer.py:528
+msgid ""
+"You cannot have write the same operator, `{op}`, twice in a row.\n"
+"Perhaps you wrote one of them by mistake\n"
+"or forgot to write something between them.\n"
+msgstr ""
+"Du kan ikke skrive den samme operatoren, `{op}`, to ganger etter hverandre.\n"
+"Kanskje du skrev en av dem ved en feil\n"
+"eller glemte å skrive noe mellom dem.\n"
+
+#: syntax_errors\statement_analyzer.py:539
+msgid ""
+"You cannot have these two operators, `{first}` and `{second}`,\n"
+"following each other.\n"
+"It looks like you tried to use a starred expression as a dict value;\n"
+"this is not allowed.\n"
+msgstr ""
+"Du kan ikke ha disse to operatorene, `{first}` og `{second}`,\n"
+"rett etter hverandre.\n"
+"Det ser ut som du prøvde å bruke et uttrykk med stjerne som verdi i en ordbok.\n"
+"Det er ikke tillatt.\n"
+
+#: syntax_errors\statement_analyzer.py:556
+msgid ""
+"You cannot have these two operators, `{first}` and `{second}`,\n"
+"following each other. Perhaps you wrote one of them by mistake\n"
+"or forgot to write something between them.\n"
+msgstr ""
+"Du kan ikke ha disse to operatorene, `{first}` og `{second}`,\n"
+"rett etter hverandre. Kanskje du skrev en av dem ved en feil\n"
+"eller glemte å skrive noe mellom dem.\n"
+
+#: syntax_errors\statement_analyzer.py:563
+msgid ""
+"Or perhaps you included a space by mistake between the two operators\n"
+"and meant to write `{oper}` as a single operator.\n"
+msgstr ""
+"Eller kanskje du satte inn et mellomrom mellom de to operatorene ved en feil\n"
+"og mente å skrive `{oper}` som én operator.\n"
+
+#: syntax_errors\statement_analyzer.py:598
+msgid "Did you mean to use `=`?\n"
+msgstr "Mente du å bruke `=`?\n"
+
+#: syntax_errors\statement_analyzer.py:599
+msgid ""
+"You use the augmented assignment operator `:=` where\n"
+"the normal assignment operator `=` was required.\n"
+msgstr ""
+"Du bruker tilordningsoperatoren `:=` der\n"
+"den vanlige tilordningsoperatoren `=` trengs.\n"
+
+#: syntax_errors\statement_analyzer.py:645
+msgid ""
+"The following statement would not contain a syntax error:\n"
+"\n"
+"    {new_statement}"
+msgstr ""
+"Denne setningen ville ikke hatt noen syntaksfeil:\n"
+"\n"
+"    {new_statement}"
+
+#: syntax_errors\statement_analyzer.py:651
+msgid "Perhaps you needed `==` or `:=` instead of `=`.\n"
+msgstr "Kanskje du trengte `==` eller `:=` i stedet for `=`.\n"
+
+#: syntax_errors\statement_analyzer.py:652
+msgid ""
+"You used an assignment operator `=`; perhaps you meant to use \n"
+"an equality operator, `==`, or the walrus operator `:=`.\n"
+msgstr ""
+"Du brukte tilordningsoperatoren `=`. Kanskje du mente å bruke\n"
+"sammenligningsoperatoren `==` eller hvalrossoperatoren `:=`.\n"
+
+#: syntax_errors\statement_analyzer.py:710
+msgid ""
+"It looks as if you are attempting to use pip to install a module.\n"
+"`pip` is a command that needs to run in a terminal,\n"
+"not from a Python interpreter.\n"
+msgstr ""
+"Det ser ut som du prøver å bruke pip til å installere en modul.\n"
+"`pip` er en kommando som må kjøres i en terminal,\n"
+"ikke i Python.\n"
+
+#: syntax_errors\statement_analyzer.py:718
+msgid "Pip cannot be used in a Python interpreter.\n"
+msgstr "Pip kan ikke brukes inne i Python.\n"
+
+#: syntax_errors\statement_analyzer.py:721
+msgid ""
+"I am guessing that you are attempting to use Python to run a program.\n"
+"You must do so from a terminal and not from a Python interpreter.\n"
+msgstr ""
+"Jeg gjetter at du prøver å bruke Python til å kjøre et program.\n"
+"Det må du gjøre fra en terminal og ikke inne i Python.\n"
+
+#: syntax_errors\statement_analyzer.py:731
+msgid "You cannot have a dot `.` followed by `{bracket}`.\n"
+msgstr "Du kan ikke ha et punktum `.` etterfulgt av `{bracket}`.\n"
+
+#: syntax_errors\statement_analyzer.py:747
+msgid "Perhaps you need to replace the dot by a comma.\n"
+msgstr "Kanskje du må bytte ut punktumet med et komma.\n"
+
+#: syntax_errors\statement_analyzer.py:758
+msgid ""
+"It looks like you are trying to raise an exception using Python 2 syntax.\n"
+msgstr "Det ser ut som du prøver å utløse et unntak med syntaks fra Python 2.\n"
+
+#: syntax_errors\statement_analyzer.py:819
+msgid "Did you forget a colon `:`?\n"
+msgstr "Glemte du et kolon `:`?\n"
+
+#: syntax_errors\statement_analyzer.py:823
+msgid ""
+"You wrote a `{for_while}` loop but\n"
+"forgot to add a colon `:` at the end\n"
+"\n"
+msgstr ""
+"Du skrev en `{for_while}`-løkke, men\n"
+"glemte å sette et kolon `:` på slutten\n"
+"\n"
+
+#: syntax_errors\statement_analyzer.py:830
+msgid ""
+"You wrote a statement beginning with\n"
+"`{name}` but forgot to add a colon `:` at the end.\n"
+"\n"
+msgstr ""
+"Du skrev en setning som starter med\n"
+"`{name}`, men glemte å sette et kolon `:` på slutten.\n"
+"\n"
+
+#: syntax_errors\statement_analyzer.py:854
+msgid "You wrote a semicolon, `;`, where a comma was expected.\n"
+msgstr "Du skrev et semikolon, `;`, der Python forventet et komma.\n"
+
+#: syntax_errors\statement_analyzer.py:874
+msgid "You wrote semicolons, `;`, where commas were expected.\n"
+msgstr "Du skrev semikolon, `;`, der Python forventet komma.\n"
+
+#: syntax_errors\statement_analyzer.py:875
+msgid "Did you mean to write commas?\n"
+msgstr "Mente du å skrive komma?\n"
+
+#: syntax_errors\statement_analyzer.py:895
+msgid "You wrote a semicolon, `;`, where a colon was expected.\n"
+msgstr "Du skrev et semikolon, `;`, der Python forventet et kolon.\n"
+
+#: syntax_errors\statement_analyzer.py:896
+msgid "Did you mean to write a colon?\n"
+msgstr "Mente du å skrive et kolon?\n"
+
+#: syntax_errors\statement_analyzer.py:914
+msgid "Did you made a mistake in writing an hexadecimal integer?\n"
+msgstr "Skrev du et heksadesimalt heltall feil?\n"
+
+#: syntax_errors\statement_analyzer.py:915
+msgid ""
+"It looks like you used an invalid character (`{character}`) in an hexadecimal number.\n"
+"\n"
+"Hexadecimal numbers are base 16 integers that use the symbols `0` to `9`\n"
+"to represent values 0 to 9, and the letters `a` to `f` (or `A` to `F`)\n"
+"to represent values 10 to 15.\n"
+"In Python, hexadecimal numbers start with either `0x` or `0X`,\n"
+"followed by the characters used to represent the value of that integer.\n"
+msgstr ""
+"Det ser ut som du brukte et ugyldig tegn (`{character}`) i et heksadesimalt tall.\n"
+"\n"
+"Heksadesimale tall er heltall med grunntall 16 som bruker symbolene `0` til `9`\n"
+"for verdiene 0 til 9, og bokstavene `a` til `f` (eller `A` til `F`)\n"
+"for verdiene 10 til 15.\n"
+"I Python starter heksadesimale tall med enten `0x` eller `0X`,\n"
+"etterfulgt av tegnene som gir verdien til heltallet.\n"
+
+#: syntax_errors\statement_analyzer.py:934
+msgid "Did you made a mistake in writing an octal integer?\n"
+msgstr "Skrev du et oktalt heltall feil?\n"
+
+#: syntax_errors\statement_analyzer.py:935
+msgid ""
+"It looks like you used an invalid character (`{character}`) in an octal number.\n"
+"\n"
+"Octal numbers are base 8 integers that only use the symbols `0` to `7`\n"
+"to represent values.\n"
+"In Python, octal numbers start with either `0o` or `0O`,\n"
+"(the digit zero followed by the letter `o`)\n"
+"followed by the characters used to represent the value of that integer.\n"
+msgstr ""
+"Det ser ut som du brukte et ugyldig tegn (`{character}`) i et oktalt tall.\n"
+"\n"
+"Oktale tall er heltall med grunntall 8 som bare bruker symbolene `0` til `7`.\n"
+"I Python starter oktale tall med enten `0o` eller `0O`\n"
+"(sifferet null etterfulgt av bokstaven `o`),\n"
+"etterfulgt av tegnene som gir verdien til heltallet.\n"
+
+#: syntax_errors\statement_analyzer.py:962
+msgid "Valid names cannot begin with a number.\n"
+msgstr "Gyldige navn kan ikke starte med et tall.\n"
+
+#: syntax_errors\statement_analyzer.py:969
+msgid "Did you mean `{number}j`?\n"
+msgstr "Mente du `{number}j`?\n"
+
+#: syntax_errors\statement_analyzer.py:970
+msgid ""
+"Perhaps you thought that `i` could be used to represent\n"
+"the square root of `-1`. In Python, the symbol used for this is `j`\n"
+"and the complex part is written as `some_number` immediately\n"
+"followed by `j`, with no spaces in between.\n"
+"Perhaps you meant to write `{number}j`.\n"
+msgstr ""
+"Kanskje du trodde at `i` kunne brukes for\n"
+"kvadratroten av `-1`. I Python er symbolet for dette `j`,\n"
+"og den imaginære delen skrives som `et_tall` rett\n"
+"etterfulgt av `j`, uten mellomrom.\n"
+"Kanskje du mente å skrive `{number}j`.\n"
+
+#: syntax_errors\statement_analyzer.py:980
+msgid "Did you mean `{number}{second}0`?\n"
+msgstr "Mente du `{number}{second}0`?\n"
+
+#: syntax_errors\statement_analyzer.py:983
+msgid ""
+"Perhaps you meant to write `{number}{second}0` in scientific notation\n"
+"and forgot the numerical value for the exponent.\n"
+msgstr ""
+"Kanskje du mente å skrive `{number}{second}0` på standardform\n"
+"og glemte tallverdien til eksponenten.\n"
+
+#: syntax_errors\statement_analyzer.py:990
+msgid ""
+"[Note: `{first} * {second}` would also be valid\n"
+"since `{first}` is a complex number.]\n"
+msgstr ""
+"[Merk: `{first} * {second}` ville også vært gyldig\n"
+"siden `{first}` er et komplekst tall.]\n"
+
+#: syntax_errors\statement_analyzer.py:1001
+msgid "Perhaps you forgot a multiplication operator, `{first} * {second}`.\n"
+msgstr "Kanskje du glemte en gangeoperator, `{first} * {second}`.\n"
+
+#: syntax_errors\statement_analyzer.py:1016
+msgid "Your Python version does not support this f-string feature.\n"
+msgstr "Python-versjonen din støtter ikke denne f-strengfunksjonen.\n"
+
+#: syntax_errors\statement_analyzer.py:1017
+msgid ""
+"You are likely using a 'debug' syntax of f-strings introduced\n"
+"in Python version 3.8. You are using version {version}.\n"
+msgstr ""
+"Du bruker sannsynligvis en feilsøkingssyntaks for f-strenger som kom\n"
+"i Python versjon 3.8. Du bruker versjon {version}.\n"
+
+#: syntax_errors\statement_analyzer.py:1023
+msgid ""
+"You are likely trying to assign a value within an f-string.\n"
+"This is not allowed.\n"
+msgstr ""
+"Du prøver sannsynligvis å gi en variabel en verdi inne i en f-streng.\n"
+"Det er ikke tillatt.\n"
+
+#: syntax_errors\statement_analyzer.py:1038
+msgid ""
+"The content of your f-string is invalid. Please consult the documentation:\n"
+"https://docs.python.org/3/reference/lexical_analysis.html#f-strings\n"
+msgstr ""
+"Innholdet i f-strengen din er ugyldig. Se dokumentasjonen:\n"
+"https://docs.python.org/3/reference/lexical_analysis.html#f-strings\n"
+
+#: syntax_errors\statement_analyzer.py:1048
+msgid "Python keywords cannot be used as identifiers (variable names).\n"
+msgstr "Python-nøkkelord kan ikke brukes som navn (variabelnavn).\n"
+
+#: syntax_errors\statement_analyzer.py:1072
+msgid ""
+"`lambda` does not allow parentheses around its arguments.\n"
+"This was allowed in Python 2 but it not allowed in Python 3.\n"
+msgstr ""
+"`lambda` tillater ikke parenteser rundt argumentene.\n"
+"Dette var tillatt i Python 2, men er ikke tillatt i Python 3.\n"
+
+#: syntax_errors\statement_analyzer.py:1089
+msgid ""
+"You cannot have explicit tuples as arguments.\n"
+"Assign any tuple to a parameter and unpack it\n"
+"within the body of the function.\n"
+msgstr ""
+"Du kan ikke ha tupler direkte som argumenter.\n"
+"Gi tuppelen til en parameter og pakk den ut\n"
+"inne i funksjonen.\n"
+
+#: syntax_errors\statement_analyzer.py:1127
+msgid "If you remove `{type_decl}`, you will have a valid Python statement.\n"
+msgstr "Hvis du fjerner `{type_decl}`, får du en gyldig Python-setning.\n"
+
+#: syntax_errors\statement_analyzer.py:1131
+msgid ""
+"However, even if you remove `{type_decl}`, there would still be some\n"
+"some syntax errors.\n"
+msgstr ""
+"Men selv om du fjerner `{type_decl}`, vil det fortsatt være\n"
+"noen syntaksfeil.\n"
+
+#: syntax_errors\statement_analyzer.py:1136
+msgid "You do not need to declare variables in Python.\n"
+msgstr "Du trenger ikke å erklære variabler i Python.\n"
+
+#: syntax_errors\statement_analyzer.py:1137
+msgid ""
+"It looks like you were trying to declare that `{var}` was\n"
+"a variable using the word `{type_decl}`.\n"
+msgstr ""
+"Det ser ut som du prøvde å erklære at `{var}` var\n"
+"en variabel med ordet `{type_decl}`.\n"
+
+#: syntax_errors\statement_analyzer.py:1174
+msgid ""
+"I am guessing that you forgot a comma between two strings\n"
+"when defining a dict.\n"
+"\n"
+msgstr ""
+"Jeg gjetter at du glemte et komma mellom to strenger\n"
+"da du skrev en ordbok.\n"
+"\n"
+
+#: syntax_errors\statement_analyzer.py:1226
+msgid "Did you forget to write `in`?\n"
+msgstr "Glemte du å skrive `in`?\n"
+
+#: syntax_errors\statement_analyzer.py:1227
+msgid ""
+"It looks as though you forgot to use the keyword `in`\n"
+"as part of a `for` statement. Perhaps you meant:\n"
+"\n"
+"    {new_statement}\n"
+"\n"
+msgstr ""
+"Det ser ut som du glemte nøkkelordet `in`\n"
+"i en `for`-setning. Kanskje du mente:\n"
+"\n"
+"    {new_statement}\n"
+"\n"
+
+#: syntax_errors\statement_analyzer.py:1255
+msgid "Did you forget to write parenthesis?\n"
+msgstr "Glemte du å skrive parenteser?\n"
+
+#: syntax_errors\statement_analyzer.py:1256
+msgid ""
+"It looks as though you forgot to use to use parenthesis with `range`.\n"
+"Perhaps you meant:\n"
+"\n"
+"    {new_statement}\n"
+"\n"
+msgstr ""
+"Det ser ut som du glemte parentesene etter `range`.\n"
+"Kanskje du mente:\n"
+"\n"
+"    {new_statement}\n"
+"\n"
+
+#: syntax_errors\statement_analyzer.py:1288
+msgid ""
+"Perhaps you meant to write `{keyword}` and made a typo.\n"
+"The correct line might be `{line}`\n"
+msgstr ""
+"Kanskje du mente å skrive `{keyword}` og skrev feil.\n"
+"Den riktige linjen kan være `{line}`\n"
+
+#: syntax_errors\statement_analyzer.py:1301
+msgid ""
+"I am guessing that you were writing a comprehension or a generator expression\n"
+"and use the wrong order for a condition.\n"
+"The correct order depends if there is an `else` clause or not.\n"
+"For example, the correct order for a list comprehensions with\n"
+"condition can be either\n"
+"\n"
+"    [f(x) if condition else other for x in sequence]  # 'if' before 'for'\n"
+"\n"
+"or, if there is no `else`\n"
+"\n"
+"    [f(x) for x in sequence if condition]  # 'if' after 'for'\n"
+"\n"
+msgstr ""
+"Jeg gjetter at du skrev en listebygger eller et generatoruttrykk\n"
+"og brukte feil rekkefølge for en betingelse.\n"
+"Riktig rekkefølge avhenger av om det er en `else`-del eller ikke.\n"
+"For eksempel kan riktig rekkefølge for en listebygger med\n"
+"betingelse være enten\n"
+"\n"
+"    [f(x) if betingelse else annet for x in sekvens]  # 'if' før 'for'\n"
+"\n"
+"eller, hvis det ikke er noen `else`,\n"
+"\n"
+"    [f(x) for x in sekvens if betingelse]  # 'if' etter 'for'\n"
+"\n"
+
+#: syntax_errors\statement_analyzer.py:1413
+msgid ""
+"You cannot have spaces in identifiers (variable names).\n"
+"Perhaps you meant `{name}`?\n"
+msgstr ""
+"Du kan ikke ha mellomrom i navn (variabelnavn).\n"
+"Kanskje du mente `{name}`?\n"
+
+#: syntax_errors\statement_analyzer.py:1435
+msgid "`bf` is an illegal string prefix.\n"
+msgstr "`bf` er et ugyldig strengprefiks.\n"
+
+#: syntax_errors\statement_analyzer.py:1436
+msgid ""
+"I am guessing that you wanted a binary f-string;\n"
+"this is not allowed.\n"
+msgstr ""
+"Jeg gjetter at du ville ha en binær f-streng.\n"
+"Det er ikke tillatt.\n"
+
+#: syntax_errors\statement_analyzer.py:1460
+msgid ""
+"It is possible that you forgot a comma between items in a tuple, \n"
+"or between function arguments, \n"
+"at the position indicated by ^.\n"
+msgstr ""
+"Kanskje du glemte et komma mellom elementene i en tuppel\n"
+"eller mellom argumentene til en funksjon,\n"
+"på stedet som er markert med ^.\n"
+
+#: syntax_errors\statement_analyzer.py:1468
+msgid ""
+"It is possible that you forgot a comma between items in a list\n"
+"at the position indicated by ^.\n"
+msgstr ""
+"Kanskje du glemte et komma mellom elementene i en liste\n"
+"på stedet som er markert med ^.\n"
+
+#: syntax_errors\statement_analyzer.py:1474
+msgid ""
+"It is possible that you forgot a comma between items in a set or dict\n"
+"at the position indicated by ^.\n"
+msgstr ""
+"Kanskje du glemte et komma mellom elementene i en mengde eller en ordbok\n"
+"på stedet som er markert med ^.\n"
+
+#: syntax_errors\statement_analyzer.py:1504
+msgid ""
+"Python indicates that the error is caused by `{second}` written immediately "
+"after `{first}`.\n"
+msgstr ""
+"Python sier at feilen kommer av at `{second}` står rett etter `{first}`.\n"
+
+#: syntax_errors\statement_analyzer.py:1561
+msgid "Perhaps you meant{line}"
+msgstr "Kanskje du mente{line}"
+
+#: syntax_errors\statement_analyzer.py:1568
+msgid "Did you forget something between `{first}` and `{second}`?\n"
+msgstr "Glemte du noe mellom `{first}` og `{second}`?\n"
+
+#: syntax_errors\statement_analyzer.py:1583
+msgid ""
+"Perhaps you meant to insert an operator like `{operators}`\n"
+"between `{first}` and `{second}`.\n"
+"The following lines of code would not cause any `SyntaxError`:\n"
+"\n"
+msgstr ""
+"Kanskje du ville sette inn en operator som `{operators}`\n"
+"mellom `{first}` og `{second}`.\n"
+"Disse kodelinjene ville ikke gitt noen `SyntaxError`:\n"
+"\n"
+
+#: syntax_errors\statement_analyzer.py:1592
+msgid ""
+"Note: these are just some of the possible choices and that\n"
+"some of them might raise other types of exceptions.\n"
+msgstr ""
+"Merk: Dette er bare noen av mulighetene, og\n"
+"noen av dem kan utløse andre typer unntak.\n"
+
+#: syntax_errors\statement_analyzer.py:1599
+msgid "There is an additional possibility.\n"
+msgstr "Det finnes en mulighet til.\n"
+
+#: syntax_errors\statement_analyzer.py:1614
+msgid ""
+"It is possible that you used an equal sign `=` instead of a colon `:`\n"
+"to assign values to keys in a dict\n"
+"before or at the position indicated by ^.\n"
+msgstr ""
+"Kanskje du brukte et likhetstegn `=` i stedet for et kolon `:`\n"
+"for å gi nøklene i en ordbok verdier,\n"
+"før eller på stedet som er markert med ^.\n"
+
+#: syntax_errors\statement_analyzer.py:1637
+msgid ""
+"The Python keyword `{boolean}` can only be used for boolean expressions.\n"
+"Perhaps you meant to write\n"
+"\n"
+"`{new_statement}`\n"
+msgstr ""
+"Python-nøkkelordet `{boolean}` kan bare brukes i boolske uttrykk.\n"
+"Kanskje du mente å skrive\n"
+"\n"
+"`{new_statement}`\n"
+
+#: syntax_errors\statement_analyzer.py:1667
+msgid ""
+"I am guessing that you are trying to import at least one object\n"
+"from module `{module}` and rename it using the Python keyword `as`;\n"
+"this keyword can only be used to rename one object at a time\n"
+"using a well defined syntax.\n"
+"I suggest that you split up any such import statement with each object\n"
+"renamed on a separate line as follows:\n"
+"\n"
+"    from {module} import object_1 as name_1\n"
+"    from {module} import object_2 as name_2  # if needed\n"
+msgstr ""
+"Jeg gjetter at du prøver å importere minst ett objekt\n"
+"fra modulen `{module}` og gi det nytt navn med Python-nøkkelordet `as`.\n"
+"Dette nøkkelordet kan bare gi nytt navn til ett objekt om gangen\n"
+"med en bestemt syntaks.\n"
+"Jeg foreslår at du deler opp importsetningen slik at hvert objekt\n"
+"får nytt navn på en egen linje:\n"
+"\n"
+"    from {module} import objekt_1 as navn_1\n"
+"    from {module} import objekt_2 as navn_2  # om nødvendig\n"
+
+#: syntax_errors\statement_analyzer.py:1697
+msgid ""
+"I am guessing that you wrote {bad_token} twice in a row by mistake.\n"
+"If that is the case, you need to remove the second one.\n"
+msgstr ""
+"Jeg gjetter at du skrev {bad_token} to ganger etter hverandre ved en feil.\n"
+"I så fall må du fjerne det andre.\n"
+
+#: syntax_errors\statement_analyzer.py:1701
+msgid "Did you write {bad_token} twice by mistake?\n"
+msgstr "Skrev du {bad_token} to ganger ved en feil?\n"
+
+#: syntax_errors\statement_analyzer.py:1728
+msgid ""
+"I am guessing that you wrote {bad_token} by mistake.\n"
+"Removing it and writing `{line}` seems to fix the error.\n"
+msgstr ""
+"Jeg gjetter at du skrev {bad_token} ved en feil.\n"
+"Hvis du fjerner det og skriver `{line}`, ser feilen ut til å forsvinne.\n"
+
+#: syntax_errors\statement_analyzer.py:1732
+msgid "Did you write {bad_token} by mistake?\n"
+msgstr "Skrev du {bad_token} ved en feil?\n"
+
+#: syntax_errors\statement_analyzer.py:1749
+msgid ""
+"It looks like the error occurred as you were writing a Python dict.\n"
+"Perhaps wrote a dict key without writing the corresponding value.\n"
+msgstr ""
+"Det ser ut som feilen skjedde mens du skrev en ordbok.\n"
+"Kanskje du skrev en nøkkel uten å skrive verdien som hører til.\n"
+
+#: syntax_errors\statement_analyzer.py:1765
+msgid ""
+"The `else` keyword does not begin a code block that matches\n"
+"a valid code block, possibly because `else` is not indented correctly.\n"
+msgstr ""
+"Nøkkelordet `else` starter ikke en kodeblokk som hører til\n"
+"en gyldig kodeblokk, kanskje fordi `else` ikke har riktig innrykk.\n"
+
+#: syntax_errors\statement_analyzer.py:1777
+msgid ""
+"The `elif` keyword does not begin a code block that matches\n"
+"an `if` block, possibly because `elif` is not indented correctly.\n"
+msgstr ""
+"Nøkkelordet `elif` starter ikke en kodeblokk som hører til\n"
+"en `if`-blokk, kanskje fordi `elif` ikke har riktig innrykk.\n"
+
+#: syntax_errors\statement_analyzer.py:1790
+msgid ""
+"The `except` keyword does not begin a code block that matches\n"
+"a `try` block, possibly because `except` is not indented correctly.\n"
+msgstr ""
+"Nøkkelordet `except` starter ikke en kodeblokk som hører til\n"
+"en `try`-blokk, kanskje fordi `except` ikke har riktig innrykk.\n"
+
+#: syntax_errors\statement_analyzer.py:1803
+msgid ""
+"The `finally` keyword does not begin a code block that matches\n"
+"a `try` block, possibly because `finally` is not indented correctly.\n"
+msgstr ""
+"Nøkkelordet `finally` starter ikke en kodeblokk som hører til\n"
+"en `try`-blokk, kanskje fordi `finally` ikke har riktig innrykk.\n"
+
+#: syntax_errors\statement_analyzer.py:1842
+msgid "You used square brackets, `[...]` instead of parentheses.\n"
+msgstr "Du brukte hakeparenteser, `[...]`, i stedet for vanlige parenteser.\n"
+
+#: syntax_errors\statement_analyzer.py:1846
+msgid ""
+"Write the following instead:\n"
+"\n"
+"{new_statement}"
+msgstr ""
+"Skriv dette i stedet:\n"
+"\n"
+"{new_statement}"
+
+#: syntax_errors\statement_analyzer.py:1890
+msgid "The opening {bracket} on line {linenumber} is not closed.\n"
+msgstr "Den åpnende {bracket} på linje {linenumber} er ikke lukket.\n"
+
+#: syntax_errors\statement_analyzer.py:1904
+msgid "If this is incorrect, please report this case.\n"
+msgstr "Hvis dette er feil, må du gjerne rapportere tilfellet.\n"
+
+#: syntax_errors\statement_analyzer.py:1916
+msgid ""
+"Perhaps you wrote a statement beginning a code block\n"
+"intended to be part of a generator expression.\n"
+"You cannot have separate code blocks inside generator expressions.\n"
+msgstr ""
+"Kanskje du skrev en setning som starter en kodeblokk\n"
+"som skulle være en del av et generatoruttrykk.\n"
+"Du kan ikke ha egne kodeblokker inne i generatoruttrykk.\n"
+
+#: syntax_errors\statement_analyzer.py:1922
+msgid ""
+"Perhaps you wrote a statement beginning a code block\n"
+"intended to be part of a list comprehension.\n"
+"You cannot have separate code blocks inside list comprehensions.\n"
+msgstr ""
+"Kanskje du skrev en setning som starter en kodeblokk\n"
+"som skulle være en del av en listebygger.\n"
+"Du kan ikke ha egne kodeblokker inne i listebyggere.\n"
+
+#: syntax_errors\statement_analyzer.py:1928
+msgid ""
+"Perhaps you wrote a statement beginning a code block\n"
+"intended to be part of a dict or set comprehension.\n"
+"You cannot have separate code blocks inside dict or set comprehensions.\n"
+msgstr ""
+"Kanskje du skrev en setning som starter en kodeblokk\n"
+"som skulle være en del av en ordbok- eller mengdebygger.\n"
+"Du kan ikke ha egne kodeblokker inne i ordbok- eller mengdebyggere.\n"
+
+#: syntax_errors\statement_analyzer.py:1934
+msgid "If this explanation is incorrect, please report this case.\n"
+msgstr "Hvis denne forklaringen er feil, må du gjerne rapportere tilfellet.\n"
+
+#: syntax_errors\syntax_utils.py:22
+msgid "parenthesis `(`"
+msgstr "parentesen `(`"
+
+#: syntax_errors\syntax_utils.py:23
+msgid "parenthesis `)`"
+msgstr "parentesen `)`"
+
+#: syntax_errors\syntax_utils.py:24
+msgid "square bracket `[`"
+msgstr "hakeparentesen `[`"
+
+#: syntax_errors\syntax_utils.py:25
+msgid "square bracket `]`"
+msgstr "hakeparentesen `]`"
+
+#: syntax_errors\syntax_utils.py:26
+msgid "curly bracket `{`"
+msgstr "krøllparentesen `{`"
+
+#: syntax_errors\syntax_utils.py:27
+msgid "curly bracket `}`"
+msgstr "krøllparentesen `}`"
+
+#: syntax_errors\syntax_utils.py:60
+msgid "Did you mean to use a normal quote character, `'` or `\"`?\n"
+msgstr "Mente du å bruke et vanlig anførselstegn, `'` eller `\"`?\n"
+
+#: syntax_errors\syntax_utils.py:61
+msgid ""
+"I suspect that you used a fancy unicode quotation mark\n"
+"whose name is {name}\n"
+"instead of a normal single or double quote for a string.\n"
+msgstr ""
+"Jeg mistenker at du brukte et pynteanførselstegn fra unicode\n"
+"som heter {name}\n"
+"i stedet for et vanlig enkelt eller dobbelt anførselstegn rundt en streng.\n"
+
+#: syntax_errors\syntax_utils.py:76
+msgid "Or perhaps, you meant to write a less than sign, `<`.\n"
+msgstr "Eller kanskje du mente å skrive et mindre enn-tegn, `<`.\n"
+
+#: syntax_errors\syntax_utils.py:78
+msgid "Or perhaps, you meant to write a greater than sign, `>`.\n"
+msgstr "Eller kanskje du mente å skrive et større enn-tegn, `>`.\n"
+
+#: syntax_errors\syntax_utils.py:80
+msgid "Or perhaps, you meant to write a comma.\n"
+msgstr "Eller kanskje du mente å skrive et komma.\n"
+
+#: syntax_errors\syntax_utils.py:97
+msgid ""
+"I suspect that you used a fancy unicode quotation mark\n"
+"whose name is {name}.\n"
+"\n"
+msgstr ""
+"Jeg mistenker at du brukte et pynteanførselstegn fra unicode\n"
+"som heter {name}.\n"
+"\n"
+
+#: syntax_errors\syntax_utils.py:112
+msgid "Perhaps, you meant to write a less than sign, `<`.\n"
+msgstr "Kanskje du mente å skrive et mindre enn-tegn, `<`.\n"
+
+#: syntax_errors\syntax_utils.py:113
+msgid "Did you mean to write a less than sign, `<`?\n"
+msgstr "Mente du å skrive et mindre enn-tegn, `<`?\n"
+
+#: syntax_errors\syntax_utils.py:115
+msgid "Perhaps, you meant to write a greater than sign, `>`.\n"
+msgstr "Kanskje du mente å skrive et større enn-tegn, `>`.\n"
+
+#: syntax_errors\syntax_utils.py:116
+msgid "Did you mean to write a greater than sign, `>`?\n"
+msgstr "Mente du å skrive et større enn-tegn, `>`?\n"
+
+#: syntax_errors\syntax_utils.py:118
+msgid "Perhaps, you meant to write a comma.\n"
+msgstr "Kanskje du mente å skrive et komma.\n"
+
+#: syntax_errors\syntax_utils.py:136
+msgid ""
+"I suspect that you used the unicode character known as\n"
+"'FRACTION SLASH', which looks similar to\n"
+"but is different from the division operator `/`.\n"
+msgstr ""
+"Jeg mistenker at du brukte unicode-tegnet\n"
+"'FRACTION SLASH' (brøkstrek), som ligner på,\n"
+"men er forskjellig fra, deleoperatoren `/`.\n"
+
+#: syntax_errors\syntax_utils.py:143
+msgid "Did you use a unicode fraction?\n"
+msgstr "Brukte du en unicode-brøk?\n"
+
+#: syntax_errors\syntax_utils.py:144
+msgid ""
+"I suspect that you used the unicode character `{char}`meant to represent a fraction.\n"
+"The name of this unicode character is {name}.\n"
+msgstr ""
+"Jeg mistenker at du brukte unicode-tegnet `{char}`, som skal vise en brøk.\n"
+"Navnet på dette unicode-tegnet er {name}.\n"
+
+#: syntax_errors\syntax_utils.py:181
+msgid "Did you mean `{num}/{denom}`?\n"
+msgstr "Mente du `{num}/{denom}`?\n"
+
+#: syntax_errors\syntax_utils.py:182
+msgid ""
+"You used the unicode character {char} which is known as\n"
+"{name}\n"
+"I suspect that you meant to write the fraction `{num}/{denom}` instead.\n"
+msgstr ""
+"Du brukte unicode-tegnet {char}, som heter\n"
+"{name}\n"
+"Jeg mistenker at du mente å skrive brøken `{num}/{denom}` i stedet.\n"
+
+#: warning_parsers\syntax_warning.py:47
+msgid ""
+"You have {container_type} followed by square brackets, `[...]`.\n"
+"What is included between the square brackets, `[...]`,\n"
+"must be either an integer or a slice\n"
+"(`start:stop` or `start:stop:step`) \n"
+"and you have used {obj_type} instead.\n"
+msgstr ""
+"Du har {container_type} etterfulgt av hakeparenteser, `[...]`.\n"
+"Det som står mellom hakeparentesene, `[...]`,\n"
+"må være enten et heltall eller et utsnitt\n"
+"(`start:stopp` eller `start:stopp:steg`),\n"
+"men du har brukt {obj_type} i stedet.\n"
