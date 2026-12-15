@@ -158,4 +158,13 @@
       }
     });
   }
+
+  // Bunnlinjen med «© 2026 Lærerliv» er alltid synlig, men skjules når den vanlige bunnteksten vises
+  const legalBar = document.querySelector(".legal-bar");
+  const siteFooter = document.querySelector(".site-footer");
+  if (legalBar && siteFooter && "IntersectionObserver" in window) {
+    new IntersectionObserver((entries) => {
+      legalBar.classList.toggle("is-hidden", entries[0].isIntersecting);
+    }).observe(siteFooter);
+  }
 })();

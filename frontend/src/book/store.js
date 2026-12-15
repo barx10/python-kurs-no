@@ -105,7 +105,7 @@ const afterSetPage = (pageSlug, state = localState) => {
       scroller.scrollTo(`step-text-${currentStep(state).index}`, {
         delay: 0,
         duration: 0,
-        offset: -60,
+        offset: -84,
       }),
     120,
   )
@@ -288,7 +288,7 @@ export const scrollToNextStep = () => {
       scroller.scrollTo(`step-text-${currentStep().index}`, {
         duration: 1000,
         smooth: true,
-        offset: -60,
+        offset: -84,
       }),
     500,
   )
