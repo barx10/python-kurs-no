@@ -12,6 +12,7 @@ import {
   currentPage,
   currentStep,
   currentStepName,
+  disableLogin,
   logEvent,
   movePage,
   moveStep,
@@ -39,20 +40,23 @@ import {
   faListOl,
   faPlay,
   faQuestionCircle,
+  faSignOutAlt,
   faStop,
-  faTrash,
   faUserGraduate
 } from '@fortawesome/free-solid-svg-icons'
 import {HintsAssistant} from "./Hints";
 import Toggle from 'react-toggle'
 import "react-toggle/style.css"
-import {ErrorBoundary} from "./Feedback";
+import {ErrorBoundary, FeedbackMenuButton} from "./Feedback";
 import birdseyeIcon from "./img/birdseye_icon.png";
+import languageIcon from "./img/language.png";
 import {interrupt, runCode, terminalRef} from "./RunCode";
+import firebase from "firebase/app";
 import {TableOfContents} from "./TableOfContents";
-import {LoadProgressButton, SaveProgressButton} from "./ProgressButtons";
+import HeaderLoginInfo from "./components/HeaderLoginInfo";
 import terms from "./terms.json"
 import _ from "lodash";
+import {otherVisibleLanguages} from "./languages";
 
 
 const EditorButtons = (
@@ -460,8 +464,8 @@ function NavBar({user}) {
           <MenuPopup user={user}/>
         </span>
     <span className="nav-item navbar-text">
-      <SaveProgressButton/>
-    </span>
+          <HeaderLoginInfo email={user.email}/>
+        </span>
     <a className="nav-item nav-link" href="#toc">
       <FontAwesomeIcon icon={faListOl}/> {terms.table_of_contents}
     </a>
@@ -593,20 +597,20 @@ const MenuPopup = ({user}) =>
         </button>}
     >
       {close => <div className="menu-popup">
-        <p><LoadProgressButton/></p>
-        <p>
-          <button
-            className="btn btn-danger"
-            onClick={() => {
-              close();
-              if (window.confirm(terms.reset_progress_confirm)) {
+        {!disableLogin &&
+          <p>
+            <button
+              className="btn btn-danger"
+              onClick={() => {
+                close();
                 signOut();
-              }
-            }}
-          >
-            <FontAwesomeIcon icon={faTrash}/> {terms.reset_progress}
-          </button>
-        </p>
+                firebase.auth().signOut();
+              }}
+            >
+              <FontAwesomeIcon icon={faSignOutAlt}/> {terms.sign_out}
+            </button>
+          </p>
+        }
         <p>
           <Popup
             trigger={
@@ -620,6 +624,28 @@ const MenuPopup = ({user}) =>
             <SettingsModal user={user}/>
           </Popup>
         </p>
+        <FeedbackMenuButton/>
+        {
+          otherVisibleLanguages.map(lang =>
+            <p key={lang.code}>
+              <a href={lang.url + "course/"} className="btn btn-link"
+                 style={{borderColor: "grey"}}>
+                <img
+                  alt="language icon"
+                  src={languageIcon}
+                  width={24}
+                  height={24}
+                  style={{
+                    display: "inline",
+                    position: "relative",
+                    top: "-2px",
+                    left: "-2px",
+                  }}
+                /> {lang.name}
+              </a>
+            </p>
+          )
+        }
       </div>}
     </Popup>
 

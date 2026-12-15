@@ -8,18 +8,18 @@ msgstr ""
 #. https://futurecoder.io/course/#BasicForLoopExercises
 msgid "pages.BasicForLoopExercises.steps.final_text.text"
 msgstr ""
-"Vi gjør virkelig gode framskritt! Du løser problemer og skriver ny kode!\n"
-"La oss fortsette å gjøre ting mer interessant."
+"We're making really good progress! You're solving problems and writing new code!\n"
+"Let's keep making things more interesting."
 
 #. https://futurecoder.io/course/#BasicForLoopExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BasicForLoopExercises.steps.loop_exercise_1
 msgid "pages.BasicForLoopExercises.steps.loop_exercise_1.hints.0.text"
-msgstr "Du bør bare bruke én `print`, siden hver utskrift havner på en egen linje."
+msgstr "You should only use one `print`, since each print outputs on a different line."
 
 #. https://futurecoder.io/course/#BasicForLoopExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BasicForLoopExercises.steps.loop_exercise_1
 msgid "pages.BasicForLoopExercises.steps.loop_exercise_1.hints.1.text"
-msgstr "Du må bruke `+`."
+msgstr "You will need to use `+`."
 
 #. https://futurecoder.io/course/#BasicForLoopExercises
 #.     # __code0__:
@@ -32,11 +32,11 @@ msgstr "Du må bruke `+`."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
 msgid "pages.BasicForLoopExercises.steps.loop_exercise_1.text"
 msgstr ""
-"På tide med noen oppgaver! Endre dette programmet:\n"
+"Time for some exercises! Modify this program:\n"
 "\n"
 "__code0__\n"
 "\n"
-"slik at det i stedet skriver ut:\n"
+"to instead output:\n"
 "\n"
 "    __no_auto_translate__\n"
 "    ---W\n"
@@ -48,29 +48,29 @@ msgstr ""
 #. https://futurecoder.io/course/#BasicForLoopExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BasicForLoopExercises.steps.loop_exercise_2
 msgid "pages.BasicForLoopExercises.steps.loop_exercise_2.hints.0.text"
-msgstr "Glem løkker et øyeblikk. Hvordan ville du skrevet et program som skriver ut `name` tre ganger?"
+msgstr "Forget loops for a moment. How would you write a program which prints `name` 3 times?"
 
 #. https://futurecoder.io/course/#BasicForLoopExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BasicForLoopExercises.steps.loop_exercise_2
 msgid "pages.BasicForLoopExercises.steps.loop_exercise_2.hints.1.text"
-msgstr "Løsningen ligner svært mye på de andre programmene vi har sett i denne delen."
+msgstr "The solution looks very similar to the other programs we've seen in this section."
 
 #. https://futurecoder.io/course/#BasicForLoopExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BasicForLoopExercises.steps.loop_exercise_2
 msgid "pages.BasicForLoopExercises.steps.loop_exercise_2.hints.2.text"
-msgstr "Løkken oppretter en variabel som for eksempel `character`, men programmet trenger ikke å bruke den."
+msgstr "The for loop will create a variable such as `character`, but the program doesn't need to use it."
 
 #. https://futurecoder.io/course/#BasicForLoopExercises
 msgid "pages.BasicForLoopExercises.steps.loop_exercise_2.text"
 msgstr ""
-"Fantastisk! Skriv nå et program som skriver ut `name` én gang for hvert tegn i `name`. For `name = 'Amy'` skal det for eksempel skrive ut:\n"
+"Splendid! Now write a program which prints `name` once for each character in `name`. For example, for `name = 'Amy'`, it should output:\n"
 "\n"
 "    __no_auto_translate__\n"
 "    Amy\n"
 "    Amy\n"
 "    Amy\n"
 "\n"
-"For `name = 'World'` skal det skrive ut:\n"
+"For `name = 'World'`, it should output:\n"
 "\n"
 "    __no_auto_translate__\n"
 "    World\n"
@@ -79,78 +79,78 @@ msgstr ""
 "    World\n"
 "    World\n"
 "\n"
-"Du kan forresten sette `name` til hva som helst på den første linjen. Det er bare resten av programmet etter den linjen som blir sjekket."
+"By the way, you can set `name` to anything in the first line. Only the rest of the program after that will be checked."
 
 #. https://futurecoder.io/course/#BasicForLoopExercises
 msgid "pages.BasicForLoopExercises.title"
-msgstr "Grunnleggende øvelser med for-løkker"
+msgstr "Basic For Loop Exercises"
 
 #. https://futurecoder.io/course/#BasicTerminology
 msgid "pages.BasicTerminology.steps.final_text.text"
 msgstr ""
-"Her er noen ord du må kunne:\n"
+"Here's some words you need to know:\n"
 "\n"
-"Et ***uttrykk*** (engelsk: expression) er en kodebit som har en verdi. I denne kodelinjen:\n"
+"An ***expression*** is a piece of code that has a value. For example, in this line of code:\n"
 "\n"
 "    __no_auto_translate__\n"
 "    sentence = 'Hello ' + name\n"
 "\n"
-"er det for eksempel tre uttrykk:\n"
+"there are three expressions:\n"
 "\n"
 "1. `'Hello '`\n"
 "2. `name`\n"
 "3. `'Hello ' + name`\n"
 "\n"
-"Hele linjen `sentence = ...` er derimot en ***setning*** (engelsk: statement). Det er en kommando som ber datamaskinen utføre en handling. Den har ingen egen verdi. Det betyr for eksempel at du ikke kan legge sammen setninger. Denne koden er ugyldig:\n"
+"By contrast, the full line `sentence = ...` is a ***statement***. It's a command that tells the computer to perform an action. It has no value of its own. This means, for example, that you can't add statements together. This code is invalid:\n"
 "\n"
 "    (word = 'Hello') + (name = 'Bob')\n"
 "\n"
-"En setning som `sentence = ...`, der en variabel får en verdi, kalles nærmere bestemt en ***tilordning*** (engelsk: assignment). Verdien *tilordnes* variabelen.\n"
+"Specifically, a statement like `sentence = ...` where a variable is given a value is called ***assignment*** - the value is *assigned to* the the variable.\n"
 "\n"
-"Et program er en liste med setninger som utføres i rekkefølge. En `for`-løkke er en *sammensatt setning*, som betyr at den har en egen kropp som inneholder andre setninger. De fleste setninger inneholder også uttrykk, og uttrykk kan inneholde mindre uttrykk, men uttrykk kan ikke inneholde setninger.\n"
+"A program is a list of statements which are executed in order. A `for` loop is a *compound statement*, meaning it has a body of its own which contains other statements. Most statements will also contain expressions, and expressions can contain other smaller expressions, but expressions cannot contain statements.\n"
 "\n"
-"Prosessen med å beregne verdien til et uttrykk kalles ***evaluering***. Datamaskinen *evaluerer* `1 + 2` og får verdien `3`.\n"
+"The process of calculating the value of an expression is called ***evaluation*** - note how it almost contains the word 'value'. The computer *evaluates* `1 + 2` to get the value `3`.\n"
 "\n"
-"Prosessen med å utføre en løkke kalles ***iterasjon***. Kode som `for char in 'Hello':` *itererer over* strengen `'Hello'`. At det er mulig, betyr at strenger er *itererbare*. Tall er derimot ikke itererbare, og det er akkurat det Python forteller deg hvis du prøver `for char in 3:`. Hver gang løkken kjøres gjennom, er én *iterasjon*, så i dette eksemplet blir det 5 iterasjoner."
+"The process of executing a loop is called ***iteration***. Code like `for char in 'Hello':` is *iterating over* the string `'Hello'`. The fact that it's possible means that strings are *iterable*. By contrast, numbers are not iterable, which is exactly what Python will tell you if you try `for char in 3:`. Each run through the loop is *one iteration*, so in this example there will be 5 iterations."
 
 #. https://futurecoder.io/course/#BasicTerminology
 msgid "pages.BasicTerminology.title"
-msgstr "Grunnleggende terminologi"
+msgstr "Basic Terminology"
 
 #. https://futurecoder.io/course/#BuildingUpStrings
 msgid "pages.BuildingUpStrings.steps.empty_string.text"
 msgstr ""
-"Det siste tegnet i `name` blir først lagt til i `line` på slutten av løkken, etter at `print(line)` allerede er kjørt for siste gang. Derfor blir det tegnet og hele `name` aldri skrevet ut nederst i trekanten. Hvis du er forvirret, kan du prøve å sette `print(line)` både før og etter `line = line + char`.\n"
+"The last character in `name` only gets added to `line` at the end of the loop, after `print(line)` has already run for the last time. So that character and the full `name` never get printed at the bottom of the triangle. If you're confused, try putting `print(line)` both before and after `line = line + char`.\n"
 "\n"
-"La oss fjerne tegnene `-` fra utskriften. Du kan kanskje allerede gjette hvordan.\n"
+"Let's get rid of those `-` characters in the output. You might already be able to guess how.\n"
 "\n"
-"En *tom streng* er en streng som ikke inneholder noen tegn i det hele tatt.\n"
-"Den skrives som bare et par anførselstegn med ingenting imellom: `''`.\n"
-"Den er som null for strenger.\n"
-"Å legge den til en annen streng gir bare den andre strengen uendret,\n"
-"på samme måte som `0 + 5` bare er `5`.\n"
+"An *empty string* is a string containing no characters at all.\n"
+"It's written as just a pair of quotes surrounding nothing: `''`.\n"
+"It's like the zero of strings.\n"
+"Adding it to another string just gives you the other string unchanged,\n"
+"in the same way that `0 + 5` is just `5`.\n"
 "\n"
-"Prøv dette i skallet:\n"
+"Try this in the shell:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#BuildingUpStrings
 msgid "pages.BuildingUpStrings.steps.final_text.text"
 msgstr ""
-"Ser det ikke pent ut?\n"
+"Isn't that pretty?\n"
 "\n"
-"Mønsteret der man begynner med noe tomt og bygger det opp med en `for`-løkke, er *veldig* vanlig,\n"
-"og du kommer til å få mye trening på det. Noen vanlige tomme startverdier er\n"
-"`''`, `0` og `[]`, en tom liste, som du snart får se."
+"The pattern of starting with something empty and building it up with a `for` loop is *very* common\n"
+"and you're going to get lots of practice with it. Some initial empty values are\n"
+"`''`, `0`, and `[]` - an empty list, which you'll see soon."
 
 #. https://futurecoder.io/course/#BuildingUpStrings
 msgid "pages.BuildingUpStrings.steps.hello_plus_equals.text"
 msgstr ""
-"Før vi ser på flere løkker, må vi raskt lære et nytt begrep. Se på dette programmet:\n"
+"Before we look at some more loops, we need to quickly learn another concept. Look at this program:\n"
 "\n"
 "__program_indented__\n"
 "\n"
-"Hva tror du linjen `hello = hello + '!'` gjør? Kjør programmet for å finne ut av det."
+"What do you think the line `hello = hello + '!'` does? Run the program to find out."
 
 #. https://futurecoder.io/course/#BuildingUpStrings
 #.     # __code0__:
@@ -163,50 +163,50 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.temp
 msgid "pages.BuildingUpStrings.steps.name_triangle.text"
 msgstr ""
-"Python bryr seg ikke om at `hello` står både til venstre og til høyre for `=`. Det gjør bare det det alltid ville gjort hvis variablene var forskjellige: det beregner `hello + '!'`, som akkurat nå er `'Hello' + '!'`, altså `'Hello!'`, og det blir den nye verdien til `hello`. Hvis det hjelper, kan du tenke på den linjen som delt i to steg:\n"
+"Python doesn't care that `hello` is on both the left and the right of the `=`, it just does what it would always do if the variables were different: it calculates `hello + '!'` which at the time is `'Hello' + '!'` which is `'Hello!'`, and that becomes the new value of `hello`. If it helps, you can think of that line as split into two steps:\n"
 "\n"
 "__code0__\n"
 "\n"
-"eller:\n"
+"or:\n"
 "\n"
 "__code1__\n"
 "\n"
-"Dette er svært nyttig i en løkke. Prøv dette programmet:\n"
+"This is very useful in a loop. Try out this program:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#BuildingUpStrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStrings.steps.name_triangle_empty_string
 msgid "pages.BuildingUpStrings.steps.name_triangle_empty_string.hints.0.text"
-msgstr "Sørg først for at du ikke tar utgangspunkt i den ødelagte versjonen av det forrige programmet på denne siden."
+msgstr "First make sure you're not working from the broken version of the previous program on this page."
 
 #. https://futurecoder.io/course/#BuildingUpStrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStrings.steps.name_triangle_empty_string
 msgid "pages.BuildingUpStrings.steps.name_triangle_empty_string.hints.1.text"
-msgstr "Det vil si at `line = line + char` skal stå før `print(line)`."
+msgstr "That is, `line = line + char` should come before `print(line)`."
 
 #. https://futurecoder.io/course/#BuildingUpStrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStrings.steps.name_triangle_empty_string
 msgid "pages.BuildingUpStrings.steps.name_triangle_empty_string.hints.2.text"
-msgstr "Bortsett fra det trenger du bare å gjøre én ***bitteliten*** endring."
+msgstr "Apart from that, you only need to make one ***tiny*** change."
 
 #. https://futurecoder.io/course/#BuildingUpStrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStrings.steps.name_triangle_empty_string
 msgid "pages.BuildingUpStrings.steps.name_triangle_empty_string.hints.3.text"
-msgstr "Vi vil bli kvitt `-`. Så gjør akkurat det. Helt bokstavelig."
+msgstr "We want to get rid of the `-`. So just do that. Literally."
 
 #. https://futurecoder.io/course/#BuildingUpStrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStrings.steps.name_triangle_empty_string
 msgid "pages.BuildingUpStrings.steps.name_triangle_empty_string.hints.4.text"
-msgstr "Bruk en tom streng!"
+msgstr "Use an empty string!"
 
 #. https://futurecoder.io/course/#BuildingUpStrings
 msgid "pages.BuildingUpStrings.steps.name_triangle_empty_string.text"
 msgstr ""
-"Ikke forveksle den tomme strengen med `' '`, som er en streng som ikke er tom, siden den inneholder ett tegn: et mellomrom.\n"
+"Don't confuse the empty string with `' '`, which is a non-empty string containing one character: a space.\n"
 "\n"
-"Rett nå det opprinnelige programmet slik at strekene i utskriften forsvinner, og\n"
-"programmet for `name = 'World'` skriver ut:\n"
+"Now fix the original program to get rid of those lines in the output, so that\n"
+"for `name = 'World'` it prints:\n"
 "\n"
 "    __no_auto_translate__\n"
 "    W\n"
@@ -218,7 +218,7 @@ msgstr ""
 #. https://futurecoder.io/course/#BuildingUpStrings
 msgid "pages.BuildingUpStrings.steps.name_triangle_missing_last_line.text"
 msgstr ""
-"Ta deg tid til å forstå dette programmet fullt ut. Det gjør noe slikt som dette:\n"
+"Take your time to make sure you understand this program fully. It's doing something like this:\n"
 "\n"
 "    line = '-'\n"
 "\n"
@@ -242,63 +242,63 @@ msgstr ""
 "\n"
 "    ...\n"
 "\n"
-"Detaljene er viktige. Hva skjer hvis du bytter om de to siste linjene og kjører dette programmet i stedet?\n"
+"The details are important. What happens if you swap the last two lines and run this program instead?\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#BuildingUpStrings
 msgid "pages.BuildingUpStrings.title"
-msgstr "Bygge opp strenger"
+msgstr "Building Up Strings"
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge
 msgid "pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge.hints.0.text"
-msgstr "Den første bokstaven skal ha 0 mellomrom foran seg, den andre skal ha 1 mellomrom foran seg, den tredje skal ha 2, og så videre."
+msgstr "The first letter should have 0 spaces before it, the second letter should have 1 space before it, the third should have 2, etc."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge
 msgid "pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge.hints.1.text"
-msgstr "Du bør lagre mellomrommene i en variabel og bygge dem opp i en løkke, som tidligere."
+msgstr "You should keep the spaces in a variable and build them up in a loop, as before."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge
 msgid "pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge.hints.2.text"
-msgstr "Forskjellen er at du må skrive ut bokstaver samtidig som du bygger opp mellomrom."
+msgstr "The difference is that you need to print letters at the same time as building up spaces."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge
 msgid "pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge.hints.3.text"
-msgstr "Med andre ord trenger du én enkelt løkke som gjør begge deler."
+msgstr "In other words, you need a single loop that does both."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge
 msgid "pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge.hints.4.text"
-msgstr "Løkkekroppen må skrive ut mellomrommene og bokstaven, og også legge til et mellomrom."
+msgstr "The body of the loop needs to print the spaces and letter, and also add a space."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge
 msgid "pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge.hints.5.text"
-msgstr "Siden den første bokstaven ikke skal ha noen mellomrom foran seg, må du legge til et mellomrom etter at du har skrevet ut en bokstav."
+msgstr "Since the first letter should have no spaces before it, you need to add a space after printing a letter."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge
 msgid "pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge.messages.add_space_first.text"
 msgstr ""
-"Nesten der! Du har ett mellomrom for mye foran hver bokstav.\n"
-"Pass på at variabelen som skal inneholde mellomrommene,\n"
-"er en tom streng første gang løkken kaller `print`.\n"
-"Sjekk rekkefølgen på koden din."
+"Almost there! You have one space too many before each letter.\n"
+"Make sure that the first time your loop calls `print`\n"
+"your variable which will contain the spaces is an empty string.\n"
+"Check the order of your code."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 msgid "pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge.text"
 msgstr ""
-"Flott! Du begynner virkelig å få taket på dette!\n"
+"Sweet! You're really getting the hang of this!\n"
 "\n"
-"Hvis du vil, kan du gjøre en valgfri bonusutfordring til nedenfor.\n"
-"Hvis ikke kan du bare gå videre til [neste side](#BasicTerminology) nå.\n"
-"Du kan komme tilbake og gjøre dette senere hvis du vil.\n"
+"If you want you can do one more optional bonus challenge below.\n"
+"If not, you can just continue to the [next page](#BasicTerminology) now.\n"
+"You can come back and do this later if you want.\n"
 "\n"
-"Prøv å skrive et program som skriver ut den gitte `name` på en diagonal linje, for eksempel:\n"
+"Try writing a program that outputs the given `name` in a diagonal line, e.g:\n"
 "\n"
 "    W\n"
 "     o\n"
@@ -308,34 +308,34 @@ msgstr ""
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 msgid "pages.BuildingUpStringsExercises.steps.final_text.text"
-msgstr "Imponerende, ingenting kan stoppe deg!"
+msgstr "Wow, nothing can stop you!"
 
 msgid "pages.BuildingUpStringsExercises.steps.name_box.disallowed.0.message"
 msgstr ""
-"Bra, løsningen er riktig! Men den kan forbedres.\n"
-"Du trenger bare én løkke, og flere er ineffektivt.\n"
-"Du kan gjenbruke variabelen som inneholder linjen med `-` og `+`."
+"Well done, this solution is correct! However, it can be improved.\n"
+"You only need to use one loop - using more is inefficient.\n"
+"You can reuse the variable containing the line of `-` and `+`."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_box
 msgid "pages.BuildingUpStringsExercises.steps.name_box.hints.0.text"
-msgstr "Du gjorde alt det vanskelige i forrige oppgave. Nå er det bare litt enkel sammenslåing av strenger."
+msgstr "You did all the hard stuff in the previous exercise. Now it's just some simple adding of strings."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_box
 msgid "pages.BuildingUpStringsExercises.steps.name_box.hints.1.text"
-msgstr "Du trenger bare én for-løkke, den som ble brukt til å lage streklinjen i forrige oppgave."
+msgstr "You only need one for loop - the one used to make the line of dashes from the previous exercise."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_box
 msgid "pages.BuildingUpStringsExercises.steps.name_box.hints.2.text"
-msgstr "Ikke prøv å gjøre alt på en gang. Del problemet opp i mindre og enklere delproblemer."
+msgstr "Don't try and do everything at once. Break the problem up into smaller, easier subproblems."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_box
 msgid "pages.BuildingUpStringsExercises.steps.name_box.hints.3.text"
 msgstr ""
-"Prøv å skrive et program som skriver ut:\n"
+"Try writing a program that outputs:\n"
 "\n"
 "    -----\n"
 "    World\n"
@@ -344,24 +344,24 @@ msgstr ""
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_box
 msgid "pages.BuildingUpStringsExercises.steps.name_box.hints.4.text"
-msgstr "Siden du må skrive ut tre separate tekstlinjer, må du kalle `print()` tre ganger."
+msgstr "Since you need to output three separate lines of text, you will need to call `print()` three times."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_box
 msgid "pages.BuildingUpStringsExercises.steps.name_box.hints.5.text"
 msgstr ""
-"Prøv å skrive et program som skriver ut:\n"
+"Try writing a program that outputs:\n"
 "\n"
 "    |World|"
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 msgid "pages.BuildingUpStringsExercises.steps.name_box.text"
 msgstr ""
-"Fantastisk!\n"
+"Fantastic!\n"
 "\n"
-"Forresten er det vanlig konvensjon å gi en variabel navnet `_` (understrek) når du ikke trenger å bruke den, for eksempel `for _ in name:`. Det endrer ikke hvordan programmet kjører, men det hjelper dem som leser koden.\n"
+"By the way, when you don't need to use a variable, it's common convention to name that variable `_` (underscore), e.g. `for _ in name:`. This doesn't change how the program runs, but it's helpful to readers.\n"
 "\n"
-"La oss gjøre det litt flottere. Utvid programmet ditt slik at det tegner en boks rundt navnet, slik:\n"
+"Let's make this fancier. Extend your program to draw a box around the name, like this:\n"
 "\n"
 "    +-----+\n"
 "    |World|\n"
@@ -369,35 +369,35 @@ msgstr ""
 
 msgid "pages.BuildingUpStringsExercises.steps.name_box_2.disallowed.0.message"
 msgstr ""
-"Bra, løsningen er riktig!\n"
-"Og du brukte en nøstet løkke (en løkke inni en løkke), som vi ikke engang har vært gjennom ennå!\n"
-"I dette tilfellet er imidlertid en nøstet løkke ineffektiv.\n"
-"Du kan lage en variabel som inneholder mellomrom og gjenbruke den på hver linje."
+"Well done, this solution is correct!\n"
+"And you used a nested loop (a loop inside a loop) which we haven't even covered yet!\n"
+"However, in this case a nested loop is inefficient.\n"
+"You can make a variable containing spaces and reuse that in each line."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_box_2
 msgid "pages.BuildingUpStringsExercises.steps.name_box_2.hints.0.text"
-msgstr "Du trenger to separate for-løkker over `name`."
+msgstr "You will need two separate for loops over `name`."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_box_2
 msgid "pages.BuildingUpStringsExercises.steps.name_box_2.hints.1.text"
-msgstr "Alle linjer unntatt den første og den siste har de samme tegnene i midten. Det betyr at du kan gjenbruke noe."
+msgstr "Each line except for the first and last has the same characters in the middle. That means you can reuse something."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_box_2
 msgid "pages.BuildingUpStringsExercises.steps.name_box_2.hints.2.text"
-msgstr "Lag en variabel som inneholder mellomrommene i midten, og bruk den mange ganger."
+msgstr "Create a variable containing the spaces in the middle and use it many times."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_box_2
 msgid "pages.BuildingUpStringsExercises.steps.name_box_2.hints.3.text"
-msgstr "Bruk én løkke til å lage en rekke mellomrom, og en andre løkke til å skrive ut en rekke linjer med de mellomrommene du laget først."
+msgstr "Use one loop to create a bunch of spaces, and a second loop to print a bunch of lines using the previously created spaces."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 msgid "pages.BuildingUpStringsExercises.steps.name_box_2.text"
 msgstr ""
-"Du blir flink til dette! Det ser ut til at du trenger en større utfordring. Kanskje navnet i stedet for å stå i en boks, selv skal være boksen? Skriv et program som skriver ut dette:\n"
+"You're getting good at this! Looks like you need more of a challenge...maybe instead of putting a name in a box, the name should be the box? Write a program that outputs this:\n"
 "\n"
 "    +World+\n"
 "    W     W\n"
@@ -410,32 +410,32 @@ msgstr ""
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_triangle_backwards
 msgid "pages.BuildingUpStringsExercises.steps.name_triangle_backwards.hints.0.text"
-msgstr "Løsningen ligner svært mye på det opprinnelige trekantprogrammet. Du trenger bare å gjøre én liten endring."
+msgstr "The solution is very similar to the original triangle program, just make one small change."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_triangle_backwards
 msgid "pages.BuildingUpStringsExercises.steps.name_triangle_backwards.hints.1.text"
-msgstr "Du skal fortsatt legge til ett tegn om gangen i `line`. Det handler bare om hvor du legger det til."
+msgstr "You still want to add one character to `line` at a time, it's just a question of where you add it."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_triangle_backwards
 msgid "pages.BuildingUpStringsExercises.steps.name_triangle_backwards.hints.2.text"
-msgstr "Du vil at linjene skal være snudd, så du må snu eller speilvende noe."
+msgstr "You want the lines to be reversed, so you need to reverse/flip something."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_triangle_backwards
 msgid "pages.BuildingUpStringsExercises.steps.name_triangle_backwards.hints.3.text"
-msgstr "Du må legge til tegnet foran strengen i stedet for etter."
+msgstr "You need to add the character before the string, instead of after."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_triangle_backwards
 msgid "pages.BuildingUpStringsExercises.steps.name_triangle_backwards.hints.4.text"
-msgstr "3 + 7 er lik 7 + 3. Det samme gjelder for alle tall. Gjelder det også for strenger?"
+msgstr "3 + 7 is equal to 7 + 3. Same for all numbers. Is this also true for strings?"
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 msgid "pages.BuildingUpStringsExercises.steps.name_triangle_backwards.text"
 msgstr ""
-"Kjempebra! Endre nå programmet slik at hver linje blir snudd, slik:\n"
+"Tremendous! Now modify the program so that each line is backwards, like this:\n"
 "\n"
 "    __no_auto_translate__\n"
 "    W\n"
@@ -447,12 +447,12 @@ msgstr ""
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_triangle_spaced
 msgid "pages.BuildingUpStringsExercises.steps.name_triangle_spaced.hints.0.text"
-msgstr "Du må bruke ett `+` til."
+msgstr "You will need to use one more `+`."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_triangle_spaced
 msgid "pages.BuildingUpStringsExercises.steps.name_triangle_spaced.hints.1.text"
-msgstr "Du må bruke en streng som består av ett mellomrom: `' '`."
+msgstr "You will need to use a string consisting of one space: `' '`."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #.     # __code0__:
@@ -467,11 +467,11 @@ msgstr "Du må bruke en streng som består av ett mellomrom: `' '`."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
 msgid "pages.BuildingUpStringsExercises.steps.name_triangle_spaced.text"
 msgstr ""
-"Endre dette programmet:\n"
+"Modify this program:\n"
 "\n"
 "__code0__\n"
 "\n"
-"slik at det legges til et mellomrom etter hvert tegn i trekanten, og utskriften ser slik ut:\n"
+"to add a space after every character in the triangle, so the output looks like this:\n"
 "\n"
 "    W\n"
 "    W o\n"
@@ -482,22 +482,22 @@ msgstr ""
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_underlined
 msgid "pages.BuildingUpStringsExercises.steps.name_underlined.hints.0.text"
-msgstr "Se på trekantprogrammet for inspirasjon."
+msgstr "Look at the triangle program for inspiration."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_underlined
 msgid "pages.BuildingUpStringsExercises.steps.name_underlined.hints.1.text"
-msgstr "Se på programmet der du skrev ut `name` én gang for hvert tegn, for inspirasjon."
+msgstr "Look at the program where you printed `name` once for each character for inspiration."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_underlined
 msgid "pages.BuildingUpStringsExercises.steps.name_underlined.hints.2.text"
-msgstr "Du må bygge opp en streng med streker (`-`), ett tegn om gangen."
+msgstr "You will need to build up a string of dashes (`-`) one character at a time."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.name_underlined
 msgid "pages.BuildingUpStringsExercises.steps.name_underlined.hints.3.text"
-msgstr "For-løkken oppretter en variabel som for eksempel `char`, men programmet trenger ikke å bruke den."
+msgstr "The for loop will create a variable such as `char`, but the program doesn't need to use it."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 #.     # __code0__:
@@ -508,39 +508,39 @@ msgstr "For-løkken oppretter en variabel som for eksempel `char`, men programme
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.line
 msgid "pages.BuildingUpStringsExercises.steps.name_underlined.text"
 msgstr ""
-"Briljant!\n"
+"Brilliant!\n"
 "\n"
-"Kode som:\n"
+"Code like:\n"
 "\n"
 "__code0__\n"
 "\n"
-"er så vanlig at Python lar deg forkorte den. Dette betyr det samme:\n"
+"is so common that Python lets you abbreviate it. This means the same thing:\n"
 "\n"
 "__code1__\n"
 "\n"
-"Merk at det ikke finnes noen forkortelse for `line = char + line`.\n"
+"Note that there is no abbreviation for `line = char + line`.\n"
 "\n"
-"Bruk nå `+=` og en for-løkke til å skrive ditt eget program som skriver ut `name` «understreket», slik:\n"
+"Now use `+=` and a for loop to write your own program which prints `name` 'underlined', like this:\n"
 "\n"
 "    World\n"
 "    -----\n"
 "\n"
-"Det skal være ett `-` for hvert tegn i `name`."
+"There should be one `-` for each character in `name`."
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 msgid "pages.BuildingUpStringsExercises.title"
-msgstr "Øvelser i å bygge opp strenger"
+msgstr "Building Up Strings Exercises"
 
 #. https://futurecoder.io/course/#Indentation
 msgid "pages.Indentation.steps.final_text.text"
-msgstr "Når du rykker inn, bør du alltid rykke inn med 4 mellomrom. Alle konsekvente innrykk er egentlig tillatt, men 4 mellomrom er konvensjonen nesten alle følger. Merk at editoren som regel gjør dette enkelt for deg. Hvis du for eksempel trykker på «Tab»-tasten i editoren, setter den inn 4 mellomrom for deg."
+msgstr "When you indent, you should always indent by 4 spaces. Any consistent indentation is actually acceptable, but 4 spaces is the convention that almost everyone follows. Note that the editor generally makes this easy for you. For example, if you press the 'Tab' key on your keyboard in the editor, it will insert 4 spaces for you."
 
 #. https://futurecoder.io/course/#Indentation
 msgid "pages.Indentation.steps.mismatched_indentations.text"
 msgstr ""
-"Siden `print('---')` ikke er rykket inn, er den ikke en del av løkkekroppen. Det betyr at den bare kjøres én gang, etter at hele løkken er ferdig. Begge programmene er gyldige, de gjør bare forskjellige ting.\n"
+"Since `print('---')` is not indented, it's not part of the loop body. This means it only runs once, after the whole loop has finished running. Both programs are valid, they just do different things.\n"
 "\n"
-"Programmet nedenfor er ugyldig. Begge linjene i løkkekroppen er rykket inn, men med ulik avstand. Den første linjen begynner med 4 mellomrom, den andre med 2. Prøv å kjøre det.\n"
+"The program below is invalid. Both lines in the loop body are indented, but by different amounts. The first line starts with 4 spaces, the second line starts with 2. Try running it.\n"
 "\n"
 "__program_indented__"
 
@@ -554,15 +554,15 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
 msgid "pages.Indentation.steps.missing_indentation.text"
 msgstr ""
-"Denne eksempelløkken:\n"
+"This example loop:\n"
 "\n"
 "__code0__\n"
 "\n"
-"fungerer, men den ville vanligvis (og bør) skrives slik:\n"
+"works, but actually it would usually (and should) be written like this:\n"
 "\n"
 "__code1__\n"
 "\n"
-"Nærmere bestemt begynner koden som skal gjentas (kalt *kroppen*) på en ny linje etter kolonet (`:`), og den må være *rykket inn*, altså ha noen mellomrom foran seg. Koden nedenfor uten innrykk er ugyldig. Kjør den og se selv:\n"
+"Specifically, the code to be repeated (known as the *body*) starts on a new line after the colon (`:`), and it must be *indented*, i.e. have some spaces before it. The code below without indentation is invalid, run it to see for yourself:\n"
 "\n"
 "__program_indented__"
 
@@ -572,7 +572,7 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.Indentation.steps.one_indented_line.text"
 msgstr ""
-"Det er to innrykkede linjer, så begge er en del av kroppen, og derfor skrives `---` ut etter hvert tegn. Prøv nå å kjøre den samme koden uten innrykk på den siste linjen:\n"
+"There are two indented lines, so they're both part of the body, so `---` gets printed after each character. Now try running the same code without the indentation in the last line:\n"
 "\n"
 "__code0__"
 
@@ -582,22 +582,22 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.Indentation.steps.two_indented_lines.text"
 msgstr ""
-"Mellomrommene er nødvendige for å fortelle Python hvilke kodelinjer som hører til kroppen i for-løkken. Dette er avgjørende når løkken inneholder flere linjer, noe den ofte gjør. Kjør for eksempel denne koden:\n"
+"The spaces are required to tell Python which lines of code belong to the body of the for loop. This is critical when the loop contains several lines, which it often will. For example, run this code:\n"
 "\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#Indentation
 msgid "pages.Indentation.title"
-msgstr "Innrykk"
+msgstr "Indentation"
 
 #. https://futurecoder.io/course/#IntroducingForLoops
 msgid "pages.IntroducingForLoops.steps.final_text.text"
 msgstr ""
-"Du kan lese koden nesten som vanlig norsk:\n"
+"You can read the code almost like normal English:\n"
 "\n"
-"> For hvert tegn i strengen `name`, skriv ut det tegnet.\n"
+"> For each character in the string `name`, print that character.\n"
 "\n"
-"Hvert tegn er bare en vanlig streng. `character` er en vanlig variabel som får en ny verdi før koden etter `:` kjøres. Koden ovenfor tilsvarer altså:\n"
+"Each character is just a normal string. `character` is a normal variable that is given a new value before the code after the `:` runs. So the code above is equivalent to:\n"
 "\n"
 "    __no_auto_translate__\n"
 "    name = 'World'\n"
@@ -617,21 +617,21 @@ msgstr ""
 "    character = 'd'\n"
 "    print(character)\n"
 "\n"
-"Merk at vi kunne brukt et annet variabelnavn. `character` gjør det bare tydeligere.\n"
+"Note that we could use a different variable name, `character` just makes it clearer.\n"
 "\n"
-"En for-løkke følger vanligvis denne strukturen:\n"
+"A for loop generally follows this structure:\n"
 "\n"
-"    for <variabel> in <samling>: <kode som skal gjentas>\n"
+"    for <variable> in <collection>: <code to repeat>\n"
 "\n"
-"`for`, `in` og `:` er alle helt nødvendige."
+"The `for`, `in`, and `:` are all essential."
 
 #. https://futurecoder.io/course/#IntroducingForLoops
 msgid "pages.IntroducingForLoops.steps.first_for_loop.text"
 msgstr ""
-"Gode nyheter! Du har kommet deg gjennom de kjedelige grunnleggende tingene. Nå kan vi begynne å skrive interessante programmer og ha det litt gøy. Et av de kraftigste begrepene i programmering er *løkken*, som lar deg gjenta den samme koden om og om igjen. Python har to slags løkker: `for`-løkker og `while`-løkker. Her er et eksempel på en for-løkke. Prøv å kjøre dette programmet:\n"
+"Good news! You've made it past the boring basics. We can start to write some interesting programs and have a bit of fun. One of the most powerful concepts in programming is the *loop*, which lets you repeat the same code over and over. Python has two kinds of loop: `for` loops and `while` loops. Here is an example of a for loop, try running this program:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingForLoops
 msgid "pages.IntroducingForLoops.title"
-msgstr "Introduksjon til for-løkker"
+msgstr "Introducing For Loops"

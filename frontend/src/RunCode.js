@@ -13,6 +13,7 @@ import _ from "lodash";
 import localforage from "localforage";
 import {animateScroll} from "react-scroll";
 import React from "react";
+import * as Sentry from "@sentry/react";
 import {wrapAsync} from "./frontendlib/sentry";
 import {runCodeTask, taskClient} from "./TaskClient";
 
@@ -41,6 +42,7 @@ export async function runCode(entry) {
     showInternalErrorOutput(`${e.name}: ${e.message}`);
     const {name, message, stack} = e;
     bookSetState("error", {name, message, stack});
+    Sentry.captureException(e);
   }
 }
 
@@ -130,6 +132,7 @@ export const _runCode = wrapAsync(async function runCode({code, source}) {
   logEvent('run_code', event);
 
   if (error) {
+    Sentry.captureEvent(error.sentry_event);
     delete error.sentry_event;
     bookSetState("error", {...error});
     showInternalErrorOutput(error.title);

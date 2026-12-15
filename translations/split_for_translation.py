@@ -40,16 +40,10 @@ for e in po:
     groups.setdefault(key, []).append(e)
 
 for key, entries in sorted(groups.items()):
-    path = out / f"{key}.po"
-    # Eksisterende oversettelser beholdes. Nye oppføringer legges til, og
-    # oppføringer som ikke lenger finnes i english.po fjernes.
-    eksisterende = {}
-    if path.exists():
-        eksisterende = {e.msgid: e for e in polib.pofile(str(path))}
     f = polib.POFile(wrapwidth=0)
     f.metadata = po.metadata
     for e in entries:
-        f.append(eksisterende.get(e.msgid, e))
-    f.save(str(path))
+        f.append(e)
+    f.save(str(out / f"{key}.po"))
     words = sum(len(re.findall(r"[A-Za-z]{2,}", e.msgstr)) for e in entries)
     print(f"{key}: {len(entries)} oppføringer, ca. {words} ord")

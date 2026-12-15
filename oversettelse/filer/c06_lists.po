@@ -8,32 +8,32 @@ msgstr ""
 #. https://futurecoder.io/course/#BuildingNewLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingNewLists.steps.double_numbers
 msgid "pages.BuildingNewLists.steps.double_numbers.hints.0.text"
-msgstr "Remember that you can multiply numbers using `*`."
+msgstr "Husk at du kan gange tall med `*`."
 
 #. https://futurecoder.io/course/#BuildingNewLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingNewLists.steps.double_numbers
 msgid "pages.BuildingNewLists.steps.double_numbers.hints.1.text"
-msgstr "This program is structurally very similar to the programs you've written to build up strings character by character."
+msgstr "Dette programmet er bygget opp omtrent på samme måte som programmene du skrev for å bygge strenger tegn for tegn."
 
 #. https://futurecoder.io/course/#BuildingNewLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingNewLists.steps.double_numbers
 msgid "pages.BuildingNewLists.steps.double_numbers.hints.2.text"
-msgstr "Make a new list, and then build it up element by element in a for loop."
+msgstr "Lag en ny liste, og bygg den opp element for element i en for-løkke."
 
 #. https://futurecoder.io/course/#BuildingNewLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingNewLists.steps.double_numbers
 msgid "pages.BuildingNewLists.steps.double_numbers.hints.3.text"
-msgstr "Start with an empty list."
+msgstr "Start med en tom liste."
 
 #. https://futurecoder.io/course/#BuildingNewLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingNewLists.steps.double_numbers
 msgid "pages.BuildingNewLists.steps.double_numbers.hints.4.text"
-msgstr "You can make a list with one element `x` by just writing `[x]`."
+msgstr "Du kan lage en liste med ett element `x` ved å skrive `[x]`."
 
 #. https://futurecoder.io/course/#BuildingNewLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingNewLists.steps.double_numbers
 msgid "pages.BuildingNewLists.steps.double_numbers.hints.5.text"
-msgstr "You can add an element to a list by adding a list containing one element."
+msgstr "Du kan legge til et element i en liste ved å legge til en liste som inneholder ett element."
 
 #. https://futurecoder.io/course/#BuildingNewLists
 #.     # __code0__:
@@ -51,45 +51,45 @@ msgstr "You can add an element to a list by adding a list containing one element
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.numbers
 msgid "pages.BuildingNewLists.steps.double_numbers.text"
 msgstr ""
-"Lists and strings have a lot in common.\n"
-"For example, you can add two lists to combine them together into a new list.\n"
-"You can also create an empty list that has no elements.\n"
-"Check for yourself:\n"
+"Lister og strenger har mye til felles.\n"
+"Du kan for eksempel legge sammen to lister for å sette dem sammen til en ny liste.\n"
+"Du kan også lage en tom liste uten noen elementer.\n"
+"Prøv selv:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"With that knowledge, write a program which takes a list of numbers\n"
-"and prints a list where each number has been doubled. For example, given:\n"
+"Bruk det du nå vet til å skrive et program som tar en liste med tall\n"
+"og skriver ut en liste der hvert tall er doblet. Hvis du for eksempel har:\n"
 "\n"
 "__code1__\n"
 "\n"
-"it would print:\n"
+"skal programmet skrive ut:\n"
 "\n"
 "__code2__"
 
 msgid "pages.BuildingNewLists.steps.filter_numbers.disallowed.0.message"
-msgstr "Well done, that's correct! However, you should use `.append()` instead of `+=`."
+msgstr "Bra jobbet, det er riktig! Men du skal bruke `.append()` i stedet for `+=`."
 
 #. https://futurecoder.io/course/#BuildingNewLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingNewLists.steps.filter_numbers
 msgid "pages.BuildingNewLists.steps.filter_numbers.hints.0.text"
-msgstr "This is very similar to the previous exercise."
+msgstr "Denne oppgaven ligner veldig på den forrige."
 
 #. https://futurecoder.io/course/#BuildingNewLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingNewLists.steps.filter_numbers
 msgid "pages.BuildingNewLists.steps.filter_numbers.hints.1.text"
-msgstr "The difference is that sometimes you should skip appending to the new list."
+msgstr "Forskjellen er at du noen ganger skal hoppe over å legge til i den nye listen."
 
 #. https://futurecoder.io/course/#BuildingNewLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingNewLists.steps.filter_numbers
 msgid "pages.BuildingNewLists.steps.filter_numbers.hints.2.text"
-msgstr "Use an `if` statement."
+msgstr "Bruk en `if`-setning."
 
 #. https://futurecoder.io/course/#BuildingNewLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingNewLists.steps.filter_numbers
 msgid "pages.BuildingNewLists.steps.filter_numbers.hints.3.text"
-msgstr "Use a comparison operator to test if a number is big enough to add."
+msgstr "Bruk en sammenligningsoperator for å teste om et tall er stort nok til å bli lagt til."
 
 #. https://futurecoder.io/course/#BuildingNewLists
 #.     # __code2__:
@@ -105,100 +105,100 @@ msgstr "Use a comparison operator to test if a number is big enough to add."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.some_list
 msgid "pages.BuildingNewLists.steps.filter_numbers.text"
 msgstr ""
-"Great!\n"
+"Flott!\n"
 "\n"
-"When you want to add a single element to the end of a list, instead of:\n"
+"Når du vil legge til ett enkelt element på slutten av en liste, i stedet for:\n"
 "\n"
 "__code0__\n"
 "\n"
-"it's actually more common to write:\n"
+"er det faktisk vanligere å skrive:\n"
 "\n"
 "__code1__\n"
 "\n"
-"There isn't really a big difference between these, but `.append`\n"
-"will be more familiar and readable to most people.\n"
+"Det er egentlig ikke så stor forskjell mellom disse, men `.append`\n"
+"er mer kjent og lettere å lese for de fleste.\n"
 "\n"
-"Now use `.append` to write a program which takes a list of numbers and\n"
-"prints a new list containing only the numbers bigger than 5.\n"
+"Bruk nå `.append` til å skrive et program som tar en liste med tall og\n"
+"skriver ut en ny liste som bare inneholder tallene som er større enn 5.\n"
 "\n"
-"For example, given:\n"
+"Hvis du for eksempel har:\n"
 "\n"
 "__code2__\n"
 "\n"
-"it would print:\n"
+"skal programmet skrive ut:\n"
 "\n"
 "__code3__"
 
 #. https://futurecoder.io/course/#BuildingNewLists
 msgid "pages.BuildingNewLists.steps.final_text.text"
-msgstr "Fantastic! We're making great progress."
+msgstr "Kjempebra! Vi har god fremgang."
 
 #. https://futurecoder.io/course/#BuildingNewLists
 msgid "pages.BuildingNewLists.title"
-msgstr "Building New Lists"
+msgstr "Bygge nye lister"
 
 #. https://futurecoder.io/course/#CallingFunctionsTerminology
 msgid "pages.CallingFunctionsTerminology.steps.final_text.text"
-msgstr "The word 'attribute' in the error message refers to the use of `.` - the error actually comes just from `word.append`, without even a call."
+msgstr "Ordet «attribute» i feilmeldingen viser til bruken av `.`. Feilen kommer faktisk bare fra `word.append`, uten at vi engang kaller den."
 
 #. https://futurecoder.io/course/#CallingFunctionsTerminology
 msgid "pages.CallingFunctionsTerminology.steps.introducing_callable.text"
 msgstr ""
-"An expression like `len(things)` or `print(things)` is a function ***call*** - when you write that, you are ***calling*** the function `len` or `print`. The fact that this is possible means that functions are ***callable***:\n"
+"Et uttrykk som `len(things)` eller `print(things)` er et ***funksjonskall***. Når du skriver det, ***kaller*** du funksjonen `len` eller `print`. At dette er mulig, betyr at funksjoner er ***kallbare*** (callable):\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#CallingFunctionsTerminology
 msgid "pages.CallingFunctionsTerminology.steps.len_of_none.text"
 msgstr ""
-"`None` is a special 'null' value which can't do anything interesting. It's a common placeholder that represents the lack of a real useful value. Functions that don't want to return anything return `None` by default. If you see an error message about `None` or `NoneType`, it often means you assigned the wrong thing to a variable:\n"
+"`None` er en spesiell «tom» verdi som ikke kan gjøre noe nyttig. Den brukes ofte som en plassholder for å vise at det ikke finnes noen ordentlig verdi. Funksjoner som ikke skal returnere noe, returnerer `None` som standard. Hvis du får en feilmelding om `None` eller `NoneType`, betyr det ofte at du har tilordnet feil ting til en variabel:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#CallingFunctionsTerminology
 msgid "pages.CallingFunctionsTerminology.steps.methods_of_str.text"
 msgstr ""
-"A ***method*** is a function which belongs to a type, and can be called on all values of that type using `.`. For example, `upper` and `lower` are methods of strings, which are called with e.g. `word.upper()`:\n"
+"En ***metode*** er en funksjon som hører til en bestemt datatype, og som kan kalles på alle verdier av den typen med `.`. For eksempel er `upper` og `lower` metoder på strenger, og de kalles slik som `word.upper()`:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#CallingFunctionsTerminology
 msgid "pages.CallingFunctionsTerminology.steps.no_append_for_str.text"
 msgstr ""
-"Another example is that `append` is a method of lists. But you can't use `.upper` on a list or `.append` on a string:\n"
+"Et annet eksempel er at `append` er en metode på lister. Men du kan ikke bruke `.upper` på en liste eller `.append` på en streng:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#CallingFunctionsTerminology
 msgid "pages.CallingFunctionsTerminology.steps.not_callable.text"
 msgstr ""
-"Most things are not callable, so trying to call them will give you an error:\n"
+"De fleste ting er ikke kallbare, så hvis du prøver å kalle dem, får du en feil:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#CallingFunctionsTerminology
 msgid "pages.CallingFunctionsTerminology.steps.print_functions.text"
 msgstr ""
-"It's time to expand your vocabulary some more.\n"
+"Det er på tide å lære noen flere begreper.\n"
 "\n"
-"`print` and `len` are ***functions***. See for yourself:\n"
+"`print` og `len` er ***funksjoner***. Se selv:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#CallingFunctionsTerminology
 msgid "pages.CallingFunctionsTerminology.steps.print_returns_none.text"
 msgstr ""
-"In the call `len(things)`, `things` is an ***argument***. Sometimes you will also see the word ***parameter***, which means basically the same thing as argument. It's a bit like you're giving the argument to the function - specifically we say that the argument `things` is *passed* to `len`, and `len` *accepts* or *receives* the argument.\n"
+"I kallet `len(things)` er `things` et ***argument***. Noen ganger vil du også se ordet ***parameter***, som stort sett betyr det samme som argument. Det er litt som å gi argumentet til funksjonen: vi sier at argumentet `things` *sendes* til `len`, og at `len` *tar imot* argumentet.\n"
 "\n"
-"`len(things)` will evaluate to a number such as 3, in which case we say that `len` ***returned*** 3.\n"
+"`len(things)` gir et tall som resultat, for eksempel 3. Da sier vi at `len` ***returnerte*** 3.\n"
 "\n"
-"All calls have to return something...even if it's nothing. For example, `print`'s job is to display something on screen, not to return a useful value. So it returns something useless instead:\n"
+"Alle funksjonskall må returnere noe, selv om det ikke er noe nyttig. Jobben til `print` er for eksempel å skrive ut noe på skjermen, ikke å returnere en nyttig verdi. Derfor returnerer den noe uten verdi i stedet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#CallingFunctionsTerminology
 msgid "pages.CallingFunctionsTerminology.title"
-msgstr "Terminology: Calling functions and methods"
+msgstr "Begreper: Å kalle funksjoner og metoder"
 
 #. https://futurecoder.io/course/#EqualsVsIs
 #.     # __code0__:
@@ -207,52 +207,52 @@ msgstr "Terminology: Calling functions and methods"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.list2
 msgid "pages.EqualsVsIs.steps.final_text.text"
 msgstr ""
-"Now `list1 is list2` is `True`, because *there is only one list*, and the two variables\n"
-"`list1` and `list2` both refer to that same list. `list1.append(4)` appends to the one list\n"
-"and the result can be seen in both `print(list1)` and `print(list2)` because both lines\n"
-"are now just different ways of printing the same list.\n"
+"Nå er `list1 is list2` lik `True`, fordi *det bare finnes én liste*, og de to variablene\n"
+"`list1` og `list2` viser begge til den samme listen. `list1.append(4)` legger til i denne ene listen,\n"
+"og resultatet vises både i `print(list1)` og `print(list2)` fordi begge linjene\n"
+"nå bare er ulike måter å skrive ut den samme listen på.\n"
 "\n"
-"I recommend running both versions with Python Tutor to see how it visualises the difference.\n"
-"In the second case, the two variables both have arrows pointing to a single list object.\n"
+"Jeg anbefaler å kjøre begge versjonene med Python Tutor for å se forskjellen visuelt.\n"
+"I det andre tilfellet har begge variablene piler som peker til det samme listeobjektet.\n"
 "\n"
-"`list2 = list1` doesn't create an eternal link between the variables. If you assign a new value\n"
-"to *either* of the variables, e.g. `list1 = [7, 8, 9]`, the other variable will be unaffected\n"
-"and will still point to the original list.\n"
+"`list2 = list1` lager ingen evig kobling mellom variablene. Hvis du tilordner en ny verdi\n"
+"til *en* av variablene, for eksempel `list1 = [7, 8, 9]`, blir den andre variabelen ikke påvirket\n"
+"og vil fortsatt peke til den opprinnelige listen.\n"
 "\n"
-"Basically, an assignment like:\n"
+"Kort sagt betyr en tilordning som:\n"
 "\n"
 "    list2 = <expression>\n"
 "\n"
-"means 'make the variable `list2` refer to whatever `<expression>` evaluates to'.\n"
-"It doesn't make a copy of that value, which is how both variables can end up pointing to the same list.\n"
-"But as we've learned before, `list2` doesn't remember `<expression>`, only the value.\n"
-"It doesn't know about other variables.\n"
+"«la variabelen `list2` vise til det `<expression>` regnes ut til».\n"
+"Den lager ingen kopi av verdien, og det er derfor begge variablene kan ende opp med å peke til samme liste.\n"
+"Men som vi har lært før, husker ikke `list2` selve `<expression>`, bare verdien.\n"
+"Den vet ingenting om andre variabler.\n"
 "\n"
-"You can copy a list with the `copy` method:\n"
+"Du kan kopiere en liste med metoden `copy`:\n"
 "\n"
 "__code0__\n"
 "\n"
-"This will make the program behave like the first version again.\n"
+"Da oppfører programmet seg som i den første versjonen igjen.\n"
 "\n"
-"If you come across this kind of problem and you're still having trouble understanding this stuff, read the essay [Facts and myths about Python names and values](https://nedbatchelder.com/text/names.html)."
+"Hvis du støter på slike problemer og fortsatt synes dette er litt uklart, kan du lese artikkelen [Facts and myths about Python names and values](https://nedbatchelder.com/text/names.html)."
 
 #. https://futurecoder.io/course/#EqualsVsIs
 msgid "pages.EqualsVsIs.steps.same_list.requirements"
-msgstr "Run the same program as above, but replace the *second* `[1, 2, 3]` with `list1`."
+msgstr "Kjør det samme programmet som over, men bytt ut den *andre* `[1, 2, 3]` med `list1`."
 
 #. https://futurecoder.io/course/#EqualsVsIs
 msgid "pages.EqualsVsIs.steps.same_list.text"
 msgstr ""
-"This program is quite straightforward and mostly consists of things you're familiar with.\n"
-"We create two variables which refer to lists.\n"
-"The lists have the same elements, so they are equal: `list1 == list2` is `True`.\n"
+"Dette programmet er ganske rett frem og består stort sett av ting du kjenner fra før.\n"
+"Vi lager to variabler som viser til lister.\n"
+"Listene har de samme elementene, så de er like: `list1 == list2` er `True`.\n"
 "\n"
-"But then there's a new comparison operator: `is`. Here `list1 is list2` is `False`.\n"
-"That means that regardless of the two lists being equal,\n"
-"they are still two separate, distinct, individual lists.\n"
-"As a result, when you append 4 to `list1`, only `list1` changes.\n"
+"Men så kommer det en ny sammenligningsoperator: `is`. Her er `list1 is list2` lik `False`.\n"
+"Det betyr at selv om de to listene har likt innhold,\n"
+"er de fortsatt to separate, adskilte lister.\n"
+"Derfor endres bare `list1` når du legger til 4 i `list1`.\n"
 "\n"
-"Now change `list2 = [1, 2, 3]` to `list2 = list1` and see what difference it makes."
+"Endre nå `list2 = [1, 2, 3]` til `list2 = list1`, og se hvilken forskjell det gjør."
 
 #. https://futurecoder.io/course/#EqualsVsIs
 #.     # __code0__:
@@ -260,15 +260,15 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.EqualsVsIs.steps.two_separate_lists.text"
 msgstr ""
-"It's time to learn some technical details that are often misunderstood and lead to errors.\n"
-"Run this program:\n"
+"Nå skal vi se på noen tekniske detaljer som ofte misforstås og fører til feil.\n"
+"Kjør dette programmet:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#EqualsVsIs
 msgid "pages.EqualsVsIs.title"
-msgstr "`==` vs `is`, and Having Multiple Names for One Value"
+msgstr "`==` mot `is`, og flere navn på samme verdi"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #.     # __code0__:
@@ -276,24 +276,24 @@ msgstr "`==` vs `is`, and Having Multiple Names for One Value"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.FunctionsAndMethodsForLists.steps.append_vs_concatenate.text"
 msgstr ""
-"Let's review how to work with lists. Suppose we have a list `nums = [1, 2, 3]`. You can use:\n"
+"La oss repetere hvordan vi jobber med lister. Tenk deg at vi har en liste `nums = [1, 2, 3]`. Du kan bruke:\n"
 "\n"
-"- **`append`**: Add an element to the end of the list. `nums.append(4)` changes the list to `[1, 2, 3, 4]`.\n"
-"- **`len`**: Returns the number of elements. `len(nums)` is `3`.\n"
-"- **`range`**: `range(n)` is an object similar to the list of numbers from `0` to `n - 1`. That means it contains `n` numbers. In particular, `range(len(nums))` is like `[0, 1, 2]`, which are the indices of every element in `nums`.\n"
-"- **`[]` (subscripting/indexing)**: Get a value at an index. `nums[0]` is `1`, `nums[1]` is `2`, `nums[2]` is `3`.\n"
-"- **`+`**: Concatenates lists. `nums + [4, 5]` is `[1, 2, 3, 4, 5]`.\n"
+"- **`append`**: Legger til et element på slutten av listen. `nums.append(4)` endrer listen til `[1, 2, 3, 4]`.\n"
+"- **`len`**: Returnerer antall elementer. `len(nums)` er `3`.\n"
+"- **`range`**: `range(n)` er et objekt som ligner på listen med tall fra `0` til `n - 1`. Det betyr at den inneholder `n` tall. Spesielt er `range(len(nums))` omtrent som `[0, 1, 2]`, altså indeksene til hvert element i `nums`.\n"
+"- **`[]` (indeksering)**: Henter en verdi på en bestemt indeks. `nums[0]` er `1`, `nums[1]` er `2`, `nums[2]` er `3`.\n"
+"- **`+`**: Setter sammen lister. `nums + [4, 5]` er `[1, 2, 3, 4, 5]`.\n"
 "\n"
-"Note that `nums.append(4)` modifies the existing list `nums`, while `nums + [4, 5]` does not.\n"
-"One way to preserve the value of `nums + [4, 5]` is to assign it to a *new variable*.\n"
-"Run the following code:\n"
+"Legg merke til at `nums.append(4)` endrer den eksisterende listen `nums`, mens `nums + [4, 5]` ikke gjør det.\n"
+"En måte å ta vare på verdien av `nums + [4, 5]` på, er å tilordne den til en *ny variabel*.\n"
+"Kjør denne koden:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 msgid "pages.FunctionsAndMethodsForLists.steps.final_text.text"
-msgstr "Great job!"
+msgstr "Godt jobbet!"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #.     # __code0__:
@@ -302,42 +302,42 @@ msgstr "Great job!"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.value
 msgid "pages.FunctionsAndMethodsForLists.steps.index_predict_exercise.text"
 msgstr ""
-"**`index`**: Returns the first index of a value in a list using the syntax\n"
+"**`index`**: Returnerer den første indeksen til en verdi i en liste med syntaksen\n"
 "\n"
 "__code0__\n"
 "\n"
-"Raises an error if the value isn't there. For example run this line in the shell:\n"
+"Gir en feil hvis verdien ikke finnes i listen. Kjør for eksempel denne linjen i skallet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.negative_index_concatenation_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.negative_index_concatenation_exercise.hints.0.text"
-msgstr "Your solution should have exactly three statements: `x = ['a', 'b', 'c']`, `y = ` followed by one line copied exactly from the list, and `print(y)`."
+msgstr "Løsningen din skal ha nøyaktig tre setninger: `x = ['a', 'b', 'c']`, `y = ` etterfulgt av én linje kopiert nøyaktig fra listen, og `print(y)`."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.negative_index_concatenation_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.negative_index_concatenation_exercise.hints.1.text"
-msgstr "Which lines of code create a new list rather than modifying?"
+msgstr "Hvilke kodelinjer lager en ny liste i stedet for å endre den gamle?"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.negative_index_concatenation_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.negative_index_concatenation_exercise.hints.2.text"
-msgstr "`x` is a list. Each element of `x` is a string."
+msgstr "`x` er en liste. Hvert element i `x` er en streng."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.negative_index_concatenation_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.negative_index_concatenation_exercise.hints.3.text"
-msgstr "You can add lists together, you can add strings together, but you can't add a string and a list."
+msgstr "Du kan legge sammen lister, og du kan legge sammen strenger, men du kan ikke legge sammen en streng og en liste."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.negative_index_concatenation_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.negative_index_concatenation_exercise.hints.4.text"
-msgstr "How do you make a list containing one element?"
+msgstr "Hvordan lager du en liste med ett element?"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 msgid "pages.FunctionsAndMethodsForLists.steps.negative_index_concatenation_exercise.requirements"
-msgstr "Copy the three lines above, then replace `(insert_one_line_from_above)` with exactly one line from the long list of lines from before. You must choose the correct line, there's only one right answer. Type in the line exactly. Do not replace the `y = ` part, that should still be there just before the line that you type in, on the same line."
+msgstr "Kopier de tre linjene over, og bytt ut `(insert_one_line_from_above)` med nøyaktig én linje fra den lange listen fra før. Du må velge riktig linje, det finnes bare ett riktig svar. Skriv linjen helt nøyaktig. Ikke fjern `y = `, den skal fortsatt stå rett foran linjen du skriver inn, på samme linje."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #.     # __code0__:
@@ -347,27 +347,27 @@ msgstr "Copy the three lines above, then replace `(insert_one_line_from_above)` 
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.insert_one_line_from_above
 msgid "pages.FunctionsAndMethodsForLists.steps.negative_index_concatenation_exercise.text"
 msgstr ""
-"Excellent!\n"
+"Flott!\n"
 "\n"
-"You might realize that working with the last element via `x[len(x) - 1]` is a bit cumbersome.\n"
-"The same can be achieved by `x[-1]`.\n"
-"Similarly, the second to last element `x[len(x) - 2]` can be written as `x[-2]`, and so on.\n"
-"Python allows us to count the index backwards too, starting at the last element with `-1`:\n"
+"Du merker kanskje at det er litt tungvint å hente det siste elementet med `x[len(x) - 1]`.\n"
+"Du kan gjøre det samme med `x[-1]`.\n"
+"På samme måte kan det nest siste elementet `x[len(x) - 2]` skrives som `x[-2]`, og så videre.\n"
+"Python lar oss også telle indeksen baklengs, fra det siste elementet med `-1`:\n"
 "\n"
-"| Index     | First elt. | Second elt. | Third elt.  | ... | 2nd to last elt. | Last elt.  |\n"
-"|-----------|------------|-------------|-------------|-----|------------------|------------|\n"
-"| Forwards  | `0`        | `1`         | `2`         | ... | `len(x) - 2`     |`len(x) - 1`|\n"
-"| Backwards | `-len(x)`  |`-len(x) + 1`|`-len(x) + 2`| ... | `-2`             |  `-1`      |\n"
+"| Indeks   | Første el. | Andre el.   | Tredje el.  | ... | Nest siste el.   | Siste el.  |\n"
+"|----------|------------|-------------|-------------|-----|------------------|------------|\n"
+"| Forlengs | `0`        | `1`         | `2`         | ... | `len(x) - 2`     |`len(x) - 1`|\n"
+"| Baklengs | `-len(x)`  |`-len(x) + 1`|`-len(x) + 2`| ... | `-2`             |  `-1`      |\n"
 "\n"
-"Next exercise:\n"
+"Neste oppgave:\n"
 "\n"
-"This time, rather than modifying the list `x`, you will create a new list `y`:\n"
+"Denne gangen skal du ikke endre listen `x`, men lage en ny liste `y`:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"`y` should be the same as `x` but also have the first element repeated at the end.\n"
-"Therefore the program will print `['a', 'b', 'c', 'a']`."
+"`y` skal være lik `x`, men også ha det første elementet gjentatt på slutten.\n"
+"Programmet skal derfor skrive ut `['a', 'b', 'c', 'a']`."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #.     # __code0__:
@@ -376,48 +376,48 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.some_list
 msgid "pages.FunctionsAndMethodsForLists.steps.pop_predict_exercise.text"
 msgstr ""
-"**`pop`**: Removes and returns an element at a given *index* using the syntax\n"
+"**`pop`**: Fjerner og returnerer et element på en gitt *indeks* med syntaksen\n"
 "\n"
 "__code0__\n"
 "\n"
-"Without an argument, i.e. just `some_list.pop()`, it will remove and return the last element.\n"
-"Raises an error if `index` is not a valid index of `some_list`. For example run this program:\n"
+"Uten argument, altså bare `some_list.pop()`, fjerner og returnerer den det siste elementet.\n"
+"Gir en feil hvis `index` ikke er en gyldig indeks i `some_list`. Kjør for eksempel dette programmet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.pop_remove_index_subscript_assignment
 msgid "pages.FunctionsAndMethodsForLists.steps.pop_remove_index_subscript_assignment.hints.0.text"
-msgstr "Your solution should have exactly three statements: `x = ['a', 'b', 'c']`, then one line copied exactly from the list (no additions), and `print(x)`."
+msgstr "Løsningen din skal ha nøyaktig tre setninger: `x = ['a', 'b', 'c']`, én linje kopiert nøyaktig fra listen (uten tillegg), og `print(x)`."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.pop_remove_index_subscript_assignment
 msgid "pages.FunctionsAndMethodsForLists.steps.pop_remove_index_subscript_assignment.hints.1.text"
-msgstr "Moving the first element to the end requires two things."
+msgstr "Å flytte det første elementet til slutten krever to ting."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.pop_remove_index_subscript_assignment
 msgid "pages.FunctionsAndMethodsForLists.steps.pop_remove_index_subscript_assignment.hints.2.text"
-msgstr "Removing the first element..."
+msgstr "Å fjerne det første elementet..."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.pop_remove_index_subscript_assignment
 msgid "pages.FunctionsAndMethodsForLists.steps.pop_remove_index_subscript_assignment.hints.3.text"
-msgstr "and adding it to the end."
+msgstr "og å legge det til på slutten."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.pop_remove_index_subscript_assignment
 msgid "pages.FunctionsAndMethodsForLists.steps.pop_remove_index_subscript_assignment.hints.4.text"
-msgstr "Which functions/methods can you use for this?"
+msgstr "Hvilke funksjoner eller metoder kan du bruke til dette?"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.pop_remove_index_subscript_assignment
 msgid "pages.FunctionsAndMethodsForLists.steps.pop_remove_index_subscript_assignment.hints.5.text"
-msgstr "Remember that the first index is 0."
+msgstr "Husk at den første indeksen er 0."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 msgid "pages.FunctionsAndMethodsForLists.steps.pop_remove_index_subscript_assignment.requirements"
-msgstr "Copy the three lines above, then replace `(insert_one_line_from_above)` with exactly one line from the long list just before that. You must choose the correct line, there's only one right answer. Type in the line exactly."
+msgstr "Kopier de tre linjene over, og bytt ut `(insert_one_line_from_above)` med nøyaktig én linje fra den lange listen rett før. Du må velge riktig linje, det finnes bare ett riktig svar. Skriv linjen helt nøyaktig."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #.     # __code0__:
@@ -446,58 +446,58 @@ msgstr "Copy the three lines above, then replace `(insert_one_line_from_above)` 
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.insert_one_line_from_above
 msgid "pages.FunctionsAndMethodsForLists.steps.pop_remove_index_subscript_assignment.text"
 msgstr ""
-"Now you will solve four short exercises involving these concepts.\n"
-"Below is a list of correct and incorrect lines of code mixed together.\n"
-"Each upcoming exercise has a solution that includes exactly one of the lines below,\n"
-"and you must find the correct line from the list.\n"
+"Nå skal du løse fire korte oppgaver med disse begrepene.\n"
+"Nedenfor ser du en liste der riktige og gale kodelinjer er blandet sammen.\n"
+"Hver av de neste oppgavene har en løsning som bruker nøyaktig én av linjene under,\n"
+"og du må finne riktig linje fra listen.\n"
 "\n"
 "__code0__\n"
 "\n"
-"Here is an incomplete program:\n"
+"Her er et ufullstendig program:\n"
 "\n"
 "    __copyable__\n"
 "__code1__\n"
 "\n"
-"Replace the middle line with one line from the list above. The final program should modify `x` to move the first element to the end, so that it prints `['b', 'c', 'a']`."
+"Bytt ut den midterste linjen med én linje fra listen over. Det ferdige programmet skal endre `x` ved å flytte det første elementet til slutten, slik at det skriver ut `['b', 'c', 'a']`."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.remove_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.remove_exercise.hints.0.text"
-msgstr "Your solution should have exactly three statements: `x = [1, 2, 0, 3]`, one line copied exactly from the list (no additions), and `print(x)`."
+msgstr "Løsningen din skal ha nøyaktig tre setninger: `x = [1, 2, 0, 3]`, én linje kopiert nøyaktig fra listen (uten tillegg), og `print(x)`."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.remove_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.remove_exercise.hints.1.text"
-msgstr "What does `x.remove(0)` do?"
+msgstr "Hva gjør `x.remove(0)`?"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.remove_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.remove_exercise.hints.2.text"
-msgstr "It removes an element!"
+msgstr "Den fjerner et element!"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.remove_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.remove_exercise.hints.3.text"
-msgstr "Which function/method can also remove an element?"
+msgstr "Hvilken annen funksjon eller metode kan også fjerne et element?"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.remove_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.remove_exercise.hints.4.text"
-msgstr "The other function/method can't simply be told 'remove 0', it needs a different kind of information."
+msgstr "Den andre funksjonen eller metoden kan ikke bare få beskjed om å «fjerne 0», den trenger en annen type informasjon."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.remove_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.remove_exercise.hints.5.text"
-msgstr "Specifically, it needs to be told where 0 is."
+msgstr "Nærmere bestemt må den få vite hvor 0 ligger."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.remove_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.remove_exercise.hints.6.text"
-msgstr "Which function/method provides that kind of information?"
+msgstr "Hvilken funksjon eller metode gir den typen informasjon?"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 msgid "pages.FunctionsAndMethodsForLists.steps.remove_exercise.requirements"
-msgstr "Copy the three lines above, then replace `x.remove(0)` with exactly one line from the long list of lines from before. The line you choose should have the same effect as `x.remove(0)`, so that the program prints `[1, 2, 3]`."
+msgstr "Kopier de tre linjene over, og bytt ut `x.remove(0)` med nøyaktig én linje fra den lange listen fra før. Linjen du velger skal ha samme effekt som `x.remove(0)`, slik at programmet skriver ut `[1, 2, 3]`."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #.     # __code0__:
@@ -506,12 +506,12 @@ msgstr "Copy the three lines above, then replace `x.remove(0)` with exactly one 
 #.     print(x)
 msgid "pages.FunctionsAndMethodsForLists.steps.remove_exercise.text"
 msgstr ""
-"Great work. Now the final exercise:\n"
+"Bra jobbet. Nå til den siste oppgaven:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"Replace the middle line `x.remove(0)` with a line from the list that does the same thing."
+"Bytt ut den midterste linjen `x.remove(0)` med en linje fra listen som gjør det samme."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #.     # __code0__:
@@ -520,42 +520,42 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.value
 msgid "pages.FunctionsAndMethodsForLists.steps.remove_predict_exercise.text"
 msgstr ""
-"**`remove`**: Removes the first occurrence of the given *value* using the syntax\n"
+"**`remove`**: Fjerner den første forekomsten av den gitte *verdien* med syntaksen\n"
 "\n"
 "__code0__\n"
 "\n"
-"Raises an error if the value isn't in the list. For example run this program:\n"
+"Gir en feil hvis verdien ikke finnes i listen. Kjør for eksempel dette programmet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.subscript_assignment_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.subscript_assignment_exercise.hints.0.text"
-msgstr "Your solution should have exactly three statements: `x = ['a', 'b', 'c']`, then one line copied exactly from the list (no additions), and `print(x)`."
+msgstr "Løsningen din skal ha nøyaktig tre setninger: `x = ['a', 'b', 'c']`, én linje kopiert nøyaktig fra listen (uten tillegg), og `print(x)`."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.subscript_assignment_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.subscript_assignment_exercise.hints.1.text"
-msgstr "You need to get the value of the first element in `x`..."
+msgstr "Du må hente verdien til det første elementet i `x`..."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.subscript_assignment_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.subscript_assignment_exercise.hints.2.text"
-msgstr "and assign that value to the last position in `x`."
+msgstr "og tilordne den verdien til den siste plassen i `x`."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.subscript_assignment_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.subscript_assignment_exercise.hints.3.text"
-msgstr "How do you assign a value at a specific index in the list?"
+msgstr "Hvordan tilordner du en verdi til en bestemt indeks i listen?"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.subscript_assignment_exercise
 msgid "pages.FunctionsAndMethodsForLists.steps.subscript_assignment_exercise.hints.4.text"
-msgstr "What are the indices of the first and last last elements in `x`?"
+msgstr "Hva er indeksene til det første og det siste elementet i `x`?"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 msgid "pages.FunctionsAndMethodsForLists.steps.subscript_assignment_exercise.requirements"
-msgstr "Copy the three lines above, then replace `(insert_one_line_from_above)` with exactly one line from the long list in the previous step. You must choose the correct line, there's only one right answer. Type in the line exactly."
+msgstr "Kopier de tre linjene over, og bytt ut `(insert_one_line_from_above)` med nøyaktig én linje fra den lange listen i forrige steg. Du må velge riktig linje, det finnes bare ett riktig svar. Skriv linjen helt nøyaktig."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #.     # __code0__:
@@ -565,13 +565,13 @@ msgstr "Copy the three lines above, then replace `(insert_one_line_from_above)` 
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.insert_one_line_from_above
 msgid "pages.FunctionsAndMethodsForLists.steps.subscript_assignment_exercise.text"
 msgstr ""
-"Good job. For the next exercise, start with the same incomplete program:\n"
+"Godt jobbet. I neste oppgave starter du med det samme ufullstendige programmet:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"Choose a line of code from the list that overwrites the last element of `x` with the first element,\n"
-"so now it should print `['a', 'b', 'a']`."
+"Velg en kodelinje fra listen som skriver over det siste elementet i `x` med det første elementet,\n"
+"slik at programmet nå skriver ut `['a', 'b', 'a']`."
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 #.     # __code0__:
@@ -581,84 +581,84 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.some_list
 msgid "pages.FunctionsAndMethodsForLists.steps.subscript_assignment_predict.text"
 msgstr ""
-"As you can see, `+` does not modify `nums`, but `append` does.\n"
+"Som du ser, endrer ikke `+` listen `nums`, men det gjør `append`.\n"
 "\n"
-"Here's some new things.\n"
+"Her er noen nye ting.\n"
 "\n"
-"**`subscript assignment`**: Set a value at an index (replacing the value that was there before) using the syntax\n"
+"**`subscript assignment`** (indekstilordning): Setter en verdi på en indeks (og erstatter verdien som lå der fra før) med syntaksen\n"
 "\n"
 "__code0__\n"
 "\n"
-"Raises an error if `index` is not a valid index of `some_list`. For example, run this program:\n"
+"Gir en feil hvis `index` ikke er en gyldig indeks i `some_list`. Kjør for eksempel dette programmet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#FunctionsAndMethodsForLists
 msgid "pages.FunctionsAndMethodsForLists.title"
-msgstr "Functions and Methods for Lists"
+msgstr "Funksjoner og metoder for lister"
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 msgid "pages.GettingElementsAtPosition.steps.final_text.text"
 msgstr ""
-"If you're still not quite comfortable with `range` and/or `len`, practice and experiment with it for a bit.\n"
-"Here are some simple exercises you can try on your own if you want.\n"
+"Hvis du fortsatt ikke føler deg helt trygg på `range` og `len`, kan du øve og eksperimentere litt med dem.\n"
+"Her er noen enkle oppgaver du kan prøve på egen hånd hvis du vil.\n"
 "\n"
-"- Print the numbers from `1` to `100` inclusive.\n"
-"- Print your name 100 times.\n"
-"- Print each word in a list `words` except for the last one.\n"
-"- Print each word in `words` in reverse order, i.e. print the last word, then the second last word, etc.\n"
-"- Revisit the bonus problem at the end of the [Introducing Lists page](#IntroducingLists),\n"
-"whether or not you completed it. It's now much easier with `range` and `len`!\n"
+"- Skriv ut tallene fra og med `1` til og med `100`.\n"
+"- Skriv ut navnet ditt 100 ganger.\n"
+"- Skriv ut hvert ord i en liste `words`, unntatt det siste.\n"
+"- Skriv ut hvert ord i `words` i omvendt rekkefølge, altså det siste ordet først, deretter det nest siste, og så videre.\n"
+"- Gå tilbake til bonusoppgaven på slutten av [siden om å introdusere lister](#IntroducingLists),\n"
+"enten du løste den eller ikke. Den er mye enklere nå med `range` og `len`!\n"
 "\n"
-"When you're ready, continue to the next page for something a bit more challenging."
+"Når du er klar, går du videre til neste side for noe litt mer utfordrende."
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 msgid "pages.GettingElementsAtPosition.steps.index_error.requirements"
-msgstr "Run something like `words[3]` but replace `3` with a bigger number."
+msgstr "Kjør noe lignende `words[3]`, men bytt ut `3` med et større tall."
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 msgid "pages.GettingElementsAtPosition.steps.index_error.text"
 msgstr ""
-"In general, you can get the element at the position `i` with `words[i]`. The operation is called *subscripting* or *indexing*, and the position is called the *index*.\n"
+"Generelt kan du hente elementet på posisjon `i` med `words[i]`. Denne operasjonen kalles *indeksering* (subscripting/indexing), og posisjonen kalles *indeksen*.\n"
 "\n"
-"You've probably noticed that the first index is 0, not 1. In programming, counting starts at 0. It seems weird, but that's how most programming languages do it, and it's generally agreed to be better.\n"
+"Du har sikkert lagt merke til at den første indeksen er 0, ikke 1. I programmering starter tellingen på 0. Det kan virke rart, men slik fungerer de fleste programmeringsspråk, og de fleste er enige om at det er best.\n"
 "\n"
-"This also means that the last index in this list of 4 elements is 3. What happens if you try getting an index greater than that?"
+"Det betyr også at den siste indeksen i denne listen med 4 elementer er 3. Hva skjer hvis du prøver å hente en indeks som er større enn det?"
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 msgid "pages.GettingElementsAtPosition.steps.indices_out_of_bounds.text"
-msgstr "Now try `__program__` in the shell."
+msgstr "Prøv nå `__program__` i skallet."
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 msgid "pages.GettingElementsAtPosition.steps.introducing_len_and_range.text"
 msgstr ""
-"There you go. `words[4]` and beyond don't exist, so trying that will give you an error.\n"
-"That first program is a bit repetitive. Let's improve it with a list and a loop!\n"
+"Der ser du. `words[4]` og videre finnes ikke, så det gir en feil å prøve.\n"
+"Det første programmet hadde en del gjentakelser. La oss forbedre det med en liste og en løkke!\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 msgid "pages.GettingElementsAtPosition.steps.introducing_subscripting.text"
 msgstr ""
-"Looping is great, but often you just want to retrieve a single element from the list at a known position.\n"
-"Here's how:\n"
+"Løkker er nyttige, men ofte vil du bare hente ut ett enkelt element fra listen på en bestemt posisjon.\n"
+"Slik gjør du det:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPosition.steps.print_indices_and_words
 msgid "pages.GettingElementsAtPosition.steps.print_indices_and_words.hints.0.text"
-msgstr "Remember that earlier we used `range(4)`."
+msgstr "Husk at vi brukte `range(4)` tidligere."
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPosition.steps.print_indices_and_words
 msgid "pages.GettingElementsAtPosition.steps.print_indices_and_words.hints.1.text"
-msgstr "This time, it should work for any list. What if the list has 5 elements, or 10?"
+msgstr "Denne gangen skal det fungere for hvilken som helst liste. Hva om listen har 5 elementer, eller 10?"
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPosition.steps.print_indices_and_words
 msgid "pages.GettingElementsAtPosition.steps.print_indices_and_words.hints.2.text"
-msgstr "Combine the two functions you learned!"
+msgstr "Kombiner de to funksjonene du nettopp har lært!"
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 #.     # __code0__:
@@ -666,11 +666,11 @@ msgstr "Combine the two functions you learned!"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.words
 msgid "pages.GettingElementsAtPosition.steps.print_indices_and_words.text"
 msgstr ""
-"So in general, the valid indices are:\n"
+"Generelt er altså de gyldige indeksene:\n"
 "\n"
 "__code0__\n"
 "\n"
-"Now we can fix the program from earlier to work with any list. Fill in the `...`:\n"
+"Nå kan vi fikse programmet fra tidligere slik at det fungerer for hvilken som helst liste. Fyll inn `...`:\n"
 "\n"
 "    __copyable__\n"
 "    __no_auto_translate__\n"
@@ -680,7 +680,7 @@ msgstr ""
 "        print(index)\n"
 "        print(words[index])\n"
 "\n"
-"For the given example value of `words` it should print:\n"
+"For eksempelverdien til `words` skal programmet skrive ut:\n"
 "\n"
 "    0\n"
 "    This\n"
@@ -694,37 +694,37 @@ msgstr ""
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPosition.steps.print_last_element
 msgid "pages.GettingElementsAtPosition.steps.print_last_element.hints.0.text"
-msgstr "To access the last element of the list, you'll need the index of the last position."
+msgstr "For å få tak i det siste elementet i listen trenger du indeksen til den siste posisjonen."
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPosition.steps.print_last_element
 msgid "pages.GettingElementsAtPosition.steps.print_last_element.hints.1.text"
-msgstr "If the list has 2 elements, the first element is at index 0, so the last element is at index 1."
+msgstr "Hvis listen har 2 elementer, ligger det første elementet på indeks 0, så det siste elementet ligger på indeks 1."
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPosition.steps.print_last_element
 msgid "pages.GettingElementsAtPosition.steps.print_last_element.hints.2.text"
-msgstr "Likewise, if the list had 3 elements, the last element would be at index 2."
+msgstr "På samme måte: hvis listen har 3 elementer, ligger det siste elementet på indeks 2."
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPosition.steps.print_last_element
 msgid "pages.GettingElementsAtPosition.steps.print_last_element.hints.3.text"
-msgstr "Do you see a pattern between those numbers? How can you express it?"
+msgstr "Ser du et mønster mellom disse tallene? Hvordan kan du uttrykke det?"
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPosition.steps.print_last_element
 msgid "pages.GettingElementsAtPosition.steps.print_last_element.hints.4.text"
-msgstr "Can you come up with a general solution that works for any length?"
+msgstr "Kan du finne en generell løsning som fungerer for alle lengder?"
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 msgid "pages.GettingElementsAtPosition.steps.print_last_element.text"
 msgstr ""
-"Exercise: for any non-empty list `words`, print the last element. For example, if\n"
+"Oppgave: Skriv ut det siste elementet for en hvilken som helst ikke-tom liste `words`. Hvis for eksempel\n"
 "\n"
 "    __no_auto_translate__\n"
 "    words = ['This', 'is', 'a', 'list']\n"
 "\n"
-"your program should print `list`."
+"skal programmet ditt skrive ut `list`."
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 #.     # __code0__:
@@ -732,38 +732,38 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.GettingElementsAtPosition.steps.printing_the_range.text"
 msgstr ""
-"As you can see, the result is the same. Try this:\n"
+"Som du ser, blir resultatet det samme. Prøv dette:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 msgid "pages.GettingElementsAtPosition.steps.range_almost_the_same_as_list.text"
-msgstr "`range(4)` is the same thing as `[0, 1, 2, 3]` ... almost. Try `__program__` in the shell."
+msgstr "`range(4)` er det samme som `[0, 1, 2, 3]` ... nesten. Prøv `__program__` i skallet."
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 msgid "pages.GettingElementsAtPosition.steps.range_len.requirements"
-msgstr "Run the same program from the previous step, but replace the second line `indices = [0, 1, 2, 3]` with `indices = range(4)`."
+msgstr "Kjør det samme programmet fra forrige steg, men bytt ut den andre linjen `indices = [0, 1, 2, 3]` med `indices = range(4)`."
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 msgid "pages.GettingElementsAtPosition.steps.range_len.text"
 msgstr ""
-"That's a bit better, but writing out `[0, 1, 2, ...]` isn't great, especially if it gets long.\n"
-"There's a handy function `range` to do that part for you. Replace `[0, 1, 2, 3]` with `range(4)`,\n"
-"i.e. `indices = range(4)`."
+"Det er litt bedre, men å skrive ut `[0, 1, 2, ...]` for hånd er ikke så lurt, spesielt hvis listen blir lang.\n"
+"Det finnes en nyttig funksjon `range` som gjør den jobben for deg. Bytt ut `[0, 1, 2, 3]` med `range(4)`,\n"
+"altså `indices = range(4)`."
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 msgid "pages.GettingElementsAtPosition.steps.range_versus_list.text"
 msgstr ""
-"That's probably a bit surprising. If you're curious, the `0` represents the start of the range.\n"
-"`0` is the default start, so `range(4)` is equal to `range(0, 4)`.\n"
-"`4` is the end of the range, but the end is always excluded, so the last value is `3`.\n"
-"If you're confused now, don't worry about it.\n"
+"Det var kanskje litt overraskende. Hvis du lurer, står `0` for starten på tallrekken.\n"
+"`0` er standard startverdi, så `range(4)` er det samme som `range(0, 4)`.\n"
+"`4` er slutten på tallrekken, men sluttverdien tas aldri med, så den siste verdien er `3`.\n"
+"Ikke bekymre deg hvis det virker litt forvirrende nå.\n"
 "\n"
-"There's a good reason for why `range(4)` is not actually a list - it makes programs faster and more efficient.\n"
-"It's not worth explaining that more right now.\n"
+"Det finnes en god grunn til at `range(4)` ikke egentlig er en liste: det gjør programmer raskere og mer effektive.\n"
+"Vi trenger ikke å gå nærmere inn på det akkurat nå.\n"
 "\n"
-"But you can easily convert it to a list: try `__program__` in the shell."
+"Men du kan enkelt gjøre den om til en liste: prøv `__program__` i skallet."
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 #.     # __code0__:
@@ -773,166 +773,166 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.GettingElementsAtPosition.steps.using_len_first_time.text"
 msgstr ""
-"That's just a demonstration to let you see a range in a more familiar form.\n"
-"You should almost never actually do that.\n"
+"Det var bare for å vise deg en tallrekke i en mer kjent form.\n"
+"Du bør nesten aldri gjøre det i praksis.\n"
 "\n"
-"If you're feeling overwhelmed, don't worry! All you need to know is that `range(n)`\n"
-"is very similar to the list:\n"
+"Hvis du føler at det blir mye på én gang, ta det med ro! Alt du trenger å vite, er at `range(n)`\n"
+"ligner veldig på listen:\n"
 "\n"
 "__code0__\n"
 "\n"
-"By the way, you can get the number of elements in a list (commonly called the *length*) using the `len` function.\n"
-"Try it by running this code:\n"
+"Forresten kan du finne antall elementer i en liste (ofte kalt *lengden*) med funksjonen `len`.\n"
+"Prøv det ved å kjøre denne koden:\n"
 "\n"
 "    __copyable__\n"
 "__code1__"
 
 #. https://futurecoder.io/course/#GettingElementsAtPosition
 msgid "pages.GettingElementsAtPosition.title"
-msgstr "Getting elements at a position, `range()`, and `len()`"
+msgstr "Hente elementer på en posisjon, `range()` og `len()`"
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 msgid "pages.GettingElementsAtPositionExercises.steps.final_text.text"
-msgstr "Magnificent! Take a break, you've earned it!"
+msgstr "Kjempebra! Ta en pause, det har du fortjent!"
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.index_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.index_exercise.hints.0.text"
-msgstr "You will need to look at all the possible indices of `things` and check which one is the answer."
+msgstr "Du må se på alle mulige indekser i `things` og sjekke hvilken av dem som er svaret."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.index_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.index_exercise.hints.1.text"
-msgstr "To look at all possible indices, you will need a loop over `range(len(things))`."
+msgstr "For å gå gjennom alle mulige indekser trenger du en løkke over `range(len(things))`."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.index_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.index_exercise.hints.2.text"
-msgstr "To check if an index is the answer, you will need to use:"
+msgstr "For å sjekke om en indeks er svaret, må du bruke:"
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.index_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.index_exercise.hints.3.text"
-msgstr "- `if`"
+msgstr "- en `if`-setning"
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.index_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.index_exercise.hints.4.text"
-msgstr "- the index in a subscript"
+msgstr "- indeksen til å hente ut elementet (indeksering)"
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.index_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.index_exercise.hints.5.text"
-msgstr "- `==`"
+msgstr "- sammenligningsoperatoren `==`"
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.index_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.index_exercise.hints.6.text"
-msgstr "Since you're looking for the first index, you need to stop the loop once you find one."
+msgstr "Siden du leter etter den første indeksen, må du stoppe løkken så snart du finner den."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.index_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.index_exercise.hints.7.text"
-msgstr "You learned how to stop a loop in the middle recently."
+msgstr "Du lærte nylig hvordan du stopper en løkke midtveis."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.index_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.index_exercise.hints.8.text"
-msgstr "You need to use `break`."
+msgstr "Du må bruke `break`."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.index_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.index_exercise.messages.all_indices.text"
 msgstr ""
-"You're almost there! However, this prints all the indices,\n"
-"not just the first one."
+"Du er nesten i mål! Men dette skriver ut alle indeksene,\n"
+"ikke bare den første."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.index_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.index_exercise.messages.last_index.text"
 msgstr ""
-"You're almost there! However, this prints the *last* index,\n"
-"not the first one."
+"Du er nesten i mål! Men dette skriver ut den *siste* indeksen,\n"
+"ikke den første."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 msgid "pages.GettingElementsAtPositionExercises.steps.index_exercise.text"
 msgstr ""
-"Given a list `things` and a value `to_find`,\n"
-"print the first index of `to_find` in the list, i.e. the lowest number `i` such that\n"
-"`things[i]` is `to_find`. For example, for\n"
+"Gitt en liste `things` og en verdi `to_find`,\n"
+"skriv ut den første indeksen til `to_find` i listen, altså det laveste tallet `i` slik at\n"
+"`things[i]` er lik `to_find`. Hvis du for eksempel har\n"
 "\n"
 "    __no_auto_translate__\n"
 "    things = ['on', 'the', 'way', 'to', 'the', 'store']\n"
 "    to_find = 'the'\n"
 "\n"
-"your program should print `1`.\n"
+"skal programmet ditt skrive ut `1`.\n"
 "\n"
-"You can assume that `to_find` appears at least once."
+"Du kan gå ut fra at `to_find` finnes minst én gang."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_exercise.hints.0.text"
-msgstr "Did you experiment with indexing and `len()` with strings in the shell?"
+msgstr "Prøvde du ut indeksering og `len()` på strenger i skallet?"
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_exercise.hints.1.text"
-msgstr "Forget loops for a moment. How would you print just the first line, which has the first character of each of the two strings?"
+msgstr "Glem løkker et øyeblikk. Hvordan ville du skrevet ut bare den første linjen, som har det første tegnet fra hver av de to strengene?"
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_exercise.hints.2.text"
-msgstr "In the second line you want to print the second character of each string, and so on."
+msgstr "På den andre linjen skal du skrive ut det andre tegnet fra hver streng, og så videre."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_exercise.hints.3.text"
-msgstr "You will need a `for` loop."
+msgstr "Du trenger en `for`-løkke."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_exercise.hints.4.text"
-msgstr "You will need indexing (subscripting)."
+msgstr "Du trenger indeksering."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_exercise.hints.5.text"
-msgstr "You will need `range`."
+msgstr "Du trenger `range`."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_exercise.hints.6.text"
-msgstr "You will need `len`."
+msgstr "Du trenger `len`."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_exercise.hints.7.text"
-msgstr "You will need `+`."
+msgstr "Du trenger `+`."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_exercise.hints.8.text"
-msgstr "You will need to index both strings."
+msgstr "Du må indeksere begge strengene."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_exercise.hints.9.text"
-msgstr "You will need to pass the same index to both strings each time to retrieve matching characters."
+msgstr "Du må bruke den samme indeksen på begge strengene hver gang for å hente tegnene som hører sammen."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_exercise.text"
 msgstr ""
-"Nice!\n"
+"Bra!\n"
 "\n"
-"By the way, indexing and `len()` also work on strings. Try them out in the shell.\n"
+"Forresten fungerer indeksering og `len()` også på strenger. Prøv dem i skallet.\n"
 "\n"
-"Here's another exercise. Given two strings of equal length, e.g:\n"
+"Her er en ny oppgave. Gitt to strenger med lik lengde, for eksempel:\n"
 "\n"
 "    __no_auto_translate__\n"
 "    string1 = 'Hello'\n"
 "    string2 = 'World'\n"
 "\n"
-"print them vertically side by side, with a space between each character:\n"
+"skriv dem ut loddrett ved siden av hverandre, med et mellomrom mellom hvert tegn:\n"
 "\n"
 "    H W\n"
 "    e o\n"
@@ -943,7 +943,7 @@ msgstr ""
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise.hints.0.text"
-msgstr "The solution has the same overall structure and essential elements of the previous solution, but it's significantly longer and will require a few additional ideas and pieces."
+msgstr "Løsningen har den samme grunnstrukturen som den forrige løsningen, men den er en god del lengre og krever noen ekstra ideer og deler."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #.     # __code0__:
@@ -955,49 +955,49 @@ msgstr "The solution has the same overall structure and essential elements of th
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise.hints.1.text"
 msgstr ""
-"In particular, it should still contain something like:\n"
+"Spesielt bør den fortsatt inneholde noe slikt:\n"
 "\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise.hints.2.text"
-msgstr "What should go inside `range()`? Neither `len(string1)` nor `len(string2)` is good enough."
+msgstr "Hva skal stå inni `range()`? Verken `len(string1)` eller `len(string2)` alene er godt nok."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise.hints.3.text"
-msgstr "You want a loop iteration for every character in the longer string."
+msgstr "Du vil ha én runde i løkken for hvert tegn i den lengste strengen."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise.hints.4.text"
-msgstr "That means you need `range(<length of the longest string>)`"
+msgstr "Det betyr at du trenger `range(<length of the longest string>)` (lengden til den lengste strengen)."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise.hints.5.text"
-msgstr "In other words you need to find the biggest of the two values `len(string1)` and `len(string2)`. You've already done an exercise like that."
+msgstr "Med andre ord må du finne den største av de to verdiene `len(string1)` og `len(string2)`. Du har allerede løst en lignende oppgave."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise.hints.6.text"
-msgstr "Once you've sorted out `for i in range(...)`, `i` will sometimes be too big to be a valid index for both strings. You will need to check if it's too big before indexing."
+msgstr "Når du har fått på plass `for i in range(...)`, vil `i` noen ganger være for stor til å være en gyldig indeks for begge strengene. Du må sjekke om den er for stor før du indekserer."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise.hints.7.text"
-msgstr "Remember, the biggest valid index for `string1` is `len(string1) - 1`. `len(string1)` is too big."
+msgstr "Husk at den største gyldige indeksen for `string1` er `len(string1) - 1`. `len(string1)` er for stor."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise.hints.8.text"
-msgstr "You will need two `if` statements, one for each string."
+msgstr "Du trenger to `if`-setninger, én for hver streng."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise.hints.9.text"
-msgstr "You will need to set e.g. `char1 = ' '` when `string1[i]` is not valid."
+msgstr "Du må for eksempel sette `char1 = ' '` når `string1[i]` ikke er gyldig."
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 #.     # __code0__:
@@ -1011,23 +1011,23 @@ msgstr "You will need to set e.g. `char1 = ' '` when `string1[i]` is not valid."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.string2
 msgid "pages.GettingElementsAtPositionExercises.steps.zip_longest_exercise.text"
 msgstr ""
-"Incredible!\n"
+"Supert!\n"
 "\n"
-"Your solution probably looks something like this:\n"
+"Løsningen din ser sannsynligvis omtrent slik ut:\n"
 "\n"
 "__code0__\n"
 "\n"
-"This doesn't work so well if the strings have different lengths.\n"
-"In fact, it goes wrong in different ways depending on whether `string1` or `string2` is longer.\n"
-"Your next challenge is to fix this problem by filling in 'missing' characters with spaces.\n"
+"Dette fungerer ikke så bra hvis strengene har ulik lengde.\n"
+"Faktisk går det galt på ulike måter, avhengig av om `string1` eller `string2` er lengst.\n"
+"Din neste utfordring er å løse dette ved å fylle inn «manglende» tegn med mellomrom.\n"
 "\n"
-"For example, for:\n"
+"For eksempel, for:\n"
 "\n"
 "    __no_auto_translate__\n"
 "    string1 = 'Goodbye'\n"
 "    string2 = 'World'\n"
 "\n"
-"output:\n"
+"utdata:\n"
 "\n"
 "    G W\n"
 "    o o\n"
@@ -1037,13 +1037,13 @@ msgstr ""
 "    y\n"
 "    e\n"
 "\n"
-"and for:\n"
+"og for:\n"
 "\n"
 "    __no_auto_translate__\n"
 "    string1 = 'Hello'\n"
 "    string2 = 'Elizabeth'\n"
 "\n"
-"output:\n"
+"utdata:\n"
 "\n"
 "    H E\n"
 "    e l\n"
@@ -1057,53 +1057,53 @@ msgstr ""
 
 #. https://futurecoder.io/course/#GettingElementsAtPositionExercises
 msgid "pages.GettingElementsAtPositionExercises.title"
-msgstr "Exercises with `range()` and `len()`"
+msgstr "Oppgaver med `range()` og `len()`"
 
 #. https://futurecoder.io/course/#HowToFindInformationWithGoogleAndMore
 msgid "pages.HowToFindInformationWithGoogleAndMore.steps.dir_list.text"
 msgstr ""
-"Perfect!\n"
+"Helt perfekt!\n"
 "\n"
-"It can also be useful to Google things like \"python list tutorial\", e.g. if:\n"
+"Det kan også være nyttig å google ting som «python list tutorial», for eksempel hvis:\n"
 "\n"
-"- Googling a specific method has failed so you want to find it manually.\n"
-"- You're still confused about lists after this course.\n"
-"- It's been a while since you learned about lists and you need a reminder.\n"
-"- You're struggling to solve a problem with lists and you need to go back to basics and strengthen your foundations.\n"
+"- Du ikke fant en bestemt metode ved å google, og vil lete den opp selv.\n"
+"- Du fortsatt er litt usikker på lister etter dette kurset.\n"
+"- Det er lenge siden du lærte om lister og du trenger en oppfriskning.\n"
+"- Du sliter med en oppgave om lister og trenger å gå tilbake til det grunnleggende.\n"
 "\n"
-"There are also ways to find information without any googling. Try `__program__` in the shell."
+"Det finnes også måter å finne informasjon på uten å google. Prøv `__program__` i skallet."
 
 #. https://futurecoder.io/course/#HowToFindInformationWithGoogleAndMore
 msgid "pages.HowToFindInformationWithGoogleAndMore.steps.final_text.text"
-msgstr "`dir()` returns a list of the argument's attributes, which are mostly methods. Many will start with `__` which you can ignore for now - scroll to the end of the list and you'll see some familiar methods."
+msgstr "`dir()` returnerer en liste over argumentets attributter, som stort sett er metoder. Mange starter med `__`, som du kan overse nå. Bla til slutten av listen, så ser du noen kjente metoder."
 
 #. https://futurecoder.io/course/#HowToFindInformationWithGoogleAndMore
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.HowToFindInformationWithGoogleAndMore.steps.list_insert
 msgid "pages.HowToFindInformationWithGoogleAndMore.steps.list_insert.hints.0.text"
-msgstr "Use the words 'python' and 'list' in your search query."
+msgstr "Bruk ordene «python» og «list» i søket ditt."
 
 #. https://futurecoder.io/course/#HowToFindInformationWithGoogleAndMore
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.HowToFindInformationWithGoogleAndMore.steps.list_insert
 msgid "pages.HowToFindInformationWithGoogleAndMore.steps.list_insert.hints.1.text"
-msgstr "Instead of putting the value at the beginning or end, we want to put it ____________?"
+msgstr "I stedet for å legge verdien først eller sist vil vi legge den ____________?"
 
 #. https://futurecoder.io/course/#HowToFindInformationWithGoogleAndMore
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.HowToFindInformationWithGoogleAndMore.steps.list_insert
 msgid "pages.HowToFindInformationWithGoogleAndMore.steps.list_insert.hints.2.text"
-msgstr "'in the middle' or 'at an index' or 'at a particular position'"
+msgstr "«midt i» eller «på en indeks» eller «på en bestemt posisjon» (på engelsk: «in the middle», «at an index»)"
 
 #. https://futurecoder.io/course/#HowToFindInformationWithGoogleAndMore
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.HowToFindInformationWithGoogleAndMore.steps.list_insert
 msgid "pages.HowToFindInformationWithGoogleAndMore.steps.list_insert.hints.3.text"
-msgstr "'python add value at index'"
+msgstr "Søk for eksempel på «python add value at index»."
 
 #. https://futurecoder.io/course/#HowToFindInformationWithGoogleAndMore
 msgid "pages.HowToFindInformationWithGoogleAndMore.steps.list_insert.requirements"
 msgstr ""
-"Run code similar to the three lines above, but change `nums.append(9)` to the right function/method call\n"
-"to put 9 right after the second element (2 in the example `nums = [1, 2, 3, 4, 5]`) instead of at the end.\n"
-"There's only one correct answer for what the middle line should be.\n"
-"You need to search online to figure out which function/method to use and how to use it."
+"Kjør kode som ligner på de tre linjene over, men bytt ut `nums.append(9)` med riktig funksjons- eller metodekall\n"
+"for å sette inn 9 rett etter det andre elementet (2 i eksempelet `nums = [1, 2, 3, 4, 5]`) i stedet for på slutten.\n"
+"Det finnes bare ett riktig svar på hva den midterste linjen skal være.\n"
+"Du må søke på nettet for å finne ut hvilken funksjon eller metode du skal bruke, og hvordan den brukes."
 
 #. https://futurecoder.io/course/#HowToFindInformationWithGoogleAndMore
 #.     # __code0__:
@@ -1117,51 +1117,51 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.nums
 msgid "pages.HowToFindInformationWithGoogleAndMore.steps.list_insert.text"
 msgstr ""
-"Good find! Let's do one more. Consider this program:\n"
+"Bra funnet! La oss ta én til. Se på dette programmet:\n"
 "\n"
 "__code0__\n"
 "\n"
-"This changes `nums` so that it prints:\n"
+"Dette endrer `nums` slik at programmet skriver ut:\n"
 "\n"
 "__code1__\n"
 "\n"
-"But suppose you don't want the 9 to be at the end, you want it to go between the second and third elements, so the output is:\n"
+"Tenk deg at du ikke vil ha 9 på slutten, men mellom det andre og det tredje elementet, slik at utdataene blir:\n"
 "\n"
 "__code2__\n"
 "\n"
-"Replace the middle line `nums.append(9)` with the right function/method call to do that."
+"Bytt ut den midterste linjen `nums.append(9)` med riktig funksjons- eller metodekall for å få til det."
 
 #. https://futurecoder.io/course/#HowToFindInformationWithGoogleAndMore
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.HowToFindInformationWithGoogleAndMore.steps.sum_list
 msgid "pages.HowToFindInformationWithGoogleAndMore.steps.sum_list.hints.0.text"
-msgstr "Use the words 'python' and 'list' in your search query."
+msgstr "Bruk ordene «python» og «list» i søket ditt."
 
 #. https://futurecoder.io/course/#HowToFindInformationWithGoogleAndMore
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.HowToFindInformationWithGoogleAndMore.steps.sum_list
 msgid "pages.HowToFindInformationWithGoogleAndMore.steps.sum_list.hints.1.text"
-msgstr "In one word, what's special about `91` in the list `[21, 55, 4, 91, 62, 49]`?"
+msgstr "Med ett ord: hva er spesielt med `91` i listen `[21, 55, 4, 91, 62, 49]`?"
 
 #. https://futurecoder.io/course/#HowToFindInformationWithGoogleAndMore
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.HowToFindInformationWithGoogleAndMore.steps.sum_list
 msgid "pages.HowToFindInformationWithGoogleAndMore.steps.sum_list.hints.2.text"
-msgstr "'biggest' or 'largest'"
+msgstr "«størst» (på engelsk: «biggest» eller «largest»)"
 
 #. https://futurecoder.io/course/#HowToFindInformationWithGoogleAndMore
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.HowToFindInformationWithGoogleAndMore.steps.sum_list
 msgid "pages.HowToFindInformationWithGoogleAndMore.steps.sum_list.hints.3.text"
-msgstr "'python biggest value in list'"
+msgstr "Søk for eksempel på «python biggest value in list»."
 
 #. https://futurecoder.io/course/#HowToFindInformationWithGoogleAndMore
 msgid "pages.HowToFindInformationWithGoogleAndMore.steps.sum_list.requirements"
 msgstr ""
-"Run code similar to `sum([21, 55, 4, 91, 62, 49])` but replace `sum` with the name of another specific function.\n"
-"There's only one correct answer for which function should be used. You need to search online to figure out which one.\n"
-"It's a commonly used built-in function in Python."
+"Kjør kode som ligner på `sum([21, 55, 4, 91, 62, 49])`, men bytt ut `sum` med navnet på en annen bestemt funksjon.\n"
+"Det finnes bare ett riktig svar på hvilken funksjon som skal brukes. Du må søke på nettet for å finne ut hvilken.\n"
+"Det er en mye brukt innebygd funksjon i Python."
 
 #. https://futurecoder.io/course/#HowToFindInformationWithGoogleAndMore
 msgid "pages.HowToFindInformationWithGoogleAndMore.steps.sum_list.text"
 msgstr ""
-"It's useful to know the functions we just covered, but it's not easy to learn them all, and there's many more. A more important skill is being able to look things up. For example, here are some typical ways you might Google the above functions if you forgot their names:\n"
+"Det er nyttig å kjenne funksjonene vi nettopp har gått gjennom, men det er ikke lett å huske alle, og det finnes mange flere. En enda viktigere ferdighet er å kunne slå opp ting selv. Her er noen typiske søk du kan bruke på Google hvis du glemmer navnene på funksjonene over (ofte får du flest treff på engelsk):\n"
 "\n"
 "- `append`\n"
 "    - python add element to list\n"
@@ -1180,33 +1180,33 @@ msgstr ""
 "    - python get position of element\n"
 "    - python get index of value\n"
 "\n"
-"Let's practice this skill now. Find a function/method that returns the value in a list which is bigger than any other value. For example, given the list `[21, 55, 4, 91, 62, 49]`, it will return `91`. You should write the answer in the shell as a single small expression. For example, if you were looking for the function `sum`, you could write `sum([21, 55, 4, 91, 62, 49])`. Don't solve this manually with a loop. Note that the function you're looking for hasn't been mentioned here before."
+"La oss øve på dette nå. Finn en funksjon eller metode som returnerer den største verdien i en liste. For listen `[21, 55, 4, 91, 62, 49]` skal den for eksempel returnere `91`. Skriv svaret i skallet som ett kort uttrykk. Hvis du for eksempel lette etter funksjonen `sum`, kunne du skrevet `sum([21, 55, 4, 91, 62, 49])`. Ikke løs dette manuelt med en løkke. Legg merke til at funksjonen du leter etter ikke har vært nevnt her før."
 
 #. https://futurecoder.io/course/#HowToFindInformationWithGoogleAndMore
 msgid "pages.HowToFindInformationWithGoogleAndMore.title"
-msgstr "How to Find Information with Google, and more"
+msgstr "Hvordan finne informasjon med Google, og mer"
 
 #. https://futurecoder.io/course/#IntroducingLists
 msgid "pages.IntroducingLists.steps.can_contain_anything.text"
 msgstr ""
-"A list is a *sequence* (an ordered collection/container) of any number of values.\n"
-"The values are often referred to as *elements*.\n"
-"They can be anything: numbers, strings, booleans, even lists! They can also be a mixture of types.\n"
+"En liste er en *sekvens* (en ordnet samling) av et valgfritt antall verdier.\n"
+"Verdiene kalles ofte *elementer*.\n"
+"De kan være hva som helst: tall, strenger, boolske verdier, og til og med lister! De kan også være en blanding av ulike typer.\n"
 "\n"
-"To create a list directly, like above:\n"
+"For å lage en liste direkte, slik som over:\n"
 "\n"
-"1. Write some square brackets: `[]`\n"
-"2. If you don't want an empty list, write some expressions inside to be the elements.\n"
-"3. Put commas (`,`) between elements to separate them.\n"
+"1. Skriv hakeparenteser: `[]`\n"
+"2. Hvis du ikke vil ha en tom liste, skriv uttrykk inni for å lage elementene.\n"
+"3. Sett komma (`,`) mellom elementene for å skille dem.\n"
 "\n"
-"Here's another example of making a list:\n"
+"Her er et annet eksempel på å lage en liste:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingLists
 msgid "pages.IntroducingLists.steps.final_text.text"
 msgstr ""
-"Congratulations! That was very tricky! One solution looks like this:\n"
+"Gratulerer! Den var skikkelig vrien! Én løsning ser slik ut:\n"
 "\n"
 "    __no_auto_translate__\n"
 "    words = ['This', 'is', 'a', 'list']\n"
@@ -1225,53 +1225,53 @@ msgstr ""
 #. https://futurecoder.io/course/#IntroducingLists
 msgid "pages.IntroducingLists.steps.first_list.text"
 msgstr ""
-"It's time to learn about a powerful new type of value called *lists*. Here's an example:\n"
+"Nå skal du lære om en ny og svært nyttig type verdi som heter *lister*. Her er et eksempel:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingLists
 msgid "pages.IntroducingLists.steps.numbers_sum.text"
 msgstr ""
-"As you saw above, lists are *iterable*, meaning you can iterate over them with a `for loop`.\n"
-"Here's a program that adds up all the numbers in a list:\n"
+"Som du så over, er lister *itererbare*. Det betyr at du kan gå gjennom dem med en for-løkke (`for loop`).\n"
+"Her er et program som legger sammen alle tallene i en liste:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum
 msgid "pages.IntroducingLists.steps.strings_sum.hints.0.text"
-msgstr "This is very similar to the exercises you've done building up strings character by character."
+msgstr "Dette ligner veldig på oppgavene du har gjort der du bygget opp strenger tegn for tegn."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum
 msgid "pages.IntroducingLists.steps.strings_sum.hints.1.text"
-msgstr "The solution is very similar to the program that adds numbers."
+msgstr "Løsningen ligner veldig på programmet som legger sammen tall."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum
 msgid "pages.IntroducingLists.steps.strings_sum.hints.2.text"
-msgstr "In fact, what happens if you try running that program with a list of strings?"
+msgstr "Hva skjer egentlig hvis du prøver å kjøre det programmet med en liste med strenger?"
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum
 msgid "pages.IntroducingLists.steps.strings_sum.hints.3.text"
-msgstr "The problem is that 0. You can't add 0 to a string because numbers and strings are incompatible."
+msgstr "Problemet er tallet 0. Du kan ikke legge sammen 0 og en streng, fordi tall og strenger ikke passer sammen."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum
 msgid "pages.IntroducingLists.steps.strings_sum.hints.4.text"
-msgstr "Is there a similar concept among strings to 0? A blank initial value?"
+msgstr "Finnes det noe tilsvarende 0 for strenger? En tom startverdi?"
 
 #. https://futurecoder.io/course/#IntroducingLists
 msgid "pages.IntroducingLists.steps.strings_sum.text"
 msgstr ""
-"Now modify the program so that it can add up a list of strings instead of numbers.\n"
-"For example, given:\n"
+"Endre nå programmet slik at det kan sette sammen en liste med strenger i stedet for tall.\n"
+"Hvis du for eksempel har:\n"
 "\n"
 "    __no_auto_translate__\n"
 "    words = ['This', 'is', 'a', 'list']\n"
 "\n"
-"it should print:\n"
+"skal programmet skrive ut:\n"
 "\n"
 "    __no_auto_translate__\n"
 "    Thisisalist"
@@ -1279,134 +1279,134 @@ msgstr ""
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.0.text"
-msgstr "This is similar to the previous exercise. You can start with your solution from that."
+msgstr "Denne oppgaven ligner på den forrige. Du kan ta utgangspunkt i løsningen din derfra."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.1.text"
-msgstr "This exercise doesn't require anything fancy and the final solution can be quite simple. But it's tricky to get it right and you need to think about the approach carefully."
+msgstr "Denne oppgaven krever ingenting avansert, og løsningen kan være ganske enkel. Men det er litt vrient å få den riktig, så tenk nøye gjennom fremgangsmåten."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.10.text"
-msgstr "You *can* write a program that checks if you're in the *first* iteration of a loop."
+msgstr "Du *kan* skrive et program som sjekker om du er i den *første* runden av en løkke."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.11.text"
-msgstr "Just make a boolean variable to keep track of this. No need for any comparison operators or numbers."
+msgstr "Lag bare en boolsk variabel for å holde styr på dette. Du trenger ingen sammenligningsoperatorer eller tall."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.12.text"
-msgstr "We looked at programs that did something like this [here](#UnderstandingProgramsWithSnoop)."
+msgstr "Vi så på programmer som gjorde noe lignende [her](#UnderstandingProgramsWithSnoop)."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.13.text"
-msgstr "So if you only skip adding the separator in the first iteration, you will have `n - 1` separators. Now you just need to think carefully about how to make sure the separators are in the right place."
+msgstr "Hvis du bare hopper over å legge til skilletegnet i den første runden, får du `n - 1` skilletegn. Nå må du bare tenke nøye gjennom hvordan du sikrer at skilletegnene havner på riktig plass."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.14.text"
-msgstr "Forgetting the loop for a moment, you need to add the following to the string in this order: the first word, the separator, the second word, the separator, the third word, etc."
+msgstr "Glem løkken et øyeblikk. Du må legge til disse delene i strengen i denne rekkefølgen: det første ordet, skilletegnet, det andre ordet, skilletegnet, det tredje ordet, og så videre."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.15.text"
-msgstr "That means that in the first iteration, you just add the first word. In the second iteration, you add the separator, then the second word. In the third iteration, you add the separator, then the third word. And so on."
+msgstr "Det betyr at i første runde legger du bare til det første ordet. I andre runde legger du til skilletegnet, og så det andre ordet. I tredje runde legger du til skilletegnet, og så det tredje ordet. Og slik fortsetter det."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.16.text"
-msgstr "So inside your loop, add the separator first, add the word after."
+msgstr "Inne i løkken legger du altså til skilletegnet først, og ordet etterpå."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.17.text"
-msgstr "Skip adding the separator in the first iteration by checking a boolean variable."
+msgstr "Hopp over å legge til skilletegnet i første runde ved å sjekke en boolsk variabel."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.18.text"
-msgstr "Create the boolean variable before the loop, then change it inside the loop."
+msgstr "Lag den boolske variabelen før løkken, og endre den inne i løkken."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.19.text"
-msgstr "Only change it in the loop after checking it, or you won't be able to skip the first iteration."
+msgstr "Endre den i løkken først etter at du har sjekket den, ellers klarer du ikke å hoppe over den første runden."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.2.text"
-msgstr "In each iteration, in addition to a word in the list, you also have to add the separator."
+msgstr "I hver runde må du legge til både et ord fra listen og skilletegnet."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.3.text"
-msgstr "But you don't want to add the separator after adding the last word in the list."
+msgstr "Men du vil ikke legge til skilletegnet etter det siste ordet i listen."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.4.text"
-msgstr "Unfortunately there is no \"subtraction\" with strings; you can't add the last separator then remove it."
+msgstr "Dessverre finnes det ingen «subtraksjon» for strenger, så du kan ikke legge til det siste skilletegnet og fjerne det etterpå."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.5.text"
-msgstr "Let's back up. The final result should contain each word, and `n - 1` separators, where `n` is the number of words."
+msgstr "La oss ta et steg tilbake. Sluttresultatet skal inneholde hvert ord og `n - 1` skilletegn, der `n` er antall ord."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.6.text"
-msgstr "So you want to add a separator in every iteration except one."
+msgstr "Du vil altså legge til et skilletegn i hver runde, unntatt én."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.7.text"
-msgstr "You can skip adding the separator in one particular iteration using an `if` statement."
+msgstr "Du kan hoppe over å legge til skilletegnet i én bestemt runde ved hjelp av en `if`-setning."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.8.text"
-msgstr "Later on you will learn a way to iterate over a list and check if you're in the last iteration, but right now you have no way of doing that."
+msgstr "Senere vil du lære hvordan du kan gå gjennom en liste og sjekke om du er i den siste runden, men foreløpig har du ingen måte å gjøre det på."
 
 #. https://futurecoder.io/course/#IntroducingLists
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.hints.9.text"
-msgstr "However, the iteration you skip doesn't have to be the last one!"
+msgstr "Men runden du hopper over, trenger ikke å være den siste!"
 
 #. https://futurecoder.io/course/#IntroducingLists
 msgid "pages.IntroducingLists.steps.strings_sum_bonus.text"
 msgstr ""
-"Excellent!\n"
+"Flott!\n"
 "\n"
-"If you'd like, you can just continue to the [next page](#BuildingNewLists) now.\n"
+"Hvis du vil, kan du bare gå videre til [neste side](#BuildingNewLists) nå.\n"
 "\n"
-"For an optional bonus challenge: extend the program to insert a separator string *between* each word.\n"
-"For example, given\n"
+"Her er en frivillig bonusoppgave: utvid programmet slik at det setter inn en skilletegnstreng *mellom* hvert ord.\n"
+"Hvis du for eksempel har\n"
 "\n"
 "    __no_auto_translate__\n"
 "    words = ['This', 'is', 'a', 'list']\n"
 "    separator = ' - '\n"
 "\n"
-"it would output:\n"
+"skal programmet skrive ut:\n"
 "\n"
 "    __no_auto_translate__\n"
 "    This - is - a - list"
 
 #. https://futurecoder.io/course/#IntroducingLists
 msgid "pages.IntroducingLists.title"
-msgstr "Introducing Lists"
+msgstr "Introduksjon til lister"
 
 #. https://futurecoder.io/course/#ModifyingWhileIterating
 msgid "pages.ModifyingWhileIterating.steps.final_text.text"
 msgstr ""
-"To reiterate, ***never modify something while you iterate over it***. Your options are:\n"
+"For å gjenta hovedregelen: ***endre aldri noe mens du går gjennom det i en løkke***. Alternativene dine er:\n"
 "\n"
-"- Modify a copy\n"
-"- Iterate over a copy\n"
-"- Don't modify anything, make a new version instead."
+"- Endre en kopi\n"
+"- Gå gjennom en kopi i løkken\n"
+"- Ikke endre noe, lag en ny versjon i stedet."
 
 #. https://futurecoder.io/course/#ModifyingWhileIterating
 #.     # __code1__:
@@ -1417,15 +1417,15 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.numbers
 msgid "pages.ModifyingWhileIterating.steps.make_copy.requirements"
 msgstr ""
-"Run the same program as above, but change the second line:\n"
+"Kjør det samme programmet som over, men endre den andre linjen:\n"
 "\n"
 "__code0__\n"
 "\n"
-"to:\n"
+"til:\n"
 "\n"
 "__code1__\n"
 "\n"
-"i.e. add `.copy()` after `numbers` but before `:`."
+"altså legg til `.copy()` etter `numbers`, men før `:`."
 
 #. https://futurecoder.io/course/#ModifyingWhileIterating
 #.     # __code0__:
@@ -1434,39 +1434,39 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.numbers
 msgid "pages.ModifyingWhileIterating.steps.make_copy.text"
 msgstr ""
-"But it turns out this does nearly the same thing - it doesn't end in an error, but it still doesn't remove 7 or 3.\n"
-"This happens for the same reason - iterating over a list still goes through the indices under the hood.\n"
+"Men det viser seg at dette gjør nesten det samme: det ender ikke med en feil, men det fjerner fortsatt ikke 7 eller 3.\n"
+"Det skjer av samme grunn: å gå gjennom en liste bruker fortsatt indeksene i bakgrunnen.\n"
 "\n"
-"The lesson here is to ***never modify something while you iterate over it***. Keep mutation and looping separate.\n"
+"Lærdommen her er: ***endre aldri noe mens du går gjennom det i en løkke***. Hold endring og løkker adskilt.\n"
 "\n"
-"The good news is that there are many ways to solve this. You can instead just loop over a copy, as in:\n"
+"Den gode nyheten er at det finnes mange måter å løse dette på. Du kan for eksempel bare gå gjennom en kopi i løkken, slik:\n"
 "\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#ModifyingWhileIterating
 msgid "pages.ModifyingWhileIterating.steps.make_copy2.text"
 msgstr ""
-"Now the list being modified and the list being iterated over are separate objects, even if they start out with equal contents.\n"
+"Nå er listen som endres og listen vi går gjennom to forskjellige objekter, selv om de starter med likt innhold.\n"
 "\n"
-"Similarly, you could loop over the original and modify a copy:\n"
+"På samme måte kan du gå gjennom originalen og endre en kopi:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#ModifyingWhileIterating
 msgid "pages.ModifyingWhileIterating.steps.make_new_list.text"
 msgstr ""
-"Or you could build up a new list from scratch. In this case, we've already done a similar thing in an exercise:\n"
+"Eller du kan bygge opp en ny liste fra bunnen av. Det har vi faktisk allerede gjort i en tidligere oppgave:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#ModifyingWhileIterating
 msgid "pages.ModifyingWhileIterating.steps.remove_instead_of_pop.text"
 msgstr ""
-"As it runs, it clearly skips even looking at 7 or 3 and doesn't remove them, and at the end it fails when it tries to access an index that's too high. Can you see why this happens?\n"
+"Når programmet kjører, hopper det rett over 7 og 3 uten å sjekke dem og uten å fjerne dem. Til slutt feiler det når det prøver å hente en indeks som er for høy. Ser du hvorfor dette skjer?\n"
 "\n"
-"The index variable `i` runs through the usual values 0, 1, 2, ... as it's supposed to, but as the list changes those are no longer the positions we want. For example in the first iteration `i` is 0 and `number` is 10, which gets removed. This shifts the rest of the numbers left one position, so now 7 is in position 0. But then in the next iteration `i` is 1, and `numbers[i]` is 8. 7 got skipped.\n"
+"Indeksvariabelen `i` går gjennom de vanlige verdiene 0, 1, 2, ... slik den skal, men når listen endrer seg, er ikke det lenger de posisjonene vi ønsker. I første runde er for eksempel `i` lik 0 og `number` lik 10, som blir fjernet. Da flytter resten av tallene seg én plass til venstre, slik at 7 nå ligger på posisjon 0. I neste runde er `i` lik 1, og `numbers[i]` er 8. Dermed ble 7 hoppet over.\n"
 "\n"
-"We could try writing the program to use `remove` instead of `pop` so we don't have to use indices. It even looks nicer this way.\n"
+"Vi kan prøve å skrive programmet med `remove` i stedet for `pop`, så vi slipper å bruke indekser. Det ser til og med ryddigere ut.\n"
 "\n"
 "__program_indented__"
 
@@ -1476,46 +1476,46 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.ModifyingWhileIterating.steps.run_broken_with_python_tutor.text"
 msgstr ""
-"Consider this program. It loops through a list of numbers and removes the ones smaller than 10. Or at least, it tries to.\n"
-"Run it with Python Tutor.\n"
+"Se på dette programmet. Det går gjennom en liste med tall og fjerner de som er mindre enn 10. Eller, det prøver i hvert fall.\n"
+"Kjør det med Python Tutor.\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"(remember that `numbers.pop(i)` removes the element from `numbers` at index `i`)"
+"(husk at `numbers.pop(i)` fjerner elementet fra `numbers` på indeks `i`)"
 
 #. https://futurecoder.io/course/#ModifyingWhileIterating
 msgid "pages.ModifyingWhileIterating.title"
-msgstr "Modifying While Iterating"
+msgstr "Endre mens du går gjennom en liste"
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.average_exercise
 msgid "pages.MoreListFunctionsAndMethods.steps.average_exercise.hints.0.text"
-msgstr "Your solution should have exactly three statements: `x = [15, 12, -6, 3]`, `y = ` followed by one line copied exactly from the list, and `print(y)`."
+msgstr "Løsningen din skal ha nøyaktig tre setninger: `x = [15, 12, -6, 3]`, `y = ` etterfulgt av én linje kopiert nøyaktig fra listen, og `print(y)`."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.average_exercise
 msgid "pages.MoreListFunctionsAndMethods.steps.average_exercise.hints.1.text"
-msgstr "If you're not sure, look up how to calculate the average/mean."
+msgstr "Hvis du er usikker, slå opp hvordan man regner ut gjennomsnittet."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.average_exercise
 msgid "pages.MoreListFunctionsAndMethods.steps.average_exercise.hints.2.text"
-msgstr "To calculate the average of numbers in `x` we need two things."
+msgstr "For å regne ut gjennomsnittet av tallene i `x` trenger vi to ting."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.average_exercise
 msgid "pages.MoreListFunctionsAndMethods.steps.average_exercise.hints.3.text"
-msgstr "Which two functions/methods give you those two things?"
+msgstr "Hvilke to funksjoner eller metoder gir deg disse to tingene?"
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.average_exercise
 msgid "pages.MoreListFunctionsAndMethods.steps.average_exercise.hints.4.text"
-msgstr "How do you combine those two things to calculate the average?"
+msgstr "Hvordan kombinerer du de to tingene for å regne ut gjennomsnittet?"
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 msgid "pages.MoreListFunctionsAndMethods.steps.average_exercise.requirements"
-msgstr "Copy the three lines above, then replace `(insert_one_line_from_above)` with exactly one line from the long list of lines above. The middle line should still start with `y = `."
+msgstr "Kopier de tre linjene over, og bytt ut `(insert_one_line_from_above)` med nøyaktig én linje fra den lange listen over. Den midterste linjen skal fortsatt starte med `y = `."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #.     # __code0__:
@@ -1525,42 +1525,42 @@ msgstr "Copy the three lines above, then replace `(insert_one_line_from_above)` 
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.insert_one_line_from_above
 msgid "pages.MoreListFunctionsAndMethods.steps.average_exercise.text"
 msgstr ""
-"Excellent work! For the next exercise, start with this incomplete program:\n"
+"Kjempebra jobbet! I neste oppgave starter du med dette ufullstendige programmet:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"Replace the part after `y = ` with one line from the list above.\n"
-"The final program should print the average (technically the *mean*) of the numbers in `x`."
+"Bytt ut delen etter `y = ` med én linje fra listen over.\n"
+"Det ferdige programmet skal skrive ut gjennomsnittet av tallene i `x`."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.count_in_sorted_sum
 msgid "pages.MoreListFunctionsAndMethods.steps.count_in_sorted_sum.hints.0.text"
-msgstr "Your solution should have exactly three statements: `x = ['a', 'b', 'c']`, `y = ` followed by one line copied exactly from the list, and `print(y)`."
+msgstr "Løsningen din skal ha nøyaktig tre setninger: `x = ['a', 'b', 'c']`, `y = ` etterfulgt av én linje kopiert nøyaktig fra listen, og `print(y)`."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.count_in_sorted_sum
 msgid "pages.MoreListFunctionsAndMethods.steps.count_in_sorted_sum.hints.1.text"
-msgstr "When is `1 in x` True?"
+msgstr "Når er `1 in x` sann?"
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.count_in_sorted_sum
 msgid "pages.MoreListFunctionsAndMethods.steps.count_in_sorted_sum.hints.2.text"
-msgstr "When `1` is in `x`!"
+msgstr "Når `1` finnes i `x`!"
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.count_in_sorted_sum
 msgid "pages.MoreListFunctionsAndMethods.steps.count_in_sorted_sum.hints.3.text"
-msgstr "Could be that `1` is in `x` once, or twice, or three times..."
+msgstr "Det kan være at `1` finnes i `x` én gang, to ganger, eller tre ganger..."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.count_in_sorted_sum
 msgid "pages.MoreListFunctionsAndMethods.steps.count_in_sorted_sum.hints.4.text"
-msgstr "...but not zero times!"
+msgstr "...men ikke null ganger!"
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 msgid "pages.MoreListFunctionsAndMethods.steps.count_in_sorted_sum.requirements"
-msgstr "Copy the three lines above, then replace `1 in x` with exactly one line from the long list of lines above. The middle line should still start with `y = `. The line you choose should have the same effect as `1 in x`, so that the program prints `True`."
+msgstr "Kopier de tre linjene over, og bytt ut `1 in x` med nøyaktig én linje fra den lange listen over. Den midterste linjen skal fortsatt starte med `y = `. Linjen du velger skal ha samme effekt som `1 in x`, slik at programmet skriver ut `True`."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #.     # __code0__:
@@ -1587,22 +1587,22 @@ msgstr "Copy the three lines above, then replace `1 in x` with exactly one line 
 #.     print(y)
 msgid "pages.MoreListFunctionsAndMethods.steps.count_in_sorted_sum.text"
 msgstr ""
-"You may recognise some of these from your exercises. I assure you that those exercises were not pointless,\n"
-"as you've now learned valuable fundamental skills. For example, you can use `in` to check if a list contains 5,\n"
-"but there's no similarly easy way to check for a number bigger than 5.\n"
+"Du kjenner kanskje igjen noen av disse fra oppgavene dine. Jeg lover at de oppgavene ikke var bortkastet,\n"
+"for nå har du lært viktige grunnferdigheter. Du kan for eksempel bruke `in` for å sjekke om en liste inneholder 5,\n"
+"men det finnes ingen tilsvarende enkel måte å sjekke etter et tall som er større enn 5.\n"
 "\n"
-"Now you will solve another set of four exercises involving these new concepts.\n"
-"Again, correct and incorrect lines of code are mixed together,\n"
-"and you must choose the correct line from the list.\n"
+"Nå skal du løse fire nye oppgaver som bruker disse begrepene.\n"
+"Også denne gangen er riktige og gale kodelinjer blandet sammen,\n"
+"og du må velge riktig linje fra listen.\n"
 "\n"
 "__code0__\n"
 "\n"
-"Here is a program:\n"
+"Her er et program:\n"
 "\n"
 "    __copyable__\n"
 "__code1__\n"
 "\n"
-"Replace the part `1 in x` (leave in the `y = `) with one line from the list above that does the same thing."
+"Bytt ut delen `1 in x` (behold `y = `) med én linje fra listen over som gjør det samme."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #.     # __code0__:
@@ -1611,17 +1611,17 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.value
 msgid "pages.MoreListFunctionsAndMethods.steps.count_predict_exercise.text"
 msgstr ""
-"**`count`**: Returns the number of times the argument appears in the list using the syntax\n"
+"**`count`**: Returnerer antall ganger argumentet forekommer i listen med syntaksen\n"
 "\n"
 "__code0__\n"
 "\n"
-"For example run this line in the shell:\n"
+"Kjør for eksempel denne linjen i skallet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 msgid "pages.MoreListFunctionsAndMethods.steps.final_text.text"
-msgstr "Congratulations! You are now a master of list methods and functions!"
+msgstr "Gratulerer! Nå mestrer du metoder og funksjoner for lister!"
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #.     # __code0__:
@@ -1630,42 +1630,42 @@ msgstr "Congratulations! You are now a master of list methods and functions!"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.value
 msgid "pages.MoreListFunctionsAndMethods.steps.in_predict_exercise.text"
 msgstr ""
-"**`in`**: A comparison operator that checks if a value is in a list, using the syntax\n"
+"**`in`**: En sammenligningsoperator som sjekker om en verdi finnes i en liste, med syntaksen\n"
 "\n"
 "__code0__\n"
 "\n"
-"For example run this program:\n"
+"Kjør for eksempel dette programmet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.second_smallest_in_list_exercise
 msgid "pages.MoreListFunctionsAndMethods.steps.second_smallest_in_list_exercise.hints.0.text"
-msgstr "Your solution should have exactly three statements: `x = [12, -6, 2, -1, 3]`, `y = ` followed by one line copied exactly from the list, and `print(y)`."
+msgstr "Løsningen din skal ha nøyaktig tre setninger: `x = [12, -6, 2, -1, 3]`, `y = ` etterfulgt av én linje kopiert nøyaktig fra listen, og `print(y)`."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.second_smallest_in_list_exercise
 msgid "pages.MoreListFunctionsAndMethods.steps.second_smallest_in_list_exercise.hints.1.text"
-msgstr "The numbers in `x` seem to be all out of order. Can you do something about that?"
+msgstr "Tallene i `x` står i tilfeldig rekkefølge. Kan du gjøre noe med det?"
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.second_smallest_in_list_exercise
 msgid "pages.MoreListFunctionsAndMethods.steps.second_smallest_in_list_exercise.hints.2.text"
-msgstr "If you figured that part out, try using that function in the shell to play around with it."
+msgstr "Hvis du fant ut av den delen, prøv funksjonen i skallet og lek deg litt med den."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.second_smallest_in_list_exercise
 msgid "pages.MoreListFunctionsAndMethods.steps.second_smallest_in_list_exercise.hints.3.text"
-msgstr "How would you use that function to get the smallest value in a list? What about the biggest?"
+msgstr "Hvordan ville du brukt den funksjonen til å finne den minste verdien i en liste? Hva med den største?"
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.second_smallest_in_list_exercise
 msgid "pages.MoreListFunctionsAndMethods.steps.second_smallest_in_list_exercise.hints.4.text"
-msgstr "After that, how can you get the *second* smallest value?"
+msgstr "Hvordan kan du deretter hente ut den *nest* minste verdien?"
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 msgid "pages.MoreListFunctionsAndMethods.steps.second_smallest_in_list_exercise.requirements"
-msgstr "Copy the three lines above, then replace `(insert_one_line_from_above)` with exactly one line from the long list of lines above. The middle line should still start with `y = `."
+msgstr "Kopier de tre linjene over, og bytt ut `(insert_one_line_from_above)` med nøyaktig én linje fra den lange listen over. Den midterste linjen skal fortsatt starte med `y = `."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #.     # __code0__:
@@ -1675,13 +1675,13 @@ msgstr "Copy the three lines above, then replace `(insert_one_line_from_above)` 
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.insert_one_line_from_above
 msgid "pages.MoreListFunctionsAndMethods.steps.second_smallest_in_list_exercise.text"
 msgstr ""
-"Excellent. And the last one:\n"
+"Flott. Og her er den siste:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"Replace the part after `y = ` with one line from the list above.\n"
-"The final program should print the *second smallest value* in `x`."
+"Bytt ut delen etter `y = ` med én linje fra listen over.\n"
+"Det ferdige programmet skal skrive ut den *nest minste verdien* i `x`."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #.     # __code0__:
@@ -1689,13 +1689,13 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.some_list
 msgid "pages.MoreListFunctionsAndMethods.steps.sorted_predict_exercise.text"
 msgstr ""
-"Here are a few more useful functions/methods.\n"
+"Her er noen flere nyttige funksjoner og metoder.\n"
 "\n"
-"**`sorted`**: Takes an iterable and returns a list of the elements in order from smallest to largest, using the syntax\n"
+"**`sorted`**: Tar noe itererbart og returnerer en liste med elementene sortert fra minst til størst, med syntaksen\n"
 "\n"
 "__code0__\n"
 "\n"
-"For example run this line in the shell:\n"
+"Kjør for eksempel denne linjen i skallet:\n"
 "\n"
 "__program_indented__"
 
@@ -1705,37 +1705,37 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.some_list
 msgid "pages.MoreListFunctionsAndMethods.steps.sum_predict_exercise.text"
 msgstr ""
-"**`sum`**: Add up an iterable of numbers using the syntax\n"
+"**`sum`**: Legger sammen tallene i en liste eller annen sekvens med syntaksen\n"
 "\n"
 "__code0__\n"
 "\n"
-"For example run this line in the shell:\n"
+"Kjør for eksempel denne linjen i skallet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.sum_range_exercise
 msgid "pages.MoreListFunctionsAndMethods.steps.sum_range_exercise.hints.0.text"
-msgstr "Your solution should have exactly three statements: `x = 100`, `y = ` followed by one line copied exactly from the list, and `print(y)`."
+msgstr "Løsningen din skal ha nøyaktig tre setninger: `x = 100`, `y = ` etterfulgt av én linje kopiert nøyaktig fra listen, og `print(y)`."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.sum_range_exercise
 msgid "pages.MoreListFunctionsAndMethods.steps.sum_range_exercise.hints.1.text"
-msgstr "What function/method can be used to add up things?"
+msgstr "Hvilken funksjon eller metode kan brukes til å legge sammen tall?"
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.sum_range_exercise
 msgid "pages.MoreListFunctionsAndMethods.steps.sum_range_exercise.hints.2.text"
-msgstr "Which function/method gives us the numbers `1, 2, 3, ..., x`?"
+msgstr "Hvilken funksjon eller metode gir oss tallene `1, 2, 3, ..., x`?"
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.sum_range_exercise
 msgid "pages.MoreListFunctionsAndMethods.steps.sum_range_exercise.hints.3.text"
-msgstr "You have to make a small tweak, otherwise that last number `x` will be left out."
+msgstr "Du må gjøre en liten justering, ellers blir det siste tallet `x` utelatt."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 msgid "pages.MoreListFunctionsAndMethods.steps.sum_range_exercise.requirements"
-msgstr "Copy the three lines above, then replace `(insert_one_line_from_above)` with exactly one line from the long list of lines above. The middle line should still start with `y = `."
+msgstr "Kopier de tre linjene over, og bytt ut `(insert_one_line_from_above)` med nøyaktig én linje fra den lange listen over. Den midterste linjen skal fortsatt starte med `y = `."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #.     # __code0__:
@@ -1745,17 +1745,17 @@ msgstr "Copy the three lines above, then replace `(insert_one_line_from_above)` 
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.insert_one_line_from_above
 msgid "pages.MoreListFunctionsAndMethods.steps.sum_range_exercise.text"
 msgstr ""
-"Good job! For the next exercise, start with this incomplete program:\n"
+"Godt jobbet! I neste oppgave starter du med dette ufullstendige programmet:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"Replace the part after `y = ` with one line from the list above.\n"
-"The final program should print the result of adding up all the numbers from `1` to `x` inclusive, i.e. `1 + 2 + 3 + ... + x`."
+"Bytt ut delen etter `y = ` med én linje fra listen over.\n"
+"Det ferdige programmet skal skrive ut summen av alle tallene fra og med `1` til og med `x`, altså `1 + 2 + 3 + ... + x`."
 
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 msgid "pages.MoreListFunctionsAndMethods.title"
-msgstr "More List Functions and Methods"
+msgstr "Flere funksjoner og metoder for lister"
 
 #. https://futurecoder.io/course/#StringMethodsUnderstandingMutation
 #.     # __code0__:
@@ -1764,9 +1764,9 @@ msgstr "More List Functions and Methods"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.word
 msgid "pages.StringMethodsUnderstandingMutation.steps.final_text.text"
 msgstr ""
-"Observe that `sentence.upper()` does not change the original `sentence`.\n"
+"Legg merke til at `sentence.upper()` ikke endrer den opprinnelige `sentence`.\n"
 "\n"
-"You can also use `word.lower()` immediately in a larger expression, e.g.\n"
+"Du kan også bruke `word.lower()` direkte i et større uttrykk, for eksempel:\n"
 "\n"
 "__code0__"
 
@@ -1776,22 +1776,22 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.StringMethodsUnderstandingMutation.steps.mutation_string_append.text"
 msgstr ""
-"Again these two methods also work on strings similar to how they work on lists.\n"
-"`index` returns the *beginning index* of the search word `'the'` in the longer string\n"
-"`'feed the dog and the cat'`, which is `5`.\n"
+"Disse to metodene fungerer også på strenger på samme måte som på lister.\n"
+"`index` returnerer *startindeksen* til søkeordet `'the'` i den lengre strengen\n"
+"`'feed the dog and the cat'`, som er `5`.\n"
 "\n"
 "|  0   |  1   |  2   |  3   |  4   | **5** |  6   |  7   |  8   | ...  |\n"
 "| :--: | :--: | :--: | :--: | :--: | :---: | :--: | :--: | :--: | :--: |\n"
 "|  f   |  e   |  e   |  d   |      | **t** |  h   |  e   |      | ...  |\n"
 "\n"
-"Note that in most cases, methods which *modify a list in place* (`append`, `insert`, `remove`) merely return `None`,\n"
-"while the remaining functions/methods return a new useful value without changing the original argument.\n"
-"The only exception is the `pop` method.\n"
+"Legg merke til at metoder som *endrer en liste direkte* (`append`, `insert`, `remove`), vanligvis bare returnerer `None`,\n"
+"mens de andre funksjonene og metodene returnerer en ny, nyttig verdi uten å endre det opprinnelige argumentet.\n"
+"Det eneste unntaket er metoden `pop`.\n"
 "\n"
-"Modifying a value directly is called *mutation* - types of values which can be mutated are *mutable*,\n"
-"while those that can't are *immutable*. Lists are mutable.\n"
-"Strings are immutable - they don't have any methods like `append` or even subscript assignment.\n"
-"See for yourself:\n"
+"Å endre en verdi direkte kalles *mutasjon*. Datatyper som kan endres direkte, er *muterbare* (mutable),\n"
+"mens de som ikke kan endres, er *ikke-muterbare* (immutable). Lister er muterbare.\n"
+"Strenger er ikke-muterbare: de har ingen metoder som `append`, og heller ikke indekstilordning.\n"
+"Se selv:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -1802,8 +1802,8 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.StringMethodsUnderstandingMutation.steps.string_count_index.text"
 msgstr ""
-"`in` works on strings like it does on lists! The command returned `True` because `the` occurs in `feed the dog and the cat` as a *substring*.\n"
-"How about `count` and `index`?\n"
+"`in` fungerer på strenger akkurat som på lister! Uttrykket returnerte `True` fordi `the` finnes i `feed the dog and the cat` som en *delstreng*.\n"
+"Hva med `count` og `index`?\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -1814,9 +1814,9 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.StringMethodsUnderstandingMutation.steps.string_in_step.text"
 msgstr ""
-"You've already seen that `len` and subscripting work with strings, a bit as if strings are lists of characters.\n"
-"Strings also support some of the new methods we've learned, not just for characters but for any substring.\n"
-"For example, try the following:\n"
+"Du har allerede sett at `len` og indeksering fungerer på strenger, litt som om strenger er lister med tegn.\n"
+"Strenger støtter også noen av de nye metodene vi har lært, ikke bare for enkelttegn, men for hvilken som helst delstreng.\n"
+"Prøv for eksempel dette:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -1830,26 +1830,26 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.word
 msgid "pages.StringMethodsUnderstandingMutation.steps.string_lower_upper.text"
 msgstr ""
-"You simply can't change a string - you can only create new strings and use those instead.\n"
-"That means that this is a useless statement on its own:\n"
+"Du kan rett og slett ikke endre en streng. Du kan bare lage nye strenger og bruke dem i stedet.\n"
+"Det betyr at denne setningen ikke gjør noe nyttig alene:\n"
 "\n"
 "__code0__\n"
 "\n"
-"The string referred to by `word` isn't modified, instead `word.lower()` returned a new string which was immediately discarded.\n"
-"If you want to change the value that `word` refers to, you have to assign a new value to the variable:\n"
+"Strengen som `word` viser til, blir ikke endret. I stedet returnerte `word.lower()` en ny streng som ble kastet med en gang.\n"
+"Hvis du vil endre verdien som `word` viser til, må du tilordne en ny verdi til variabelen:\n"
 "\n"
 "    __copyable__\n"
 "__code1__"
 
 #. https://futurecoder.io/course/#StringMethodsUnderstandingMutation
 msgid "pages.StringMethodsUnderstandingMutation.title"
-msgstr "String Methods and Immutability"
+msgstr "Strengmetoder og uforanderlighet"
 
 #. https://futurecoder.io/course/#UnderstandingProgramsWithPythonTutor
 msgid "pages.UnderstandingProgramsWithPythonTutor.steps.final_text.text"
 msgstr ""
-"Note that the code runs twice separately: once here, once on pythontutor.com.\n"
-"Depending on your program, the two runs may produce different results."
+"Legg merke til at koden kjøres to ganger hver for seg: én gang her, og én gang på pythontutor.com.\n"
+"Avhengig av programmet ditt kan de to kjøringene gi ulike resultater."
 
 #. https://futurecoder.io/course/#UnderstandingProgramsWithPythonTutor
 #.     # __code0__:
@@ -1857,18 +1857,18 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.UnderstandingProgramsWithPythonTutor.steps.run_with_python_tutor.text"
 msgstr ""
-"It's time to learn about another tool to explore programs.\n"
-"Copy the code below into the editor and then click the new \"Python Tutor\" button.\n"
-"The button opens a new tab with a visualisation from [pythontutor.com](http://pythontutor.com).\n"
-"There you can navigate through the program step by step with the \"Prev\" or \"Next\" buttons, or drag\n"
-"the slider left or right. You can also see the values of variables on the right.\n"
+"Nå skal du lære om et annet verktøy for å utforske programmer.\n"
+"Kopier koden under inn i editoren, og klikk på den nye «Python Tutor»-knappen.\n"
+"Knappen åpner en ny fane med en visualisering fra [pythontutor.com](http://pythontutor.com).\n"
+"Der kan du gå gjennom programmet steg for steg med knappene «Prev» og «Next», eller dra\n"
+"glidebryteren til venstre eller høyre. Til høyre kan du også se verdiene til variablene.\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#UnderstandingProgramsWithPythonTutor
 msgid "pages.UnderstandingProgramsWithPythonTutor.title"
-msgstr "Understanding Programs With Python Tutor"
+msgstr "Forstå programmer med Python Tutor"
 
 #. https://futurecoder.io/course/#UsingBreak
 #.     # __code0__:
@@ -1888,88 +1888,88 @@ msgstr "Understanding Programs With Python Tutor"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.things
 msgid "pages.UsingBreak.steps.final_text.text"
 msgstr ""
-"Nice!\n"
+"Bra!\n"
 "\n"
-"A typical solution looks something like this:\n"
+"En typisk løsning ser omtrent slik ut:\n"
 "\n"
 "__code0__\n"
 "\n"
-"Your solution is probably similar. It's fine, but it's a bit inefficient.\n"
-"That's because it'll loop over the entire list even if it finds the element at the beginning.\n"
-"You can stop any loop using a `break` statement, like so:\n"
+"Løsningen din ligner sannsynligvis på denne. Den er fin, men litt ineffektiv.\n"
+"Det er fordi den går gjennom hele listen selv om den finner elementet helt i starten.\n"
+"Du kan stoppe hvilken som helst løkke med en `break`-setning, slik:\n"
 "\n"
 "__code1__\n"
 "\n"
-"This is just as correct but skips unnecessary iterations and checks once it finds the element.\n"
-"You can use `snoop` to see the difference."
+"Dette er like riktig, men hopper over unødvendige runder og sjekker så snart elementet er funnet.\n"
+"Du kan bruke `snoop` for å se forskjellen."
 
 #. https://futurecoder.io/course/#UsingBreak
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingBreak.steps.list_contains_exercise
 msgid "pages.UsingBreak.steps.list_contains_exercise.hints.0.text"
-msgstr "You will need a loop."
+msgstr "Du trenger en løkke."
 
 #. https://futurecoder.io/course/#UsingBreak
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingBreak.steps.list_contains_exercise
 msgid "pages.UsingBreak.steps.list_contains_exercise.hints.1.text"
-msgstr "You will need an `if` statement."
+msgstr "Du trenger en `if`-setning."
 
 #. https://futurecoder.io/course/#UsingBreak
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingBreak.steps.list_contains_exercise
 msgid "pages.UsingBreak.steps.list_contains_exercise.hints.2.text"
-msgstr "You will need a comparison operator."
+msgstr "Du trenger en sammenligningsoperator."
 
 #. https://futurecoder.io/course/#UsingBreak
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingBreak.steps.list_contains_exercise
 msgid "pages.UsingBreak.steps.list_contains_exercise.hints.3.text"
-msgstr "Specifically `==`."
+msgstr "Nærmere bestemt `==`."
 
 #. https://futurecoder.io/course/#UsingBreak
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingBreak.steps.list_contains_exercise
 msgid "pages.UsingBreak.steps.list_contains_exercise.hints.4.text"
-msgstr "You need a boolean variable that you print at the end."
+msgstr "Du trenger en boolsk variabel som du skriver ut til slutt."
 
 #. https://futurecoder.io/course/#UsingBreak
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingBreak.steps.list_contains_exercise
 msgid "pages.UsingBreak.steps.list_contains_exercise.hints.5.text"
-msgstr "If you find the element in the list you should set that variable to `True`."
+msgstr "Hvis du finner elementet i listen, skal du sette den variabelen til `True`."
 
 #. https://futurecoder.io/course/#UsingBreak
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingBreak.steps.list_contains_exercise
 msgid "pages.UsingBreak.steps.list_contains_exercise.hints.6.text"
-msgstr "Once you've found the element, you can't unfind it."
+msgstr "Når du først har funnet elementet, kan det ikke bli «ufunnet» igjen."
 
 #. https://futurecoder.io/course/#UsingBreak
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingBreak.steps.list_contains_exercise
 msgid "pages.UsingBreak.steps.list_contains_exercise.hints.7.text"
-msgstr "That means that once you set the variable to `True`, it should never be set to anything else after that."
+msgstr "Det betyr at når du har satt variabelen til `True`, skal den aldri settes til noe annet etterpå."
 
 #. https://futurecoder.io/course/#UsingBreak
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingBreak.steps.list_contains_exercise
 msgid "pages.UsingBreak.steps.list_contains_exercise.hints.8.text"
-msgstr "Don't use an `else`."
+msgstr "Ikke bruk `else`."
 
 #. https://futurecoder.io/course/#UsingBreak
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingBreak.steps.list_contains_exercise
 msgid "pages.UsingBreak.steps.list_contains_exercise.hints.9.text"
-msgstr "There is no reason to ever set the variable to `False` inside the loop."
+msgstr "Det er ingen grunn til å noen gang sette variabelen til `False` inne i løkken."
 
 #. https://futurecoder.io/course/#UsingBreak
 msgid "pages.UsingBreak.steps.list_contains_exercise.text"
 msgstr ""
-"Exercise: write a program which takes a list and a value and checks\n"
-"if the list contains the value. For example, given:\n"
+"Oppgave: Skriv et program som tar en liste og en verdi, og sjekker\n"
+"om listen inneholder verdien. Hvis du for eksempel har:\n"
 "\n"
 "    __no_auto_translate__\n"
 "    things = ['This', 'is', 'a', 'list']\n"
 "    thing_to_find = 'is'\n"
 "\n"
-"it should print `True`, but for\n"
+"skal programmet skrive ut `True`, men for\n"
 "\n"
 "    __no_auto_translate__\n"
 "    thing_to_find = 'other'\n"
 "\n"
-"it should print `False`."
+"skal det skrive ut `False`."
 
 #. https://futurecoder.io/course/#UsingBreak
 msgid "pages.UsingBreak.title"
-msgstr "Using `break` to end a loop early"
+msgstr "Bruke `break` til å avslutte en løkke tidlig"

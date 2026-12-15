@@ -1,0 +1,318 @@
+[
+  {
+    "slug": "the_shell",
+    "title": "The Shell",
+    "pages": [
+      {
+        "title": "Introducing The Shell",
+        "slug": "IntroducingTheShell"
+      },
+      {
+        "title": "Navigating Shell History",
+        "slug": "NavigatingShellHistory"
+      }
+    ]
+  },
+  {
+    "slug": "string_basics",
+    "title": "String Basics",
+    "pages": [
+      {
+        "title": "Introducing Strings",
+        "slug": "IntroducingStrings"
+      },
+      {
+        "title": "Adding Strings",
+        "slug": "AddingStrings"
+      }
+    ]
+  },
+  {
+    "slug": "variables",
+    "title": "Variables",
+    "pages": [
+      {
+        "title": "Introducing Variables",
+        "slug": "IntroducingVariables"
+      },
+      {
+        "title": "Using Variables and <code>print()</code>",
+        "slug": "UsingVariables"
+      },
+      {
+        "title": "Writing Programs",
+        "slug": "WritingPrograms"
+      },
+      {
+        "title": "Storing Calculations In Variables",
+        "slug": "StoringCalculationsInVariables"
+      }
+    ]
+  },
+  {
+    "slug": "for_loops",
+    "title": "For Loops",
+    "pages": [
+      {
+        "title": "Introducing For Loops",
+        "slug": "IntroducingForLoops"
+      },
+      {
+        "title": "Indentation",
+        "slug": "Indentation"
+      },
+      {
+        "title": "Basic For Loop Exercises",
+        "slug": "BasicForLoopExercises"
+      },
+      {
+        "title": "Building Up Strings",
+        "slug": "BuildingUpStrings"
+      },
+      {
+        "title": "Building Up Strings Exercises",
+        "slug": "BuildingUpStringsExercises"
+      },
+      {
+        "title": "Basic Terminology",
+        "slug": "BasicTerminology"
+      }
+    ]
+  },
+  {
+    "slug": "if_statements",
+    "title": "If Statements",
+    "pages": [
+      {
+        "title": "Introducing If Statements",
+        "slug": "IntroducingIfStatements"
+      },
+      {
+        "title": "Combining Compound Statements",
+        "slug": "CombiningCompoundStatements"
+      },
+      {
+        "title": "Understanding Programs With <code>snoop</code>",
+        "slug": "UnderstandingProgramsWithSnoop"
+      },
+      {
+        "title": "<code>if</code> and <code>else</code>",
+        "slug": "IfAndElse"
+      },
+      {
+        "title": "The Equality Operator",
+        "slug": "TheEqualityOperator"
+      },
+      {
+        "title": "Introducing <code>elif</code>",
+        "slug": "IntroducingElif"
+      },
+      {
+        "title": "Other Comparison Operators",
+        "slug": "OtherComparisonOperators"
+      }
+    ]
+  },
+  {
+    "slug": "lists",
+    "title": "Lists",
+    "pages": [
+      {
+        "title": "Introducing Lists",
+        "slug": "IntroducingLists"
+      },
+      {
+        "title": "Building New Lists",
+        "slug": "BuildingNewLists"
+      },
+      {
+        "title": "Using <code>break</code> to end a loop early",
+        "slug": "UsingBreak"
+      },
+      {
+        "title": "Getting elements at a position, <code>range()</code>, and <code>len()</code>",
+        "slug": "GettingElementsAtPosition"
+      },
+      {
+        "title": "Exercises with <code>range()</code> and <code>len()</code>",
+        "slug": "GettingElementsAtPositionExercises"
+      },
+      {
+        "title": "Terminology: Calling functions and methods",
+        "slug": "CallingFunctionsTerminology"
+      },
+      {
+        "title": "Functions and Methods for Lists",
+        "slug": "FunctionsAndMethodsForLists"
+      },
+      {
+        "title": "More List Functions and Methods",
+        "slug": "MoreListFunctionsAndMethods"
+      },
+      {
+        "title": "String Methods and Immutability",
+        "slug": "StringMethodsUnderstandingMutation"
+      },
+      {
+        "title": "How to Find Information with Google, and more",
+        "slug": "HowToFindInformationWithGoogleAndMore"
+      },
+      {
+        "title": "Understanding Programs With Python Tutor",
+        "slug": "UnderstandingProgramsWithPythonTutor"
+      },
+      {
+        "title": "<code>==</code> vs <code>is</code>, and Having Multiple Names for One Value",
+        "slug": "EqualsVsIs"
+      },
+      {
+        "title": "Modifying While Iterating",
+        "slug": "ModifyingWhileIterating"
+      }
+    ]
+  },
+  {
+    "slug": "a_bit_more_about_strings",
+    "title": "A Bit More About Strings",
+    "pages": [
+      {
+        "title": "Single and Double Quotes in Strings",
+        "slug": "SingleAndDoubleQuotesInStrings"
+      },
+      {
+        "title": "f-strings",
+        "slug": "IntroducingFstrings"
+      }
+    ]
+  },
+  {
+    "slug": "nested_loops",
+    "title": "Nested Loops",
+    "pages": [
+      {
+        "title": "Introducing Nested Loops",
+        "slug": "IntroducingNestedLoops"
+      },
+      {
+        "title": "Understanding Programs with <code>birdseye</code>",
+        "slug": "IntroducingBirdseye"
+      },
+      {
+        "title": "Introducing Nested Lists",
+        "slug": "IntroducingNestedLists"
+      },
+      {
+        "title": "Looping Over Nested Lists",
+        "slug": "LoopingOverNestedLists"
+      }
+    ]
+  },
+  {
+    "slug": "functions",
+    "title": "Functions",
+    "pages": [
+      {
+        "title": "Defining Functions",
+        "slug": "DefiningFunctions"
+      },
+      {
+        "title": "Calling Functions Within Functions",
+        "slug": "CallingFunctionsWithinFunctions"
+      },
+      {
+        "title": "Returning Values From Functions",
+        "slug": "ReturningValuesFromFunctions"
+      },
+      {
+        "title": "Testing Functions",
+        "slug": "TestingFunctions"
+      },
+      {
+        "title": "<code>return</code> ends the function call",
+        "slug": "MoreOnReturn"
+      }
+    ]
+  },
+  {
+    "slug": "boolean operators",
+    "title": "Boolean Operators",
+    "pages": [
+      {
+        "title": "Introducing <code>or</code>",
+        "slug": "IntroducingOr"
+      },
+      {
+        "title": "Introducing <code>and</code>",
+        "slug": "IntroducingAnd"
+      },
+      {
+        "title": "Multi-line statements",
+        "slug": "MultiLineExpressions"
+      },
+      {
+        "title": "Combining <code>and</code> and <code>or</code>",
+        "slug": "CombiningAndAndOr"
+      },
+      {
+        "title": "Introducing <code>not</code>",
+        "slug": "IntroducingNotPage"
+      }
+    ]
+  },
+  {
+    "slug": "tic_tac_toe_project",
+    "title": "Tic Tac Toe Project",
+    "pages": [
+      {
+        "title": "Checking the board for winners",
+        "slug": "IntroducingTicTacToe"
+      },
+      {
+        "title": "The newline character, <code>format_board</code>",
+        "slug": "NewlinesAndFormatBoard"
+      },
+      {
+        "title": "Types",
+        "slug": "Types"
+      },
+      {
+        "title": "Interactive Programs with <code>input()</code>",
+        "slug": "InteractiveProgramsWithInput"
+      },
+      {
+        "title": "Nested List Assignment: Playing Moves on the Board",
+        "slug": "NestedListAssignment"
+      },
+      {
+        "title": "Making the Board",
+        "slug": "MakingTheBoard"
+      },
+      {
+        "title": "The Full Tic-Tac-Toe Game",
+        "slug": "TheFullTicTacToeGame"
+      }
+    ]
+  },
+  {
+    "slug": "dictionaries",
+    "title": "Dictionaries",
+    "pages": [
+      {
+        "title": "Introducing Dictionaries",
+        "slug": "IntroducingDictionaries"
+      },
+      {
+        "title": "Using Dictionaries in Practice",
+        "slug": "UsingDictionaries"
+      },
+      {
+        "title": "Iterating over Dictionary Keys",
+        "slug": "DictionaryKeysAndValues"
+      },
+      {
+        "title": "Creating Key-Value Pairs",
+        "slug": "CreatingKeyValuePairs"
+      }
+    ]
+  }
+]

@@ -33,13 +33,9 @@ export function register() {
     window.addEventListener('load', () => {
       const swUrl = `${process.env.PUBLIC_URL}/service-worker.js`;
 
-      if (isLocalhost) {
-        // This is running on localhost. Let's check if a service worker still exists or not.
-        checkValidServiceWorker(swUrl);
-      } else {
-        // Is not localhost. Just register service worker
-        registerValidSW(swUrl);
-      }
+      // Check that the service worker script exists and has a JavaScript MIME type
+      // before registering (in dev mode, webpack-dev-server falls back to index.html).
+      checkValidServiceWorker(swUrl);
     });
   }
 }
@@ -91,15 +87,19 @@ function checkValidServiceWorker(swUrl) {
       // Ensure service worker exists, and that we really are getting a JS file.
       const contentType = response.headers.get('content-type');
       if (
+        !response.ok ||
         response.status === 404 ||
-        (contentType != null && contentType.indexOf('javascript') === -1)
+        !contentType ||
+        contentType.indexOf('javascript') === -1
       ) {
-        // No service worker found. Probably a different app. Reload the page.
-        navigator.serviceWorker.ready.then((registration) => {
-          registration.unregister().then(() => {
-            window.location.reload();
+        // No service worker found. If one was previously registered, unregister it.
+        if (isLocalhost) {
+          navigator.serviceWorker.ready.then((registration) => {
+            registration.unregister().then(() => {
+              window.location.reload();
+            });
           });
-        });
+        }
       } else {
         // Service worker found. Proceed as normal.
         registerValidSW(swUrl);

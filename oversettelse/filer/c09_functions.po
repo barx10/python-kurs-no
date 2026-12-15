@@ -8,110 +8,110 @@ msgstr ""
 #. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
 msgid "pages.CallingFunctionsWithinFunctions.steps.final_text.text"
 msgstr ""
-"`birdseye` only shows one frame (function call) at a time. At first you see the global frame.\n"
-"At the bottom is the call to `print_twice`. Click on the little blue arrow to take\n"
-"you into that frame, and then click on the next one to enter `print_many`."
+"`birdseye` viser bare én ramme (ett funksjonskall) om gangen. Først ser du den globale rammen.\n"
+"Nederst ser du kallet til `print_twice`. Klikk på den lille blå pilen for å gå\n"
+"inn i den rammen, og klikk så på den neste for å gå inn i `print_many`."
 
 #. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
 msgid "pages.CallingFunctionsWithinFunctions.steps.print_twice_call_print_many.text"
 msgstr ""
-"The body of a function can contain anything, including function calls. In fact we've already done that by calling\n"
-"print. But calling one of our own functions is no different, so our functions can call each other!\n"
+"Innholdet i en funksjon kan være hva som helst, også funksjonskall. Det har vi faktisk allerede gjort ved å kalle\n"
+"print. Men å kalle en av våre egne funksjoner fungerer på akkurat samme måte, så funksjonene våre kan kalle hverandre!\n"
 "\n"
-"For example, we can implement `print_twice` using `print_many`:\n"
+"Vi kan for eksempel lage `print_twice` ved hjelp av `print_many`:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
 msgid "pages.CallingFunctionsWithinFunctions.steps.see_stack_in_birdseye.requirements"
-msgstr "Run the same program as above, but with `birdseye`."
+msgstr "Kjør det samme programmet som over, men med `birdseye`."
 
 #. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
 msgid "pages.CallingFunctionsWithinFunctions.steps.see_stack_in_birdseye.text"
 msgstr ""
-"Each time a function is called, a new *frame* is created, which contains the local variable values\n"
-"in that call and other information about what's currently happening.\n"
-"When the function call completes, the frame is deleted.\n"
+"Hver gang en funksjon kalles, opprettes det en ny *ramme* som inneholder verdiene til de lokale variablene\n"
+"i det kallet og annen informasjon om hva som skjer akkurat nå.\n"
+"Når funksjonskallet er ferdig, slettes rammen.\n"
 "\n"
-"You can see this in Python Tutor on the right under \"Frames\". At the top is the Global frame,\n"
-"the top level frame where the whole program is running. As you click Next, new frames appear\n"
-"and then disappear. In each one you can see the values of the variables.\n"
+"Du kan se dette i Python Tutor til høyre under \"Frames\". Øverst ligger Global frame,\n"
+"hovedrammen der hele programmet kjører. Når du klikker på Next, dukker nye rammer opp\n"
+"og forsvinner igjen. I hver av dem kan du se verdiene til variablene.\n"
 "\n"
-"Finally, run the program with `birdseye`."
+"Til slutt kjører du programmet med `birdseye`."
 
 #. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
 msgid "pages.CallingFunctionsWithinFunctions.steps.see_stack_in_pythontutor.requirements"
-msgstr "Run the same program as above, but with Python Tutor."
+msgstr "Kjør det samme programmet som over, men med Python Tutor."
 
 #. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
 msgid "pages.CallingFunctionsWithinFunctions.steps.see_stack_in_pythontutor.text"
 msgstr ""
-"`snoop` starts each function call with:\n"
+"`snoop` starter hvert funksjonskall med:\n"
 "\n"
-"1. A new level of indentation in the logs.\n"
+"1. Et nytt innrykksnivå i loggen.\n"
 "2. `>>> Call to <function name>`\n"
-"3. The values of the arguments.\n"
-"4. The function header line.\n"
+"3. Verdiene til argumentene.\n"
+"4. Funksjonsdefinisjonens første linje.\n"
 "\n"
-"It ends the call with `<<< Return value from <function name>`. We'll learn about return values soon.\n"
+"Kallet avsluttes med `<<< Return value from <function name>`. Vi skal snart lære om returverdier.\n"
 "\n"
-"Now run the program again with Python Tutor."
+"Kjør nå programmet på nytt med Python Tutor."
 
 #. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
 msgid "pages.CallingFunctionsWithinFunctions.steps.see_stack_in_snoop.requirements"
-msgstr "Run the same program as above, but with `snoop`."
+msgstr "Kjør det samme programmet som over, men med `snoop`."
 
 #. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
 msgid "pages.CallingFunctionsWithinFunctions.steps.see_stack_in_snoop.text"
 msgstr ""
-"It's important to get a good sense of what's going on here and to know how\n"
-"to explore function calls, so we're going to try this out in each debugger.\n"
+"Det er viktig å få en god forståelse av hva som skjer her og å vite hvordan\n"
+"du utforsker funksjonskall, så vi skal prøve dette ut i hvert feilsøkingsverktøy.\n"
 "\n"
-"First, run the program again with `snoop`."
+"Kjør først programmet på nytt med `snoop`."
 
 #. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
 msgid "pages.CallingFunctionsWithinFunctions.title"
-msgstr "Calling Functions Within Functions"
+msgstr "Kalle funksjoner inni funksjoner"
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
 msgid "pages.DefiningFunctions.steps.change_function_name.hints.0.text"
-msgstr "You have to change the name in the function definition header, but that's not all."
+msgstr "Du må endre navnet på første linje i funksjonsdefinisjonen, men det er ikke nok."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
 msgid "pages.DefiningFunctions.steps.change_function_name.hints.1.text"
-msgstr "If you just change the name in the function definition header, what happens?"
+msgstr "Hva skjer hvis du bare endrer navnet på første linje i funksjonsdefinisjonen?"
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
 msgid "pages.DefiningFunctions.steps.change_function_name.hints.2.text"
-msgstr "You get an error. Look at the message. What is it telling you? Where does the error come from?"
+msgstr "Du får en feil. Se på feilmeldingen. Hva forteller den deg? Hvor kommer feilen fra?"
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
 msgid "pages.DefiningFunctions.steps.change_function_name.hints.3.text"
-msgstr "If your function is called `say_hello`, what does `greet(\"Alice\")` mean?"
+msgstr "Hvis funksjonen din heter `say_hello`, hva betyr da `greet(\"Alice\")`?"
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
 msgid "pages.DefiningFunctions.steps.change_function_name.hints.4.text"
-msgstr "You need to change exactly 3 lines of the program."
+msgstr "Du må endre nøyaktig 3 linjer i programmet."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
 msgid "pages.DefiningFunctions.steps.change_function_name.hints.5.text"
-msgstr "In each line you change, change exactly one word."
+msgstr "På hver linje du endrer, skal du bare bytte ut ett ord."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
 msgid "pages.DefiningFunctions.steps.change_function_name.hints.6.text"
-msgstr "Don't touch the body of the function. It should still have `print(\"How are you?\")`."
+msgstr "Ikke rør innholdet i funksjonen. Den skal fremdeles ha `print(\"How are you?\")`."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
 msgid "pages.DefiningFunctions.steps.change_function_name.hints.7.text"
-msgstr "You should still call the function twice after defining it, with arguments `\"Alice\"` and `\"Bob\"`."
+msgstr "Du skal fremdeles kalle funksjonen to ganger etter definisjonen, med argumentene `\"Alice\"` og `\"Bob\"`."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #.     # __code0__:
@@ -128,93 +128,93 @@ msgstr "You should still call the function twice after defining it, with argumen
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
 msgid "pages.DefiningFunctions.steps.change_function_name.text"
 msgstr ""
-"Note how the output of the program changed. `How are you?` is printed twice. You can think of the whole program as being\n"
-"equivalent to this:\n"
+"Legg merke til hvordan utdataene fra programmet endret seg. `How are you?` skrives ut to ganger. Du kan tenke på hele programmet som\n"
+"tilsvarende dette:\n"
 "\n"
 "__code0__\n"
 "\n"
-"This shows one of the most useful things about functions. They let you reuse the same code multiple times without\n"
-"having to repeat yourself. It's like writing a program within a program.\n"
+"Dette viser noe av det mest nyttige med funksjoner. De lar deg gjenbruke den samme koden flere ganger uten\n"
+"å måtte gjenta deg selv. Det er som å skrive et lite program inni et program.\n"
 "\n"
-"The header line of a function definition always has these parts:\n"
+"Første linje i en funksjonsdefinisjon består alltid av disse delene:\n"
 "\n"
-"1. The special keyword `def`, followed by a space.\n"
-"2. The name of the function. This is like a variable name - you can choose the name you want, but there are some constraints,\n"
-"e.g. it can't contain a space.\n"
-"3. A pair of parentheses `(` and `)`\n"
-"4. Zero or more parameter names between the parentheses, separated by commas if there's more than one. Here we have\n"
-"one parameter called `name`.\n"
-"5. A colon `:`\n"
+"1. Det spesielle nøkkelordet `def`, etterfulgt av et mellomrom.\n"
+"2. Navnet på funksjonen. Dette er som et variabelnavn: du kan velge det navnet du vil, men det finnes noen begrensninger,\n"
+"for eksempel kan det ikke inneholde mellomrom.\n"
+"3. Et par parenteser `(` og `)`\n"
+"4. Null eller flere parameternavn mellom parentesene, skilt med komma hvis det er mer enn én. Her har vi\n"
+"én parameter som heter `name`.\n"
+"5. Et kolon `:`\n"
 "\n"
-"Let's do some simple exercises. Change the name of the function from `greet` to `say_hello`.\n"
-"Make sure the whole program stays working as before, but don't change anything else."
+"La oss gjøre noen enkle oppgaver. Endre navnet på funksjonen fra `greet` til `say_hello`.\n"
+"Sørg for at hele programmet fungerer som før, men ikke endre noe annet."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
 msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.0.text"
-msgstr "You have to change the parameter name in the function definition header, but that's not all."
+msgstr "Du må endre parameternavnet på første linje i funksjonsdefinisjonen, men det er ikke nok."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
 msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.1.text"
-msgstr "If you just change the parameter name in the function definition header, what happens?"
+msgstr "Hva skjer hvis du bare endrer parameternavnet på første linje i funksjonsdefinisjonen?"
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
 msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.2.text"
-msgstr "You get an error. Look at the message. What is it telling you? Where does the error come from?"
+msgstr "Du får en feil. Se på feilmeldingen. Hva forteller den deg? Hvor kommer feilen fra?"
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
 msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.3.text"
-msgstr "If the parameter is called `person_name`, what does `print(f\"Hello {name}!\")` mean?"
+msgstr "Hvis parameteren heter `person_name`, hva betyr da `print(f\"Hello {name}!\")`?"
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
 msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.4.text"
-msgstr "You need to change exactly 2 lines of the program."
+msgstr "Du må endre nøyaktig 2 linjer i programmet."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
 msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.5.text"
-msgstr "In each line you change, change exactly one word."
+msgstr "På hver linje du endrer, skal du bare bytte ut ett ord."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
 msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.6.text"
-msgstr "Don't touch the part after the function definition, i.e. `say_hello(\"Alice\")` and `say_hello(\"Bob\")`."
+msgstr "Ikke rør delen etter funksjonsdefinisjonen, altså `say_hello(\"Alice\")` og `say_hello(\"Bob\")`."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
 msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.7.text"
-msgstr "You should still have two statements in the function body, including `print(\"How are you?\")`."
+msgstr "Du skal fremdeles ha to setninger i funksjonskroppen, inkludert `print(\"How are you?\")`."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 msgid "pages.DefiningFunctions.steps.change_parameter_name.text"
-msgstr "Good! Now do a similar exercise: change the name of the parameter from `name` to `person_name`."
+msgstr "Bra! Gjør nå en lignende oppgave: endre navnet på parameteren fra `name` til `person_name`."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 msgid "pages.DefiningFunctions.steps.define_greet.text"
 msgstr ""
-"You've seen how to call functions such as `print()` and `len()`. Now you're going to learn how to write your own\n"
-"functions that you or other people can use. This is very important as programs get bigger and more complicated.\n"
+"Du har sett hvordan du kaller funksjoner som `print()` og `len()`. Nå skal du lære å skrive dine egne\n"
+"funksjoner som du eller andre kan bruke. Dette er veldig viktig når programmer blir større og mer avanserte.\n"
 "\n"
-"Here's a simple example:\n"
+"Her er et enkelt eksempel:\n"
 "\n"
 "__program_indented__\n"
 "\n"
-"This defines a function called `greet` which accepts one parameter. Below the definition, we call the function twice.\n"
-"Run the code to see what happens."
+"Dette definerer en funksjon som heter `greet` og tar imot én parameter. Under definisjonen kaller vi funksjonen to ganger.\n"
+"Kjør koden for å se hva som skjer."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 msgid "pages.DefiningFunctions.steps.final_text.text"
-msgstr "Perfect! Now you have a solid foundation of the basics of defining functions."
+msgstr "Perfekt! Nå har du et solid grunnlag i hvordan du definerer funksjoner."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 msgid "pages.DefiningFunctions.steps.how_are_you.requirements"
 msgstr ""
-"Add `print(\"How are you?\")` after `print(f\"Hello {name}!\")` with the same indentation.\n"
-"Keep the two calls to `greet` after the definition as is."
+"Legg til `print(\"How are you?\")` etter `print(f\"Hello {name}!\")` med samme innrykk.\n"
+"Behold de to kallene til `greet` etter definisjonen som de er."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #.     # __code0__:
@@ -227,75 +227,75 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
 msgid "pages.DefiningFunctions.steps.how_are_you.text"
 msgstr ""
-"A function definition is a compound statement. Like `if` and `for`, it has a header line followed by an indented body\n"
-"which can contain one or more statements.\n"
+"En funksjonsdefinisjon er en sammensatt setning. Akkurat som `if` og `for` har den en topplinje etterfulgt av en innrykket blokk\n"
+"som kan inneholde én eller flere setninger.\n"
 "\n"
-"Add another statement to the function so that it looks like this:\n"
+"Legg til en setning til i funksjonen slik at den ser slik ut:\n"
 "\n"
 "__code0__\n"
 "\n"
-"Then run the program again."
+"Kjør deretter programmet på nytt."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 msgid "pages.DefiningFunctions.steps.print_many.text"
 msgstr ""
-"Functions can have many parameters. Try the below example:\n"
+"Funksjoner kan ha flere parametere. Prøv eksempelet under:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
 msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.0.text"
-msgstr "There's no clever problem solving here, this is just about following the recipe for defining a function."
+msgstr "Her trengs det ingen lur problemløsning, det handler bare om å følge oppskriften for å definere en funksjon."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
 msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.1.text"
-msgstr "Make sure you have all the parts of a function listed above."
+msgstr "Pass på at du har med alle delene av en funksjon som ble listet opp over."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
 msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.2.text"
-msgstr "That includes `def`, `()`, and `:`."
+msgstr "Det inkluderer `def`, `()` og `:`."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
 msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.3.text"
-msgstr "Make sure your function is named `print_twice`."
+msgstr "Pass på at funksjonen din heter `print_twice`."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
 msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.4.text"
-msgstr "Make sure it accepts one parameter called `x` in between the parentheses `()`."
+msgstr "Pass på at den tar imot én parameter som heter `x` mellom parentesene `()`."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
 msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.5.text"
-msgstr "Look at the other functions defined above for help."
+msgstr "Se på de andre funksjonene over for hjelp."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
 msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.6.text"
-msgstr "Use the parameter inside the function body."
+msgstr "Bruk parameteren inni funksjonskroppen."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
 msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.7.text"
-msgstr "Make sure the body is indented."
+msgstr "Pass på at innholdet i funksjonen har innrykk."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
 msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.8.text"
-msgstr "The body needs two statements or a very simple loop."
+msgstr "Funksjonskroppen trenger to setninger eller en veldig enkel løkke."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
 msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.9.text"
-msgstr "Make sure that you don't call `print_twice` inside the function body of `print_twice`. Check your indentation."
+msgstr "Pass på at du ikke kaller `print_twice` inni funksjonskroppen til `print_twice`. Sjekk innrykket ditt."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 msgid "pages.DefiningFunctions.steps.print_twice_exercise.requirements"
-msgstr "Write a program which defines a function called `print_twice` as described above."
+msgstr "Skriv et program som definerer en funksjon kalt `print_twice` som beskrevet over."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #.     # __code0__:
@@ -304,36 +304,36 @@ msgstr "Write a program which defines a function called `print_twice` as describ
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.Hello
 msgid "pages.DefiningFunctions.steps.print_twice_exercise.text"
 msgstr ""
-"Well done!\n"
+"Bra jobbet!\n"
 "\n"
-"Now write your own function called `print_twice` which accepts one argument `x` and prints that argument twice\n"
-"on two lines.\n"
+"Skriv nå din egen funksjon kalt `print_twice` som tar imot ett argument `x` og skriver ut det argumentet to ganger\n"
+"på to linjer.\n"
 "\n"
-"For example, `print_twice(\"Hello\")` should output:\n"
+"For eksempel skal `print_twice(\"Hello\")` skrive ut:\n"
 "\n"
 "__code0__\n"
 "\n"
-"You can test your function by calling it after the function definition, but it's not required."
+"Du kan teste funksjonen ved å kalle den etter funksjonsdefinisjonen, men det er ikke nødvendig."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.swap_parameters
 msgid "pages.DefiningFunctions.steps.swap_parameters.hints.0.text"
-msgstr "The only change to the function definition should be the swapping of parameters as instructed, nothing else."
+msgstr "Den eneste endringen i funksjonsdefinisjonen skal være å bytte plass på parameterne som beskrevet, ingenting annet."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.swap_parameters
 msgid "pages.DefiningFunctions.steps.swap_parameters.hints.1.text"
-msgstr "You need to fix the call to `print_many`."
+msgstr "Du må rette opp kallet til `print_many`."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.swap_parameters
 msgid "pages.DefiningFunctions.steps.swap_parameters.hints.2.text"
-msgstr "If the function is defined as `def print_many(n, thing)`, what does `print_many(\"Hello\", 3)` mean?"
+msgstr "Hvis funksjonen defineres som `def print_many(n, thing)`, hva betyr da `print_many(\"Hello\", 3)`?"
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.swap_parameters
 msgid "pages.DefiningFunctions.steps.swap_parameters.hints.3.text"
-msgstr "We still want `thing = \"Hello\"` and `n = 3`."
+msgstr "Vi ønsker fremdeles at `thing = \"Hello\"` og `n = 3`."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 #.     # __code0__:
@@ -348,40 +348,40 @@ msgstr "We still want `thing = \"Hello\"` and `n = 3`."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.thing
 msgid "pages.DefiningFunctions.steps.swap_parameters.text"
 msgstr ""
-"Note the commas used to separate parameters in the function definition and arguments in the function call,\n"
-"and the correspondence between the definition and the call:\n"
+"Legg merke til kommaene som skiller parameterne i funksjonsdefinisjonen og argumentene i funksjonskallet,\n"
+"og hvordan definisjonen og kallet henger sammen:\n"
 "\n"
 "    def print_many(thing, n):\n"
 "                     ^    ^\n"
 "                     |    |\n"
 "      print_many(\"Hello\", 3)\n"
 "\n"
-"So calling `print_many(\"Hello\", 3)` is like running:\n"
+"Å kalle `print_many(\"Hello\", 3)` er altså som å kjøre:\n"
 "\n"
 "__code0__\n"
 "\n"
-"Now for another simple exercise. Swap around the parameters in the function definition header so that it says:\n"
+"Nå kommer enda en enkel oppgave. Bytt rekkefølge på parameterne i første linje av funksjonsdefinisjonen slik at den blir:\n"
 "\n"
 "__code1__\n"
 "\n"
-"If you do this and nothing else, you will get an error. Fix the rest of the program so that it behaves like before.\n"
-"*Don't change the body of the function*."
+"Hvis du bare gjør dette og ingenting annet, får du en feil. Rett opp resten av programmet slik at det oppfører seg som før.\n"
+"*Ikke endre innholdet i funksjonen*."
 
 #. https://futurecoder.io/course/#DefiningFunctions
 msgid "pages.DefiningFunctions.title"
-msgstr "Defining Functions"
+msgstr "Definere funksjoner"
 
 #. https://futurecoder.io/course/#MoreOnReturn
 msgid "pages.MoreOnReturn.steps.break_vs_return.requirements"
-msgstr "Run the same code as in the previous step, but replace the whole last line of the function (`return letter`) with just `break`."
+msgstr "Kjør den samme koden som i forrige steg, men bytt ut hele den siste linjen i funksjonen (`return letter`) med bare `break`."
 
 #. https://futurecoder.io/course/#MoreOnReturn
 msgid "pages.MoreOnReturn.steps.break_vs_return.text"
 msgstr ""
-"As before, `return` ***stops the whole function***, including all loops.\n"
+"Som før ***stopper `return` hele funksjonen***, inkludert alle løkker.\n"
 "\n"
-"Previously we showed [how to stop a loop with `break`](#UsingBreak).\n"
-"Change `return letter` to `break` and see what the difference is."
+"Tidligere viste vi [hvordan du stopper en løkke med `break`](#UsingBreak).\n"
+"Endre `return letter` til `break` og se hva forskjellen er."
 
 #. https://futurecoder.io/course/#MoreOnReturn
 #.     # __code0__:
@@ -397,17 +397,17 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.value2
 msgid "pages.MoreOnReturn.steps.cannot_return_multiple_values.text"
 msgstr ""
-"Once a `return` statement is executed, the function will stop, and the rest of the code is ignored.\n"
-"This means that any code immediately after a `return` in the same block is *unreachable*:\n"
-"`return 2` can *never* be reached no matter how many times we run this function!\n"
+"Når en `return`-setning kjøres, stopper funksjonen, og resten av koden ignoreres.\n"
+"Det betyr at all kode rett etter en `return` i samme blokk er *utilgjengelig*:\n"
+"`return 2` kan *aldri* nås, uansett hvor mange ganger vi kjører denne funksjonen!\n"
 "\n"
-"***One, and only one `return` can be executed per function call, then execution stops.***\n"
+"***Én, og bare én `return` kan kjøres per funksjonskall, deretter stopper kjøringen.***\n"
 "\n"
-"Multiple `return` statements can still be useful when used properly, e.g. in an `if-else` block:\n"
+"Flere `return`-setninger kan likevel være nyttig når de brukes riktig, for eksempel i en `if-else`-blokk:\n"
 "\n"
 "__code0__\n"
 "\n"
-"A common mistake is to misunderstand what `return` does in `for` loops. Try the following:\n"
+"En vanlig feil er å misforstå hva `return` gjør i `for`-løkker. Prøv dette:\n"
 "\n"
 "    __copyable__\n"
 "__code1__"
@@ -418,10 +418,10 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.MoreOnReturn.steps.double_return_in_one_function.text"
 msgstr ""
-"Sometimes `return` can be a source of confusion and mistakes for new learners.\n"
-"Let's learn more about how it works.\n"
+"Noen ganger kan `return` skape forvirring og feil for nybegynnere.\n"
+"La oss lære mer om hvordan det fungerer.\n"
 "\n"
-"Run this code:\n"
+"Kjør denne koden:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -429,13 +429,13 @@ msgstr ""
 #. https://futurecoder.io/course/#MoreOnReturn
 msgid "pages.MoreOnReturn.steps.final_text.text"
 msgstr ""
-"Unlike `return`, `break` only stops the innermost loop in which it is used, in this case `for number in range(3):`.\n"
-"Here's exactly what happens:\n"
+"I motsetning til `return` stopper `break` bare den innerste løkken den står i, i dette tilfellet `for number in range(3):`.\n"
+"Her er nøyaktig hva som skjer:\n"
 "\n"
-"- For `letter = b`, the line `print(f\"{letter} {number}\")` is executed only for `number = 0`,\n"
-"- then the inner loop is stopped by `break`, but\n"
-"- the outer loop continues its execution, moving on to the next letter `c`\n"
-"- which is executed in full since it does not trigger the `break` statement."
+"- For `letter = b` kjøres linjen `print(f\"{letter} {number}\")` bare for `number = 0`,\n"
+"- deretter stoppes den indre løkken av `break`, men\n"
+"- den ytre løkken fortsetter videre til neste bokstav `c`\n"
+"- som kjører helt ferdig siden den ikke utløser `break`-setningen."
 
 #. https://futurecoder.io/course/#MoreOnReturn
 #.     # __code0__:
@@ -454,25 +454,25 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.numbers
 msgid "pages.MoreOnReturn.steps.return_ends_whole_function.text"
 msgstr ""
-"At first it may look intuitive to `return` one value for each iteration in a `for` loop.\n"
-"But it doesn't work like that!\n"
-"If you inspect the code with `snoop` or Python tutor you can see that the function returns 2 in the first\n"
-"loop iteration and then ends immediately.\n"
+"Ved første øyekast kan det virke naturlig å bruke `return` til å returnere én verdi for hver runde i en `for`-løkke.\n"
+"Men slik fungerer det ikke!\n"
+"Hvis du undersøker koden med `snoop` eller Python Tutor, ser du at funksjonen returnerer 2 i den første\n"
+"runden av løkken og deretter stopper med en gang.\n"
 "\n"
-"Even when there's only one `return` statement, it will get executed only once and return one value.\n"
-"If you want to return several values, return a list:\n"
+"Selv når det bare finnes én `return`-setning, blir den kjørt bare én gang og returnerer én verdi.\n"
+"Hvis du vil returnere flere verdier, kan du returnere en liste:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"What happens if there are nested loops? Try the following function:\n"
+"Hva skjer hvis det er nøstede løkker? Prøv denne funksjonen:\n"
 "\n"
 "    __copyable__\n"
 "__code1__"
 
 #. https://futurecoder.io/course/#MoreOnReturn
 msgid "pages.MoreOnReturn.title"
-msgstr "`return` ends the function call"
+msgstr "`return` avslutter funksjonskallet"
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 #.     # __code0__:
@@ -486,205 +486,205 @@ msgstr "`return` ends the function call"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.quadruple
 msgid "pages.ReturningValuesFromFunctions.steps.final_text.text"
 msgstr ""
-"Well done! Here are two possible solutions:\n"
+"Bra jobbet! Her er to mulige løsninger:\n"
 "\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 msgid "pages.ReturningValuesFromFunctions.steps.first_return.text"
 msgstr ""
-"Functions can be especially useful when they *return* values, rather than just printing them. Try this example:\n"
+"Funksjoner blir ekstra nyttige når de *returnerer* verdier i stedet for å bare skrive dem ut. Prøv dette eksempelet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 msgid "pages.ReturningValuesFromFunctions.steps.losing_return_value.text"
 msgstr ""
-"Here we passed `number` (which has value `5`) as the argument `x` to the function `double`, and `double` *returned*\n"
-"`x * 2`, i.e. `5 * 2`, i.e. `10`, which became the value of the variable `twice`. The special keyword `return` inside\n"
-"`double` makes `double(number)` an expression with a value - specifically the value which was returned.\n"
-"It's a bit like `twice = double(number)` is equivalent to `twice = number * 2`, although that's not\n"
-"exactly what happens.\n"
+"Her sendte vi `number` (som har verdien `5`) som argumentet `x` til funksjonen `double`, og `double` *returnerte*\n"
+"`x * 2`, altså `5 * 2`, som blir `10`. Det ble verdien til variabelen `twice`. Det spesielle nøkkelordet `return` inni\n"
+"`double` gjør at `double(number)` blir et uttrykk med en verdi, nærmere bestemt verdien som ble returnert.\n"
+"Det er litt som om `twice = double(number)` tilsvarer `twice = number * 2`, selv om det ikke er\n"
+"nøyaktig det som skjer.\n"
 "\n"
-"Note that `double(number)` *didn't change `number`*. At the end, `number` is still `5`. Rather, `double(number)`\n"
-"returned a new value. It's crucial that the program made use of that returned value, in this case by storing\n"
-"it in a variable. Immediately printing it with `print(double(number))` also works. On the other hand,\n"
-"try this:\n"
+"Legg merke til at `double(number)` *ikke endret `number`*. Til slutt er `number` fremdeles `5`. I stedet returnerte `double(number)`\n"
+"en ny verdi. Det er avgjørende at programmet bruker denne returverdien, her ved å lagre\n"
+"den i en variabel. Å skrive den ut med en gang med `print(double(number))` fungerer også. Prøv derimot\n"
+"dette:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
 msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.0.text"
-msgstr "To multiply by 4, multiply by 2 twice."
+msgstr "For å gange med 4 kan du gange med 2 to ganger."
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
 msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.1.text"
-msgstr "That means you need to call `double` twice."
+msgstr "Det betyr at du må kalle `double` to ganger."
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
 msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.10.text"
-msgstr "Look at the definition of `double` for an example."
+msgstr "Se på definisjonen av `double` som et eksempel."
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
 msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.11.text"
-msgstr "Make sure that you don't call `quadruple` inside the function body of `quadruple`. Check your indentation."
+msgstr "Pass på at du ikke kaller `quadruple` inni funksjonskroppen til `quadruple`. Sjekk innrykket ditt."
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
 msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.2.text"
-msgstr "Make sure you use the returned value from `double` each time."
+msgstr "Pass på at du bruker returverdien fra `double` hver gang."
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
 msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.3.text"
-msgstr "Make sure you have all the parts of a function definition."
+msgstr "Pass på at du har med alle delene av en funksjonsdefinisjon."
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
 msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.4.text"
-msgstr "That includes `def`, `()`, and `:`."
+msgstr "Det inkluderer `def`, `()` og `:`."
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
 msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.5.text"
-msgstr "Make sure your function is named `quadruple`."
+msgstr "Pass på at funksjonen din heter `quadruple`."
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
 msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.6.text"
-msgstr "Make sure it accepts one parameter called `x` in between the parentheses `()`."
+msgstr "Pass på at den tar imot én parameter som heter `x` mellom parentesene `()`."
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
 msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.7.text"
-msgstr "Use the parameter inside the function body."
+msgstr "Bruk parameteren inni funksjonskroppen."
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
 msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.8.text"
-msgstr "Make sure the body is indented."
+msgstr "Pass på at innholdet i funksjonen har innrykk."
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
 msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.9.text"
-msgstr "Make sure you `return` something at the end."
+msgstr "Pass på at du bruker `return` til å returnere noe til slutt."
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
 msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.messages.used_multiply.text"
 msgstr ""
-"You cannot use `*`, `+`, or even any numbers inside `quadruple`.\n"
-"You must call `double` to solve the problem."
+"Du kan ikke bruke `*`, `+` eller noen tall inni `quadruple`.\n"
+"Du må kalle `double` for å løse oppgaven."
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.requirements"
-msgstr "Write a program which defines a function called `quadruple` as described above."
+msgstr "Skriv et program som definerer en funksjon kalt `quadruple` som beskrevet over."
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.text"
 msgstr ""
-"Here `double(number)` still returned `10`, but we didn't make use of that so it was lost. `number` is still `5`.\n"
+"Her returnerte `double(number)` fremdeles `10`, men vi brukte ikke verdien til noe, så den gikk tapt. `number` er fremdeles `5`.\n"
 "\n"
-"Write a function `quadruple` which takes one argument `x` and returns that argument multiplied by 4.\n"
-"You must only use the `double` function - no numbers or multiplication are allowed directly in the body\n"
-"of `quadruple`."
+"Skriv en funksjon `quadruple` som tar imot ett argument `x` og returnerer det argumentet ganget med 4.\n"
+"Du har bare lov til å bruke funksjonen `double`. Ingen tall eller multiplikasjon er tillatt direkte i innholdet\n"
+"til `quadruple`."
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 msgid "pages.ReturningValuesFromFunctions.title"
-msgstr "Returning Values From Functions"
+msgstr "Returnere verdier fra funksjoner"
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.hints.0.text"
-msgstr "`string` should be surrounded by one space and `level` exclamation marks (`!`) on each side."
+msgstr "`string` skal omgis av ett mellomrom og `level` utropstegn (`!`) på hver side."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.hints.1.text"
-msgstr "Include the definition of `surround` from before in your program and call it in `alert`."
+msgstr "Ta med definisjonen av `surround` fra tidligere i programmet ditt og kall den i `alert`."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.hints.10.text"
-msgstr "Think of how you would build up strings with `+=`. Repeatedly update the same variable, building up your result."
+msgstr "Tenk på hvordan du bygger opp strenger med `+=`. Oppdater den samme variabelen flere ganger mens du bygger opp resultatet."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.hints.11.text"
-msgstr "That is, write `something = surround(something, '!')` in your loop."
+msgstr "Det vil si, skriv `something = surround(something, '!')` i løkken din."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.hints.12.text"
-msgstr "Make sure you `return` something at the end of `alert`."
+msgstr "Pass på at du bruker `return` til å returnere noe på slutten av `alert`."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.hints.13.text"
-msgstr "Make sure you don't `return` inside the loop, but after it. Check your indentation."
+msgstr "Pass på at du ikke bruker `return` inni løkken, men etter den. Sjekk innrykket ditt."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.hints.14.text"
-msgstr "Make sure that you don't call `alert` inside the function body of `alert`. Check your indentation."
+msgstr "Pass på at du ikke kaller `alert` inni funksjonskroppen til `alert`. Sjekk innrykket ditt."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.hints.2.text"
-msgstr "Use `surround` for the spaces."
+msgstr "Bruk `surround` til mellomrommene."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.hints.3.text"
-msgstr "Use `surround` for the exclamation marks."
+msgstr "Bruk `surround` til utropstegnene."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.hints.4.text"
-msgstr "You're not allowed to combine several exclamation marks into one string, so call `surround` several times."
+msgstr "Du har ikke lov til å sette sammen flere utropstegn i én streng, så kall `surround` flere ganger."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.hints.5.text"
-msgstr "That is, call `surround` once for each pair of exclamation marks."
+msgstr "Det vil si, kall `surround` én gang for hvert par med utropstegn."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.hints.6.text"
-msgstr "So call `surround(..., '!')` several times."
+msgstr "Kall altså `surround(..., '!')` flere ganger."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.hints.7.text"
-msgstr "Use a loop to call it several times."
+msgstr "Bruk en løkke for å kalle den flere ganger."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.hints.8.text"
-msgstr "Use `range(n)` to make your loop have `n` iterations."
+msgstr "Bruk `range(n)` for å få løkken til å gå `n` runder."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.hints.9.text"
-msgstr "Make sure you use the return value from `surround`."
+msgstr "Pass på at du bruker returverdien fra `surround`."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.messages.catch_return_inside_loop.text"
 msgstr ""
-"In the `alert` function, you placed your `return` statement at the wrong place!\n"
-"Pay attention to your indentations in `alert`. You might be ending a loop too early with `return`."
+"I funksjonen `alert` plasserte du `return`-setningen din på feil sted!\n"
+"Følg nøye med på innrykkene dine i `alert`. Kanskje avslutter du en løkke for tidlig med `return`."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 msgid "pages.TestingFunctions.steps.alert_exercise.messages.used_format.text"
 msgstr ""
-"You cannot use string concatenation/formatting/interpolation/multiplication or f-strings in `alert`.\n"
-"You must call `surround` to solve the problem."
+"Du kan ikke bruke sammensetting, formatering, interpolering, multiplikasjon av strenger eller f-strenger i `alert`.\n"
+"Du må kalle `surround` for å løse oppgaven."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #.     # __code0__:
@@ -702,20 +702,20 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.string
 msgid "pages.TestingFunctions.steps.alert_exercise.text"
 msgstr ""
-"Perfect! Now write a function `alert` that passes these tests:\n"
+"Perfekt! Skriv nå en funksjon `alert` som består disse testene:\n"
 "\n"
 "__code0__\n"
 "\n"
-"The body of `alert` is not allowed to contain `+`. Use `surround` instead. Your function should start like this:\n"
+"Innholdet i `alert` har ikke lov til å inneholde `+`. Bruk `surround` i stedet. Funksjonen din bør starte slik:\n"
 "\n"
 "__code1__"
 
 #. https://futurecoder.io/course/#TestingFunctions
 msgid "pages.TestingFunctions.steps.complete_quadruple_tests.requirements"
 msgstr ""
-"Type in the program above.\n"
-"Then change the last two lines by adding one argument to each `assert_equal` call to make the tests pass.\n"
-"Don't touch the function definitions."
+"Skriv inn programmet over.\n"
+"Endre deretter de to siste linjene ved å legge til ett argument i hvert kall til `assert_equal` slik at testene består.\n"
+"Ikke rør funksjonsdefinisjonene."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #.     # __code0__:
@@ -730,17 +730,17 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.quadruple
 msgid "pages.TestingFunctions.steps.complete_quadruple_tests.text"
 msgstr ""
-"Excellent! Our tests failed! Of course that's not usually a good thing, but it tells us that the tests are\n"
-"doing their job. They will make sure that our implementation of `double` is correct.\n"
+"Supert! Testene våre feilet! Vanligvis er jo ikke det bra, men her viser det at testene\n"
+"gjør jobben sin. De vil passe på at implementeringen vår av `double` er riktig.\n"
 "\n"
-"Let's practice this new concept. Below is the function `quadruple` from before with some incomplete tests.\n"
-"Fix the program by adding the missing arguments to `assert_equal`.\n"
+"La oss øve på dette nye konseptet. Under ser du funksjonen `quadruple` fra tidligere sammen med noen ufullstendige tester.\n"
+"Fiks programmet ved å legge til de manglende argumentene i `assert_equal`.\n"
 "\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#TestingFunctions
 msgid "pages.TestingFunctions.steps.final_text.text"
-msgstr "Great work! These tools will be very helpful in coming chapters."
+msgstr "Kjempebra jobbet! Disse verktøyene blir veldig nyttige i kapitlene som kommer."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #.     # __code0__:
@@ -756,57 +756,57 @@ msgstr "Great work! These tools will be very helpful in coming chapters."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.f%22Error%21+%7Brepr%28actual%29%7D+%21%3D+%7Brepr%28expected%29%7D%22
 msgid "pages.TestingFunctions.steps.introducing_assert_equal.text"
 msgstr ""
-"An important part of writing programs is testing that they work correctly. You can do this manually, e.g. by checking that\n"
-"`print(double(5))` prints `10`, but this kind of thing can get tedious quickly.\n"
-"It's helpful to actually write programs that test your programs. This is called *automated testing*,\n"
-"and the programs are called *tests*.\n"
+"En viktig del av å skrive programmer er å teste at de fungerer som de skal. Du kan gjøre det manuelt, for eksempel ved å sjekke at\n"
+"`print(double(5))` skriver ut `10`, men det blir fort kjedelig.\n"
+"Det er veldig nyttig å faktisk skrive programmer som tester programmene dine. Dette kalles *automatisert testing*,\n"
+"og programmene kalles *tester*.\n"
 "\n"
-"Here's a simple function `assert_equal` to help us write tests:\n"
+"Her er en enkel funksjon `assert_equal` som hjelper oss med å skrive tester:\n"
 "\n"
 "__code0__\n"
 "\n"
 "\n"
-"(What's that function `repr`? Try `print(f\"{'abc'} {repr('abc')}\")` to see one difference, but don't worry about it too much.)\n"
+"(Hva er den funksjonen `repr`? Prøv `print(f\"{'abc'} {repr('abc')}\")` for å se én forskjell, men ikke bekymre deg for mye om den.)\n"
 "\n"
-"This isn't a standard part of python (although similar functions are), but we've added it to your coding environment\n"
-"so you can always use it. Here's an example of using it for you to try out:\n"
+"Dette er ikke en standard del av Python (selv om lignende funksjoner finnes), men vi har lagt den til i kodeeditoren din\n"
+"slik at du alltid kan bruke den. Her er et eksempel på hvordan du bruker den, som du kan prøve ut:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#TestingFunctions
 msgid "pages.TestingFunctions.steps.make_tests_fail.requirements"
-msgstr "Run the program from the previous step, but replace `x * 2` with `x * 3`. Keep the rest the same."
+msgstr "Kjør programmet fra forrige steg, men bytt ut `x * 2` med `x * 3`. Behold resten som det er."
 
 #. https://futurecoder.io/course/#TestingFunctions
 msgid "pages.TestingFunctions.steps.make_tests_fail.text"
 msgstr ""
-"The OKs tell us that the tests passed. Our `double` function seems to be working correctly. Change it to return\n"
-"`x * 3` instead and see what happens."
+"OK-meldingene forteller oss at testene bestod. Funksjonen `double` ser ut til å fungere riktig. Endre den til å returnere\n"
+"`x * 3` i stedet og se hva som skjer."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.surround_exercise
 msgid "pages.TestingFunctions.steps.surround_exercise.hints.0.text"
-msgstr "The argument `sides` should be added before and after `string`."
+msgstr "Argumentet `sides` skal legges til både før og etter `string`."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.surround_exercise
 msgid "pages.TestingFunctions.steps.surround_exercise.hints.1.text"
-msgstr "Use string concatenation to do this."
+msgstr "Bruk sammensetting av strenger til å gjøre dette."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.surround_exercise
 msgid "pages.TestingFunctions.steps.surround_exercise.hints.2.text"
-msgstr "Make sure the body is indented."
+msgstr "Pass på at innholdet i funksjonen har innrykk."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.surround_exercise
 msgid "pages.TestingFunctions.steps.surround_exercise.hints.3.text"
-msgstr "Make sure you `return` something at the end."
+msgstr "Pass på at du bruker `return` til å returnere noe til slutt."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.surround_exercise
 msgid "pages.TestingFunctions.steps.surround_exercise.hints.4.text"
-msgstr "Make sure that you don't call `surround` inside the function body of `surround`. Check your indentation."
+msgstr "Pass på at du ikke kaller `surround` inni funksjonskroppen til `surround`. Sjekk innrykket ditt."
 
 #. https://futurecoder.io/course/#TestingFunctions
 #.     # __code0__:
@@ -824,19 +824,19 @@ msgstr "Make sure that you don't call `surround` inside the function body of `su
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.surround
 msgid "pages.TestingFunctions.steps.surround_exercise.text"
 msgstr ""
-"Another useful thing about the tests is that anyone can read them and see clear, unambiguous examples\n"
-"of what the function does. This is helpful when a function is complicated and difficult to describe in English.\n"
+"En annen nyttig ting med tester er at hvem som helst kan lese dem og se tydelige, utvetydige eksempler\n"
+"på hva funksjonen gjør. Det er veldig nyttig når en funksjon er komplisert og vanskelig å forklare med ord.\n"
 "\n"
-"For example, here are some tests:\n"
+"Her er for eksempel noen tester:\n"
 "\n"
 "__code0__\n"
 "\n"
-"I don't need to explain what `surround` does, you can see for yourself.\n"
+"Jeg trenger ikke forklare hva `surround` gjør, du kan se det selv.\n"
 "\n"
-"Write a function `surround` that passes these tests and starts like this:\n"
+"Skriv en funksjon `surround` som består disse testene og starter slik:\n"
 "\n"
 "__code1__"
 
 #. https://futurecoder.io/course/#TestingFunctions
 msgid "pages.TestingFunctions.title"
-msgstr "Testing Functions"
+msgstr "Teste funksjoner"

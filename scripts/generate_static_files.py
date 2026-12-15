@@ -111,7 +111,7 @@ def frontend_terms():
 
 def main():
     print("Generating files...")
-    t.set_language(os.environ.get("FUTURECODER_LANGUAGE", "no"))
+    t.set_language(os.environ.get("FUTURECODER_LANGUAGE", "en"))
 
     json_to_file(list(load_chapters()), frontend_src / "chapters.json")
     json_to_file(get_pages(), frontend_src / "book/pages.json.load_by_url")
