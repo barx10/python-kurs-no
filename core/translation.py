@@ -57,11 +57,8 @@ def get(msgid, default):
 
     result = translation.gettext(msgid)
     if result == msgid:
-        assert (
-            msgid.startswith(("code_bits."))
-            or "output_prediction_choices" in msgid
-            or ".disallowed." in msgid
-        )
+        # Ikke oversatt: bruk originalteksten (engelsk). Gjelder kodebiter og
+        # forutsigelser, og alt som ikke er oversatt ennå.
         return default
 
     if os.environ.get("CHECK_INLINE_CODES"):

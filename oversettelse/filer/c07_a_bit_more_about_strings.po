@@ -8,24 +8,24 @@ msgstr ""
 #. https://futurecoder.io/course/#IntroducingFstrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.basic_f_string_exercise
 msgid "pages.IntroducingFstrings.steps.basic_f_string_exercise.hints.0.text"
-msgstr "This is just like the given f-string example."
+msgstr "Dette er akkurat som f-streng-eksempelet du fikk."
 
 #. https://futurecoder.io/course/#IntroducingFstrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.basic_f_string_exercise
 msgid "pages.IntroducingFstrings.steps.basic_f_string_exercise.hints.1.text"
-msgstr "Did you forget the `f`?"
+msgstr "Glemte du `f`?"
 
 #. https://futurecoder.io/course/#IntroducingFstrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.basic_f_string_exercise
 msgid "pages.IntroducingFstrings.steps.basic_f_string_exercise.hints.2.text"
-msgstr "How many pairs of curly brackets do you need?"
+msgstr "Hvor mange par med krøllparenteser trenger du?"
 
 #. https://futurecoder.io/course/#IntroducingFstrings
 msgid "pages.IntroducingFstrings.steps.basic_f_string_exercise.text"
 msgstr ""
-"This fails because we cannot use `+` between the string `\"Hello Alice. You are \"` and the number `age`.\n"
+"Dette feiler fordi vi ikke kan bruke `+` mellom strengen `\"Hello Alice. You are \"` og tallet `age`.\n"
 "\n"
-"Fix this by replacing all the string concatenations (+) with a single f-string."
+"Rett dette ved å bytte ut alle sammensettingene av strenger (+) med én enkelt f-streng."
 
 #. https://futurecoder.io/course/#IntroducingFstrings
 #.     # __code0__:
@@ -33,13 +33,13 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.IntroducingFstrings.steps.concatenate_string_number.text"
 msgstr ""
-"The syntax of an f-string starts with `f` followed by a string.\n"
-"The f-string can contain names of variables inside curly brackets `{}`.\n"
-"They will be replaced with the values of those variables converted to strings.\n"
-"The variables can be anything: strings, numbers, lists, etc.\n"
+"Syntaksen til en f-streng begynner med `f` etterfulgt av en streng.\n"
+"F-strengen kan inneholde navn på variabler inni krøllparenteser `{}`.\n"
+"De erstattes med verdiene til variablene, omgjort til strenger.\n"
+"Variablene kan være hva som helst: strenger, tall, lister og så videre.\n"
 "\n"
-"Therefore f-strings let you easily combine strings and numbers, which can't\n"
-"just be added together. For example run the following program:\n"
+"F-strenger lar deg derfor enkelt kombinere strenger og tall, som ikke\n"
+"bare kan legges sammen. Kjør for eksempel følgende program:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -47,64 +47,64 @@ msgstr ""
 #. https://futurecoder.io/course/#IntroducingFstrings
 msgid "pages.IntroducingFstrings.steps.eval_expr_inside_f_string.text"
 msgstr ""
-"In addition to variables, an f-string can actually contain any Python expression inside curly brackets.\n"
-"Try this in the shell:\n"
+"I tillegg til variabler kan en f-streng faktisk inneholde et hvilket som helst Python-uttrykk inni krøllparentesene.\n"
+"Prøv dette i skallet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingFstrings
 msgid "pages.IntroducingFstrings.steps.final_text.text"
 msgstr ""
-"Excellent!\n"
+"Utmerket!\n"
 "\n"
-"From now on, you are encouraged to use f-strings instead of `+` to build up your strings where possible."
+"Fra nå av oppfordrer vi deg til å bruke f-strenger i stedet for `+` når du bygger opp strenger, der det er mulig."
 
 #. https://futurecoder.io/course/#IntroducingFstrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
 msgid "pages.IntroducingFstrings.steps.fix_broken_program.hints.0.text"
-msgstr "There are four problems with the expression inside `print`."
+msgstr "Det er fire problemer med uttrykket inni `print`."
 
 #. https://futurecoder.io/course/#IntroducingFstrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
 msgid "pages.IntroducingFstrings.steps.fix_broken_program.hints.1.text"
-msgstr "There is a problem with the syntax that finds the number of people."
+msgstr "Det er et problem med syntaksen som finner antall personer."
 
 #. https://futurecoder.io/course/#IntroducingFstrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
 msgid "pages.IntroducingFstrings.steps.fix_broken_program.hints.2.text"
-msgstr "Then one of the strings has a problem with the quotes."
+msgstr "Deretter har en av strengene et problem med anførselstegnene."
 
 #. https://futurecoder.io/course/#IntroducingFstrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
 msgid "pages.IntroducingFstrings.steps.fix_broken_program.hints.3.text"
-msgstr "Also there is a problem with the syntax that finds the first person's name."
+msgstr "Det er også et problem med syntaksen som finner navnet til den første personen."
 
 #. https://futurecoder.io/course/#IntroducingFstrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
 msgid "pages.IntroducingFstrings.steps.fix_broken_program.hints.4.text"
-msgstr "And you can't add strings and numbers together!"
+msgstr "Og du kan ikke legge sammen strenger og tall!"
 
 #. https://futurecoder.io/course/#IntroducingFstrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
 msgid "pages.IntroducingFstrings.steps.fix_broken_program.hints.5.text"
-msgstr "Did you properly use curly brackets in your f-string?"
+msgstr "Brukte du krøllparentesene riktig i f-strengen din?"
 
 #. https://futurecoder.io/course/#IntroducingFstrings
 msgid "pages.IntroducingFstrings.steps.fix_broken_program.text"
 msgstr ""
-"As you can see we can define an f-string using double quotes too, like we can a normal string.\n"
-"And like quotes, f-strings are just notation. Once they are evaluated the computer forgets\n"
-"that an f-string was used, it just stores the final result as a normal string.\n"
+"Som du ser, kan vi også definere en f-streng med doble anførselstegn, på samme måte som en vanlig streng.\n"
+"Og som anførselstegn er f-strenger bare notasjon. Når de er evaluert, glemmer datamaskinen\n"
+"at det ble brukt en f-streng, og lagrer bare sluttresultatet som en vanlig streng.\n"
 "\n"
-"Here is a very broken program:\n"
+"Her er et helt ødelagt program:\n"
 "\n"
 "    __copyable__\n"
 "    people = [\"Alice\", \"Bob\", \"Charlie\"]\n"
 "    print('There are' + people.length() + 'people waiting, the first one's name is' + people.1 + '.')\n"
 "\n"
-"Fix it!\n"
-"Your solution should work for any list of strings named `people`.\n"
-"For example, in the above case it should print:\n"
+"Rett det!\n"
+"Løsningen din skal fungere for enhver liste med strenger som heter `people`.\n"
+"I eksempelet ovenfor skal den for eksempel skrive ut:\n"
 "\n"
 "    There are 3 people waiting, the first one's name is Alice."
 
@@ -121,11 +121,11 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
 msgid "pages.IntroducingFstrings.steps.introduce_f_strings.requirements"
 msgstr ""
-"Run the program above, but replace this code inside the `print()`:\n"
+"Kjør programmet ovenfor, men bytt ut denne koden inni `print()`:\n"
 "\n"
 "__code0__\n"
 "\n"
-"with:\n"
+"med:\n"
 "\n"
 "__code1__"
 
@@ -148,107 +148,107 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
 msgid "pages.IntroducingFstrings.steps.introduce_f_strings.text"
 msgstr ""
-"So far we have been combining strings by concatenating them using `+`, like:\n"
+"Til nå har vi satt sammen strenger med `+`, slik:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"However this gets a bit cumbersome. We can write the same thing more elegantly using an *f-string*.\n"
-"Replace the last line of the program above with the line below and run it.\n"
-"Make sure you include the `f` before the string.\n"
+"Dette blir fort tungvint. Vi kan skrive det samme mer elegant med en *f-streng*.\n"
+"Bytt ut den siste linjen i programmet ovenfor med linjen nedenfor, og kjør det.\n"
+"Pass på at du har med `f` foran strengen.\n"
 "\n"
 "__code1__"
 
 #. https://futurecoder.io/course/#IntroducingFstrings
 msgid "pages.IntroducingFstrings.title"
-msgstr "f-strings"
+msgstr "f-strenger"
 
 #. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise
 msgid "pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise.hints.0.text"
-msgstr "How should you define the string?"
+msgstr "Hvordan bør du definere strengen?"
 
 #. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise
 msgid "pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise.hints.1.text"
-msgstr "With single quotes, or with double quotes?"
+msgstr "Med enkle eller doble anførselstegn?"
 
 #. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise
 msgid "pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise.hints.2.text"
-msgstr "You only need one string."
+msgstr "Du trenger bare én streng."
 
 #. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise
 msgid "pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise.hints.3.text"
-msgstr "No need to add strings together."
+msgstr "Du trenger ikke å sette sammen strenger."
 
 #. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
 msgid "pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise.text"
 msgstr ""
-"As you can see Python considers the same string defined by single or double quotes as the same.\n"
+"Som du ser, regner Python den samme strengen som lik, enten den er definert med enkle eller doble anførselstegn.\n"
 "\n"
-"Now write a program that prints the following text from the Zen of Python:\n"
+"Skriv nå et program som skriver ut følgende tekst fra Zen of Python:\n"
 "\n"
 "    __copyable__\n"
 "    Special cases aren't special enough to break the rules.\n"
 "\n"
-"The program should be a single line using `print()`, no variables."
+"Programmet skal være én linje med `print()`, uten variabler."
 
 #. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
 msgid "pages.SingleAndDoubleQuotesInStrings.steps.double_quotes.text"
 msgstr ""
-"So we can't use an apostrophe as we like in a string with single quotes.\n"
-"The apostrophe counts as a single quote and therefore acts as a *closing quote* of a string definition `'Alice'`.\n"
-"Then the remaining text `s Diner'` is invalid syntax and Python does not understand it.\n"
+"Vi kan altså ikke bruke en apostrof som vi vil i en streng med enkle anførselstegn.\n"
+"Apostrofen regnes som et enkelt anførselstegn og fungerer derfor som et *avsluttende anførselstegn* i strengdefinisjonen `'Alice'`.\n"
+"Resten av teksten, `s Diner'`, er ugyldig syntaks, og Python forstår den ikke.\n"
 "\n"
-"Thankfully Python allows us to define strings in another way, using double quotes `\"` instead:\n"
+"Heldigvis lar Python oss definere strenger på en annen måte, med doble anførselstegn `\"` i stedet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
 msgid "pages.SingleAndDoubleQuotesInStrings.steps.final_text.text"
 msgstr ""
-"Good job!\n"
+"Bra jobbet!\n"
 "\n"
-"In most cases you can use either single or double quotes to define your strings, however you like it.\n"
-"But if your string contains `'` then use `\"` to define it and vice versa."
+"I de fleste tilfeller kan du bruke enten enkle eller doble anførselstegn til å definere strengene dine, slik du selv foretrekker.\n"
+"Men hvis strengen inneholder `'`, bruker du `\"` til å definere den, og omvendt."
 
 #. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
 msgid "pages.SingleAndDoubleQuotesInStrings.steps.single_double_quotes_equal.text"
 msgstr ""
-"Remember that quotes are just part of the human notation for strings.\n"
-"They are not stored as an actual part of the string.\n"
-"Try this in the shell:\n"
+"Husk at anførselstegn bare er en del av den menneskelige notasjonen for strenger.\n"
+"De lagres ikke som en faktisk del av strengen.\n"
+"Prøv dette i skallet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.single_quote_exercise
 msgid "pages.SingleAndDoubleQuotesInStrings.steps.single_quote_exercise.hints.0.text"
-msgstr "Think simple! How would you normally do this?"
+msgstr "Tenk enkelt! Hvordan ville du vanligvis gjort dette?"
 
 #. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.single_quote_exercise
 msgid "pages.SingleAndDoubleQuotesInStrings.steps.single_quote_exercise.hints.1.text"
-msgstr "If a string contains a single quote, we must use double quotes to define it."
+msgstr "Hvis en streng inneholder et enkelt anførselstegn, må vi bruke doble anførselstegn til å definere den."
 
 #. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.single_quote_exercise
 msgid "pages.SingleAndDoubleQuotesInStrings.steps.single_quote_exercise.hints.2.text"
-msgstr "What if the string contains double quotes?"
+msgstr "Hva om strengen inneholder doble anførselstegn?"
 
 #. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
 msgid "pages.SingleAndDoubleQuotesInStrings.steps.single_quote_exercise.text"
 msgstr ""
-"Excellent!\n"
+"Utmerket!\n"
 "\n"
-"Now print the following quote exactly (including the double quotes):\n"
+"Skriv nå ut følgende sitat nøyaktig (med de doble anførselstegnene):\n"
 "\n"
 "    __copyable__\n"
 "    \"Talk is cheap. Show me the code.\" - Linus Torvalds\n"
 "\n"
-"The program should be a single line using `print()`, no variables."
+"Programmet skal være én linje med `print()`, uten variabler."
 
 #. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
 #.     # __code0__:
@@ -257,14 +257,14 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
 msgid "pages.SingleAndDoubleQuotesInStrings.steps.single_quotes_apostrophe.text"
 msgstr ""
-"We have been defining strings using single quotes up until now, like:\n"
+"Til nå har vi definert strenger med enkle anførselstegn, slik:\n"
 "\n"
 "__code0__\n"
 "\n"
-"What happens if we want to define a string that contains an apostrophe? Try this:\n"
+"Hva skjer hvis vi vil definere en streng som inneholder en apostrof? Prøv dette:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
 msgid "pages.SingleAndDoubleQuotesInStrings.title"
-msgstr "Single and Double Quotes in Strings"
+msgstr "Enkle og doble anførselstegn i strenger"
