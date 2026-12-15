@@ -12,7 +12,6 @@ import {
   currentPage,
   currentStep,
   currentStepName,
-  disableLogin,
   logEvent,
   movePage,
   moveStep,
@@ -20,7 +19,6 @@ import {
   postCodeEntry,
   setDeveloperMode,
   setEditorContent,
-  signOut,
   specialHash,
 } from "./book/store";
 import Popup from "reactjs-popup";
@@ -40,23 +38,18 @@ import {
   faListOl,
   faPlay,
   faQuestionCircle,
-  faSignOutAlt,
   faStop,
   faUserGraduate
 } from '@fortawesome/free-solid-svg-icons'
 import {HintsAssistant} from "./Hints";
 import Toggle from 'react-toggle'
 import "react-toggle/style.css"
-import {ErrorBoundary, FeedbackMenuButton} from "./Feedback";
+import {ErrorBoundary} from "./Feedback";
 import birdseyeIcon from "./img/birdseye_icon.png";
-import languageIcon from "./img/language.png";
 import {interrupt, runCode, terminalRef} from "./RunCode";
-import firebase from "firebase/app";
 import {TableOfContents} from "./TableOfContents";
-import HeaderLoginInfo from "./components/HeaderLoginInfo";
 import terms from "./terms.json"
 import _ from "lodash";
-import {otherVisibleLanguages} from "./languages";
 
 
 const EditorButtons = (
@@ -464,7 +457,6 @@ function NavBar({user}) {
           <MenuPopup user={user}/>
         </span>
     <span className="nav-item navbar-text">
-          <HeaderLoginInfo email={user.email}/>
         </span>
     <a className="nav-item nav-link" href="#toc">
       <FontAwesomeIcon icon={faListOl}/> {terms.table_of_contents}
@@ -597,20 +589,6 @@ const MenuPopup = ({user}) =>
         </button>}
     >
       {close => <div className="menu-popup">
-        {!disableLogin &&
-          <p>
-            <button
-              className="btn btn-danger"
-              onClick={() => {
-                close();
-                signOut();
-                firebase.auth().signOut();
-              }}
-            >
-              <FontAwesomeIcon icon={faSignOutAlt}/> {terms.sign_out}
-            </button>
-          </p>
-        }
         <p>
           <Popup
             trigger={
@@ -624,28 +602,6 @@ const MenuPopup = ({user}) =>
             <SettingsModal user={user}/>
           </Popup>
         </p>
-        <FeedbackMenuButton/>
-        {
-          otherVisibleLanguages.map(lang =>
-            <p key={lang.code}>
-              <a href={lang.url + "course/"} className="btn btn-link"
-                 style={{borderColor: "grey"}}>
-                <img
-                  alt="language icon"
-                  src={languageIcon}
-                  width={24}
-                  height={24}
-                  style={{
-                    display: "inline",
-                    position: "relative",
-                    top: "-2px",
-                    left: "-2px",
-                  }}
-                /> {lang.name}
-              </a>
-            </p>
-          )
-        }
       </div>}
     </Popup>
 
