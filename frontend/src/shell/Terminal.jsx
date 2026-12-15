@@ -182,6 +182,8 @@ export default class Terminal extends Component {
       case 'ArrowDown':
         this.scrollHistory('down');
         break
+      default:
+        break
     }
   }
 

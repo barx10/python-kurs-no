@@ -1,31 +1,25 @@
+const mono = 'ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'
 
-export default {
+const terminalStyles = {
   container: {
-    minWidth: '500px',
-    minHeight: '300px',
     maxWidth: '100%', // Fill parent before overflowing
     maxHeight: '100%', // Fill parent before overflowing
-    borderRadius: '5px',
     overflow: 'auto',
     cursor: 'text',
-    background: 'rgb(39, 40, 34)',
-    backgroundSize: 'cover'
+    background: 'transparent',
   },
   content: {
-    padding: '20px',
+    padding: '14px 18px 18px',
     height: '100%',
-    fontSize: '15px',
-    color: '#FFFFFF',
-    fontFamily: 'monospace'
+    fontSize: '14.5px',
+    color: '#e2e8f0',
+    fontFamily: mono
   },
   inputArea: {
     display: 'inline-block',
     width: 'calc(100% - 2.5em)'
   },
-  promptLabel: {
-    // paddingTop: '3px',
-    // color: '#EE9C34'
-  },
+  promptLabel: {},
   input: {
     border: '0',
     padding: '0',
@@ -33,9 +27,12 @@ export default {
     marginBottom: '2em',
     width: '100%',
     background: 'transparent',
-    fontSize: '15px',
-    color: '#FFFFFF',
-    fontFamily: 'monospace',
+    fontSize: '14.5px',
+    color: '#f8fafc',
+    caretColor: '#fbbf24',
+    fontFamily: mono,
     outline: 'none' // Fix for outline showing up on some browsers
   }
 }
+
+export default terminalStyles

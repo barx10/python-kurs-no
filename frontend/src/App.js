@@ -1,8 +1,8 @@
 import React from 'react';
 import Terminal from './shell/Terminal';
-import "./css/main.scss"
 import "./css/pygments.css"
 import "./css/github-markdown.css"
+import "./css/main.scss"
 import {connect} from "react-redux";
 import {
   addSpecialMessage,
@@ -26,22 +26,25 @@ import Popup from "reactjs-popup";
 import AceEditor from "react-ace";
 import Collapsible from 'react-collapsible';
 import "ace-builds/src-noconflict/mode-python";
-import "ace-builds/src-noconflict/theme-monokai";
+import "ace-builds/src-noconflict/theme-tomorrow_night";
 import {FontAwesomeIcon} from '@fortawesome/react-fontawesome'
 import {
-  faBars,
+  faArrowLeft,
+  faArrowRight,
   faBug,
   faCog,
   faCompress,
+  faEllipsis,
   faExpand,
-  faLightbulb,
-  faListCheck,
-  faListOl,
+  faHouse,
+  faCircleInfo,
+  faListUl,
   faPlay,
   faQuestionCircle,
   faStop,
   faTrash,
-  faUserGraduate
+  faUserGraduate,
+  faXmark,
 } from '@fortawesome/free-solid-svg-icons'
 import {HintsAssistant} from "./Hints";
 import Toggle from 'react-toggle'
@@ -50,6 +53,7 @@ import {ErrorBoundary} from "./Feedback";
 import birdseyeIcon from "./img/birdseye_icon.png";
 import {interrupt, runCode, terminalRef} from "./RunCode";
 import {TableOfContents} from "./TableOfContents";
+import {BrandLogo, SiteFooter} from "./Layout";
 import {LoadProgressButton, SaveProgressButton} from "./ProgressButtons";
 import terms from "./terms.json"
 import _ from "lodash";
@@ -65,7 +69,7 @@ const EditorButtons = (
     showQuestionButton,
     running,
   }) =>
-  <div className={"editor-buttons " + (showEditor ? "" : "invisible")}>
+  <div className={"editor-buttons " + (showEditor ? "" : "d-none")}>
     {
       running ?
         <button
@@ -173,9 +177,10 @@ const Editor = ({readOnly, value}) => {
   }, []);
   return (
     <div className="editor" ref={containerRef}>
+      <div className="pane-label">Editor</div>
       <AceEditor
         mode="python"
-        theme="monokai"
+        theme="tomorrow_night"
         onChange={setEditorContent}
         onLoad={(editor) => {
           editorRef.current = editor;
@@ -188,7 +193,7 @@ const Editor = ({readOnly, value}) => {
         width="100%"
         fontSize="15px"
         setOptions={{
-          fontFamily: "monospace",
+          fontFamily: "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
           showPrintMargin: false,
         }}
         readOnly={readOnly}
@@ -353,7 +358,7 @@ const QuestionWizard = (
       <div dangerouslySetInnerHTML={{__html: terms.question_wizard_expected_output}}/>
       <AceEditor
         onChange={value => bookSetState("questionWizard.expectedOutput", value)}
-        theme={"monokai"}
+        theme={"tomorrow_night"}
         onLoad={(editor) => {
           editor.renderer.setScrollMargin(10);
           editor.renderer.setPadding(10);
@@ -364,7 +369,7 @@ const QuestionWizard = (
         name="expectedOutput"
         fontSize="15px"
         setOptions={{
-          fontFamily: "monospace",
+          fontFamily: "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
           showPrintMargin: false,
         }}
       />
@@ -420,20 +425,18 @@ const CourseText = (
     )}
       <Assistant {...assistant} step={step}/>
     {/* pt-3 is Bootstrap's helper class. Shorthand for padding-top: 1rem. Available classes are pt-{1-5} */}
-    <div className='pt-3'>
+    <div className="page-nav">
       {page.index > 0 &&
-      <button className="btn btn-primary previous-button"
+      <button className="btn btn-outline-secondary previous-button"
               onClick={() => movePage(-1)}>
-        {terms.previous}
+        <FontAwesomeIcon icon={faArrowLeft}/> {terms.previous}
       </button>}
-      {" "}
       {page.index < Object.keys(pages).length - 1 && step.index === page.steps.length - 1 &&
-      <button className="btn btn-success next-button"
+      <button className="btn btn-primary next-button"
               onClick={() => movePage(+1)}>
-        {terms.next}
+        {terms.next} <FontAwesomeIcon icon={faArrowRight}/>
       </button>}
     </div>
-    <br/>
     {
       user.developerMode && <StepButtons/>
     }
@@ -445,27 +448,32 @@ class AppComponent extends React.Component {
       return <TableOfContents/>
     }
 
-    return <div className="book-container">
-      <NavBar user={this.props.user}/>
-      <ErrorBoundary canGiveFeedback>
-        <AppMain {...this.props}/>
-      </ErrorBoundary>
+    return <div className={"course-app" + (this.props.route === "ide" ? " course-app-full-ide" : "")}>
+      <CourseHeader user={this.props.user}/>
+      <div className="book-container">
+        <ErrorBoundary canGiveFeedback>
+          <AppMain {...this.props}/>
+        </ErrorBoundary>
+      </div>
+      <SiteFooter/>
     </div>
   }
 }
 
-function NavBar({user}) {
-  return <nav className="navbar navbar-expand-lg navbar-light bg-light">
-        <span className="nav-item custom-popup">
-          <MenuPopup user={user}/>
-        </span>
-    <span className="nav-item navbar-text">
-      <SaveProgressButton/>
-    </span>
-    <a className="nav-item nav-link" href="#toc">
-      <FontAwesomeIcon icon={faListOl}/> {terms.table_of_contents}
+export function CourseHeader({user}) {
+  return <header className="course-header">
+    <a className="course-brand" href="/" title="Til forsiden">
+      <BrandLogo size={30}/>
+      <span>Python-kurset</span>
     </a>
-  </nav>;
+    <nav className="course-header-actions" aria-label="Kursmeny">
+      <a className="header-btn" href="#toc">
+        <FontAwesomeIcon icon={faListUl}/> <span className="header-btn-label">{terms.table_of_contents}</span>
+      </a>
+      <SaveProgressButton/>
+      <MenuPopup user={user}/>
+    </nav>
+  </header>;
 }
 
 function AppMain(
@@ -527,36 +535,42 @@ function AppMain(
 
     }
 
-    <EditorButtons {...{
-      showBirdseye,
-      showEditor,
-      showSnoop,
-      showPythonTutor,
-      showQuestionButton,
-      disabled: cantUseEditor,
-      running,
-    }}/>
-
     <div className={`ide ide-${fullIde ? 'full' : 'half'}`}>
-      <div className="editor-and-terminal">
+      <div className="ide-toolbar">
+        {!showEditor && <span className="ide-title">Python-skall</span>}
+        <EditorButtons {...{
+          showBirdseye,
+          showEditor,
+          showSnoop,
+          showPythonTutor,
+          showQuestionButton,
+          disabled: cantUseEditor,
+          running,
+        }}/>
+        <a className="full-ide-button"
+           title={fullIde ? "Vis teksten igjen" : "Bare editor og skall"}
+           aria-label={fullIde ? "Vis teksten igjen" : "Bare editor og skall"}
+           href={"#" + (!fullIde ? "ide" : (specialHash(previousRoute) ? previousRoute : page.slug))}>
+          <FontAwesomeIcon icon={fullIde ? faCompress : faExpand}/>
+        </a>
+      </div>
+      <div className={"editor-and-terminal" + (showEditor ? " with-editor" : "")}>
         {showEditor &&
-          <Editor value={editorContent} readOnly={cantUseEditor}/> 
+          <Editor value={editorContent} readOnly={cantUseEditor}/>
         }
-        <div className="terminal" style={{height: showEditor ? undefined : "100%"}}>
+        <div className="terminal">
+          <div className="pane-label">Skall</div>
           <Shell/>
         </div>
       </div>
     </div>
 
-    <a className="btn btn-primary full-ide-button"
-       href={"#" + (!fullIde ? "ide" : (specialHash(previousRoute) ? previousRoute : page.slug))}>
-      <FontAwesomeIcon icon={fullIde ? faCompress : faExpand}/>
-    </a>
-
     {specialMessages.map((message, index) =>
       <Popup
         key={index}
         open={true}
+        modal
+        className="fc-modal"
         onClose={() => closeSpecialMessage(index)}
       >
         <SpecialMessageModal message={message}/>
@@ -577,63 +591,75 @@ const StepButton = ({delta, label}) =>
   </button>
 
 const StepButtons = () =>
-  <div style={{position: "fixed", bottom: 0}}>
+  <div className="step-buttons">
     <StepButton delta={-1} label={terms.reverse_step}/>
     {" "}
     <StepButton delta={+1} label={terms.skip_step}/>
   </div>
 
 
-const MenuPopup = ({user}) =>
+const MenuPopup = ({user}) => {
+  const [settingsOpen, setSettingsOpen] = React.useState(false);
+  return <>
     <Popup
-      nested
       trigger={
-        <button className="btn btn-sm btn-outline-secondary">
-          <FontAwesomeIcon icon={faBars} size="lg"/>
+        <button className="header-btn header-btn-icon" aria-label="Meny" title="Meny">
+          <FontAwesomeIcon icon={faEllipsis}/>
         </button>}
+      position="bottom right"
+      arrow={false}
+      offsetY={8}
+      className="fc-dropdown"
     >
-      {close => <div className="menu-popup">
-        <p><LoadProgressButton/></p>
-        <p>
-          <button
-            className="btn btn-danger"
-            onClick={() => {
-              close();
-              if (window.confirm(terms.reset_progress_confirm)) {
-                signOut();
-              }
-            }}
-          >
-            <FontAwesomeIcon icon={faTrash}/> {terms.reset_progress}
-          </button>
-        </p>
-        <p>
-          <Popup
-            trigger={
-              <button className="btn btn-primary">
-                <FontAwesomeIcon icon={faCog}/> {terms.settings}
-              </button>
-              }
-            modal
-            nested
-          >
-            <SettingsModal user={user}/>
-          </Popup>
-        </p>
+      {close => <div className="menu-popup" role="menu">
+        <LoadProgressButton className="menu-item" onDone={close}/>
+        <button className="menu-item" role="menuitem" onClick={() => {
+          close();
+          setSettingsOpen(true);
+        }}>
+          <FontAwesomeIcon icon={faCog} fixedWidth/> {terms.settings}
+        </button>
+        <div className="menu-divider"/>
+        <a className="menu-item" role="menuitem" href="/">
+          <FontAwesomeIcon icon={faHouse} fixedWidth/> Til forsiden
+        </a>
+        <a className="menu-item" role="menuitem" href="/om/">
+          <FontAwesomeIcon icon={faCircleInfo} fixedWidth/> Om kurset
+        </a>
+        <div className="menu-divider"/>
+        <button
+          className="menu-item menu-item-danger"
+          role="menuitem"
+          onClick={() => {
+            close();
+            if (window.confirm(terms.reset_progress_confirm)) {
+              signOut();
+            }
+          }}
+        >
+          <FontAwesomeIcon icon={faTrash} fixedWidth/> {terms.reset_progress}
+        </button>
       </div>}
     </Popup>
+    <Popup open={settingsOpen} onClose={() => setSettingsOpen(false)} modal className="fc-modal">
+      <SettingsModal user={user} close={() => setSettingsOpen(false)}/>
+    </Popup>
+  </>;
+}
 
 
-const SettingsModal = ({user}) => (
+const SettingsModal = ({user, close}) => (
   <div className="settings-modal">
-    <h1>{terms.settings}</h1>
-    <br/>
-    <label>
+    <div className="modal-head">
+      <h2>{terms.settings}</h2>
+      <button className="modal-close" onClick={close} aria-label="Lukk"><FontAwesomeIcon icon={faXmark}/></button>
+    </div>
+    <label className="settings-toggle">
       <Toggle
         defaultChecked={user.developerMode}
         onChange={(e) => setDeveloperMode(e.target.checked)}
       />
-      <b>{terms.developer_mode}</b>
+      <span>{terms.developer_mode}</span>
     </label>
 
     <p>{terms.developer_mode_description}</p>

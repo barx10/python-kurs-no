@@ -41,10 +41,12 @@ const commandTypes = {
   commandCallback: PropTypes.func
 }
 
-export default {
+const terminalTypes = {
   ...styleTypes,
   ...classNameTypes,
   ...optionTypes,
   ...labelTypes,
   ...commandTypes
 }
+
+export default terminalTypes

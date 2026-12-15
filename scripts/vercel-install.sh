@@ -4,6 +4,8 @@
 set -eux
 
 export PATH="$HOME/.local/bin:$HOME/.cargo/bin:$PATH"
+# Vercels byggemiljø har slått av nedlasting av Python i uv. Tillat den eksplisitte installasjonen under.
+export UV_PYTHON_DOWNLOADS=manual
 
 if ! command -v uv >/dev/null; then
   python3 -m pip install --user --quiet uv || curl -LsSf https://astral.sh/uv/install.sh | sh

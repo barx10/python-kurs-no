@@ -8,7 +8,7 @@ export function InternalError({ranCode}) {
   }
   suggestions.push(terms.refresh_and_try_again, terms.try_using_different_browser);
   return <div>
-    <p>{terms.internal_error_start.replace("${maybeErrorReported}", "").trim()}</p>
+    <p>{terms.internal_error_start.replace(/\$\{maybeErrorReported\}/, "").trim()}</p>
     <ul>
       {suggestions.map(suggestion => <li key={suggestion}>{suggestion}</li>)}
     </ul>

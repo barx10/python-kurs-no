@@ -156,7 +156,7 @@ const FriendlyMessage = ({friendly}) => {
     if (truncated == null && ref.current?.clientHeight > 200) {
       setTruncated(true)
     }
-  })
+  }, [truncated, friendly])
 
   return <>
     {friendly &&

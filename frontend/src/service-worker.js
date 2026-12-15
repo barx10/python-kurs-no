@@ -32,10 +32,7 @@ if (process.env.REACT_APP_PRECACHE) {
       return (
         urlString.startsWith('https://cdn.jsdelivr.net/') || // Pyodide
         urlString.startsWith('https://pyodide-cdn2.iodide.io') || // Only used when we are testing bleeding-edge pyodide
-        urlString.startsWith('https://futurecoder-io--') || // Firebase preview deployments
-        url.hostname.endsWith('futurecoder.io') ||
-        url.hostname.includes('localhost') ||
-        url.hostname.includes('127.0.0.1')
+        url.origin === self.location.origin // Alt fra nettstedet selv, også store filer som ikke forhåndslagres
       );
     },
     new StaleWhileRevalidate({

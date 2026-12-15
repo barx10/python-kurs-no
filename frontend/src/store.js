@@ -3,8 +3,7 @@ import thunk from "redux-thunk";
 import logger from "redux-logger";
 import {connect} from "react-redux";
 import {dispatcher, redact, TextContainer} from "./frontendlib";
-import {bookReducer, currentStep, localStore, navigate} from "./book/store";
-import _ from "lodash";
+import {bookReducer, localStore, navigate} from "./book/store";
 
 const {delegateReducer} = redact("root");
 
