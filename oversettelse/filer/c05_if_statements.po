@@ -23,194 +23,194 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.sentence
 msgid "pages.CombiningCompoundStatements.steps.final_text.text"
 msgstr ""
-"Note how the body of the `if` statement (4 lines) is indented as usual, while the body\n"
-"of the `for` loop (1 line) is indented by an additional 4 spaces in each line to show that\n"
-"those lines are within the `for` loop. You can see the overall structure of the program\n"
-"just by looking at the indentation.\n"
+"Merk at kroppen til `if`-setningen (4 linjer) er rykket inn som vanlig, mens kroppen\n"
+"til `for`-løkken (1 linje) er rykket inn med 4 ekstra mellomrom på hver linje for å vise at\n"
+"disse linjene hører til `for`-løkken. Du kan se hele programmets struktur\n"
+"bare ved å se på innrykkene.\n"
 "\n"
-"Alternatively, you can put an `if` inside a `for`:\n"
+"Du kan også sette en `if` inni en `for`:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"These two programs have the exact same result. However the first one is more efficient as it\n"
-"only iterates over the string if it needs to, since when `excited = False` nothing changes."
+"Disse to programmene gir nøyaktig samme resultat. Det første er likevel mer effektivt, siden det\n"
+"bare går gjennom strengen hvis det er nødvendig. Når `excited = False`, endres jo ingenting."
 
 #. https://futurecoder.io/course/#CombiningCompoundStatements
 msgid "pages.CombiningCompoundStatements.steps.for_inside_if.text"
 msgstr ""
-"Compound statements like `for` loops and `if` statements have bodies which are a list\n"
-"of inner statements. Those inner statements can be anything, including other compound statements.\n"
-"Try this example of a `for` loop inside an `if` statement for when you want to show\n"
-"that you're *really* excited:\n"
+"Sammensatte setninger som `for`-løkker og `if`-setninger har kropper som er en liste\n"
+"med indre setninger. Disse indre setningene kan være hva som helst, også andre sammensatte setninger.\n"
+"Prøv dette eksemplet med en `for`-løkke inni en `if`-setning, for når du vil vise\n"
+"at du er *veldig* begeistret:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#CombiningCompoundStatements
 msgid "pages.CombiningCompoundStatements.title"
-msgstr "Combining Compound Statements"
+msgstr "Kombinere sammensatte setninger"
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.capitalise
 msgid "pages.IfAndElse.steps.capitalise.hints.0.text"
-msgstr "You've learned all the tools you need for this. I believe in you! Look at previous programs for inspiration."
+msgstr "Du har lært alle verktøyene du trenger til dette. Jeg tror på deg! Se på tidligere programmer for inspirasjon."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.capitalise
 msgid "pages.IfAndElse.steps.capitalise.hints.1.text"
-msgstr "You will need a loop to build up the new sentence character by character."
+msgstr "Du trenger en løkke for å bygge opp den nye setningen tegn for tegn."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.capitalise
 msgid "pages.IfAndElse.steps.capitalise.hints.2.text"
-msgstr "You will need an `if/else` to choose whether to add an uppercase or lowercase character."
+msgstr "Du trenger en `if/else` for å velge om et stort eller lite tegn skal legges til."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.capitalise
 msgid "pages.IfAndElse.steps.capitalise.hints.3.text"
-msgstr "Your `if/else` needs to execute different bodies depending on which iteration of the loop it's in."
+msgstr "Din `if/else` må utføre ulike kropper avhengig av hvilken iterasjon av løkken den er i."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.capitalise
 msgid "pages.IfAndElse.steps.capitalise.hints.4.text"
-msgstr "That means that your `if` condition needs to be a variable that changes inside the loop."
+msgstr "Det betyr at `if`-betingelsen din må være en variabel som endres inni løkken."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.capitalise
 msgid "pages.IfAndElse.steps.capitalise.hints.5.text"
-msgstr "In the first iteration you need an uppercase letter. In the following iterations you need a lowercase letter."
+msgstr "I den første iterasjonen trenger du en stor bokstav. I de følgende iterasjonene trenger du en liten bokstav."
 
 #. https://futurecoder.io/course/#IfAndElse
 msgid "pages.IfAndElse.steps.capitalise.text"
 msgstr ""
-"Time for a challenge!\n"
+"På tide med en utfordring!\n"
 "\n"
-"Write a program which, given a string `sentence`, prints a modified version with\n"
-"the same letters, where the first letter is capitalised and the rest are lowercase.\n"
-"For example, the output should be `Hello world` whether the input `sentence = 'hello world'`\n"
-"or `'HELLO WORLD'`."
+"Skriv et program som, gitt en streng `sentence`, skriver ut en endret versjon med\n"
+"de samme bokstavene, der den første bokstaven er stor og resten er små.\n"
+"Utskriften skal for eksempel være `Hello world` enten inndata er `sentence = 'hello world'`\n"
+"eller `'HELLO WORLD'`."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.else_full_stop
 msgid "pages.IfAndElse.steps.else_full_stop.hints.0.text"
-msgstr "Don't change anything that's already there, just add a bit more code."
+msgstr "Ikke endre noe som allerede står der, bare legg til litt mer kode."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.else_full_stop
 msgid "pages.IfAndElse.steps.else_full_stop.hints.1.text"
-msgstr "`else` needs to come immediately after the `if` body, with nothing in between."
+msgstr "`else` må komme rett etter `if`-kroppen, uten noe imellom."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.else_full_stop
 msgid "pages.IfAndElse.steps.else_full_stop.hints.2.text"
-msgstr "`sentence += char` needs to run whether `excited` is `True` or `False`."
+msgstr "`sentence += char` må kjøres uansett om `excited` er `True` eller `False`."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.else_full_stop
 msgid "pages.IfAndElse.steps.else_full_stop.hints.3.text"
-msgstr "You *could* have a copy of `sentence += char` in both the `if` and `else` blocks, but there's a better way."
+msgstr "Du *kunne* hatt en kopi av `sentence += char` i både `if`- og `else`-blokken, men det finnes en bedre måte."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.else_full_stop
 msgid "pages.IfAndElse.steps.else_full_stop.hints.4.text"
-msgstr "Use `else` to assign a different value to `char`."
+msgstr "Bruk `else` til å tilordne en annen verdi til `char`."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.else_full_stop
 msgid "pages.IfAndElse.steps.else_full_stop.hints.5.text"
-msgstr "If `excited` is `False`, then `char` should be `'.'` instead of `'!'`."
+msgstr "Hvis `excited` er `False`, skal `char` være `'.'` i stedet for `'!'`."
 
 #. https://futurecoder.io/course/#IfAndElse
 msgid "pages.IfAndElse.steps.else_full_stop.text"
 msgstr ""
-"If `excited` is true then `char` is defined and everything runs fine. But otherwise\n"
-"`char` never gets assigned a value, so trying to use it in `sentence += char` fails.\n"
+"Hvis `excited` er sann, er `char` definert og alt fungerer. Ellers\n"
+"får `char` aldri en verdi, så forsøket på å bruke den i `sentence += char` feiler.\n"
 "\n"
-"Fix this by adding an `else` clause to the `if` so that if `excited` is false, a full stop (`.`)\n"
-"is added to the end of the sentence instead of an exclamation mark (`!`)."
+"Rett dette ved å legge til en `else`-del i `if`-setningen. Når `excited` er usann, skal et punktum (`.`)\n"
+"legges til på slutten av setningen i stedet for et utropstegn (`!`)."
 
 #. https://futurecoder.io/course/#IfAndElse
 msgid "pages.IfAndElse.steps.final_text.text"
-msgstr "Perfect! Take a moment to be proud of what you've achieved. Can you feel your brain growing?"
+msgstr "Perfekt! Ta deg tid til å være stolt av det du har oppnådd. Kjenner du at hjernen vokser?"
 
 #. https://futurecoder.io/course/#IfAndElse
 msgid "pages.IfAndElse.steps.first_if_else.text"
 msgstr ""
-"An `if` statement can optionally have an `else` part. Run this example:\n"
+"En `if`-setning kan eventuelt ha en `else`-del. Kjør dette eksemplet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IfAndElse
 msgid "pages.IfAndElse.steps.first_if_else_false.requirements"
-msgstr "Run the same program from the previous step, but replace `True` with `False`, so that `condition = False`."
+msgstr "Kjør det samme programmet som i forrige steg, men bytt ut `True` med `False`, slik at `condition = False`."
 
 #. https://futurecoder.io/course/#IfAndElse
 msgid "pages.IfAndElse.steps.first_if_else_false.text"
-msgstr "Now change the first line to `condition = False` and run it again."
+msgstr "Endre nå den første linjen til `condition = False` og kjør programmet på nytt."
 
 #. https://futurecoder.io/course/#IfAndElse
 msgid "pages.IfAndElse.steps.if_upper_else_lower.text"
 msgstr ""
-"Think of `else` as saying 'or else' or 'otherwise'. It means that if the condition in the `if`\n"
-"is false, then the body of the `else` will run instead. Whether the condition is true or false,\n"
-"exactly one of the two bodies will run.\n"
+"Tenk på `else` som «ellers». Det betyr at hvis betingelsen i `if`\n"
+"er usann, kjøres kroppen til `else` i stedet. Enten betingelsen er sann eller usann,\n"
+"kjøres nøyaktig én av de to kroppene.\n"
 "\n"
-"Here's a more interesting example to run:\n"
+"Her er et mer interessant eksempel du kan kjøre:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IfAndElse
 msgid "pages.IfAndElse.steps.if_upper_else_lower_false.requirements"
-msgstr "Run the same program from the previous step, but replace `True` with `False`, so that `excited = False`."
+msgstr "Kjør det samme programmet som i forrige steg, men bytt ut `True` med `False`, slik at `excited = False`."
 
 #. https://futurecoder.io/course/#IfAndElse
 msgid "pages.IfAndElse.steps.if_upper_else_lower_false.text"
 msgstr ""
-"`sentence.upper()` is a new kind of expression we haven't encountered yet. What's going on here is that `sentence` is a string and strings have various *methods* that let you conveniently calculate new values from them, including `upper` and `lower`. The names refer to uppercase (capital letters) and lowercase (small letters). `'Hello World'.upper()` evaluates to `'HELLO WORLD'`. It doesn't change the contents of `sentence` though, so you have to assign the new value again with `sentence = sentence.upper()`.\n"
+"`sentence.upper()` er en ny type uttrykk som vi ikke har møtt før. Det som skjer her, er at `sentence` er en streng, og strenger har ulike *metoder* som lar deg enkelt beregne nye verdier ut fra dem, blant annet `upper` og `lower`. Navnene refererer til store bokstaver (engelsk: uppercase) og små bokstaver (engelsk: lowercase). `'Hello World'.upper()` evalueres til `'HELLO WORLD'`. Innholdet i `sentence` endres likevel ikke, så du må tilordne den nye verdien på nytt med `sentence = sentence.upper()`.\n"
 "\n"
-"Now change `excited` to `False` and run it again."
+"Endre nå `excited` til `False` og kjør programmet på nytt."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.spongebob
 msgid "pages.IfAndElse.steps.spongebob.hints.0.text"
-msgstr "This is similar to the previous exercise. The difference is when and where you set the condition variable."
+msgstr "Dette ligner på forrige oppgave. Forskjellen er når og hvor du setter betingelsesvariabelen."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.spongebob
 msgid "pages.IfAndElse.steps.spongebob.hints.1.text"
-msgstr "You will need to have a boolean variable which changes with every iteration."
+msgstr "Du trenger en boolsk variabel som endres i hver iterasjon."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.spongebob
 msgid "pages.IfAndElse.steps.spongebob.hints.2.text"
-msgstr "First write a small program which takes a boolean variable and flips it, i.e. if the variable is `True` it becomes `False` and if it starts out `False` it's changed to `True`. No loops, just an `if/else`."
+msgstr "Skriv først et lite program som tar en boolsk variabel og snur den, det vil si at hvis variabelen er `True`, blir den `False`, og hvis den starter som `False`, endres den til `True`. Ingen løkker, bare en `if/else`."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.spongebob
 msgid "pages.IfAndElse.steps.spongebob.hints.3.text"
-msgstr "You will need to use the variable in the `if` condition and also assign to the same variable in the body."
+msgstr "Du må bruke variabelen i `if`-betingelsen og også tilordne til den samme variabelen i kroppen."
 
 #. https://futurecoder.io/course/#IfAndElse
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.spongebob
 msgid "pages.IfAndElse.steps.spongebob.hints.4.text"
-msgstr "Combine that flipping `if/else` with the one that chooses an uppercase or lowercase character."
+msgstr "Kombiner den `if/else` som snur verdien, med den som velger et stort eller lite tegn."
 
 #. https://futurecoder.io/course/#IfAndElse
 msgid "pages.IfAndElse.steps.spongebob.text"
 msgstr ""
-"Excellent!!!\n"
+"Utmerket!!!\n"
 "\n"
-"One more exercise, and then you can relax.\n"
+"Én øvelse til, så kan du slappe av.\n"
 "\n"
-"Write a program which prints `sentence` mockingly, e.g:\n"
+"Skriv et program som skriver ut `sentence` på en hånlig måte, for eksempel:\n"
 "\n"
 "    OnE MoRe eXeRcIsE, aNd tHeN YoU CaN ReLaX.\n"
 "\n"
-"Every second character should be lowercased, the rest should be uppercase."
+"Hvert andre tegn skal være med små bokstaver, resten skal være med store."
 
 #. https://futurecoder.io/course/#IfAndElse
 msgid "pages.IfAndElse.steps.undefined_char.requirements"
-msgstr "Copy the program above. Run it as is if you want. Then change `excited = True` to `excited = False` and run it again."
+msgstr "Kopier programmet ovenfor. Kjør det som det er hvis du vil. Endre deretter `excited = True` til `excited = False` og kjør det på nytt."
 
 #. https://futurecoder.io/course/#IfAndElse
 #.     # __code0__:
@@ -226,20 +226,20 @@ msgstr "Copy the program above. Run it as is if you want. Then change `excited =
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.sentence
 msgid "pages.IfAndElse.steps.undefined_char.text"
 msgstr ""
-"Here's a broken program:\n"
+"Her er et program som er ødelagt:\n"
 "\n"
 "    __copyable__\n"
 "__code0__\n"
 "\n"
-"Can you see the problem? If you run it, everything seems fine. What could go wrong?\n"
+"Ser du problemet? Hvis du kjører det, ser alt ut til å fungere. Hva kan gå galt?\n"
 "\n"
-"Spoilers below! Have you figured it out?\n"
+"Avsløring nedenfor! Har du funnet ut av det?\n"
 "\n"
-"What happens if you change `excited` to `False`?"
+"Hva skjer hvis du endrer `excited` til `False`?"
 
 #. https://futurecoder.io/course/#IfAndElse
 msgid "pages.IfAndElse.title"
-msgstr "`if` and `else`"
+msgstr "`if` og `else`"
 
 #. https://futurecoder.io/course/#IntroducingElif
 #.     # __code0__:
@@ -247,24 +247,24 @@ msgstr "`if` and `else`"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.IntroducingElif.steps.dna_example.text"
 msgstr ""
-"Quick biology lesson! Most of the cells in your body contain your full genetic code in DNA.\n"
-"This consists of strands of molecular units called nucleobases which come in four varieties:\n"
-"Adenine, Cytosine, Guanine, and Thymine, or ACGT for short.\n"
-"So part of a single strand might be something like:\n"
+"En rask biologitime! De fleste cellene i kroppen din inneholder hele den genetiske koden din i DNA.\n"
+"Den består av tråder av molekylære enheter som kalles nukleobaser, og som finnes i fire varianter:\n"
+"adenin, cytosin, guanin og tymin, forkortet ACGT.\n"
+"En del av en enkelt tråd kan for eksempel se slik ut:\n"
 "\n"
 "    AGTAGCGTCCTTAGTTACAGGATGGCTTAT...\n"
 "\n"
-"This will be paired with another strand where A is replaced by T and vice versa,\n"
-"and C is replaced by G and vice versa, e.g:\n"
+"Denne er paret med en annen tråd der A er byttet ut med T og omvendt,\n"
+"og C er byttet ut med G og omvendt, for eksempel:\n"
 "\n"
 "    TCATCGCAGGAATCAATGTCCTACCGAATA...\n"
 "\n"
-"The two strands are 'zipped' together into the famous double helix structure,\n"
-"joined by the matching A-T and C-G pairs. These pairings are essential in copying DNA when\n"
-"cells divide and reproduce. The double helix is unzipped and the code is transcribed\n"
-"into its opposite version to make the copy.\n"
+"De to trådene er «glidelåset» sammen til den berømte dobbelhelix-strukturen,\n"
+"og holdes sammen av de matchende A-T- og C-G-parene. Disse parene er avgjørende når DNA kopieres\n"
+"ved celledeling og formering. Dobbelhelixen åpnes, og koden skrives av\n"
+"til sin motsatte versjon for å lage kopien.\n"
 "\n"
-"We're going to repeat that process. Let's try the same kind of program we just wrote:\n"
+"Vi skal gjenta den prosessen. La oss prøve den samme typen program som vi nettopp skrev:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -272,9 +272,9 @@ msgstr ""
 #. https://futurecoder.io/course/#IntroducingElif
 msgid "pages.IntroducingElif.steps.dna_example_with_elif.requirements"
 msgstr ""
-"Copy the program from the first step on this page, but replace the 4 `if` blocks there with the\n"
-"combination of `if` and `elif` blocks here. In other words, replace each of the last three `if`s with\n"
-"`elif`, but leave the first `if` alone."
+"Kopier programmet fra det første steget på denne siden, men bytt ut de 4 `if`-blokkene der med\n"
+"kombinasjonen av `if`- og `elif`-blokker her. Med andre ord skal hver av de tre siste `if`-ene byttes ut med\n"
+"`elif`, men den første `if` skal stå som den er."
 
 #. https://futurecoder.io/course/#IntroducingElif
 #.     # __code0__:
@@ -289,10 +289,10 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.char
 msgid "pages.IntroducingElif.steps.dna_example_with_elif.text"
 msgstr ""
-"Brilliant! You have mimicked what your own cells are constantly doing.\n"
+"Briljant! Du har gjort det samme som cellene dine hele tiden gjør.\n"
 "\n"
-"An `if` inside an `else` can be replaced by a single keyword `elif`. For example,\n"
-"the previous code can be changed to this:\n"
+"En `if` inni en `else` kan erstattes av det ene nøkkelordet `elif`. Koden\n"
+"ovenfor kan for eksempel endres til dette:\n"
 "\n"
 "__code0__"
 
@@ -306,16 +306,16 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingElif.steps.dna_example_with_else
 msgid "pages.IntroducingElif.steps.dna_example_with_else.hints.0.text"
 msgstr ""
-"Change:\n"
+"Endre:\n"
 "\n"
 "__code0__\n"
 "\n"
-"to look like the revised snippet. It's just a small change, do it without copy-pasting."
+"slik at det ser ut som den reviderte kodebiten. Det er bare en liten endring, så gjør den uten å kopiere og lime inn."
 
 #. https://futurecoder.io/course/#IntroducingElif
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingElif.steps.dna_example_with_else
 msgid "pages.IntroducingElif.steps.dna_example_with_else.hints.1.text"
-msgstr "Now make the same kind of change to the code swapping G and C."
+msgstr "Gjør nå den samme typen endring i koden som bytter G og C."
 
 #. https://futurecoder.io/course/#IntroducingElif
 #.     # __code0__:
@@ -327,17 +327,17 @@ msgstr "Now make the same kind of change to the code swapping G and C."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.char
 msgid "pages.IntroducingElif.steps.dna_example_with_else.text"
 msgstr ""
-"Oh dear, that doesn't quite work. `T` is changed to `A` but `A` isn't changed to anything.\n"
-"Can you see why?\n"
+"Å nei, dette fungerer ikke helt. `T` endres til `A`, men `A` endres ikke til noe.\n"
+"Ser du hvorfor?\n"
 "\n"
-"When `char == 'A'`, then the body `char = 'T'` does indeed run. But that means that the following\n"
-"condition `char == 'T'` also passes and so `char = 'A'` and we're back where we started.\n"
-"We need to only change `char` from `T` to `A` if `char` wasn't already `A` to begin with,\n"
-"meaning `char == 'A'` was `False`. We can do that with an `else`, like so:\n"
+"Når `char == 'A'`, kjøres kroppen `char = 'T'`. Men det betyr at den følgende\n"
+"betingelsen `char == 'T'` også er oppfylt, og dermed blir `char = 'A'`, og vi er tilbake der vi startet.\n"
+"Vi må bare endre `char` fra `T` til `A` hvis `char` ikke allerede var `A` fra begynnelsen,\n"
+"altså hvis `char == 'A'` var `False`. Det kan vi gjøre med en `else`, slik:\n"
 "\n"
 "__code0__\n"
 "\n"
-"Now fix the program to replace all characters correctly."
+"Rett nå programmet slik at alle tegn byttes ut riktig."
 
 #. https://futurecoder.io/course/#IntroducingElif
 #.     # __code0__:
@@ -362,37 +362,37 @@ msgstr ""
 #.         ...
 msgid "pages.IntroducingElif.steps.final_text.text"
 msgstr ""
-"It's common to have a chain of `elif` clauses when you want exactly one of many\n"
-"bodies to run, like in this case. In general, code like this:\n"
+"Det er vanlig å ha en kjede av `elif`-deler når du vil at nøyaktig én av mange\n"
+"kropper skal kjøres, som i dette tilfellet. Generelt kan kode som denne:\n"
 "\n"
 "__code0__\n"
 "\n"
-"can be rewritten as:\n"
+"skrives om til:\n"
 "\n"
 "__code1__\n"
 "\n"
-"which is both shorter and saves you from unpleasant nested indentation.\n"
-"The difference is only cosmetic: once the computer runs this code, it can't\n"
-"tell the difference between the two versions.\n"
+"som både er kortere og sparer deg for ubehagelige nøstede innrykk.\n"
+"Forskjellen er bare kosmetisk: Når datamaskinen kjører denne koden, kan den\n"
+"ikke se forskjell på de to versjonene.\n"
 "\n"
-"Note that `elif`(s) can optionally be followed by one final `else`. We didn't include one\n"
-"in our DNA example, but we could add one to alert us to any unexpected characters\n"
-"in the input, or change `elif char == 'C':` to `else:` if we were confident\n"
-"about the input being valid."
+"Merk at `elif`-delene eventuelt kan følges av én siste `else`. Vi tok ikke med noen\n"
+"i DNA-eksemplet, men vi kunne lagt til en for å bli varslet om uventede tegn\n"
+"i inndataene, eller endret `elif char == 'C':` til `else:` hvis vi var sikre\n"
+"på at inndataene er gyldige."
 
 #. https://futurecoder.io/course/#IntroducingElif
 msgid "pages.IntroducingElif.title"
-msgstr "Introducing `elif`"
+msgstr "Introduksjon til `elif`"
 
 #. https://futurecoder.io/course/#IntroducingIfStatements
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingIfStatements.steps.excited_confused_exercise
 msgid "pages.IntroducingIfStatements.steps.excited_confused_exercise.hints.0.text"
-msgstr "You only need to add a few lines to the existing program. All the existing code should be left as is."
+msgstr "Du trenger bare å legge til noen få linjer i det eksisterende programmet. All eksisterende kode skal stå som den er."
 
 #. https://futurecoder.io/course/#IntroducingIfStatements
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingIfStatements.steps.excited_confused_exercise
 msgid "pages.IntroducingIfStatements.steps.excited_confused_exercise.hints.1.text"
-msgstr "The code that you add should be very similar to the existing code."
+msgstr "Koden du legger til, bør være svært lik den eksisterende koden."
 
 #. https://futurecoder.io/course/#IntroducingIfStatements
 #.     # __code0__:
@@ -405,76 +405,76 @@ msgstr "The code that you add should be very similar to the existing code."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.sentence
 msgid "pages.IntroducingIfStatements.steps.excited_confused_exercise.text"
 msgstr ""
-"Time for an exercise. Modify the program above to include an extra\n"
-"boolean parameter `confused`, so the program should start like this:\n"
+"På tide med en øvelse. Endre programmet ovenfor slik at det har en\n"
+"ekstra boolsk parameter `confused`. Programmet skal altså begynne slik:\n"
 "\n"
 "__code0__\n"
 "\n"
-"(`sentence` can be any string and the two booleans can be either `True` or `False`)\n"
+"(`sentence` kan være en hvilken som helst streng, og de to boolske verdiene kan være enten `True` eller `False`)\n"
 "\n"
-"When `confused` is true, the printed sentence should have a question mark added to the end.\n"
-"If both `confused` and `excited` are true, the sentence should end with `!?`."
+"Når `confused` er sann, skal den utskrevne setningen få et spørsmålstegn lagt til på slutten.\n"
+"Hvis både `confused` og `excited` er sanne, skal setningen slutte med `!?`."
 
 #. https://futurecoder.io/course/#IntroducingIfStatements
 msgid "pages.IntroducingIfStatements.steps.excited_example.text"
 msgstr ""
-"Note how the code inside the first `if` statement ran, but not the second.\n"
+"Merk at koden inni den første `if`-setningen ble kjørt, men ikke den andre.\n"
 "\n"
-"In general, an `if` statement looks like this:\n"
+"Generelt ser en `if`-setning slik ut:\n"
 "\n"
 "    if <condition>:\n"
 "        <body>\n"
 "\n"
-"where `<condition>` is any expression which evaluates to a boolean and `<body>` is an **indented** list\n"
-"of one or more statements. The structure is quite similar to a `for` loop. Note the colon (`:`) which\n"
-"is essential.\n"
+"der `<condition>` er et hvilket som helst uttrykk som evalueres til en boolsk verdi, og `<body>` er en **innrykket** liste\n"
+"med én eller flere setninger. Strukturen ligner mye på en `for`-løkke. Merk kolonet (`:`), som\n"
+"er helt nødvendig.\n"
 "\n"
-"When the computer sees `if <condition>:`, it checks if `<condition>` is `True`. If it is, it runs the body.\n"
-"If not, it skips it and continues to the rest of the program.\n"
+"Når datamaskinen ser `if <condition>:`, sjekker den om `<condition>` er `True`. Hvis den er det, kjører den kroppen.\n"
+"Hvis ikke hopper den over den og fortsetter med resten av programmet.\n"
 "\n"
-"Here's a more interesting example for you to run:\n"
+"Her er et mer interessant eksempel du kan kjøre:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingIfStatements
 msgid "pages.IntroducingIfStatements.steps.excited_false_example.requirements"
-msgstr "Run the program from the previous step, but replace `True` with `False`, so `excited = False`."
+msgstr "Kjør programmet fra forrige steg, men bytt ut `True` med `False`, slik at `excited = False`."
 
 #. https://futurecoder.io/course/#IntroducingIfStatements
 msgid "pages.IntroducingIfStatements.steps.excited_false_example.text"
 msgstr ""
-"(Remember that `sentence += '!'` means `sentence = sentence + '!'`)\n"
+"(Husk at `sentence += '!'` betyr `sentence = sentence + '!'`)\n"
 "\n"
-"Change `excited = True` to `excited = False` and run the program again to see what the difference is."
+"Endre `excited = True` til `excited = False` og kjør programmet på nytt for å se forskjellen."
 
 #. https://futurecoder.io/course/#IntroducingIfStatements
 msgid "pages.IntroducingIfStatements.steps.final_text.text"
 msgstr ""
-"Well done! This program can do 4 different things depending on how you combine `excited`\n"
-"and `confused`. Try them out if you want."
+"Bra jobbet! Dette programmet kan gjøre 4 ulike ting avhengig av hvordan du kombinerer `excited`\n"
+"og `confused`. Prøv dem ut hvis du vil."
 
 #. https://futurecoder.io/course/#IntroducingIfStatements
 msgid "pages.IntroducingIfStatements.steps.first_if_statements.text"
 msgstr ""
-"Booleans are meant to be used inside *if statements* (sometimes also called *conditionals*).\n"
+"Boolske verdier er laget for å brukes i *if-setninger* (av og til også kalt *betingelser*).\n"
 "\n"
-"Here is a simple example for you to run:\n"
+"Her er et enkelt eksempel du kan kjøre:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingIfStatements
 msgid "pages.IntroducingIfStatements.steps.introducing_booleans.text"
 msgstr ""
-"Now we're going to learn how to tell the computer to make decisions and only run code\n"
-"under certain conditions. For this we will need a new type of value. You've seen\n"
-"numbers and strings, now meet *booleans*. There are only two boolean values:\n"
-"`True` and `False`. Try this program:\n"
+"Nå skal vi lære hvordan vi ber datamaskinen ta beslutninger og bare kjøre kode\n"
+"under visse betingelser. Til dette trenger vi en ny type verdi. Du har sett\n"
+"tall og strenger, og nå møter du *boolske verdier*. Det finnes bare to boolske verdier:\n"
+"`True` og `False`. Prøv dette programmet:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingIfStatements
 msgid "pages.IntroducingIfStatements.title"
-msgstr "Introducing If Statements"
+msgstr "Introduksjon til if-setninger"
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 #.     # __code0__:
@@ -482,7 +482,7 @@ msgstr "Introducing If Statements"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.OtherComparisonOperators.steps.brokn_kyboard.text"
 msgstr ""
-"Here's a cute little program using `!=`:\n"
+"Her er et lite søtt program som bruker `!=`:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -490,40 +490,40 @@ msgstr ""
 #. https://futurecoder.io/course/#OtherComparisonOperators
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.OtherComparisonOperators.steps.comparing_strings
 msgid "pages.OtherComparisonOperators.steps.comparing_strings.hints.0.text"
-msgstr "This is almost exactly the same as the previous step, just use strings instead of numbers."
+msgstr "Dette er nesten helt likt forrige steg, bare bruk strenger i stedet for tall."
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.OtherComparisonOperators.steps.comparing_strings
 msgid "pages.OtherComparisonOperators.steps.comparing_strings.hints.1.text"
-msgstr "You only need to run one very small, simple line in the shell."
+msgstr "Du trenger bare å kjøre én veldig liten og enkel linje i skallet."
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.OtherComparisonOperators.steps.comparing_strings
 msgid "pages.OtherComparisonOperators.steps.comparing_strings.hints.2.text"
-msgstr "You can also do this by running multiple lines in the shell, first defining variables and then comparing them, but you don't need to, this can be done without variables."
+msgstr "Du kan også gjøre dette ved å kjøre flere linjer i skallet, først definere variabler og deretter sammenligne dem, men det er ikke nødvendig. Det kan gjøres uten variabler."
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.OtherComparisonOperators.steps.comparing_strings
 msgid "pages.OtherComparisonOperators.steps.comparing_strings.hints.3.text"
-msgstr "Remember adding two strings in the shell at the beginning of the course?"
+msgstr "Husker du da vi la sammen to strenger i skallet i begynnelsen av kurset?"
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.OtherComparisonOperators.steps.comparing_strings
 msgid "pages.OtherComparisonOperators.steps.comparing_strings.hints.4.text"
-msgstr "For example, we did `'hello' + 'world'`"
+msgstr "Vi gjorde for eksempel `'hello' + 'world'`"
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.OtherComparisonOperators.steps.comparing_strings
 msgid "pages.OtherComparisonOperators.steps.comparing_strings.hints.5.text"
-msgstr "For this exercise you have to do basically that, but compare them instead."
+msgstr "I denne oppgaven må du gjøre det samme, men sammenligne dem i stedet."
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 msgid "pages.OtherComparisonOperators.steps.comparing_strings.requirements"
-msgstr "Run any code in the shell using either `<` or `>` on two strings."
+msgstr "Kjør hvilken som helst kode i skallet som bruker enten `<` eller `>` på to strenger."
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 msgid "pages.OtherComparisonOperators.steps.comparing_strings.text"
-msgstr "You can also use these operators to compare strings. If you arrange two strings in alphabetical order, the first one is 'less than' the second. See for yourself."
+msgstr "Du kan også bruke disse operatorene til å sammenligne strenger. Hvis du setter to strenger i alfabetisk rekkefølge, er den første «mindre enn» den andre. Se selv."
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 #.     # __code0__:
@@ -558,79 +558,79 @@ msgstr "You can also use these operators to compare strings. If you arrange two 
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.x3
 msgid "pages.OtherComparisonOperators.steps.final_text.text"
 msgstr ""
-"Marvelous!\n"
+"Fantastisk!\n"
 "\n"
-"There are many ways this could be solved. Here's one solution:\n"
+"Dette kan løses på mange måter. Her er én løsning:\n"
 "\n"
 "__code0__\n"
 "\n"
-"Here's another:\n"
+"Her er en annen:\n"
 "\n"
 "__code1__\n"
 "\n"
-"These programs (and yours too) all work equally well with numbers and strings. So for:\n"
+"Disse programmene (og ditt også) fungerer like bra med tall og strenger. For:\n"
 "\n"
 "__code2__\n"
 "\n"
-"they will print `Alice` because that's the first string alphabetically.\n"
+"skriver de ut `Alice`, fordi det er den første strengen alfabetisk.\n"
 "\n"
-"`<` and `>` evaluate to False if the compared values are equal. For example,\n"
-"3 is not less than 3, so `3 < 3` and `3 > 3` are both False.\n"
-"To allow equal values, use `<=` and `>=`.\n"
-"Again, if you squint, they look a bit like ≤ and ≥.\n"
-"Note that the `=` comes second - there are no such operators as `=<` or `=>`.\n"
-"To remember this, read them out loud as \"less than or equal to\"\n"
-"and \"greater than or equal to\".\n"
+"`<` og `>` evalueres til False hvis verdiene som sammenlignes er like. For eksempel\n"
+"er 3 ikke mindre enn 3, så både `3 < 3` og `3 > 3` er False.\n"
+"For å tillate like verdier bruker du `<=` og `>=`.\n"
+"Hvis du myser med øynene, ser de litt ut som ≤ og ≥.\n"
+"Merk at `=` kommer sist. Det finnes ingen operatorer som `=<` eller `=>`.\n"
+"For å huske dette kan du lese dem høyt som «mindre enn eller lik»\n"
+"og «større enn eller lik».\n"
 "\n"
-"In summary, the main comparison operators are `==`, `!=`, `<`, `>`, `<=`, and `>=`.\n"
-"If you ever have doubts about what they do, play with them in the shell!"
+"Oppsummert er de viktigste sammenligningsoperatorene `==`, `!=`, `<`, `>`, `<=` og `>=`.\n"
+"Hvis du noen gang er i tvil om hva de gjør, kan du leke med dem i skallet!"
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 msgid "pages.OtherComparisonOperators.steps.grades_example.text"
 msgstr ""
-"Here's a practical example of `<` in action for you to try:\n"
+"Her er et praktisk eksempel på `<` i bruk som du kan prøve:\n"
 "\n"
 "__program_indented__\n"
 "\n"
-"Recall that `elif percentage < 60` after `if percentage < 40` means \"if the percentage wasn't less than 40 and also is less than 60\", so it will pass for all numbers from 40 to 59 inclusive. Similarly a 'B' is for percentages from 60 to 79, and an 'A' is for any number 80 and up."
+"Husk at `elif percentage < 60` etter `if percentage < 40` betyr «hvis prosenten ikke var mindre enn 40 og samtidig er mindre enn 60», så den slår til for alle tall fra og med 40 til og med 59. På samme måte er en «B» for prosenter fra 60 til 79, og en «A» for alle tall fra 80 og oppover."
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.OtherComparisonOperators.steps.introducing_less_than
 msgid "pages.OtherComparisonOperators.steps.introducing_less_than.hints.0.text"
-msgstr "You only need to run one very small, simple line in the shell."
+msgstr "Du trenger bare å kjøre én veldig liten og enkel linje i skallet."
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.OtherComparisonOperators.steps.introducing_less_than
 msgid "pages.OtherComparisonOperators.steps.introducing_less_than.hints.1.text"
-msgstr "How would you add two numbers in the shell?"
+msgstr "Hvordan ville du lagt sammen to tall i skallet?"
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.OtherComparisonOperators.steps.introducing_less_than
 msgid "pages.OtherComparisonOperators.steps.introducing_less_than.hints.2.text"
-msgstr "For example, try `123 + 456`"
+msgstr "Prøv for eksempel `123 + 456`"
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.OtherComparisonOperators.steps.introducing_less_than
 msgid "pages.OtherComparisonOperators.steps.introducing_less_than.hints.3.text"
-msgstr "For this exercise you have to do basically that, but compare them instead."
+msgstr "I denne oppgaven må du gjøre det samme, men sammenligne dem i stedet."
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 msgid "pages.OtherComparisonOperators.steps.introducing_less_than.requirements"
-msgstr "Run any code in the shell using either `<` or `>` on two numbers."
+msgstr "Kjør hvilken som helst kode i skallet som bruker enten `<` eller `>` på to tall."
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 msgid "pages.OtherComparisonOperators.steps.introducing_less_than.text"
-msgstr "Other handy operators are `<` (less than) and `>` (greater than). For example, `a < b` means \"`a` is less than `b`\". Try using one of these in the shell to compare two numbers."
+msgstr "Andre nyttige operatorer er `<` (mindre enn) og `>` (større enn). For eksempel betyr `a < b` «`a` er mindre enn `b`». Prøv å bruke en av disse i skallet til å sammenligne to tall."
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.OtherComparisonOperators.steps.min_three_exercise
 msgid "pages.OtherComparisonOperators.steps.min_three_exercise.hints.0.text"
-msgstr "Try writing a program which prints the smallest of just `x1` and `x2`."
+msgstr "Prøv å skrive et program som skriver ut den minste av bare `x1` og `x2`."
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.OtherComparisonOperators.steps.min_three_exercise
 msgid "pages.OtherComparisonOperators.steps.min_three_exercise.hints.1.text"
-msgstr "All you need is a few uses of `<`, `if`, and maybe `else`."
+msgstr "Du trenger bare noen få bruk av `<`, `if` og kanskje `else`."
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 #.     # __code0__:
@@ -642,37 +642,37 @@ msgstr "All you need is a few uses of `<`, `if`, and maybe `else`."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.x3
 msgid "pages.OtherComparisonOperators.steps.min_three_exercise.text"
 msgstr ""
-"Now for an exercise: write a program that takes three variables `x1`, `x2`, and `x3`, and prints the value of the smallest one. So for:\n"
+"Nå en øvelse: skriv et program som tar tre variabler `x1`, `x2` og `x3`, og skriver ut verdien til den minste. For:\n"
 "\n"
 "__code0__\n"
 "\n"
-"it should print `10`."
+"skal det skrive ut `10`."
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 msgid "pages.OtherComparisonOperators.steps.try_not_equals.text"
-msgstr "The opposite of the equals operator `==` is the *not equals* operator `!=`. If you squint it sort of looks like ≠. It evaluates to `True` when two values are...not equal. Try `__program__` for yourself in the shell."
+msgstr "Det motsatte av likhetsoperatoren `==` er *ikke lik*-operatoren `!=`. Hvis du myser med øynene, ser den litt ut som ≠. Den evalueres til `True` når to verdier er ... ikke like. Prøv `__program__` selv i skallet."
 
 #. https://futurecoder.io/course/#OtherComparisonOperators
 msgid "pages.OtherComparisonOperators.title"
-msgstr "Other Comparison Operators"
+msgstr "Andre sammenligningsoperatorer"
 
 #. https://futurecoder.io/course/#TheEqualityOperator
 msgid "pages.TheEqualityOperator.steps.equality_vs_assignment.requirements"
-msgstr "Run the program from the previous step, but replace any of the `==` with just `=`."
+msgstr "Kjør programmet fra forrige steg, men bytt ut en av `==` med bare `=`."
 
 #. https://futurecoder.io/course/#TheEqualityOperator
 msgid "pages.TheEqualityOperator.steps.equality_vs_assignment.text"
 msgstr ""
-"As you can see, if the values are equal, the equality expression evaluates to `True`,\n"
-"otherwise it's `False`.\n"
+"Som du ser, evalueres likhetsuttrykket til `True` hvis verdiene er like,\n"
+"ellers er det `False`.\n"
 "\n"
-"Note the difference between the equality operator `==` and a single `=` which has different meanings,\n"
-"particularly in assignment statements as you've seen them so far. What happens if you try\n"
-"removing a single `=` from the previous program?"
+"Merk forskjellen mellom likhetsoperatoren `==` og et enkelt `=`, som har en annen betydning,\n"
+"særlig i tilordningssetninger, slik du har sett dem til nå. Hva skjer hvis du prøver\n"
+"å fjerne ett enkelt `=` fra det forrige programmet?"
 
 #. https://futurecoder.io/course/#TheEqualityOperator
 msgid "pages.TheEqualityOperator.steps.final_text.text"
-msgstr "Well done!"
+msgstr "Bra jobbet!"
 
 #. https://futurecoder.io/course/#TheEqualityOperator
 #.     # __code0__:
@@ -680,7 +680,7 @@ msgstr "Well done!"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.TheEqualityOperator.steps.if_equals_replacing_characters.text"
 msgstr ""
-"Let's use `==` in an `if` statement. In this program, the `if` body runs only when `c` is the character `'s'`. See for yourself.\n"
+"La oss bruke `==` i en `if`-setning. I dette programmet kjøres `if`-kroppen bare når `c` er tegnet `'s'`. Se selv.\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
@@ -688,61 +688,61 @@ msgstr ""
 #. https://futurecoder.io/course/#TheEqualityOperator
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TheEqualityOperator.steps.if_equals_replacing_characters_exercise
 msgid "pages.TheEqualityOperator.steps.if_equals_replacing_characters_exercise.hints.0.text"
-msgstr "You just need to add a few lines of code that are very similar to existing ones."
+msgstr "Du trenger bare å legge til noen kodelinjer som ligner veldig på de eksisterende."
 
 #. https://futurecoder.io/course/#TheEqualityOperator
 msgid "pages.TheEqualityOperator.steps.if_equals_replacing_characters_exercise.text"
-msgstr "Now extend the program to also replace `e` with `3` and `a` with `@`."
+msgstr "Utvid nå programmet slik at det også bytter ut `e` med `3` og `a` med `@`."
 
 #. https://futurecoder.io/course/#TheEqualityOperator
 msgid "pages.TheEqualityOperator.steps.introducing_equality.text"
 msgstr ""
-"There are several ways to obtain booleans without assigning them directly,\n"
-"which allows you to construct very useful `if` statements. In particular there\n"
-"are many *comparison operators* which compare the values of two expressions.\n"
-"The most common is the equality operator which checks if two values are equal.\n"
-"It's denoted by two equals signs: `==`. Try running this:\n"
+"Det finnes flere måter å få boolske verdier på uten å tilordne dem direkte,\n"
+"og det lar deg lage svært nyttige `if`-setninger. Det finnes blant annet\n"
+"mange *sammenligningsoperatorer* som sammenligner verdiene til to uttrykk.\n"
+"Den vanligste er likhetsoperatoren, som sjekker om to verdier er like.\n"
+"Den skrives med to likhetstegn: `==`. Prøv å kjøre dette:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#TheEqualityOperator
 msgid "pages.TheEqualityOperator.title"
-msgstr "The Equality Operator"
+msgstr "Likhetsoperatoren"
 
 #. https://futurecoder.io/course/#UnderstandingProgramsWithSnoop
 msgid "pages.UnderstandingProgramsWithSnoop.steps.final_text.text"
-msgstr "Great job! You're working with increasingly complex programs."
+msgstr "Bra jobbet! Du arbeider med stadig mer kompliserte programmer."
 
 #. https://futurecoder.io/course/#UnderstandingProgramsWithSnoop
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UnderstandingProgramsWithSnoop.steps.print_first_character
 msgid "pages.UnderstandingProgramsWithSnoop.steps.print_first_character.hints.0.text"
-msgstr "The code should be almost exactly the same, just make a couple of small changes."
+msgstr "Koden skal være nesten helt lik, du trenger bare å gjøre et par små endringer."
 
 #. https://futurecoder.io/course/#UnderstandingProgramsWithSnoop
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UnderstandingProgramsWithSnoop.steps.print_first_character
 msgid "pages.UnderstandingProgramsWithSnoop.steps.print_first_character.hints.1.text"
-msgstr "Make sure that the code inside `if include:` runs at the beginning of the loop, in the first iteration."
+msgstr "Pass på at koden inni `if include:` kjøres i begynnelsen av løkken, i den første iterasjonen."
 
 #. https://futurecoder.io/course/#UnderstandingProgramsWithSnoop
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UnderstandingProgramsWithSnoop.steps.print_first_character
 msgid "pages.UnderstandingProgramsWithSnoop.steps.print_first_character.hints.2.text"
-msgstr "That means `include` should be `True` at that point."
+msgstr "Det betyr at `include` skal være `True` på det tidspunktet."
 
 #. https://futurecoder.io/course/#UnderstandingProgramsWithSnoop
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UnderstandingProgramsWithSnoop.steps.print_first_character
 msgid "pages.UnderstandingProgramsWithSnoop.steps.print_first_character.hints.3.text"
-msgstr "Make sure that the code inside `if include:` *doesn't* run after the first iteration."
+msgstr "Pass på at koden inni `if include:` *ikke* kjøres etter den første iterasjonen."
 
 #. https://futurecoder.io/course/#UnderstandingProgramsWithSnoop
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UnderstandingProgramsWithSnoop.steps.print_first_character
 msgid "pages.UnderstandingProgramsWithSnoop.steps.print_first_character.hints.4.text"
-msgstr "That means `include` should be `False` after the first iteration."
+msgstr "Det betyr at `include` skal være `False` etter den første iterasjonen."
 
 #. https://futurecoder.io/course/#UnderstandingProgramsWithSnoop
 msgid "pages.UnderstandingProgramsWithSnoop.steps.print_first_character.text"
 msgstr ""
-"Tada! Scroll to the top of the terminal and let's walk through what `snoop` is showing you.\n"
-"It starts out very straightforward:\n"
+"Ta-da! Bla til toppen av terminalen, så går vi gjennom det `snoop` viser deg.\n"
+"Det begynner veldig enkelt:\n"
 "\n"
 "        1 | sentence = 'Hello World'\n"
 "        3 | include = False\n"
@@ -750,12 +750,12 @@ msgstr ""
 "        5 | for char in sentence:\n"
 "     ...... char = 'H'\n"
 "\n"
-"The first lines are simply showing you the lines of the program that the computer ran.\n"
-"On the left is the line number as seen in the editor.\n"
+"De første linjene viser deg bare de linjene i programmet som datamaskinen kjørte.\n"
+"Til venstre står linjenummeret slik det vises i editoren.\n"
 "\n"
-"Running `for char in sentence:` assigns a value to the variable `char`, so `snoop` shows you that value.\n"
-"Lines starting with `......` indicate a new variable or a change in the value of an existing variable.\n"
-"Such lines will not be shown when they're redundant, which is why the `snoop` output doesn't start like this:\n"
+"Når `for char in sentence:` kjøres, tilordnes variabelen `char` en verdi, så `snoop` viser deg den verdien.\n"
+"Linjer som begynner med `......` angir en ny variabel eller en endring i verdien til en eksisterende variabel.\n"
+"Slike linjer vises ikke når de er overflødige, og det er grunnen til at utskriften fra `snoop` ikke begynner slik:\n"
 "\n"
 "        1 | sentence = 'Hello World'\n"
 "     ...... sentence = 'Hello World'\n"
@@ -766,12 +766,12 @@ msgstr ""
 "        5 | for char in sentence:\n"
 "     ...... char = 'H'\n"
 "\n"
-"The next two lines are:\n"
+"De to neste linjene er:\n"
 "\n"
 "        6 |     if include:\n"
 "        8 |     include = True\n"
 "\n"
-"What's important here is what's not showing: because `include` is `False`, line 7 (`new_sentence += char`) gets skipped. But then `include` is set to `True`, so the next iteration of the loop is different:\n"
+"Det viktige her er det som ikke vises: fordi `include` er `False`, hoppes linje 7 (`new_sentence += char`) over. Men så settes `include` til `True`, så neste iterasjon av løkken blir annerledes:\n"
 "\n"
 "        5 | for char in sentence:\n"
 "     ...... char = 'e'\n"
@@ -779,9 +779,9 @@ msgstr ""
 "        7 |         new_sentence += char\n"
 "     .............. new_sentence = 'e'\n"
 "\n"
-"`new_sentence += char` runs for the first time and the variable `new_sentence` gets a new value.\n"
+"`new_sentence += char` kjøres for første gang, og variabelen `new_sentence` får en ny verdi.\n"
 "\n"
-"Now modify the program to do the opposite: only print the first character, leave out the rest."
+"Endre nå programmet til å gjøre det motsatte: skriv bare ut det første tegnet og utelat resten."
 
 #. https://futurecoder.io/course/#UnderstandingProgramsWithSnoop
 #.     # __code0__:
@@ -789,21 +789,21 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.UnderstandingProgramsWithSnoop.steps.print_tail.text"
 msgstr ""
-"Run this program:\n"
+"Kjør dette programmet:\n"
 "\n"
 "    __copyable__\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#UnderstandingProgramsWithSnoop
 msgid "pages.UnderstandingProgramsWithSnoop.steps.print_tail_snoop.requirements"
-msgstr "Run the same program from the previous step, but use the `snoop` button instead of the 'Run' button. Copy the program again if you might have changed it."
+msgstr "Kjør det samme programmet som i forrige steg, men bruk `snoop`-knappen i stedet for «Kjør»-knappen. Kopier programmet på nytt hvis du kan ha endret det."
 
 #. https://futurecoder.io/course/#UnderstandingProgramsWithSnoop
 msgid "pages.UnderstandingProgramsWithSnoop.steps.print_tail_snoop.text"
 msgstr ""
-"Programs are starting to get complicated!\n"
-"It's time to introduce a new tool to help you understand programs. Click the `snoop` button to run the same program while also showing what's happening."
+"Programmene begynner å bli kompliserte!\n"
+"Det er på tide å introdusere et nytt verktøy som hjelper deg å forstå programmer. Klikk på `snoop`-knappen for å kjøre det samme programmet og samtidig vise hva som skjer."
 
 #. https://futurecoder.io/course/#UnderstandingProgramsWithSnoop
 msgid "pages.UnderstandingProgramsWithSnoop.title"
-msgstr "Understanding Programs With `snoop`"
+msgstr "Forstå programmer med `snoop`"

@@ -7,50 +7,50 @@ msgstr ""
 
 #. https://futurecoder.io/course/#IntroducingVariables
 msgid "pages.IntroducingVariables.steps.final_text.text"
-msgstr "The answer is that `sunshine` looks like a variable, so Python tries to look up its value, but since we never defined a variable with that name we get an error."
+msgstr "Svaret er at `sunshine` ser ut som en variabel, så Python prøver å slå opp verdien, men siden vi aldri har definert en variabel med det navnet, får vi en feilmelding."
 
 #. https://futurecoder.io/course/#IntroducingVariables
 msgid "pages.IntroducingVariables.steps.sunshine_undefined_check.text"
 msgstr ""
-"As you can see, the quotes make all the difference. `'word'` is literally just `'word'`, hence it's technically called a *string literal*. On the other hand, `word` is a variable, whose value may be anything.\n"
+"Som du ser, utgjør anførselstegnene hele forskjellen. `'word'` er bokstavelig talt bare `'word'`, og derfor kalles det teknisk sett en *strengliteral*. `word` derimot er en variabel, og verdien kan være hva som helst.\n"
 "\n"
-"Similarly, `'sunshine'` is `'sunshine'`, but what's `__program__` without quotes?"
+"På samme måte er `'sunshine'` lik `'sunshine'`, men hva er `__program__` uten anførselstegn?"
 
 #. https://futurecoder.io/course/#IntroducingVariables
 msgid "pages.IntroducingVariables.steps.word_assign.text"
 msgstr ""
-"To make interesting programs, we can't always manipulate the same values. We need a way to refer to values that are unknown ahead of time and can change - values that can vary. These are called *variables*.\n"
+"For å lage interessante programmer kan vi ikke alltid bruke de samme verdiene. Vi trenger en måte å referere til verdier som ikke er kjent på forhånd og som kan endre seg, altså verdier som kan variere. Disse kalles *variabler*.\n"
 "\n"
-"Run this code:\n"
+"Kjør denne koden:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingVariables
 msgid "pages.IntroducingVariables.steps.word_check.special_messages.bad_word.text"
-msgstr "Oops, you need to set `word = 'Hello'` before we can continue."
+msgstr "Hoppsann, du må sette `word = 'Hello'` før vi kan gå videre."
 
 #. https://futurecoder.io/course/#IntroducingVariables
 msgid "pages.IntroducingVariables.steps.word_check.text"
 msgstr ""
-"This creates a variable with the name `word` that refers to the string value `'Hello'`.\n"
+"Dette oppretter en variabel med navnet `word` som refererer til strengverdien `'Hello'`.\n"
 "\n"
-"Now see what happens when you run `__program__` in the shell by itself."
+"Se nå hva som skjer når du kjører `__program__` alene i skallet."
 
 #. https://futurecoder.io/course/#IntroducingVariables
 msgid "pages.IntroducingVariables.steps.word_string_check.text"
-msgstr "Good. For comparison, run `__program__` in the shell by itself, with the quotes."
+msgstr "Bra. For sammenligningens skyld kjører du `__program__` alene i skallet, med anførselstegn."
 
 #. https://futurecoder.io/course/#IntroducingVariables
 msgid "pages.IntroducingVariables.title"
-msgstr "Introducing Variables"
+msgstr "Introduksjon til variabler"
 
 #. https://futurecoder.io/course/#StoringCalculationsInVariables
 msgid "pages.StoringCalculationsInVariables.steps.final_text.text"
-msgstr "Unlike a spreadsheet where formulas update automatically, a variable like `sentence` doesn't remember how it was calculated and won't change if the underlying values `word` or `name` are changed."
+msgstr "I motsetning til et regneark, der formler oppdateres automatisk, husker ikke en variabel som `sentence` hvordan den ble beregnet, og den endres ikke hvis de underliggende verdiene `word` eller `name` endres."
 
 #. https://futurecoder.io/course/#StoringCalculationsInVariables
 msgid "pages.StoringCalculationsInVariables.steps.sentence_doesnt_change.requirements"
-msgstr "Run a program consisting of the four lines in the previous step followed by the two lines here."
+msgstr "Kjør et program som består av de fire linjene fra forrige steg, etterfulgt av de to linjene her."
 
 #. https://futurecoder.io/course/#StoringCalculationsInVariables
 #.     # __code0__:
@@ -61,7 +61,7 @@ msgstr "Run a program consisting of the four lines in the previous step followed
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.word
 msgid "pages.StoringCalculationsInVariables.steps.sentence_doesnt_change.text"
 msgstr ""
-"Now `sentence` has the value `'Hello World'` which can be used multiple times. Note that it will continue to have this value until it is directly reassigned, e.g. with another statement like `sentence = <something>`. For example, add these two lines to the end of the program:\n"
+"Nå har `sentence` verdien `'Hello World'`, som kan brukes flere ganger. Merk at den beholder denne verdien helt til den tilordnes på nytt, for eksempel med en setning som `sentence = <something>`. Legg for eksempel til disse to linjene på slutten av programmet:\n"
 "\n"
 "__code0__"
 
@@ -71,17 +71,17 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.StoringCalculationsInVariables.steps.sentence_equals_word_plus_name.text"
 msgstr ""
-"Often you will use variables to store the results of calculations. This will help to build more complex programs. For example, try this program:\n"
+"Ofte bruker du variabler til å lagre resultater av utregninger. Det hjelper deg å bygge mer kompliserte programmer. Prøv for eksempel dette programmet:\n"
 "\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#StoringCalculationsInVariables
 msgid "pages.StoringCalculationsInVariables.title"
-msgstr "Storing Calculations In Variables"
+msgstr "Lagre utregninger i variabler"
 
 #. https://futurecoder.io/course/#UsingVariables
 msgid "pages.UsingVariables.steps.final_text.text"
-msgstr "Hooray! No more quotes! We'll break down what's happening in this code later. For now just know that `print(<something>)` displays `<something>` in the shell. In particular it displays the actual content of strings that we usually care about, instead of a representation of strings that's suitable for code which has things like quotes. The word `print` here has nothing to do with putting ink on paper."
+msgstr "Hurra! Ingen flere anførselstegn! Vi går nærmere inn på hva som skjer i denne koden senere. Foreløpig er det nok å vite at `print(<something>)` viser `<something>` i skallet. Spesielt viser den det faktiske innholdet i strenger, som er det vi vanligvis er interessert i, i stedet for en framstilling av strenger som egner seg for kode, med blant annet anførselstegn. Ordet `print` har ingenting å gjøre med å skrive ut blekk på papir."
 
 #. https://futurecoder.io/course/#UsingVariables
 #.     # __code0__:
@@ -89,44 +89,44 @@ msgstr "Hooray! No more quotes! We'll break down what's happening in this code l
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.UsingVariables.steps.first_print.text"
 msgstr ""
-"Those quotes around strings are getting annoying. Try running this:\n"
+"Anførselstegnene rundt strengene begynner å bli irriterende. Prøv å kjøre dette:\n"
 "\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#UsingVariables
 msgid "pages.UsingVariables.steps.goodbye_plus_name.text"
-msgstr "Now observe the effect of this change by running `__program__` again."
+msgstr "Se nå effekten av denne endringen ved å kjøre `__program__` på nytt."
 
 #. https://futurecoder.io/course/#UsingVariables
 msgid "pages.UsingVariables.steps.hello_plus_name.text"
 msgstr ""
-"You can use variables in calculations just like you would use literals. For example, try:\n"
+"Du kan bruke variabler i utregninger på samme måte som literaler. Prøv for eksempel:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#UsingVariables
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingVariables.steps.name_assign
 msgid "pages.UsingVariables.steps.name_assign.messages.assigned_something_else.text"
-msgstr "Put `your_name` before the `=` to create a variable called `your_name`."
+msgstr "Sett `your_name` foran `=` for å opprette en variabel som heter `your_name`."
 
 #. https://futurecoder.io/course/#UsingVariables
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingVariables.steps.name_assign
 msgid "pages.UsingVariables.steps.name_assign.messages.empty_string.text"
-msgstr "For this exercise, choose a non-empty string"
+msgstr "I denne oppgaven må du velge en streng som ikke er tom."
 
 #. https://futurecoder.io/course/#UsingVariables
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingVariables.steps.name_assign
 msgid "pages.UsingVariables.steps.name_assign.messages.name_equals_something_else.text"
-msgstr "You've got the `your_name = ` part right, now put a string (use quotes) on the right of the `=`."
+msgstr "Du har `your_name = `-delen riktig. Sett nå en streng (med anførselstegn) til høyre for `=`."
 
 #. https://futurecoder.io/course/#UsingVariables
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingVariables.steps.name_assign
 msgid "pages.UsingVariables.steps.name_assign.messages.starts_with_space.text"
-msgstr "For this exercise, choose a name that doesn't start with a space."
+msgstr "I denne oppgaven må du velge et navn som ikke begynner med et mellomrom."
 
 #. https://futurecoder.io/course/#UsingVariables
 msgid "pages.UsingVariables.steps.name_assign.requirements"
-msgstr "Run something similar to `word = 'Hello'`, but replace `word` with `your_name`."
+msgstr "Kjør noe som ligner på `word = 'Hello'`, men bytt ut `word` med `your_name`."
 
 #. https://futurecoder.io/course/#UsingVariables
 #.     # __code0__:
@@ -135,13 +135,13 @@ msgstr "Run something similar to `word = 'Hello'`, but replace `word` with `your
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.word
 msgid "pages.UsingVariables.steps.name_assign.text"
 msgstr ""
-"Previously we made a variable called `word` with the value `'Hello'` with this code:\n"
+"Tidligere laget vi en variabel som heter `word` med verdien `'Hello'`, med denne koden:\n"
 "\n"
 "__code0__\n"
 "\n"
-"Now make a variable called `your_name` whose value is another string.\n"
+"Lag nå en variabel som heter `your_name`, og som har en annen streng som verdi.\n"
 "\n"
-"(The character `_` in `your_name` is called an *underscore*. Use it to separate words when you want a variable name containing multiple words. You can type it on most keyboards by pressing Shift and hyphen/dash/minus (`-`).)"
+"(Tegnet `_` i `your_name` kalles en *understrek*. Bruk den til å skille ord når du vil ha et variabelnavn med flere ord. På de fleste tastaturer skriver du den ved å trykke Shift og bindestrek (`-`).)"
 
 #. https://futurecoder.io/course/#UsingVariables
 #.     # __code0__:
@@ -149,15 +149,15 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.UsingVariables.steps.word_assign_goodbye.text"
 msgstr ""
-"Perfect!\n"
+"Perfekt!\n"
 "\n"
-"Variables can also change their values over time. Right now `word` has the value `'Hello'`. You can change its value in the same way that you set it for the first time. Run this:\n"
+"Variabler kan også endre verdi over tid. Akkurat nå har `word` verdien `'Hello'`. Du kan endre verdien på samme måte som da du satte den første gang. Kjør dette:\n"
 "\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#UsingVariables
 msgid "pages.UsingVariables.steps.word_plus_name.special_messages.bad_word.text"
-msgstr "Oops, you need to set `word = 'Hello'` before we can continue."
+msgstr "Hoppsann, du må sette `word = 'Hello'` før vi kan gå videre."
 
 #. https://futurecoder.io/course/#UsingVariables
 #.     # __code0__:
@@ -165,36 +165,36 @@ msgstr "Oops, you need to set `word = 'Hello'` before we can continue."
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.UsingVariables.steps.word_plus_name.text"
 msgstr ""
-"Or you can just add variables together. Try:\n"
+"Du kan også bare legge sammen variabler. Prøv:\n"
 "\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#UsingVariables
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingVariables.steps.word_plus_name_with_space
 msgid "pages.UsingVariables.steps.word_plus_name_with_space.hints.0.text"
-msgstr "You will need to use `+` twice, like 1+2+3."
+msgstr "Du må bruke `+` to ganger, som i 1+2+3."
 
 #. https://futurecoder.io/course/#UsingVariables
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingVariables.steps.word_plus_name_with_space
 msgid "pages.UsingVariables.steps.word_plus_name_with_space.hints.1.text"
-msgstr "Your answer should contain a mixture of variables (no quotes) and string literals (quotes)."
+msgstr "Svaret ditt bør inneholde en blanding av variabler (uten anførselstegn) og strengliteraler (med anførselstegn)."
 
 #. https://futurecoder.io/course/#UsingVariables
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingVariables.steps.word_plus_name_with_space
 msgid "pages.UsingVariables.steps.word_plus_name_with_space.hints.2.text"
-msgstr "You will need to have a space character inside quotes."
+msgstr "Du må ha et mellomrom inni anførselstegn."
 
 #. https://futurecoder.io/course/#UsingVariables
 msgid "pages.UsingVariables.steps.word_plus_name_with_space.special_messages.bad_word.text"
-msgstr "Oops, you need to set `word = 'Hello'` before we can continue."
+msgstr "Hoppsann, du må sette `word = 'Hello'` før vi kan gå videre."
 
 #. https://futurecoder.io/course/#UsingVariables
 msgid "pages.UsingVariables.steps.word_plus_name_with_space.text"
-msgstr "Oops...that doesn't look nice. Can you modify the code above so that there's a space between the word and your name?"
+msgstr "Æsj, det ser ikke pent ut. Klarer du å endre koden ovenfor slik at det blir et mellomrom mellom ordet og navnet ditt?"
 
 #. https://futurecoder.io/course/#UsingVariables
 msgid "pages.UsingVariables.title"
-msgstr "Using Variables and `print()`"
+msgstr "Bruke variabler og `print()`"
 
 #. https://futurecoder.io/course/#WritingPrograms
 #.     # __code0__:
@@ -202,27 +202,27 @@ msgstr "Using Variables and `print()`"
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
 msgid "pages.WritingPrograms.steps.editor_hello_world.text"
 msgstr ""
-"It's time to stop doing everything in the shell. In the top right you can see the *editor*. This is a place where you can write and run longer programs. The shell is great and you should keep using it to explore, but the editor is where real programs live.\n"
+"Nå er det på tide å slutte å gjøre alt i skallet. Øverst til høyre ser du *editoren*. Der kan du skrive og kjøre lengre programmer. Skallet er flott, og du bør fortsette å bruke det til å utforske, men det er i editoren de ekte programmene bor.\n"
 "\n"
-"Type the program below into the editor, then click the 'Run' button:\n"
+"Skriv inn programmet nedenfor i editoren, og klikk så på «Kjør»-knappen:\n"
 "\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#WritingPrograms
 msgid "pages.WritingPrograms.steps.final_text.text"
 msgstr ""
-"Congratulations, you have run your first actual program!\n"
+"Gratulerer, du har kjørt ditt første virkelige program!\n"
 "\n"
-"Take some time to understand this program. Python runs each line one at a time from top to bottom. You should try simulating this process in your head - think about what each line does. See how the value of `word` was changed and what effect this had. Note that when `print` is used multiple times, each thing (`Hello World` and `Goodbye World` in this case) is printed on its own line.\n"
+"Bruk litt tid på å forstå dette programmet. Python kjører hver linje én om gangen, fra toppen og nedover. Prøv å simulere denne prosessen i hodet og tenk over hva hver linje gjør. Se hvordan verdien til `word` ble endret og hvilken effekt det hadde. Merk at når `print` brukes flere ganger, skrives hver ting (her `Hello World` og `Goodbye World`) ut på sin egen linje.\n"
 "\n"
-"Some things to note about programs in the editor:\n"
+"Noen ting å merke seg om programmer i editoren:\n"
 "\n"
-"1. The program runs in the shell, meaning that the variables defined in the program now exist in the shell with the last values they had in the program. This lets you explore in the shell after the program completes. For example, `name` now has the value `'World'` in the shell.\n"
-"2. Programs run in isolation - they don't depend on any previously defined variables. The shell is reset and all previous variables are cleared. So even though `word` currently exists in the shell, if you delete the first line of the program and run it again, you'll get an error about `word` being undefined.\n"
-"3. If you enter code in the shell and it has a value, that value will automatically be displayed. That doesn't happen for programs in the editor - you have to print values. If you remove `print()` from the program, changing the two lines to just `word + ' ' + name`, nothing will be displayed.\n"
+"1. Programmet kjører i skallet. Det betyr at variablene som er definert i programmet, nå finnes i skallet med de siste verdiene de hadde i programmet. Det lar deg utforske i skallet etter at programmet er ferdig. For eksempel har `name` nå verdien `'World'` i skallet.\n"
+"2. Programmer kjører isolert, og de er ikke avhengige av variabler som er definert tidligere. Skallet tilbakestilles, og alle tidligere variabler fjernes. Selv om `word` finnes i skallet akkurat nå, får du en feilmelding om at `word` ikke er definert hvis du sletter den første linjen i programmet og kjører det på nytt.\n"
+"3. Hvis du skriver kode i skallet og den har en verdi, vises verdien automatisk. Det skjer ikke for programmer i editoren, der må du skrive ut verdier. Hvis du fjerner `print()` fra programmet, slik at de to linjene bare blir `word + ' ' + name`, vises ingenting.\n"
 "\n"
-"I recommend that you check all of these things for yourself."
+"Jeg anbefaler at du sjekker alle disse tingene selv."
 
 #. https://futurecoder.io/course/#WritingPrograms
 msgid "pages.WritingPrograms.title"
-msgstr "Writing Programs"
+msgstr "Skrive programmer"

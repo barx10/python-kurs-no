@@ -16,63 +16,63 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27world%27
 msgid "pages.AddingStrings.steps.final_text.text"
 msgstr ""
-"Well done! Any of the following are valid solutions:\n"
+"Godt gjort! Alle de følgende er gyldige løsninger:\n"
 "\n"
 "__code0__"
 
 #. https://futurecoder.io/course/#AddingStrings
 msgid "pages.AddingStrings.steps.hello_world_concat.text"
 msgstr ""
-"Strings can be added together using `+`, although this means something very different from adding numbers. For example, try:\n"
+"Strenger kan legges sammen med `+`, selv om det betyr noe helt annet enn å legge sammen tall. Prøv for eksempel:\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#AddingStrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.AddingStrings.steps.hello_world_space
 msgid "pages.AddingStrings.steps.hello_world_space.hints.0.text"
-msgstr "A space is a character just like any other, like `o` or `w`."
+msgstr "Et mellomrom er et tegn som alle andre, som `o` eller `w`."
 
 #. https://futurecoder.io/course/#AddingStrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.AddingStrings.steps.hello_world_space
 msgid "pages.AddingStrings.steps.hello_world_space.hints.1.text"
-msgstr "The space character must be somewhere inside quotes."
+msgstr "Mellomromstegnet må stå et sted inni anførselstegnene."
 
 #. https://futurecoder.io/course/#AddingStrings
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.AddingStrings.steps.hello_world_space
 msgid "pages.AddingStrings.steps.hello_world_space.messages.literal_answer.text"
-msgstr "You must still add two or more strings together."
+msgstr "Du må fortsatt legge sammen to eller flere strenger."
 
 #. https://futurecoder.io/course/#AddingStrings
 msgid "pages.AddingStrings.steps.hello_world_space.requirements"
-msgstr "Use `+` to add two or more strings together, so that the result is the string `'hello world'`."
+msgstr "Bruk `+` til å legge sammen to eller flere strenger, slik at resultatet blir strengen `'hello world'`."
 
 #. https://futurecoder.io/course/#AddingStrings
 msgid "pages.AddingStrings.steps.hello_world_space.text"
 msgstr ""
-"You can see that `+` combines or joins two strings together end to end. Technically, this is called concatenation.\n"
+"Du ser at `+` setter to strenger sammen, ende mot ende. Teknisk kalles dette å sette sammen strenger (konkatenering).\n"
 "\n"
-"Here's an exercise: change the previous code slightly so that the result is the string `'hello world'`, i.e. with a space between the words.\n"
+"Her er en oppgave: endre koden fra forrige steg litt, slik at resultatet blir strengen `'hello world'`, altså med et mellomrom mellom ordene.\n"
 "\n"
-"By the way, if you get stuck, you can click the lightbulb icon in the bottom right for a hint."
+"Forresten, hvis du står fast, kan du klikke på lyspæreikonet nederst til høyre for å få et hint."
 
 #. https://futurecoder.io/course/#AddingStrings
 msgid "pages.AddingStrings.title"
-msgstr "Adding Strings"
+msgstr "Legge sammen strenger"
 
 #. https://futurecoder.io/course/#IntroducingStrings
 msgid "pages.IntroducingStrings.steps.final_text.text"
 msgstr ""
-"The shell simply gives the same thing back because there's nothing further to calculate. `'hello'` is simply equal to `'hello'`.\n"
+"Skallet gir bare det samme tilbake, fordi det ikke er noe mer å regne ut. `'hello'` er rett og slett lik `'hello'`.\n"
 "\n"
-"A string is a sequence of characters. A character is a single symbol such as a letter, number, punctuation, space, etc. In this case the string contains the 5 characters `hello`. The quotes are not part of the string - they are there to tell both humans and computers that this is a string consisting of whatever characters are between the quotes."
+"En streng er en sekvens av tegn. Et tegn er ett enkelt symbol, for eksempel en bokstav, et siffer, et skilletegn eller et mellomrom. Her inneholder strengen de fem tegnene `hello`. Anførselstegnene er ikke en del av strengen. De er der for å fortelle både mennesker og datamaskiner at dette er en streng som består av tegnene mellom anførselstegnene."
 
 #. https://futurecoder.io/course/#IntroducingStrings
 msgid "pages.IntroducingStrings.steps.hello_string.text"
 msgstr ""
-"Python lets you do much more than calculate. In fact, we're not going to touch numbers or maths for a while. Instead, we're going to look at *strings*. Strings are essentially snippets of text. For example, enter the following into the shell, quotes (`'`) included:\n"
+"Python kan gjøre mye mer enn å regne. Vi skal faktisk ikke røre tall eller matematikk på en stund. I stedet skal vi se på *strenger*. Strenger er i hovedsak tekstbiter. Skriv for eksempel inn følgende i skallet, med anførselstegn (`'`):\n"
 "\n"
 "__program_indented__"
 
 #. https://futurecoder.io/course/#IntroducingStrings
 msgid "pages.IntroducingStrings.title"
-msgstr "Introducing Strings"
+msgstr "Introduksjon til strenger"
