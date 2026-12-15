@@ -21,9 +21,3 @@ cp -r frontend/course/* dist/course/
 # Build the CSS in the homepage folder and copy the result into the dist folder
 npx -y --package=sass -- sass homepage/static/css
 cp -r homepage/* dist/
-
-# If there's a translated homepage index.html for this language, copy it into dist, replacing the English one
-translated_index=translations/locales/${FUTURECODER_LANGUAGE}/index.html
-if [ -f $translated_index ]; then
-    cp $translated_index dist
-fi
