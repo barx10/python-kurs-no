@@ -1,163 +1,50 @@
 <p align="center">
-      <a href="https://github.com/alexmojaki/futurecoder/blob/main/LICENSE.txt"><img src="https://img.shields.io/github/license/alexmojaki/futurecoder?style=flat" alt="MIT license" align="left"></a>
-      <a href="https://github.com/alexmojaki/futurecoder/actions"><img src="https://github.com/alexmojaki/futurecoder/workflows/CI/badge.svg" alt="Tests status" align="left"></a>
-      <img src="homepage/static/img/logo.svg" width="300px" height="300px" alt="logo">
-      <a href="https://saucelabs.com"><img src="https://opensource.saucelabs.com/images/opensauce/powered-by-saucelabs-badge-gray.png?sanitize=true" alt="Testing Powered By SauceLabs" align="right"></a>
+  <img src="homepage/static/img/logo.svg" width="120" height="120" alt="Logo for Python-kurset">
 </p>
 
-<h1 align="center"><code>futurecoder</code></h1>
+<h1 align="center">Python-kurset</h1>
 
-This is a 100% free and interactive course for people to teach themselves programming in Python, especially complete beginners at programming.
-It is carefully designed to reduce frustration and guide the user while still ensuring that they learn how to solve problems.
-The goal is for as many people as possible to learn programming.
+Et gratis og interaktivt Python-kurs på bokmål for elever i ungdomsskolen og videregående. Kurset kjører helt i nettleseren: eleven skriver ekte kode fra første minutt, får hint underveis og lagrer fremgangen lokalt uten innlogging.
 
-You can try it out here: https://futurecoder.io/
+## Innhold
 
-**Please consider [contributing](how_to_contribute.md) or [donating](https://opencollective.com/futurecoder)!**
+Kurset består av 12 kapitler, fra de første linjene i skallet til et eget tre på rad-spill og arbeid med ordbøker. Hvert steg sjekkes automatisk, og eleven kan få hint, avdekke løsningen bit for bit eller løse oppgaven som et Parsons-problem.
 
-Alternatively, [come have a chat on discord](https://discord.gg/KwWvQCPBjW).
+Eleven kan feilsøke med feilmeldinger tilpasset nybegynnere og med de visuelle verktøyene [snoop](https://github.com/alexmojaki/snoop), [birdseye](https://github.com/alexmojaki/birdseye) og [Python Tutor](https://pythontutor.com/).
 
-## Features
+## Personvern
 
-For a fuller demonstration and explanation, [watch this video](https://www.youtube.com/watch?v=un1BrrV57PA&feature=youtu.be).
+Kurset har ingen innlogging, ingen sporing og ingen analyseverktøy. Koden kjøres i nettleseren med [Pyodide](https://pyodide.org/), og fremgangen lagres i nettleserens lokale lagring.
 
-<table>
-  <tr>
-    <td colspan="2">
-The course is a fully interactive 'book' which requires the user to run code in the provided editor or shell to
-advance:
-    </td>
-  </tr>
-    <tr>
-    <td colspan="2">
+## Mappestruktur
 
-![full](images/full.png)
-    </td>
-  </tr>
-  <tr>
-    <td>
-This requires a mixture of solving problems or simply typing and running provided code. In the latter case, the
-user is often kept engaged by being asked to predict the output in a simple multiple choice question:
-    </td>
-    <td>
-The code at each step is checked automatically. If
-needed, the student can get small hints to gradually guide them to the solution:
-    </td>
-  </tr>
-  <tr>
-    <td>
+| Mappe | Innhold |
+| --- | --- |
+| `core/` | Kursinnholdet (kapitler og steg) og logikken som sjekker elevens kode |
+| `frontend/` | React-appen som serveres under `/course/` |
+| `homepage/` | Forsiden og sidene *For lærere*, *Om* og *Personvern* |
+| `translations/` | Den norske oversettelsen (`locales/no`) |
+| `scripts/` | Skript for å generere filer og bygge hele nettstedet |
+| `tests/` | Tester som går gjennom alle stegene i kurset |
 
-![predict_output](images/predict_output.png)
-    </td>
-    <td>
+## Kjøre lokalt
 
-![hints](images/hints.png)
-    </td>
-  </tr>
-  <tr>
-    <td>
-If they're still really stuck, they can reveal the solution bit by bit:
-</td>
-<td>
+Du trenger Python 3.12.1, [Poetry](https://python-poetry.org/docs/#installation) og Node 22.17.0 eller nyere.
 
-Or in some cases solve a *Parsons problem* instead, where they have to put a shuffled solution in the correct
-order:
-</td>
-  </tr>
-  <tr>
-    <td>
+1. Installer Python-avhengighetene: `poetry install`
+2. Generer statiske filer og kjør stegtestene: `./scripts/generate.sh`. Gjenta dette når du endrer Python-filer eller oversettelsen.
+3. Gå til `frontend`, kjør `npm ci` og deretter `npm run build`.
+4. Kopier `service-worker.js` fra `frontend/course` til `frontend/public`. Den trengs for `input()` og `time.sleep` i kurset.
+5. Start utviklingsserveren med `npm start` og åpne http://localhost:3000/course/
 
-![solution](images/solution.png)
-</td>
-<td>
+## Bygge for publisering
 
-![parsons](images/parsons.png)
-</td>
-  </tr>
-  <tr>
+```bash
+FUTURECODER_LANGUAGE=no ./scripts/build.sh
+```
 
-<td>
-Tracebacks are more helpful than usual, with several enhancements:
+Resultatet havner i `dist/`: forsiden ligger i roten og kurset under `/course/`. Hele mappen kan legges ut på en vanlig statisk webserver.
 
-- Highlighting the exact operation that failed, not just the line, using [executing](https://github.com/alexmojaki/executing)
-- Tables of local variables and simple expressions evaluated by [pure_eval](https://github.com/alexmojaki/pure_eval)
-- Suggestions for fixes provided by [DidYouMean](https://github.com/SylvainDe/DidYouMean-Python)
-- Beginner friendly explanations provided by [friendly-traceback](https://github.com/aroberge/friendly-traceback) (shown when hovering over the little `i` icon)
-- Showing multiline statements in full thanks to [stack_data](https://github.com/alexmojaki/stack_data) without showing unnecessary extra lines
+## Lisens og opphav
 
-</td>
-<td>
-Common mistakes can be caught and pointed out to the student. This includes specific checks in some steps as well as linting tailored for beginners.
-</td>
-  </tr>
-  <tr>
-
-<td>
-
-![traceback](images/traceback.png)
-</td>
-<td>
-
-![executing](images/messages.png)
-</td>
-  </tr>
-  <tr>
-    <td>
-
-Several debuggers are provided, including [snoop](https://github.com/alexmojaki/snoop)...
-    </td>
-    <td>
-
-[...birdseye...](https://github.com/alexmojaki/birdseye)
-    </td>
-  </tr>
-    <tr>
-    <td>
-
-![snoop](images/snoop.png)
-    </td>
-    <td>
-
-![birdseye](images/birdseye.png)
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-
-...and [Python Tutor](http://pythontutor.com/)
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-
-![pythontutor](images/pythontutor.png)
-    </td>
-  </tr>
-</table>
-
-## Running locally
-
-1. Fork this repo, `git clone` it, and enter the top-level `futurecoder` folder.
-2. Install Python 3.12.1 and [poetry](https://python-poetry.org/docs/#installation).
-3. Run `poetry install` to install Python dependencies.
-4. Run `./scripts/generate.sh`. This will generate various static files from Python used by the frontend and run some tests. Repeat this step whenever you change Python files.
-5. In the `frontend` folder:
-    1. Install `node >= 22.17.0`.
-
-    2. Run `npm ci` to download dependencies.
-
-    3. Run `npm run build` and then copy `service-worker.js` from the `course` folder to the `public` folder. The service worker is used by [sync-message](https://github.com/alexmojaki/sync-message) to handle `time.sleep` and reading from stdin (e.g. `input()`) in Python. If you want to enable caching (not a good idea when developing), set the environment variable `REACT_APP_PRECACHE=1` when building.
-
-    4. Run `npm start` to start the frontend development server.
-6. Go to http://localhost:3000/course/
-
-To learn more about the system, see the [contributing guide](how_to_contribute.md).
-
-## Controls
-
-To explore the course more freely:
-
-1. Click the hamburger menu icon in the top left.
-2. Click Settings.
-3. Turn Developer mode on.
-4. This should give you two red buttons floating at the bottom of the screen. They change the currently active step, so you can move forward without having to complete exercises or backwards to test a step again.
+Kurset bygger på det åpne prosjektet [futurecoder](https://github.com/alexmojaki/futurecoder), laget av Alex Hall og utgitt under MIT-lisensen. Norsk oversettelse og tilpasning er gjort i dette repoet. Se [LICENSE.txt](LICENSE.txt).
