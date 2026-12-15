@@ -1,0 +1,923 @@
+#
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. https://futurecoder.io/course/#CombiningAndAndOr
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
+msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.0.text"
+msgstr "How many diagonals are there on the board?"
+
+#. https://futurecoder.io/course/#CombiningAndAndOr
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
+msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.1.text"
+msgstr "Which entries of the three sublists make up each diagonal? How can you access these entries?"
+
+#. https://futurecoder.io/course/#CombiningAndAndOr
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
+msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.2.text"
+msgstr "Every list always has 3 entries, so no need for a loop."
+
+#. https://futurecoder.io/course/#CombiningAndAndOr
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
+msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.3.text"
+msgstr "There are two problems to solve here: checking for a win in a specific diagonal, and combining the checks for each diagonal."
+
+#. https://futurecoder.io/course/#CombiningAndAndOr
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
+msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.4.text"
+msgstr "One problem can be solved using `and`, the other using `or`."
+
+#. https://futurecoder.io/course/#CombiningAndAndOr
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
+msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.5.text"
+msgstr "There's a lot of similarity with the `all_equal` function. You can even call that function to help! But then you have to include its definition."
+
+#. https://futurecoder.io/course/#CombiningAndAndOr
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
+msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.6.text"
+msgstr "Similar to `all_equal`, check that the 3 entries on a diagonal are equal to each other, e.g. by using `and`."
+
+#. https://futurecoder.io/course/#CombiningAndAndOr
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
+msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.hints.7.text"
+msgstr "Check the two diagonals together, using `or`."
+
+#. https://futurecoder.io/course/#CombiningAndAndOr
+#.     # __code4__:
+#.     def diagonal_winner(board):
+#.         ...
+#.     assert_equal(
+#.         diagonal_winner(
+#.             [
+#.                 ['X', 'O', 'X'],
+#.                 ['X', 'X', 'O'],
+#.                 ['O', 'O', 'X']
+#.             ]
+#.         ),
+#.         True
+#.     )
+#.     assert_equal(
+#.         diagonal_winner(
+#.             [
+#.                 ['X', 'X', 'O'],
+#.                 ['X', 'O', 'O'],
+#.                 ['O', 'X', 'X']
+#.             ]
+#.         ),
+#.         True
+#.     )
+#.     assert_equal(
+#.         diagonal_winner(
+#.             [
+#.                 ['O', 'X', 'O'],
+#.                 ['X', 'X', 'X'],
+#.                 ['O', 'O', 'X']
+#.             ]
+#.         ),
+#.         False
+#.     )
+#.     # __code3__:
+#.     board = [
+#.         ['X', 'O', 'X'],
+#.         ['X', 'X', 'O'],
+#.         ['O', 'O', 'X']
+#.     ]
+#.     # __code1__:
+#.     (True or False) and False
+#.     # __code2__:
+#.     True or (False and False)
+#.     # __code0__:
+#.     True or False and False
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.assert_equal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.board
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.diagonal_winner
+msgid "pages.CombiningAndAndOr.steps.AndHasHigherPriority.text"
+msgstr ""
+"If you read it casually from left to right, you may think that:\n"
+"\n"
+"__code0__\n"
+"\n"
+"is equivalent to\n"
+"\n"
+"__code1__\n"
+"\n"
+"but it's actually equivalent to\n"
+"\n"
+"__code2__\n"
+"\n"
+"This is because `and` has a higher priority than `or`.\n"
+"This is important because the first interpretation reduces to `True and False` which is `False`, while the second\n"
+"interpretation reduces to `True or False` which is `True`!\n"
+"You can try both options with parentheses in the shell to confirm.\n"
+"\n"
+"**The lesson here is to be extra careful when combining operators.** Either add parentheses to be safe or\n"
+"break up your expression into smaller parts and assign each part to a variable.\n"
+"This will make your code clear, readable, and unambiguous, and will save you from painful mistakes.\n"
+"\n"
+"Time for an exercise. Suppose you're writing a program to play tic-tac-toe,\n"
+"also known as noughts and crosses or Xs and Os. If you've never heard of tic-tac-toe, you can read the rules\n"
+"and play a few games [here](https://gametable.org/games/tic-tac-toe/).\n"
+"\n"
+"We need to check if someone has won a game. Our function `all_equal` is already helpful for checking rows.\n"
+"\n"
+"Write a function to check if someone has won a game by placing 3 of the same pieces on one of the diagonal lines.\n"
+"The board is given as a nested list `board` of 3 sublists, each sublist containing 3 strings, representing a row. For example:\n"
+"\n"
+"__code3__\n"
+"\n"
+"The function should return a boolean: `True` if one of the diagonals have 3 of the same pieces, `False` otherwise.\n"
+"Click the Copy button to get started with the code below.\n"
+"We provided some tests for you, your job is to replace the `...` with your code.\n"
+"\n"
+"    __copyable__\n"
+"__code4__"
+
+#. https://futurecoder.io/course/#CombiningAndAndOr
+msgid "pages.CombiningAndAndOr.steps.CombiningAndOr.text"
+msgstr ""
+"If you use both `and` and `or` in a single expression, it's a lot like combining `*` and `+`.\n"
+"The operators are evaluated in a specific order.\n"
+"\n"
+"For example, try the following code in the shell.\n"
+"What do you expect?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#CombiningAndAndOr
+#.     # __code0__:
+#.     def diagonal_winner(board):
+#.         middle = board[1][1]
+#.         return (
+#.                 (middle == board[0][0] and middle == board[2][2]) or
+#.                 (middle == board[0][2] and middle == board[2][0])
+#.         )
+#.     # __code1__:
+#.         diagonal1 = all_equal([board[0][0], board[1][1], board[2][2]])
+#.         diagonal2 = all_equal([board[2][0], board[1][1], board[0][2]])
+#.         return diagonal1 or diagonal2
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.all_equal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.board
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.diagonal1
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.diagonal2
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.diagonal_winner
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.middle
+msgid "pages.CombiningAndAndOr.steps.final_text.text"
+msgstr ""
+"Well done! This was a hard one. Here are some possible solutions:\n"
+"\n"
+"__code0__\n"
+"\n"
+"or:\n"
+"\n"
+"__code1__"
+
+#. https://futurecoder.io/course/#CombiningAndAndOr
+msgid "pages.CombiningAndAndOr.title"
+msgstr "Combining `and` and `or`"
+
+#. https://futurecoder.io/course/#IntroducingAnd
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.AndExercise
+msgid "pages.IntroducingAnd.steps.AndExercise.hints.0.text"
+msgstr "If you have something like `x < 0 and x > 100`, you're on the wrong track. That's going to be `False` for *any* value of `x`!"
+
+#. https://futurecoder.io/course/#IntroducingAnd
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.AndExercise
+msgid "pages.IntroducingAnd.steps.AndExercise.hints.1.text"
+msgstr "The solution with `and` is different in several ways from the solution with `or`."
+
+#. https://futurecoder.io/course/#IntroducingAnd
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.AndExercise
+msgid "pages.IntroducingAnd.steps.AndExercise.hints.2.text"
+msgstr "Our solution with `or` first determines if `x` is an invalid percentage, else concludes validity. Using `and` will do this in reverse."
+
+#. https://futurecoder.io/course/#IntroducingAnd
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.AndExercise
+msgid "pages.IntroducingAnd.steps.AndExercise.hints.3.text"
+msgstr "You will have to reverse the `return` statements accordingly."
+
+#. https://futurecoder.io/course/#IntroducingAnd
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.AndExercise
+msgid "pages.IntroducingAnd.steps.AndExercise.hints.4.text"
+msgstr "You will have to change the comparison operators too."
+
+#. https://futurecoder.io/course/#IntroducingAnd
+#.     # __code0__:
+#.     def is_valid_percentage(x):
+#.         if x < 0 or x > 100:
+#.             return False
+#.         else:
+#.             return True
+#.     assert_equal(is_valid_percentage(-1), False)
+#.     assert_equal(is_valid_percentage(0), True)
+#.     assert_equal(is_valid_percentage(50), True)
+#.     assert_equal(is_valid_percentage(100), True)
+#.     assert_equal(is_valid_percentage(101), False)
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.assert_equal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.is_valid_percentage
+msgid "pages.IntroducingAnd.steps.AndExercise.text"
+msgstr ""
+"Let's practice now. Previously we wrote a function `is_valid_percentage` using `or`. Here's an example\n"
+"solution:\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"Rewrite this function using `and` instead."
+
+#. https://futurecoder.io/course/#IntroducingAnd
+msgid "pages.IntroducingAnd.steps.FalseAndFalse.text"
+msgstr ""
+"Finally, try:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#IntroducingAnd
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.TicTacToeWinningRow
+msgid "pages.IntroducingAnd.steps.TicTacToeWinningRow.hints.0.text"
+msgstr "The list will always have 3 elements."
+
+#. https://futurecoder.io/course/#IntroducingAnd
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.TicTacToeWinningRow
+msgid "pages.IntroducingAnd.steps.TicTacToeWinningRow.hints.1.text"
+msgstr "That means you don't need to use a loop."
+
+#. https://futurecoder.io/course/#IntroducingAnd
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.TicTacToeWinningRow
+msgid "pages.IntroducingAnd.steps.TicTacToeWinningRow.hints.2.text"
+msgstr "Remember that you can get the first element using `row[0]`."
+
+#. https://futurecoder.io/course/#IntroducingAnd
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.TicTacToeWinningRow
+msgid "pages.IntroducingAnd.steps.TicTacToeWinningRow.hints.3.text"
+msgstr "The first element, second element, and third element all need to be equal."
+
+#. https://futurecoder.io/course/#IntroducingAnd
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.TicTacToeWinningRow
+msgid "pages.IntroducingAnd.steps.TicTacToeWinningRow.hints.4.text"
+msgstr "That means the first element should be equal to the second element and also the third element."
+
+#. https://futurecoder.io/course/#IntroducingAnd
+#.     # __code5__:
+#.     def all_equal(row):
+#.         ...
+#.     assert_equal(all_equal(["X", "X", "X"]), True)
+#.     assert_equal(all_equal(["O", "O", "O"]), True)
+#.     assert_equal(all_equal(["X", "O", "X"]), False)
+#.     # __code0__:
+#.     def is_valid_percentage(x):
+#.         if 0 <= x and x <= 100:
+#.             return True
+#.         else:
+#.             return False
+#.     # __code1__:
+#.     def is_valid_percentage(x):
+#.         return 0 <= x and x <= 100
+#.     # __code4__:
+#.     def is_valid_percentage(x):
+#.         return 0 <= x <= 100
+#.     # __code2__:
+#.     a < b and b < c
+#.     # __code3__:
+#.     a < b < c
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.all_equal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.assert_equal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.is_valid_percentage
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.row
+msgid "pages.IntroducingAnd.steps.TicTacToeWinningRow.text"
+msgstr ""
+"Awesome! Here's one possible solution:\n"
+"\n"
+"__code0__\n"
+"\n"
+"As before, we can simplify this solution to:\n"
+"\n"
+"__code1__\n"
+"\n"
+"There's another trick to improve this further called comparison chaining. Any condition like this:\n"
+"\n"
+"__code2__\n"
+"\n"
+"can be shortened by removing the extra `and b` into:\n"
+"\n"
+"__code3__\n"
+"\n"
+"This works for any comparison operators, including `==`, and the two operators can even be different.\n"
+"So the solution can be simplified to:\n"
+"\n"
+"__code4__\n"
+"\n"
+"Next exercise: given a list of three elements, check if all three elements are equal.\n"
+"\n"
+"    __copyable__\n"
+"__code5__"
+
+#. https://futurecoder.io/course/#IntroducingAnd
+msgid "pages.IntroducingAnd.steps.TrueAndFalse.text"
+msgstr ""
+"Good, now try:\n"
+"\n"
+"__program_indented__\n"
+"\n"
+"What do you expect?"
+
+#. https://futurecoder.io/course/#IntroducingAnd
+msgid "pages.IntroducingAnd.steps.TrueAndTrue.text"
+msgstr ""
+"Another boolean operator in Python is `and`.\n"
+"The expression `A and B` is `True` only if BOTH `A` and `B` are `True`. Otherwise it's `False`.\n"
+"Try it in the shell:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#IntroducingAnd
+#.     # __code0__:
+#.     def all_equal(row):
+#.         return row[0] == row[1] and row[0] == row[2]
+#.     # __code2__:
+#.         return row == [row[0], row[0], row[0]]
+#.     # __code1__:
+#.         return row[0] == row[1] == row[2]
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.all_equal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.row
+msgid "pages.IntroducingAnd.steps.final_text.text"
+msgstr ""
+"Good job. There are many possible correct solutions here:\n"
+"\n"
+"__code0__\n"
+"\n"
+"or using comparison chaining again:\n"
+"\n"
+"__code1__\n"
+"\n"
+"or check that it's equal to a list containing the first element three times:\n"
+"\n"
+"__code2__"
+
+#. https://futurecoder.io/course/#IntroducingAnd
+msgid "pages.IntroducingAnd.title"
+msgstr "Introducing `and`"
+
+#. https://futurecoder.io/course/#IntroducingNotPage
+msgid "pages.IntroducingNotPage.steps.IntroducingNot.text"
+msgstr ""
+"Unlike the other two boolean operators `and` and `or`,\n"
+"which are used in between two booleans (called *binary* operators),\n"
+"`not` is used before only one boolean (called a *unary* operator).\n"
+"It negates the expression to which it is applied, a bit like a minus sign. Try in the shell:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#IntroducingNotPage
+msgid "pages.IntroducingNotPage.steps.NotFalse.text"
+msgstr ""
+"Now try the following:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#IntroducingNotPage
+#.     # __code0__:
+#.     def valid_image(filename):
+#.         if filename.endswith(".png") or filename.endswith(".jpg"):
+#.             return True
+#.         else:
+#.             return False
+#.     assert_equal(valid_image("dog.png"), True)
+#.     assert_equal(valid_image("cat.jpg"), True)
+#.     assert_equal(valid_image("invoice.pdf"), False)
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22.jpg%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22.png%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22cat.jpg%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22dog.png%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22invoice.pdf%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.assert_equal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.filename
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.valid_image
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
+msgid "pages.IntroducingNotPage.steps.NotPriority.hints.0.text"
+msgstr ""
+"What if you were instead asked to simplify this related but opposite function?\n"
+"\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#IntroducingNotPage
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
+msgid "pages.IntroducingNotPage.steps.NotPriority.hints.1.text"
+msgstr "In that case there is a standard simplification trick you can apply that we discussed a few pages ago."
+
+#. https://futurecoder.io/course/#IntroducingNotPage
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
+msgid "pages.IntroducingNotPage.steps.NotPriority.hints.2.text"
+msgstr "In particular the `returns` are redundant because `filename.endswith(\".png\") or filename.endswith(\".jpg\")` is already the desired boolean."
+
+#. https://futurecoder.io/course/#IntroducingNotPage
+#.     # __code0__:
+#.     def valid_image(filename):
+#.         return filename.endswith(".png") or filename.endswith(".jpg")
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22.jpg%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22.png%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.filename
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.valid_image
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
+msgid "pages.IntroducingNotPage.steps.NotPriority.hints.3.text"
+msgstr ""
+"So you can just write:\n"
+"\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#IntroducingNotPage
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
+msgid "pages.IntroducingNotPage.steps.NotPriority.hints.4.text"
+msgstr "For the real exercise, you can do something similar."
+
+#. https://futurecoder.io/course/#IntroducingNotPage
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
+msgid "pages.IntroducingNotPage.steps.NotPriority.hints.5.text"
+msgstr "The difference in the real exercise is that the result is reversed."
+
+#. https://futurecoder.io/course/#IntroducingNotPage
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
+msgid "pages.IntroducingNotPage.steps.NotPriority.hints.6.text"
+msgstr "That is, `invalid_image` returns `True` when `valid_image` returns `False` and vice versa."
+
+#. https://futurecoder.io/course/#IntroducingNotPage
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
+msgid "pages.IntroducingNotPage.steps.NotPriority.hints.7.text"
+msgstr "Remember what `not` does?"
+
+#. https://futurecoder.io/course/#IntroducingNotPage
+#.     # __code7__:
+#.     def invalid_image(filename):
+#.         if filename.endswith(".png") or filename.endswith(".jpg"):
+#.             return False
+#.         else:
+#.             return True
+#.     assert_equal(invalid_image("dog.png"), False)
+#.     assert_equal(invalid_image("cat.jpg"), False)
+#.     assert_equal(invalid_image("invoice.pdf"), True)
+#.     # __code6__:
+#.     if invalid_image(filename):
+#.         print("I can't process " + filename)
+#.     # __code1__:
+#.     (not True) or True
+#.     # __code2__:
+#.     not (True or True)
+#.     # __code0__:
+#.     not True or True
+#.     # __code4__:
+#.     (-1) + 2
+#.     # __code5__:
+#.     -(1 + 2)
+#.     # __code3__:
+#.     -1 + 2
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22.jpg%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22.png%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22I+can%27t+process+%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22cat.jpg%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22dog.png%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22invoice.pdf%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.assert_equal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.filename
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.invalid_image
+msgid "pages.IntroducingNotPage.steps.NotPriority.text"
+msgstr ""
+"You can see in `birdseye` that\n"
+"\n"
+"__code0__\n"
+"\n"
+"is interpreted by Python as\n"
+"\n"
+"__code1__\n"
+"\n"
+"rather than:\n"
+"\n"
+"__code2__\n"
+"\n"
+"So, `not` has higher priority than `or` if there are no parentheses. It's the same as how\n"
+"\n"
+"__code3__\n"
+"\n"
+"means:\n"
+"\n"
+"__code4__\n"
+"\n"
+"rather than\n"
+"\n"
+"__code5__\n"
+"\n"
+"`not` also has higher priority than `and`.\n"
+"\n"
+"Again, the main thing to remember is to use parentheses or extra variables when in doubt.\n"
+"\n"
+"Exercise: Suppose you're writing a program which processes images. Only certain types of file can be processed.\n"
+"If the user gives you a file that can't be processed, you want to show an error:\n"
+"\n"
+"__code6__\n"
+"\n"
+"Suppose that .png and .jpg files can be processed, but other file types cannot.\n"
+"Here's an example function to do that:\n"
+"\n"
+"    __copyable__\n"
+"__code7__\n"
+"\n"
+"This is longer than it needs to be. Rewrite `invalid_image` so that the body is a single line `return <expression>`,\n"
+"i.e. no `if` statement. It should pass the same tests."
+
+#. https://futurecoder.io/course/#IntroducingNotPage
+#.     # __code0__:
+#.     __program_indented__
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
+msgid "pages.IntroducingNotPage.steps.NotTrueOrTrue.text"
+msgstr ""
+"What is the priority of `not` compared to `and` and `or`? Try the following in `birdseye`:\n"
+"\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#IntroducingNotPage
+#.     # __code0__:
+#.     def invalid_image(filename):
+#.         return not (filename.endswith(".png") or filename.endswith(".jpg"))
+#.     def invalid_image(filename):
+#.         return not filename.endswith(".png") and not filename.endswith(".jpg")
+#.     # __code1__:
+#.     if x:
+#.         return False
+#.     else:
+#.         return True
+#.     # __code2__:
+#.     return not x
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22.jpg%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22.png%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.filename
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.invalid_image
+msgid "pages.IntroducingNotPage.steps.final_text.text"
+msgstr ""
+"Well done! Here are two valid solutions:\n"
+"\n"
+"__code0__\n"
+"\n"
+"(if you're curious, these are equivalent because of something called De Morgan's law)\n"
+"\n"
+"Also notice that this is another general pattern that can be simplified: if your code has the form:\n"
+"\n"
+"__code1__\n"
+"\n"
+"where `x` itself is a boolean, then it can be simplified to:\n"
+"\n"
+"__code2__"
+
+#. https://futurecoder.io/course/#IntroducingNotPage
+msgid "pages.IntroducingNotPage.title"
+msgstr "Introducing `not`"
+
+#. https://futurecoder.io/course/#IntroducingOr
+#.     # __code0__:
+#.     return name == "Alice" or name == "Bob"
+#.     # __code1__:
+#.     return name == "Alice" or "Bob"
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Alice%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Bob%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
+msgid "pages.IntroducingOr.steps.ACommonMistake.requirements"
+msgstr ""
+"Run the program from the previous step, but replace:\n"
+"\n"
+"__code0__\n"
+"\n"
+"with:\n"
+"\n"
+"__code1__"
+
+#. https://futurecoder.io/course/#IntroducingOr
+#.     # __code0__:
+#.     return name == "Alice" or name == "Bob"
+#.     # __code1__:
+#.     return name == "Alice" or "Bob"
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Alice%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Bob%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
+msgid "pages.IntroducingOr.steps.ACommonMistake.text"
+msgstr ""
+"Take careful note of how we wrote the condition:\n"
+"\n"
+"__code0__\n"
+"\n"
+"A common mistake is to write this instead:\n"
+"\n"
+"__code1__\n"
+"\n"
+"It makes sense if you read it like English:\n"
+"\n"
+"> `return` whether `name` is equal to either `\"Alice\"` or `\"Bob\"`\n"
+"\n"
+"But Python is not English, and that's not how `or` works.\n"
+"\n"
+"Replace the `return` line in the code with the above line, and try running it again."
+
+msgid "pages.IntroducingOr.steps.AnExercise.disallowed.3.label"
+msgstr "comparison chaining"
+
+#. https://futurecoder.io/course/#IntroducingOr
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingOr.steps.AnExercise
+msgid "pages.IntroducingOr.steps.AnExercise.hints.0.text"
+msgstr "Remember, you can use comparison operators `<, >, <=, >=, ==` to produce booleans."
+
+#. https://futurecoder.io/course/#IntroducingOr
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingOr.steps.AnExercise
+msgid "pages.IntroducingOr.steps.AnExercise.hints.1.text"
+msgstr "You need to check how `x` compares to 0 and how it compares to 100."
+
+#. https://futurecoder.io/course/#IntroducingOr
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingOr.steps.AnExercise
+msgid "pages.IntroducingOr.steps.AnExercise.hints.2.text"
+msgstr "You need to combine the two comparisons into one boolean using `or`."
+
+#. https://futurecoder.io/course/#IntroducingOr
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingOr.steps.AnExercise
+msgid "pages.IntroducingOr.steps.AnExercise.hints.3.text"
+msgstr "Above we used a trick so that the whole function body was just `return <comparison> or <comparison>`. But that won't work here!"
+
+#. https://futurecoder.io/course/#IntroducingOr
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingOr.steps.AnExercise
+msgid "pages.IntroducingOr.steps.AnExercise.hints.4.text"
+msgstr "You need to use an `if` statement."
+
+#. https://futurecoder.io/course/#IntroducingOr
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingOr.steps.AnExercise
+msgid "pages.IntroducingOr.steps.AnExercise.hints.5.text"
+msgstr "You need to have a `return False` and a `return True`."
+
+#. https://futurecoder.io/course/#IntroducingOr
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingOr.steps.AnExercise
+msgid "pages.IntroducingOr.steps.AnExercise.hints.6.text"
+msgstr "If you have something like `x >= 0 or x <= 100`, you're on the wrong track. That's going to be true for *any* value of `x`. After all, 101 is greater than 0!"
+
+#. https://futurecoder.io/course/#IntroducingOr
+#.     # __code4__:
+#.     assert_equal(is_valid_percentage(-1), False)
+#.     assert_equal(is_valid_percentage(0), True)
+#.     assert_equal(is_valid_percentage(50), True)
+#.     assert_equal(is_valid_percentage(100), True)
+#.     assert_equal(is_valid_percentage(101), False)
+#.     # __code3__:
+#.     return name in ["Alice", "Bob", "Charlie"]
+#.     # __code2__:
+#.     (name == "Alice") or ("Bob")
+#.     # __code1__:
+#.     name == ("Alice" or "Bob")
+#.     # __code0__:
+#.     name == "Alice" or "Bob"
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Alice%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Bob%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Charlie%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.assert_equal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.is_valid_percentage
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
+msgid "pages.IntroducingOr.steps.AnExercise.text"
+msgstr ""
+"When we inspect it with `birdseye`, we can see that:\n"
+"\n"
+"__code0__\n"
+"\n"
+"is not translated into\n"
+"\n"
+"__code1__\n"
+"\n"
+"the way we think in English, but rather:\n"
+"\n"
+"__code2__\n"
+"\n"
+"which evaluates to `\"Bob\"` when `name == \"Alice\"` is `False`.\n"
+"\n"
+"Perhaps you feel like this:\n"
+"\n"
+"[![I now have additional questions](https://i.imgur.com/jN57tGt.png)](https://imgur.com/a/icKzI)\n"
+"\n"
+"The only thing you really need to know is this: Until you know what you're doing, always\n"
+"make sure you put booleans on both sides of `or`, because it's a boolean operator.\n"
+"`name == \"Alice\" or \"Bob\"` breaks that rule.\n"
+"\n"
+"If you're curious, the answers are below, but you can skip them if you want and move onto the exercise below.\n"
+"\n"
+"----\n"
+"\n"
+"> Why does `(name == \"Alice\") or (\"Bob\")` equal `\"Bob\"`? Why does it equal anything? `\"Bob\"` isn't even a boolean!\n"
+"\n"
+"The definition \"`A or B` is `True` if either `A` or `B` is `True`\" was a simplification. It's the easiest\n"
+"way to think about `or` most of the time, especially for writing `if` statements.\n"
+"The real definition is that if `A` is true then `A or B` is just `A` (in fact `B` is not even evaluated),\n"
+"otherwise it's `B`.\n"
+"You can see for yourself that if `A` and `B` are booleans then the two definitions are equivalent.\n"
+"In this example `A` is `name == \"Alice\"` which is `False`, so `A or B` is `B` which is `\"Bob\"`.\n"
+"\n"
+"> Is there a better way to write the condition without repeating `name ==` each time?\n"
+"\n"
+"Yes! In [Functions and Methods for Lists](#FunctionsAndMethodsForLists) we mentioned the `in`\n"
+"operator, which you can use with a list like this:\n"
+"\n"
+"__code3__\n"
+"\n"
+"But you can't always get rid of `or` like that.\n"
+"\n"
+"----\n"
+"\n"
+"Exercise: Write a function named `is_valid_percentage`, accepting one numerical argument `x`.\n"
+"It should return `True` if `x` is between 0 and 100 (inclusive), and return `False` otherwise.\n"
+"Your function should use `or`, and pass these tests:\n"
+"\n"
+"    __copyable__\n"
+"__code4__"
+
+#. https://futurecoder.io/course/#IntroducingOr
+msgid "pages.IntroducingOr.steps.FalseOrFalse.text"
+msgstr ""
+"Finally, try:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#IntroducingOr
+#.     # __code0__:
+#.     if name == "Alice" or name == "Bob":
+#.         return True
+#.     else:
+#.         return False
+#.     # __code1__:
+#.     return name == "Alice" or name == "Bob"
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Alice%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Bob%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
+msgid "pages.IntroducingOr.steps.FurtherImprovement.requirements"
+msgstr ""
+"Run the program from the previous step, but replace:\n"
+"\n"
+"__code0__\n"
+"\n"
+"with:\n"
+"\n"
+"__code1__"
+
+#. https://futurecoder.io/course/#IntroducingOr
+#.     # __code1__:
+#.     if x:
+#.         return True
+#.     else:
+#.         return False
+#.     # __code0__:
+#.     name == "Alice" or name == "Bob"
+#.     # __code2__:
+#.     return x
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Alice%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Bob%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
+msgid "pages.IntroducingOr.steps.FurtherImprovement.text"
+msgstr ""
+"We can do even better. Notice that\n"
+"\n"
+"__code0__\n"
+"\n"
+"is a boolean, and both `return` statements are returning booleans `True` or `False`.\n"
+"The function:\n"
+"\n"
+" - returns `True` when `name == \"Alice\" or name == \"Bob\"` is `True`, and\n"
+" - returns `False` when `name == \"Alice\" or name == \"Bob\"` is `False`.\n"
+"\n"
+"So we could simply return the boolean `name == \"Alice\" or name == \"Bob\"` itself in both cases!\n"
+"\n"
+"This is a common pattern for simplifying your code. If you ever find yourself writing code like:\n"
+"\n"
+"__code1__\n"
+"\n"
+"where `x` itself is a boolean, you can always simplify this block of code to:\n"
+"\n"
+"__code2__\n"
+"\n"
+"Apply this simplification to the code yourself, and run it again."
+
+#. https://futurecoder.io/course/#IntroducingOr
+msgid "pages.IntroducingOr.steps.ImprovingWithOr.requirements"
+msgstr "Copy the program from the top of the page, then change the first four lines of the function to use `or` as suggested."
+
+#. https://futurecoder.io/course/#IntroducingOr
+#.     # __code0__:
+#.     if name == "Alice":
+#.         return True
+#.     elif name == "Bob":
+#.         return True
+#.     # __code1__:
+#.     if name == "Alice" or name == "Bob":
+#.         return True
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Alice%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Bob%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
+msgid "pages.IntroducingOr.steps.ImprovingWithOr.text"
+msgstr ""
+"In the editor, replace:\n"
+"\n"
+"__code0__\n"
+"\n"
+"with:\n"
+"\n"
+"__code1__\n"
+"\n"
+"As you can see, `is_friend` will return `True` only when `name` is Alice or Bob.\n"
+"The `or` is used in between the two booleans `name == \"Alice\"` and `name == \"Bob\"`."
+
+#. https://futurecoder.io/course/#IntroducingOr
+#.     # __code0__:
+#.     __program_indented__
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
+msgid "pages.IntroducingOr.steps.InputAliceBob.text"
+msgstr ""
+"We learned about *booleans* (`True` and `False`) when we introduced If statements.\n"
+"We also learned about comparison operators `==`, `<`, `>`, `<=`, `>=` which return booleans.\n"
+"Now we want to combine booleans to check for more complex conditions.\n"
+"\n"
+"Here's a simple example: imagine you have two friends, Alice and Bob.\n"
+"The function below accepts one parameter, `name`, and checks if the person with the given name is among your friends.\n"
+"Copy and run the code in the editor:\n"
+"\n"
+"    __copyable__\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#IntroducingOr
+msgid "pages.IntroducingOr.steps.InspectWithBirdseye.requirements"
+msgstr "Run the same code as in the previous step, but with `birdseye`."
+
+#. https://futurecoder.io/course/#IntroducingOr
+msgid "pages.IntroducingOr.steps.InspectWithBirdseye.text"
+msgstr ""
+"The second and third tests fail! Our function seems to be doing the wrong thing:\n"
+"it returns `\"Bob\"` (a string, not a boolean!) when `name` is `\"Bob\"` or `\"Charlie\"`. What is going on?\n"
+"Run the same problematic code again with `birdseye`. Inspect the `return` statements of each `is_friend` call carefully.\n"
+"(Use the blue arrow buttons)"
+
+#. https://futurecoder.io/course/#IntroducingOr
+msgid "pages.IntroducingOr.steps.TrueOrFalse.text"
+msgstr ""
+"Good, now try:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#IntroducingOr
+msgid "pages.IntroducingOr.steps.TrueOrTrue.text"
+msgstr ""
+"Let's see if we can do better.\n"
+"We can combine the `if` and `elif` statements using **`or`**. `or` is a *boolean operator*,\n"
+"meaning it's an operator (like `+` or `-`) which combines two booleans (`True` or `False`).\n"
+"\n"
+"The expression `A or B` is `True` if either `A` or `B` is `True`, i.e. if `A` is `True` or `B` is `True`, or both.\n"
+"It's only `False` if neither `A` nor `B` is `True`, i.e. both are `False`.\n"
+"\n"
+"Try the following in the shell.\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#IntroducingOr
+msgid "pages.IntroducingOr.steps.final_text.text"
+msgstr "Good job!"
+
+#. https://futurecoder.io/course/#IntroducingOr
+msgid "pages.IntroducingOr.title"
+msgstr "Introducing `or`"
+
+#. https://futurecoder.io/course/#MultiLineExpressions
+msgid "pages.MultiLineExpressions.steps.final_text.text"
+msgstr "So if you get a mysterious `SyntaxError`, make sure that you haven't improperly broken up any lines!"
+
+#. https://futurecoder.io/course/#MultiLineExpressions
+msgid "pages.MultiLineExpressions.steps.invalid_multiline.text"
+msgstr ""
+"Our code lines are starting to get quite long.\n"
+"Thankfully Python offers a few ways to spread out one statement across many lines,\n"
+"but it's not automatic. You have to make sure Python understands that's what you're doing.\n"
+"For example, this code is invalid syntax and will give you an error:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#MultiLineExpressions
+#.     # __code0__:
+#.     __program_indented__
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
+msgid "pages.MultiLineExpressions.steps.valid_multiline.text"
+msgstr ""
+"Python tries to interpret this as two separate lines of code and gets confused. You need to tell it that\n"
+"the first line is continuing onto the second line.\n"
+"\n"
+"One way to do this is by adding `\\` at the end of the line to 'escape' the line break.\n"
+"\n"
+"Another way is to ensure that the line break is contained within some kind of brackets. Then the line\n"
+"continuation is implied because Python will wait till all brackets have been closed before\n"
+"considering a line to be complete. If you already have brackets because for example you're calling a function\n"
+"or making a list, you may not need to do anything! Otherwise you can add brackets to any expression\n"
+"to imply the line continuation.\n"
+"\n"
+"Here are some examples. Pay close attention to the details.\n"
+"\n"
+"    __copyable__\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#MultiLineExpressions
+msgid "pages.MultiLineExpressions.title"
+msgstr "Multi-line statements"

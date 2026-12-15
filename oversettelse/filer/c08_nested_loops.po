@@ -1,0 +1,1098 @@
+#
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. https://futurecoder.io/course/#IntroducingBirdseye
+#.     # __code3__:
+#.     __program_indented__
+#.     # __code1__:
+#.     (a * b) + (c * d)
+#.     # __code2__:
+#.     ((a * b) + c) * d
+#.     # __code0__:
+#.     a * b + c * d
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
+msgid "pages.IntroducingBirdseye.steps.birdseye_loop_example.text"
+msgstr ""
+"While the other tools show how code runs line by line and the values of variables, `birdseye` shows you the value of every expression in a program. This lets you see how a complex expression is broken down into smaller sub-expressions\n"
+"and what the value of each one is.\n"
+"\n"
+"Hover your mouse over the various boxed expressions in the last line of the program.\n"
+"As each box is highlighted, its value is shown at the bottom of the screen. Clicking on the box will stick it on a panel so you can see several expression values at once and move your mouse around freely.\n"
+"\n"
+"In this case `birdseye` shows that the expression:\n"
+"\n"
+"__code0__\n"
+"\n"
+"is broken into\n"
+"\n"
+"__code1__\n"
+"\n"
+"rather than\n"
+"\n"
+"__code2__\n"
+"\n"
+"In other words, Python follows the usual order of operations in maths, rather than just evaluating from left to right.\n"
+"\n"
+"Note that there are some expressions that `birdseye` doesn't put in a box. In this case `2`, `3`, `4`, `5`, and `print` are all expressions as well, but their values are obvious and boxing them would just be clutter.\n"
+"\n"
+"Here's a more complicated example to try out:\n"
+"\n"
+"    __copyable__\n"
+"__code3__"
+
+#. https://futurecoder.io/course/#IntroducingBirdseye
+msgid "pages.IntroducingBirdseye.steps.final_text.text"
+msgstr ""
+"Note that:\n"
+"\n"
+"1. There's a pair of arrows next to the for loop. Click on them to navigate through the loop in time and see what happened in different iterations.\n"
+"2. Code that doesn't run in an iteration because of the `if` is greyed out. The expressions within have no values because they weren't evaluated.\n"
+"3. The values recorded for the expressions `vowels` and `consonants` depend on which box you look at. In the lines after the loop, they contain all the letters, but inside the loop they only contain some, and exactly how many depends on which iteration you're on.\n"
+"4. In `vowels.append(letter)`, you see what the values of those variables were *at that moment*. That means that `letter` is about to be appended to `vowels` but this hasn't happened yet, so `vowels` doesn't contain `letter`."
+
+#. https://futurecoder.io/course/#IntroducingBirdseye
+#.     # __code0__:
+#.     __program_indented__
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
+msgid "pages.IntroducingBirdseye.steps.first_birdseye_example.text"
+msgstr ""
+"You've seen `snoop` and Python Tutor. futurecoder comes with one last tool to analyse programs as they run, called `birdseye`.\n"
+"\n"
+"Here's an example program to run. Copy it into the editor and click the `birdseye` button. This will open a new browser tab with the visualisation.\n"
+"\n"
+"    __copyable__\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#IntroducingBirdseye
+msgid "pages.IntroducingBirdseye.title"
+msgstr "Understanding Programs with `birdseye`"
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+msgid "pages.IntroducingNestedLists.steps.double_subscripting.requirements"
+msgstr "Run `print(strings[1][0])` or something similar using `birdseye` to see how it works."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#.     # __code0__:
+#.     string = strings[1]
+#.     print(string[0])
+#.     # __code1__:
+#.     print(strings[1][0])
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.string
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.strings
+msgid "pages.IntroducingNestedLists.steps.double_subscripting.text"
+msgstr ""
+"You may have solved it like this:\n"
+"\n"
+"__code0__\n"
+"\n"
+"There's a shorter way. `strings[1]` is an expression like any other, and subscripting like `[0]`\n"
+"can be used on any expression, not just variables.\n"
+"So you can skip the intermediate variable and just do it in one line:\n"
+"\n"
+"__code1__\n"
+"\n"
+"Take a good look at this syntax. If it looks new and fancy, it's not.\n"
+"It's just the usual syntax for subscripting, applied twice.\n"
+"Try it in `birdseye` to see how Python breaks it down into smaller pieces."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.double_subscripting_exercise
+msgid "pages.IntroducingNestedLists.steps.double_subscripting_exercise.hints.0.text"
+msgstr "This is very similar to the previous exercise."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.double_subscripting_exercise
+msgid "pages.IntroducingNestedLists.steps.double_subscripting_exercise.hints.1.text"
+msgstr "Do you remember how to access the last position of a list (without using `len`)?"
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.double_subscripting_exercise
+msgid "pages.IntroducingNestedLists.steps.double_subscripting_exercise.hints.2.text"
+msgstr "Similarly how do you access the second-to-last position in a list?"
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.double_subscripting_exercise
+msgid "pages.IntroducingNestedLists.steps.double_subscripting_exercise.hints.3.text"
+msgstr "If you can't remember, you can Google it!"
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.double_subscripting_exercise
+msgid "pages.IntroducingNestedLists.steps.double_subscripting_exercise.hints.4.text"
+msgstr "Indexing works similarly on lists and strings."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.double_subscripting_exercise
+msgid "pages.IntroducingNestedLists.steps.double_subscripting_exercise.hints.5.text"
+msgstr "Do you get an `index out of range` error? Is it for a string, or a list? Why?"
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.double_subscripting_exercise
+msgid "pages.IntroducingNestedLists.steps.double_subscripting_exercise.hints.6.text"
+msgstr "Make sure you are not confusing the order of the list index and the string index."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.double_subscripting_exercise
+msgid "pages.IntroducingNestedLists.steps.double_subscripting_exercise.hints.7.text"
+msgstr "Use `birdseye` if you're having trouble."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+msgid "pages.IntroducingNestedLists.steps.double_subscripting_exercise.text"
+msgstr ""
+"Using this syntax, modify the program to print the last letter of the second-to-last string in the list `strings`.\n"
+"You must use a single expression like above, and you are not allowed to use `len`.\n"
+"Your solution should work for any non-empty list of strings.\n"
+"For the previous example input it should print `f`."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#.     # __code0__:
+#.     strings[1].append("today?")
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22today%3F%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.strings
+msgid "pages.IntroducingNestedLists.steps.final_text.text"
+msgstr ""
+"Excellent! You now understand nested subscripting very well.\n"
+"\n"
+"We can still use all the list methods and functions we learned before.\n"
+"For example we can add a new word to the last sublist of `strings` with `append`,\n"
+"to come after `'you'`:\n"
+"\n"
+"__code0__\n"
+"\n"
+"After all, the sublist `strings[1]` is still a list like any other!\n"
+"\n"
+"On the next page we will learn about looping over nested lists."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+msgid "pages.IntroducingNestedLists.steps.first_nested_list_example.text"
+msgstr ""
+"Well done!\n"
+"\n"
+"Applying subscripting twice can be even more powerful.\n"
+"We can use it on not only a list of strings, but on *a list of lists* too.\n"
+"For example, what does the following program print?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.string_list_exercise
+msgid "pages.IntroducingNestedLists.steps.string_list_exercise.hints.0.text"
+msgstr "How can you access the second string in the list?"
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.string_list_exercise
+msgid "pages.IntroducingNestedLists.steps.string_list_exercise.hints.1.text"
+msgstr "Then how do you access a particular letter in a string?"
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.string_list_exercise
+msgid "pages.IntroducingNestedLists.steps.string_list_exercise.hints.2.text"
+msgstr "Remember that the indexing of lists and strings are very similar."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#.     # __code0__:
+#.     strings = ["abc", "def", "ghi"]
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22abc%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22def%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22ghi%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.strings
+msgid "pages.IntroducingNestedLists.steps.string_list_exercise.text"
+msgstr ""
+"Exercise: given a list of strings, print the first letter of the second string in the list. For example, given:\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"you should print `d`."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.triple_subscripting
+msgid "pages.IntroducingNestedLists.steps.triple_subscripting.hints.0.text"
+msgstr "This is very similar to the previous exercises."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.triple_subscripting
+msgid "pages.IntroducingNestedLists.steps.triple_subscripting.hints.1.text"
+msgstr "How many times do you need to use subscripting?"
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.triple_subscripting
+msgid "pages.IntroducingNestedLists.steps.triple_subscripting.hints.2.text"
+msgstr "First you need to access a sublist."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.triple_subscripting
+msgid "pages.IntroducingNestedLists.steps.triple_subscripting.hints.3.text"
+msgstr "Then a string in that sublist."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.triple_subscripting
+msgid "pages.IntroducingNestedLists.steps.triple_subscripting.hints.4.text"
+msgstr "Then a letter in that string."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.triple_subscripting
+msgid "pages.IntroducingNestedLists.steps.triple_subscripting.hints.5.text"
+msgstr "Use `birdseye` if you're having trouble."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+msgid "pages.IntroducingNestedLists.steps.triple_subscripting.text"
+msgstr ""
+"As you can see Python allows us to have *nested lists*: a list where each element is another list (we refer to them as *sublists*).\n"
+"\n"
+"We can use subscripting even more than twice.\n"
+"Write a program that takes a nested list `strings` like above,\n"
+"and prints the **first letter of the third string in the second sublist**.\n"
+"Use only a single expression like in the previous exercise.\n"
+"For example, for the list above, it should print `y`."
+
+#. https://futurecoder.io/course/#IntroducingNestedLists
+msgid "pages.IntroducingNestedLists.title"
+msgstr "Introducing Nested Lists"
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.crack_password_exercise
+msgid "pages.IntroducingNestedLoops.steps.crack_password_exercise.hints.0.text"
+msgstr "Think about how you would do this manually and systematically, with a pencil and paper."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.crack_password_exercise
+msgid "pages.IntroducingNestedLoops.steps.crack_password_exercise.hints.1.text"
+msgstr "The fact that the password must be four letters long is very important. This would be a lot harder to solve if the password could be any given length."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.crack_password_exercise
+msgid "pages.IntroducingNestedLoops.steps.crack_password_exercise.hints.2.text"
+msgstr "But the string `letters` might have any number of characters."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.crack_password_exercise
+msgid "pages.IntroducingNestedLoops.steps.crack_password_exercise.hints.3.text"
+msgstr "If there are `n` different letters, then the number of possible passwords is `n^4 == n*n*n*n` because there are `n` possible letters for each position and they're all independent."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.crack_password_exercise
+msgid "pages.IntroducingNestedLoops.steps.crack_password_exercise.hints.4.text"
+msgstr "Suppose again that `letters = \"ABCD\"`. Imagine you have all possible three-letter passwords. Now for each one, add an A at the end, or add a B, or a C, or a D. That's how you would get all possible four-letter passwords."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.crack_password_exercise
+msgid "pages.IntroducingNestedLoops.steps.crack_password_exercise.hints.5.text"
+msgstr "Remember, a for loop can contain any statement, including another for loop."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.crack_password_exercise
+msgid "pages.IntroducingNestedLoops.steps.crack_password_exercise.hints.6.text"
+msgstr "That applies to all for loops."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.crack_password_exercise
+msgid "pages.IntroducingNestedLoops.steps.crack_password_exercise.hints.7.text"
+msgstr "One for loop inside another for loop is no longer enough."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.crack_password_exercise
+msgid "pages.IntroducingNestedLoops.steps.crack_password_exercise.hints.8.text"
+msgstr "You have to go deeper."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#.     # __code0__:
+#.     letters = "ABCD"
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22ABCD%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.letters
+msgid "pages.IntroducingNestedLoops.steps.crack_password_exercise.text"
+msgstr ""
+"For your next exercise, you need to crack a password. You know that it's exactly four letters long and that only a few letters are possible, which you've written down:\n"
+"\n"
+"__code0__\n"
+"\n"
+"You need to print out all possible passwords:\n"
+"\n"
+"    AAAA\n"
+"    AAAB\n"
+"    AAAC\n"
+"    AAAD\n"
+"    AABA\n"
+"    AABB\n"
+"    ...skipping a few...\n"
+"    DDDA\n"
+"    DDDB\n"
+"    DDDC\n"
+"    DDDD"
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#.     # __code0__:
+#.     players = ['Charlie', 'Alice', 'Dylan', 'Bob']
+#.     for i in range(len(players)):
+#.         for j in range(len(players)):
+#.             if i < j:
+#.                 print(f'{players[i]} vs {players[j]}')
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27Alice%27
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27Bob%27
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27Charlie%27
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27Dylan%27
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.f%27%7Bplayers%5Bi%5D%7D+vs+%7Bplayers%5Bj%5D%7D%27
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.players
+msgid "pages.IntroducingNestedLoops.steps.final_text.text"
+msgstr ""
+"Excellent! The solution goes like this:\n"
+"\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+msgid "pages.IntroducingNestedLoops.steps.first_nested_loop.text"
+msgstr ""
+"You've seen that the indented body of an `if` or a loop can contain any kind of statement, including more `if` statements and loops. In particular a loop can contain another loop. Here's an example:\n"
+"\n"
+"__program_indented__\n"
+"\n"
+"This is called a *nested loop*. Nothing about it is really new, it's just worth understanding properly because it can be very useful for writing interesting programs."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_bonus
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_bonus.hints.0.text"
+msgstr "You'll need a for loop inside a for loop like before."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_bonus
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_bonus.hints.1.text"
+msgstr "This time something like `for player1 in players:` won't be enough."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_bonus
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_bonus.hints.10.text"
+msgstr "You need to use a comparison operator."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_bonus
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_bonus.hints.11.text"
+msgstr "Once you figure out the relation, you can express it with an `if` statement."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_bonus
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_bonus.hints.2.text"
+msgstr "Your program needs to use the *positions* of the players in the list."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_bonus
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_bonus.hints.3.text"
+msgstr "That means you need to loop over the positions and use indexing (subscripting) to access the list entries."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_bonus
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_bonus.hints.4.text"
+msgstr "To loop over the positions, use `range`..."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_bonus
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_bonus.hints.5.text"
+msgstr "...and `len`."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_bonus
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_bonus.hints.6.text"
+msgstr "Look at the desired output: `Charlie vs Alice`: `Charlie` comes before `Alice` in the `players` list."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_bonus
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_bonus.hints.7.text"
+msgstr "We don't want to print `Alice vs Charlie` because `Alice` comes AFTER `Charlie` in `players`."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_bonus
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_bonus.hints.8.text"
+msgstr "The only pairs we want to print are those where the left player comes before the right player in the list."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_bonus
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_bonus.hints.9.text"
+msgstr "How can we express this relation in terms of the list indices of the two for-loops?"
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#.     # __code0__:
+#.     players = ['Charlie', 'Alice', 'Dylan', 'Bob']
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27Alice%27
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27Bob%27
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27Charlie%27
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27Dylan%27
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.players
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_bonus.text"
+msgstr ""
+"Wow, you're an artist too!\n"
+"\n"
+"If you'd like, you can just continue to the [next page](#IntroducingBirdseye) now. Or you can do a bonus challenge!\n"
+"\n"
+"Like the earlier exercise, you're organising a tournament for a game. You have a list of player names:\n"
+"\n"
+"__code0__\n"
+"\n"
+"This time, each pair of players should only appear once. Specifically, print only those pairs that are in\n"
+"the same left-to-right order as they are in `players`, starting with pairs containing the leftmost person\n"
+"in `players` and moving right. For example, for the above, your program should print\n"
+"\n"
+"    Charlie vs Alice\n"
+"    Charlie vs Dylan\n"
+"    Charlie vs Bob\n"
+"    Alice vs Dylan\n"
+"    Alice vs Bob\n"
+"    Dylan vs Bob"
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_exercise
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_exercise.hints.0.text"
+msgstr "Think about how you would do this manually and systematically, with a pencil and paper."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_exercise
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_exercise.hints.1.text"
+msgstr "You need to use a for loop inside a for loop."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_exercise
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_exercise.hints.2.text"
+msgstr "You need an `if` statement to check that the two players aren't the same person."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#.     # __code0__:
+#.     players = ["Alice", "Bob", "Charlie"]
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Alice%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Bob%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Charlie%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.players
+msgid "pages.IntroducingNestedLoops.steps.player_vs_player_exercise.text"
+msgstr ""
+"Perfect!\n"
+"\n"
+"Next exercise: you're organising a tournament for a game, such as chess or tennis. You have a list of player names:\n"
+"\n"
+"__code0__\n"
+"\n"
+"Every player is going to play against every other player twice: once where they get the advantage (e.g. by moving or serving first) and once not. Print out all the match combinations like this:\n"
+"\n"
+"    Alice vs Bob\n"
+"    Alice vs Charlie\n"
+"    Bob vs Alice\n"
+"    Bob vs Charlie\n"
+"    Charlie vs Alice\n"
+"    Charlie vs Bob\n"
+"\n"
+"Note that \"Alice vs Bob\" and \"Bob vs Alice\" are both in the list, but there's no \"Alice vs Alice\" - we don't want anyone playing with themselves."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.times_table_exercise
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.hints.0.text"
+msgstr "You need to use a for loop inside a for loop."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.times_table_exercise
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.hints.1.text"
+msgstr "You need the numbers from 1 to 12."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.times_table_exercise
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.hints.2.text"
+msgstr "Whenever you need a sequence of consecutive numbers, use `range`."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.times_table_exercise
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.hints.3.text"
+msgstr "You want something like `for x in range(n):`."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.times_table_exercise
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.hints.4.text"
+msgstr "This will start with `x = 0`, but there's an easy workaround for that."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.times_table_exercise
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.hints.5.text"
+msgstr "You can just add 1 to `x`."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.times_table_exercise
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.hints.6.text"
+msgstr "Use `*` to multiply numbers."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.times_table_exercise
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.hints.7.text"
+msgstr "Use an f-string with several variables."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.times_table_exercise
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.hints.8.text"
+msgstr "Remember to print a line with the correct number of dashes after each section."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.times_table_exercise
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.hints.9.text"
+msgstr "Make sure each line is in the correct loop and has the right amount of indentation."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.times_table_exercise
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.messages.added_str_and_int.text"
+msgstr "You can't add together strings and numbers. Use an f-string."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.times_table_exercise
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.messages.adding_one_in_wrong_loop.text"
+msgstr ""
+"You added 1 to your outer loop variable at the wrong place!\n"
+"Where should you do that instead to fix it?"
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.times_table_exercise
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.messages.too_long.text"
+msgstr ""
+"Your solution is too long. You only need a few lines of code for this problem.\n"
+"Use a nested loop so that you don't need to repeat yourself.\n"
+"The computer will do the repetition for you!"
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.times_table_exercise
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.messages.used_times_instead_of_x.text"
+msgstr ""
+"That's almost correct! Make sure to display the right character `x` in your table.\n"
+"For example, your solution should display `3 x 4 = 12` and not `3 * 4 = 12`."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.special_messages.multiply_with_x.text"
+msgstr "To multiply numbers, use `*`"
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+msgid "pages.IntroducingNestedLoops.steps.times_table_exercise.text"
+msgstr ""
+"Make sure you fully grasp what's going on. `print(letter)` and `print('---')` each run 3 times, because their indentation puts them in the *outer loop*. `print(f'{letter} {number}')` is called 3 × 4 = 12 times, because it's in the *inner loop* `for number in range(4):` which has 4 iterations but is itself in the outer loop so it runs 3 times.\n"
+"\n"
+"Let's put this to use! Suppose you're a teacher and you need to print out all the multiplication tables from 1 to 12 for your students. You don't want to write them manually, but you can write a program to do it for you! Your program output should look like this including the lines of dashes:\n"
+"\n"
+"    1 x 1 = 1\n"
+"    1 x 2 = 2\n"
+"    1 x 3 = 3\n"
+"    1 x 4 = 4\n"
+"    1 x 5 = 5\n"
+"    1 x 6 = 6\n"
+"    1 x 7 = 7\n"
+"    1 x 8 = 8\n"
+"    1 x 9 = 9\n"
+"    1 x 10 = 10\n"
+"    1 x 11 = 11\n"
+"    1 x 12 = 12\n"
+"    ---\n"
+"    2 x 1 = 2\n"
+"    2 x 2 = 4\n"
+"    2 x 3 = 6\n"
+"    2 x 4 = 8\n"
+"    2 x 5 = 10\n"
+"    2 x 6 = 12\n"
+"    2 x 7 = 14\n"
+"    2 x 8 = 16\n"
+"    2 x 9 = 18\n"
+"    2 x 10 = 20\n"
+"    2 x 11 = 22\n"
+"    2 x 12 = 24\n"
+"    ---\n"
+"    3 x 1 = 3\n"
+"    3 x 2 = 6\n"
+"    3 x 3 = 9\n"
+"    (you get the idea...)\n"
+"    11 x 10 = 110\n"
+"    11 x 11 = 121\n"
+"    11 x 12 = 132\n"
+"    ---\n"
+"    12 x 1 = 12\n"
+"    12 x 2 = 24\n"
+"    12 x 3 = 36\n"
+"    12 x 4 = 48\n"
+"    12 x 5 = 60\n"
+"    12 x 6 = 72\n"
+"    12 x 7 = 84\n"
+"    12 x 8 = 96\n"
+"    12 x 9 = 108\n"
+"    12 x 10 = 120\n"
+"    12 x 11 = 132\n"
+"    12 x 12 = 144\n"
+"    ---"
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise
+msgid "pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise.hints.0.text"
+msgstr "How would you describe instructions to type in this triangle manually?"
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise
+msgid "pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise.hints.1.text"
+msgstr "Print a line of `size` plus signs, then `size - 1` plus signs, etc. down to 1 plus sign. For example print 5 `+`s, then 4 `+`s, then 3, 2, and 1."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise
+msgid "pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise.hints.2.text"
+msgstr "Break this down into subproblems."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise
+msgid "pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise.hints.3.text"
+msgstr "How do you print one line of `+`s of a given length, and how do you go through all the lengths?"
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise
+msgid "pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise.hints.4.text"
+msgstr "Building up a line of characters should be very familiar from previous exercises, the only difference is that you have to make it a given length instead of just the same length as another string."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise
+msgid "pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise.hints.5.text"
+msgstr "An easy way to do something `n` times is to loop over `range(n)`."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise
+msgid "pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise.hints.6.text"
+msgstr "You need to use a for loop inside a for loop."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise
+msgid "pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise.hints.7.text"
+msgstr "You need numbers that count down, like 5, 4, 3, 2, 1. There is a way to do this with `range`, and you can easily look it up, but it's also easy to use a normal range and do some very simple maths to convert numbers counting up into numbers counting down."
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise
+msgid "pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise.hints.8.text"
+msgstr "What formula converts 0 into 5, 1 into 4, 2 into 3, etc?"
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+#.     # __code0__:
+#.     size = 5
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.size
+msgid "pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise.text"
+msgstr ""
+"Wow, you're basically a hacker now!\n"
+"\n"
+"One more exercise. Given a size:\n"
+"\n"
+"__code0__\n"
+"\n"
+"Print out an 'upside down' triangle made of the plus sign `+` whose sides are as long as the given size, e.g:\n"
+"\n"
+"    +++++\n"
+"    ++++\n"
+"    +++\n"
+"    ++\n"
+"    +"
+
+#. https://futurecoder.io/course/#IntroducingNestedLoops
+msgid "pages.IntroducingNestedLoops.title"
+msgstr "Introducing Nested Loops"
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+msgid "pages.LoopingOverNestedLists.steps.final_text.text"
+msgstr ""
+"You have mastered nested lists and how to combine them with nested loops.\n"
+"Brilliant! You now have extremely powerful programming tools in your tool belt."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.list_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.list_contains_word_exercise.hints.0.text"
+msgstr "This is very similar to the previous exercise."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.list_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.list_contains_word_exercise.hints.1.text"
+msgstr "When should you print the boolean?"
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.list_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.list_contains_word_exercise.hints.2.text"
+msgstr "Remember you want to print it only once."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.list_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.list_contains_word_exercise.hints.3.text"
+msgstr "Instead of defining a boolean for each sublist, define only one boolean for the entire list."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.list_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.list_contains_word_exercise.hints.4.text"
+msgstr "When and how should you modify the boolean?"
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#.     # __code0__:
+#.     strings = [
+#.         [
+#.             "hello there",
+#.             "how are you",
+#.         ],
+#.         [
+#.             "goodbye world",
+#.             "hello world",
+#.         ]
+#.     ]
+#.     word = "Python"
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Python%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22goodbye+world%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22hello+there%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22hello+world%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22how+are+you%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.strings
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.word
+msgid "pages.LoopingOverNestedLists.steps.list_contains_word_exercise.text"
+msgstr ""
+"Well done!\n"
+"\n"
+"Next, print only one boolean to indicate if `word` is present in any string in the entire nested list at all. For example, if\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"your program should print `False`."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+msgid "pages.LoopingOverNestedLists.steps.nested_list_loop_python_tutor.requirements"
+msgstr ""
+"Run a single program consisting of the two parts above combined.\n"
+"They're separated so that you don't need to type in the `numbers = [...]` part,\n"
+"but typing in the nested loop part is best for learning.\n"
+"Make sure the indentation is correct."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+msgid "pages.LoopingOverNestedLists.steps.nested_list_loop_python_tutor.text"
+msgstr ""
+"Now run the same program again in Python Tutor.\n"
+"\n"
+"Examine what `numbers` looks like, and what `numbers[0]` up to `numbers[3]` are.\n"
+"Look at how `sublist` and `num` variables advance."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+msgid "pages.LoopingOverNestedLists.steps.nested_list_nested_loop_example.requirements"
+msgstr ""
+"Run a single program consisting of the two parts above combined.\n"
+"They're separated so that you don't need to type in the `numbers = [...]` part,\n"
+"but typing in the nested loop part is best for learning.\n"
+"Make sure the indentation is correct."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#.     # __code1__:
+#.     for sublist in numbers:
+#.         for num in sublist:
+#.             print(num)
+#.         print('---')
+#.     # __code0__:
+#.     numbers = [[1, 2, 3], [4, 5], [6], []]
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.num
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.numbers
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.sublist
+msgid "pages.LoopingOverNestedLists.steps.nested_list_nested_loop_example.text"
+msgstr ""
+"You can use a nested loop to iterate over each element and sub-element of a nested list.\n"
+"For example, consider this nested list.\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"Click the button to copy the list into the editor, then type in the following nested loop.\n"
+"\n"
+"__code1__\n"
+"\n"
+"Look carefully at the code. Note that the outer loop creates a variable `sublist`\n"
+"and the inner loop iterates over the same variable. This is a common pattern.\n"
+"Now run the code."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.string_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.string_contains_word_exercise.hints.0.text"
+msgstr "How do you check if a string contains a word?"
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.string_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.string_contains_word_exercise.hints.1.text"
+msgstr "Make sure to check whether **the string** contains the word, not the sublist."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.string_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.string_contains_word_exercise.hints.2.text"
+msgstr "How can you access each string in each sublist of a nested list?"
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.string_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.string_contains_word_exercise.hints.3.text"
+msgstr "You need to use a nested loop."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.string_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.string_contains_word_exercise.hints.4.text"
+msgstr "The loops should follow the same pattern as the example at the beginning of the page."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#.     # __code0__:
+#.     strings = [
+#.         [
+#.             "hello there",
+#.             "how are you",
+#.         ],
+#.         [
+#.             "goodbye world",
+#.             "hello world",
+#.         ]
+#.     ]
+#.     word = "hello"
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22goodbye+world%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22hello%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22hello+there%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22hello+world%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22how+are+you%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.strings
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.word
+msgid "pages.LoopingOverNestedLists.steps.string_contains_word_exercise.text"
+msgstr ""
+"Now let's solve some problems using this kind of loop.\n"
+"\n"
+"Suppose we have a nested list of strings like the one below,\n"
+"and we want to search for a particular `word` deep within the list.\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"You can imagine that `strings` represents a book, where each sublist is a page and each string within\n"
+"is a line in that page.\n"
+"It could also represent a library, where each list is a book, and each string is a page.\n"
+"\n"
+"Write a program to print every string that contains `word`.\n"
+"It should work for any `word` and `strings`. For the example above, it should print\n"
+"\n"
+"    hello there\n"
+"    hello world\n"
+"\n"
+"Remember that there is a specific way to check if a string contains another string. If you can't remember how, Google it!"
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise.hints.0.text"
+msgstr "For each sublist, define a boolean."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise.hints.1.text"
+msgstr "Go through a sublist, update the boolean accordingly."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise.hints.2.text"
+msgstr "Only print the boolean once for each sublist."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise.hints.3.text"
+msgstr "What should be the initial value for the boolean?"
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise.hints.4.text"
+msgstr "What if one of the sublists is empty? What should you print for that sublist?"
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise.hints.5.text"
+msgstr "If you find the word in a string, the boolean should be set to `True`."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise.hints.6.text"
+msgstr "What if a string doesn't contain the word?"
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise.hints.7.text"
+msgstr "Doesn't matter! It doesn't change whether any other string might contain the word."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise
+msgid "pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise.hints.8.text"
+msgstr "In other words, don't set the boolean to `False` except at the beginning."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#.     # __code0__:
+#.     strings = [
+#.         [
+#.             "hello there",
+#.             "how are you",
+#.         ],
+#.         [
+#.             "goodbye world",
+#.             "hello world",
+#.         ]
+#.     ]
+#.     word = "goodbye"
+#.     # __code1__:
+#.     False
+#.     True
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22goodbye%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22goodbye+world%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22hello+there%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22hello+world%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22how+are+you%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.strings
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.word
+msgid "pages.LoopingOverNestedLists.steps.sublist_contains_word_exercise.text"
+msgstr ""
+"Nice!\n"
+"\n"
+"Now let's change the exercise slightly. This time the output should tell us which *sublists* contain `word`,\n"
+"rather than which inner strings. In particular, we want to print a boolean for each sublist:\n"
+"`True` if the sublist contains the word in any of its strings, `False` if it's not there at all.\n"
+"\n"
+"Given these example inputs:\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"then your program should print\n"
+"\n"
+"__code1__\n"
+"\n"
+"Note that `word in sublist` won't work. For example, `\"hello\" in [\"hello there\", \"how are you\"]` is `False`\n"
+"because `\"hello\"` is not *equal* to either of the two elements of that list, even though it is in one of them."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.zip_longest_strings_exercise
+msgid "pages.LoopingOverNestedLists.steps.zip_longest_strings_exercise.hints.0.text"
+msgstr "Since the strings can have different lengths, this is a bit tricky."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.zip_longest_strings_exercise
+msgid "pages.LoopingOverNestedLists.steps.zip_longest_strings_exercise.hints.1.text"
+msgstr "For how long should your outer loop go this time?"
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.zip_longest_strings_exercise
+msgid "pages.LoopingOverNestedLists.steps.zip_longest_strings_exercise.hints.2.text"
+msgstr "Before you start handling the strings, it might be a good idea to find the longest string length first."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.zip_longest_strings_exercise
+msgid "pages.LoopingOverNestedLists.steps.zip_longest_strings_exercise.hints.3.text"
+msgstr "The rest is very similar to the previous exercise."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.zip_longest_strings_exercise
+msgid "pages.LoopingOverNestedLists.steps.zip_longest_strings_exercise.hints.4.text"
+msgstr "The only difference is that now you have to determine whether to add a letter from a string, or a space."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+msgid "pages.LoopingOverNestedLists.steps.zip_longest_strings_exercise.text"
+msgstr ""
+"Excellent! If you'd like, you can just continue to the [next page](#DefiningFunctions) now.\n"
+"Or you can do a bonus challenge!\n"
+"\n"
+"Now let's generalize the previous exercise to strings of unequal length. Once again you are given a list of strings.\n"
+"Like before, write a program that prints the first letter of each string together on one line,\n"
+"then the second letters together on the next line, and so on.\n"
+"But this time, if a string does not have enough letters, it should print a space.\n"
+"\n"
+"For example, if\n"
+"\n"
+"    __no_auto_translate__\n"
+"    strings = [\"abcqwe\", \"def\", \"ghiq\"]\n"
+"\n"
+"your program should print\n"
+"\n"
+"    adg\n"
+"    beh\n"
+"    cfi\n"
+"    q q\n"
+"    w\n"
+"    e"
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.zip_strings_list_exercise
+msgid "pages.LoopingOverNestedLists.steps.zip_strings_list_exercise.hints.0.text"
+msgstr "This is NOT similar to the previous exercises on this page."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.zip_strings_list_exercise
+msgid "pages.LoopingOverNestedLists.steps.zip_strings_list_exercise.hints.1.text"
+msgstr "Think about the solution when there's just two strings. How can you generalize it to a list of strings?"
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.zip_strings_list_exercise
+msgid "pages.LoopingOverNestedLists.steps.zip_strings_list_exercise.hints.2.text"
+msgstr "You'll need to go through the first letters, then the second letters, and so on."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.zip_strings_list_exercise
+msgid "pages.LoopingOverNestedLists.steps.zip_strings_list_exercise.hints.3.text"
+msgstr "You'll have to use a loop, but how long should the loop take?"
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.zip_strings_list_exercise
+msgid "pages.LoopingOverNestedLists.steps.zip_strings_list_exercise.hints.4.text"
+msgstr "Remember that strings in the list have equal lengths."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.zip_strings_list_exercise
+msgid "pages.LoopingOverNestedLists.steps.zip_strings_list_exercise.hints.5.text"
+msgstr "For each position (first, second etc.) define a new string."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.zip_strings_list_exercise
+msgid "pages.LoopingOverNestedLists.steps.zip_strings_list_exercise.hints.6.text"
+msgstr "What should that string be initially?"
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.zip_strings_list_exercise
+msgid "pages.LoopingOverNestedLists.steps.zip_strings_list_exercise.hints.7.text"
+msgstr "For each position (first, second etc.) you'll have to go through each string in the list."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.zip_strings_list_exercise
+msgid "pages.LoopingOverNestedLists.steps.zip_strings_list_exercise.hints.8.text"
+msgstr "You'll need another loop inside the one you have."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+#.     # __code0__:
+#.     strings = ["abc", "def", "ghi"]
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22abc%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22def%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22ghi%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.strings
+msgid "pages.LoopingOverNestedLists.steps.zip_strings_list_exercise.text"
+msgstr ""
+"Excellent!\n"
+"\n"
+"[Earlier in the course](#GettingElementsAtPositionExercises) there was an exercise\n"
+"to print two strings vertically side by side, like this:\n"
+"\n"
+"    H W\n"
+"    e o\n"
+"    l r\n"
+"    l l\n"
+"    o d\n"
+"\n"
+"Now we're going to generalize this to a list of strings, rather than just two.\n"
+"\n"
+"For this exercise you are given a list of strings of **equal length**.\n"
+"Write a program that prints the first letter of each string on one line,\n"
+"then the second letter of each string on the next line, and so on. For example, if\n"
+"\n"
+"__code0__\n"
+"\n"
+"then your program should print\n"
+"\n"
+"    __no_auto_translate__\n"
+"    adg\n"
+"    beh\n"
+"    cfi\n"
+"\n"
+"Your program should work for any such list. In particular, if you use the following list,\n"
+"you'll discover a hidden message from the Zen of Python!\n"
+"\n"
+"    __copyable__\n"
+"    __no_auto_translate__\n"
+"    strings = [\"  b n\", \"f ete\", \"liths\", \"astat\", \"t ene\", \"  r d\"]\n"
+"\n"
+"Note that this time you shouldn't add spaces between letters in the output."
+
+#. https://futurecoder.io/course/#LoopingOverNestedLists
+msgid "pages.LoopingOverNestedLists.title"
+msgstr "Looping Over Nested Lists"

@@ -1,0 +1,78 @@
+#
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. https://futurecoder.io/course/#AddingStrings
+#.     # __code0__:
+#.     'hello ' + 'world'
+#.     'hello' + ' world'
+#.     'hello' + ' ' + 'world'
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27+world%27
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27hello%27
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27hello+%27
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27world%27
+msgid "pages.AddingStrings.steps.final_text.text"
+msgstr ""
+"Well done! Any of the following are valid solutions:\n"
+"\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#AddingStrings
+msgid "pages.AddingStrings.steps.hello_world_concat.text"
+msgstr ""
+"Strings can be added together using `+`, although this means something very different from adding numbers. For example, try:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#AddingStrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AddingStrings.steps.hello_world_space
+msgid "pages.AddingStrings.steps.hello_world_space.hints.0.text"
+msgstr "A space is a character just like any other, like `o` or `w`."
+
+#. https://futurecoder.io/course/#AddingStrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AddingStrings.steps.hello_world_space
+msgid "pages.AddingStrings.steps.hello_world_space.hints.1.text"
+msgstr "The space character must be somewhere inside quotes."
+
+#. https://futurecoder.io/course/#AddingStrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AddingStrings.steps.hello_world_space
+msgid "pages.AddingStrings.steps.hello_world_space.messages.literal_answer.text"
+msgstr "You must still add two or more strings together."
+
+#. https://futurecoder.io/course/#AddingStrings
+msgid "pages.AddingStrings.steps.hello_world_space.requirements"
+msgstr "Use `+` to add two or more strings together, so that the result is the string `'hello world'`."
+
+#. https://futurecoder.io/course/#AddingStrings
+msgid "pages.AddingStrings.steps.hello_world_space.text"
+msgstr ""
+"You can see that `+` combines or joins two strings together end to end. Technically, this is called concatenation.\n"
+"\n"
+"Here's an exercise: change the previous code slightly so that the result is the string `'hello world'`, i.e. with a space between the words.\n"
+"\n"
+"By the way, if you get stuck, you can click the lightbulb icon in the bottom right for a hint."
+
+#. https://futurecoder.io/course/#AddingStrings
+msgid "pages.AddingStrings.title"
+msgstr "Adding Strings"
+
+#. https://futurecoder.io/course/#IntroducingStrings
+msgid "pages.IntroducingStrings.steps.final_text.text"
+msgstr ""
+"The shell simply gives the same thing back because there's nothing further to calculate. `'hello'` is simply equal to `'hello'`.\n"
+"\n"
+"A string is a sequence of characters. A character is a single symbol such as a letter, number, punctuation, space, etc. In this case the string contains the 5 characters `hello`. The quotes are not part of the string - they are there to tell both humans and computers that this is a string consisting of whatever characters are between the quotes."
+
+#. https://futurecoder.io/course/#IntroducingStrings
+msgid "pages.IntroducingStrings.steps.hello_string.text"
+msgstr ""
+"Python lets you do much more than calculate. In fact, we're not going to touch numbers or maths for a while. Instead, we're going to look at *strings*. Strings are essentially snippets of text. For example, enter the following into the shell, quotes (`'`) included:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#IntroducingStrings
+msgid "pages.IntroducingStrings.title"
+msgstr "Introducing Strings"

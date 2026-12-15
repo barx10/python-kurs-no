@@ -1,0 +1,270 @@
+#
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.basic_f_string_exercise
+msgid "pages.IntroducingFstrings.steps.basic_f_string_exercise.hints.0.text"
+msgstr "This is just like the given f-string example."
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.basic_f_string_exercise
+msgid "pages.IntroducingFstrings.steps.basic_f_string_exercise.hints.1.text"
+msgstr "Did you forget the `f`?"
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.basic_f_string_exercise
+msgid "pages.IntroducingFstrings.steps.basic_f_string_exercise.hints.2.text"
+msgstr "How many pairs of curly brackets do you need?"
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+msgid "pages.IntroducingFstrings.steps.basic_f_string_exercise.text"
+msgstr ""
+"This fails because we cannot use `+` between the string `\"Hello Alice. You are \"` and the number `age`.\n"
+"\n"
+"Fix this by replacing all the string concatenations (+) with a single f-string."
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+#.     # __code0__:
+#.     __program_indented__
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
+msgid "pages.IntroducingFstrings.steps.concatenate_string_number.text"
+msgstr ""
+"The syntax of an f-string starts with `f` followed by a string.\n"
+"The f-string can contain names of variables inside curly brackets `{}`.\n"
+"They will be replaced with the values of those variables converted to strings.\n"
+"The variables can be anything: strings, numbers, lists, etc.\n"
+"\n"
+"Therefore f-strings let you easily combine strings and numbers, which can't\n"
+"just be added together. For example run the following program:\n"
+"\n"
+"    __copyable__\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+msgid "pages.IntroducingFstrings.steps.eval_expr_inside_f_string.text"
+msgstr ""
+"In addition to variables, an f-string can actually contain any Python expression inside curly brackets.\n"
+"Try this in the shell:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+msgid "pages.IntroducingFstrings.steps.final_text.text"
+msgstr ""
+"Excellent!\n"
+"\n"
+"From now on, you are encouraged to use f-strings instead of `+` to build up your strings where possible."
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
+msgid "pages.IntroducingFstrings.steps.fix_broken_program.hints.0.text"
+msgstr "There are four problems with the expression inside `print`."
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
+msgid "pages.IntroducingFstrings.steps.fix_broken_program.hints.1.text"
+msgstr "There is a problem with the syntax that finds the number of people."
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
+msgid "pages.IntroducingFstrings.steps.fix_broken_program.hints.2.text"
+msgstr "Then one of the strings has a problem with the quotes."
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
+msgid "pages.IntroducingFstrings.steps.fix_broken_program.hints.3.text"
+msgstr "Also there is a problem with the syntax that finds the first person's name."
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
+msgid "pages.IntroducingFstrings.steps.fix_broken_program.hints.4.text"
+msgstr "And you can't add strings and numbers together!"
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
+msgid "pages.IntroducingFstrings.steps.fix_broken_program.hints.5.text"
+msgstr "Did you properly use curly brackets in your f-string?"
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+msgid "pages.IntroducingFstrings.steps.fix_broken_program.text"
+msgstr ""
+"As you can see we can define an f-string using double quotes too, like we can a normal string.\n"
+"And like quotes, f-strings are just notation. Once they are evaluated the computer forgets\n"
+"that an f-string was used, it just stores the final result as a normal string.\n"
+"\n"
+"Here is a very broken program:\n"
+"\n"
+"    __copyable__\n"
+"    people = [\"Alice\", \"Bob\", \"Charlie\"]\n"
+"    print('There are' + people.length() + 'people waiting, the first one's name is' + people.1 + '.')\n"
+"\n"
+"Fix it!\n"
+"Your solution should work for any list of strings named `people`.\n"
+"For example, in the above case it should print:\n"
+"\n"
+"    There are 3 people waiting, the first one's name is Alice."
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+#.     # __code0__:
+#.     name + " went to " + meal + " with " + friend + '.'
+#.     # __code1__:
+#.     f"{name} went to {meal} with {friend}."
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22+went+to+%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22+with+%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.f%22%7Bname%7D+went+to+%7Bmeal%7D+with+%7Bfriend%7D.%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.friend
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.meal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
+msgid "pages.IntroducingFstrings.steps.introduce_f_strings.requirements"
+msgstr ""
+"Run the program above, but replace this code inside the `print()`:\n"
+"\n"
+"__code0__\n"
+"\n"
+"with:\n"
+"\n"
+"__code1__"
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+#.     # __code0__:
+#.     name = "Alice"
+#.     friend = 'Bob'
+#.     meal = "lunch"
+#.     print(name + " went to " + meal + " with " + friend + '.')
+#.     # __code1__:
+#.     print(f"{name} went to {meal} with {friend}.")
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22+went+to+%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22+with+%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Alice%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22lunch%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27Bob%27
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.f%22%7Bname%7D+went+to+%7Bmeal%7D+with+%7Bfriend%7D.%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.friend
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.meal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
+msgid "pages.IntroducingFstrings.steps.introduce_f_strings.text"
+msgstr ""
+"So far we have been combining strings by concatenating them using `+`, like:\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"However this gets a bit cumbersome. We can write the same thing more elegantly using an *f-string*.\n"
+"Replace the last line of the program above with the line below and run it.\n"
+"Make sure you include the `f` before the string.\n"
+"\n"
+"__code1__"
+
+#. https://futurecoder.io/course/#IntroducingFstrings
+msgid "pages.IntroducingFstrings.title"
+msgstr "f-strings"
+
+#. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise
+msgid "pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise.hints.0.text"
+msgstr "How should you define the string?"
+
+#. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise
+msgid "pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise.hints.1.text"
+msgstr "With single quotes, or with double quotes?"
+
+#. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise
+msgid "pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise.hints.2.text"
+msgstr "You only need one string."
+
+#. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise
+msgid "pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise.hints.3.text"
+msgstr "No need to add strings together."
+
+#. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
+msgid "pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise.text"
+msgstr ""
+"As you can see Python considers the same string defined by single or double quotes as the same.\n"
+"\n"
+"Now write a program that prints the following text from the Zen of Python:\n"
+"\n"
+"    __copyable__\n"
+"    Special cases aren't special enough to break the rules.\n"
+"\n"
+"The program should be a single line using `print()`, no variables."
+
+#. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
+msgid "pages.SingleAndDoubleQuotesInStrings.steps.double_quotes.text"
+msgstr ""
+"So we can't use an apostrophe as we like in a string with single quotes.\n"
+"The apostrophe counts as a single quote and therefore acts as a *closing quote* of a string definition `'Alice'`.\n"
+"Then the remaining text `s Diner'` is invalid syntax and Python does not understand it.\n"
+"\n"
+"Thankfully Python allows us to define strings in another way, using double quotes `\"` instead:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
+msgid "pages.SingleAndDoubleQuotesInStrings.steps.final_text.text"
+msgstr ""
+"Good job!\n"
+"\n"
+"In most cases you can use either single or double quotes to define your strings, however you like it.\n"
+"But if your string contains `'` then use `\"` to define it and vice versa."
+
+#. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
+msgid "pages.SingleAndDoubleQuotesInStrings.steps.single_double_quotes_equal.text"
+msgstr ""
+"Remember that quotes are just part of the human notation for strings.\n"
+"They are not stored as an actual part of the string.\n"
+"Try this in the shell:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.single_quote_exercise
+msgid "pages.SingleAndDoubleQuotesInStrings.steps.single_quote_exercise.hints.0.text"
+msgstr "Think simple! How would you normally do this?"
+
+#. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.single_quote_exercise
+msgid "pages.SingleAndDoubleQuotesInStrings.steps.single_quote_exercise.hints.1.text"
+msgstr "If a string contains a single quote, we must use double quotes to define it."
+
+#. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.single_quote_exercise
+msgid "pages.SingleAndDoubleQuotesInStrings.steps.single_quote_exercise.hints.2.text"
+msgstr "What if the string contains double quotes?"
+
+#. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
+msgid "pages.SingleAndDoubleQuotesInStrings.steps.single_quote_exercise.text"
+msgstr ""
+"Excellent!\n"
+"\n"
+"Now print the following quote exactly (including the double quotes):\n"
+"\n"
+"    __copyable__\n"
+"    \"Talk is cheap. Show me the code.\" - Linus Torvalds\n"
+"\n"
+"The program should be a single line using `print()`, no variables."
+
+#. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
+#.     # __code0__:
+#.     name = 'Alice'
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27Alice%27
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
+msgid "pages.SingleAndDoubleQuotesInStrings.steps.single_quotes_apostrophe.text"
+msgstr ""
+"We have been defining strings using single quotes up until now, like:\n"
+"\n"
+"__code0__\n"
+"\n"
+"What happens if we want to define a string that contains an apostrophe? Try this:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
+msgid "pages.SingleAndDoubleQuotesInStrings.title"
+msgstr "Single and Double Quotes in Strings"

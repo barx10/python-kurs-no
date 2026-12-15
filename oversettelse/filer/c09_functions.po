@@ -1,0 +1,842 @@
+#
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
+msgid "pages.CallingFunctionsWithinFunctions.steps.final_text.text"
+msgstr ""
+"`birdseye` only shows one frame (function call) at a time. At first you see the global frame.\n"
+"At the bottom is the call to `print_twice`. Click on the little blue arrow to take\n"
+"you into that frame, and then click on the next one to enter `print_many`."
+
+#. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
+msgid "pages.CallingFunctionsWithinFunctions.steps.print_twice_call_print_many.text"
+msgstr ""
+"The body of a function can contain anything, including function calls. In fact we've already done that by calling\n"
+"print. But calling one of our own functions is no different, so our functions can call each other!\n"
+"\n"
+"For example, we can implement `print_twice` using `print_many`:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
+msgid "pages.CallingFunctionsWithinFunctions.steps.see_stack_in_birdseye.requirements"
+msgstr "Run the same program as above, but with `birdseye`."
+
+#. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
+msgid "pages.CallingFunctionsWithinFunctions.steps.see_stack_in_birdseye.text"
+msgstr ""
+"Each time a function is called, a new *frame* is created, which contains the local variable values\n"
+"in that call and other information about what's currently happening.\n"
+"When the function call completes, the frame is deleted.\n"
+"\n"
+"You can see this in Python Tutor on the right under \"Frames\". At the top is the Global frame,\n"
+"the top level frame where the whole program is running. As you click Next, new frames appear\n"
+"and then disappear. In each one you can see the values of the variables.\n"
+"\n"
+"Finally, run the program with `birdseye`."
+
+#. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
+msgid "pages.CallingFunctionsWithinFunctions.steps.see_stack_in_pythontutor.requirements"
+msgstr "Run the same program as above, but with Python Tutor."
+
+#. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
+msgid "pages.CallingFunctionsWithinFunctions.steps.see_stack_in_pythontutor.text"
+msgstr ""
+"`snoop` starts each function call with:\n"
+"\n"
+"1. A new level of indentation in the logs.\n"
+"2. `>>> Call to <function name>`\n"
+"3. The values of the arguments.\n"
+"4. The function header line.\n"
+"\n"
+"It ends the call with `<<< Return value from <function name>`. We'll learn about return values soon.\n"
+"\n"
+"Now run the program again with Python Tutor."
+
+#. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
+msgid "pages.CallingFunctionsWithinFunctions.steps.see_stack_in_snoop.requirements"
+msgstr "Run the same program as above, but with `snoop`."
+
+#. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
+msgid "pages.CallingFunctionsWithinFunctions.steps.see_stack_in_snoop.text"
+msgstr ""
+"It's important to get a good sense of what's going on here and to know how\n"
+"to explore function calls, so we're going to try this out in each debugger.\n"
+"\n"
+"First, run the program again with `snoop`."
+
+#. https://futurecoder.io/course/#CallingFunctionsWithinFunctions
+msgid "pages.CallingFunctionsWithinFunctions.title"
+msgstr "Calling Functions Within Functions"
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
+msgid "pages.DefiningFunctions.steps.change_function_name.hints.0.text"
+msgstr "You have to change the name in the function definition header, but that's not all."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
+msgid "pages.DefiningFunctions.steps.change_function_name.hints.1.text"
+msgstr "If you just change the name in the function definition header, what happens?"
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
+msgid "pages.DefiningFunctions.steps.change_function_name.hints.2.text"
+msgstr "You get an error. Look at the message. What is it telling you? Where does the error come from?"
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
+msgid "pages.DefiningFunctions.steps.change_function_name.hints.3.text"
+msgstr "If your function is called `say_hello`, what does `greet(\"Alice\")` mean?"
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
+msgid "pages.DefiningFunctions.steps.change_function_name.hints.4.text"
+msgstr "You need to change exactly 3 lines of the program."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
+msgid "pages.DefiningFunctions.steps.change_function_name.hints.5.text"
+msgstr "In each line you change, change exactly one word."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
+msgid "pages.DefiningFunctions.steps.change_function_name.hints.6.text"
+msgstr "Don't touch the body of the function. It should still have `print(\"How are you?\")`."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
+msgid "pages.DefiningFunctions.steps.change_function_name.hints.7.text"
+msgstr "You should still call the function twice after defining it, with arguments `\"Alice\"` and `\"Bob\"`."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#.     # __code0__:
+#.     name = "Alice"
+#.     print(f"Hello {name}!")
+#.     print("How are you?")
+#.     name = "Bob"
+#.     print(f"Hello {name}!")
+#.     print("How are you?")
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Alice%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Bob%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22How+are+you%3F%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.f%22Hello+%7Bname%7D%21%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
+msgid "pages.DefiningFunctions.steps.change_function_name.text"
+msgstr ""
+"Note how the output of the program changed. `How are you?` is printed twice. You can think of the whole program as being\n"
+"equivalent to this:\n"
+"\n"
+"__code0__\n"
+"\n"
+"This shows one of the most useful things about functions. They let you reuse the same code multiple times without\n"
+"having to repeat yourself. It's like writing a program within a program.\n"
+"\n"
+"The header line of a function definition always has these parts:\n"
+"\n"
+"1. The special keyword `def`, followed by a space.\n"
+"2. The name of the function. This is like a variable name - you can choose the name you want, but there are some constraints,\n"
+"e.g. it can't contain a space.\n"
+"3. A pair of parentheses `(` and `)`\n"
+"4. Zero or more parameter names between the parentheses, separated by commas if there's more than one. Here we have\n"
+"one parameter called `name`.\n"
+"5. A colon `:`\n"
+"\n"
+"Let's do some simple exercises. Change the name of the function from `greet` to `say_hello`.\n"
+"Make sure the whole program stays working as before, but don't change anything else."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
+msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.0.text"
+msgstr "You have to change the parameter name in the function definition header, but that's not all."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
+msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.1.text"
+msgstr "If you just change the parameter name in the function definition header, what happens?"
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
+msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.2.text"
+msgstr "You get an error. Look at the message. What is it telling you? Where does the error come from?"
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
+msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.3.text"
+msgstr "If the parameter is called `person_name`, what does `print(f\"Hello {name}!\")` mean?"
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
+msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.4.text"
+msgstr "You need to change exactly 2 lines of the program."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
+msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.5.text"
+msgstr "In each line you change, change exactly one word."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
+msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.6.text"
+msgstr "Don't touch the part after the function definition, i.e. `say_hello(\"Alice\")` and `say_hello(\"Bob\")`."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
+msgid "pages.DefiningFunctions.steps.change_parameter_name.hints.7.text"
+msgstr "You should still have two statements in the function body, including `print(\"How are you?\")`."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+msgid "pages.DefiningFunctions.steps.change_parameter_name.text"
+msgstr "Good! Now do a similar exercise: change the name of the parameter from `name` to `person_name`."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+msgid "pages.DefiningFunctions.steps.define_greet.text"
+msgstr ""
+"You've seen how to call functions such as `print()` and `len()`. Now you're going to learn how to write your own\n"
+"functions that you or other people can use. This is very important as programs get bigger and more complicated.\n"
+"\n"
+"Here's a simple example:\n"
+"\n"
+"__program_indented__\n"
+"\n"
+"This defines a function called `greet` which accepts one parameter. Below the definition, we call the function twice.\n"
+"Run the code to see what happens."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+msgid "pages.DefiningFunctions.steps.final_text.text"
+msgstr "Perfect! Now you have a solid foundation of the basics of defining functions."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+msgid "pages.DefiningFunctions.steps.how_are_you.requirements"
+msgstr ""
+"Add `print(\"How are you?\")` after `print(f\"Hello {name}!\")` with the same indentation.\n"
+"Keep the two calls to `greet` after the definition as is."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#.     # __code0__:
+#.     def greet(name):
+#.         print(f"Hello {name}!")
+#.         print("How are you?")
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22How+are+you%3F%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.f%22Hello+%7Bname%7D%21%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.greet
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.name
+msgid "pages.DefiningFunctions.steps.how_are_you.text"
+msgstr ""
+"A function definition is a compound statement. Like `if` and `for`, it has a header line followed by an indented body\n"
+"which can contain one or more statements.\n"
+"\n"
+"Add another statement to the function so that it looks like this:\n"
+"\n"
+"__code0__\n"
+"\n"
+"Then run the program again."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+msgid "pages.DefiningFunctions.steps.print_many.text"
+msgstr ""
+"Functions can have many parameters. Try the below example:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
+msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.0.text"
+msgstr "There's no clever problem solving here, this is just about following the recipe for defining a function."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
+msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.1.text"
+msgstr "Make sure you have all the parts of a function listed above."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
+msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.2.text"
+msgstr "That includes `def`, `()`, and `:`."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
+msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.3.text"
+msgstr "Make sure your function is named `print_twice`."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
+msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.4.text"
+msgstr "Make sure it accepts one parameter called `x` in between the parentheses `()`."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
+msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.5.text"
+msgstr "Look at the other functions defined above for help."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
+msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.6.text"
+msgstr "Use the parameter inside the function body."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
+msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.7.text"
+msgstr "Make sure the body is indented."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
+msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.8.text"
+msgstr "The body needs two statements or a very simple loop."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise
+msgid "pages.DefiningFunctions.steps.print_twice_exercise.hints.9.text"
+msgstr "Make sure that you don't call `print_twice` inside the function body of `print_twice`. Check your indentation."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+msgid "pages.DefiningFunctions.steps.print_twice_exercise.requirements"
+msgstr "Write a program which defines a function called `print_twice` as described above."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#.     # __code0__:
+#.     Hello
+#.     Hello
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.Hello
+msgid "pages.DefiningFunctions.steps.print_twice_exercise.text"
+msgstr ""
+"Well done!\n"
+"\n"
+"Now write your own function called `print_twice` which accepts one argument `x` and prints that argument twice\n"
+"on two lines.\n"
+"\n"
+"For example, `print_twice(\"Hello\")` should output:\n"
+"\n"
+"__code0__\n"
+"\n"
+"You can test your function by calling it after the function definition, but it's not required."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.swap_parameters
+msgid "pages.DefiningFunctions.steps.swap_parameters.hints.0.text"
+msgstr "The only change to the function definition should be the swapping of parameters as instructed, nothing else."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.swap_parameters
+msgid "pages.DefiningFunctions.steps.swap_parameters.hints.1.text"
+msgstr "You need to fix the call to `print_many`."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.swap_parameters
+msgid "pages.DefiningFunctions.steps.swap_parameters.hints.2.text"
+msgstr "If the function is defined as `def print_many(n, thing)`, what does `print_many(\"Hello\", 3)` mean?"
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.swap_parameters
+msgid "pages.DefiningFunctions.steps.swap_parameters.hints.3.text"
+msgstr "We still want `thing = \"Hello\"` and `n = 3`."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+#.     # __code0__:
+#.     thing = "Hello"
+#.     n = 3
+#.     for _ in range(n):
+#.         print(thing)
+#.     # __code1__:
+#.     def print_many(n, thing):
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Hello%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.print_many
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.thing
+msgid "pages.DefiningFunctions.steps.swap_parameters.text"
+msgstr ""
+"Note the commas used to separate parameters in the function definition and arguments in the function call,\n"
+"and the correspondence between the definition and the call:\n"
+"\n"
+"    def print_many(thing, n):\n"
+"                     ^    ^\n"
+"                     |    |\n"
+"      print_many(\"Hello\", 3)\n"
+"\n"
+"So calling `print_many(\"Hello\", 3)` is like running:\n"
+"\n"
+"__code0__\n"
+"\n"
+"Now for another simple exercise. Swap around the parameters in the function definition header so that it says:\n"
+"\n"
+"__code1__\n"
+"\n"
+"If you do this and nothing else, you will get an error. Fix the rest of the program so that it behaves like before.\n"
+"*Don't change the body of the function*."
+
+#. https://futurecoder.io/course/#DefiningFunctions
+msgid "pages.DefiningFunctions.title"
+msgstr "Defining Functions"
+
+#. https://futurecoder.io/course/#MoreOnReturn
+msgid "pages.MoreOnReturn.steps.break_vs_return.requirements"
+msgstr "Run the same code as in the previous step, but replace the whole last line of the function (`return letter`) with just `break`."
+
+#. https://futurecoder.io/course/#MoreOnReturn
+msgid "pages.MoreOnReturn.steps.break_vs_return.text"
+msgstr ""
+"As before, `return` ***stops the whole function***, including all loops.\n"
+"\n"
+"Previously we showed [how to stop a loop with `break`](#UsingBreak).\n"
+"Change `return letter` to `break` and see what the difference is."
+
+#. https://futurecoder.io/course/#MoreOnReturn
+#.     # __code0__:
+#.     if condition:
+#.         return value1
+#.     else:
+#.         return value2
+#.     # __code1__:
+#.     __program_indented__
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.condition
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.value1
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.value2
+msgid "pages.MoreOnReturn.steps.cannot_return_multiple_values.text"
+msgstr ""
+"Once a `return` statement is executed, the function will stop, and the rest of the code is ignored.\n"
+"This means that any code immediately after a `return` in the same block is *unreachable*:\n"
+"`return 2` can *never* be reached no matter how many times we run this function!\n"
+"\n"
+"***One, and only one `return` can be executed per function call, then execution stops.***\n"
+"\n"
+"Multiple `return` statements can still be useful when used properly, e.g. in an `if-else` block:\n"
+"\n"
+"__code0__\n"
+"\n"
+"A common mistake is to misunderstand what `return` does in `for` loops. Try the following:\n"
+"\n"
+"    __copyable__\n"
+"__code1__"
+
+#. https://futurecoder.io/course/#MoreOnReturn
+#.     # __code0__:
+#.     __program_indented__
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
+msgid "pages.MoreOnReturn.steps.double_return_in_one_function.text"
+msgstr ""
+"Sometimes `return` can be a source of confusion and mistakes for new learners.\n"
+"Let's learn more about how it works.\n"
+"\n"
+"Run this code:\n"
+"\n"
+"    __copyable__\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#MoreOnReturn
+msgid "pages.MoreOnReturn.steps.final_text.text"
+msgstr ""
+"Unlike `return`, `break` only stops the innermost loop in which it is used, in this case `for number in range(3):`.\n"
+"Here's exactly what happens:\n"
+"\n"
+"- For `letter = b`, the line `print(f\"{letter} {number}\")` is executed only for `number = 0`,\n"
+"- then the inner loop is stopped by `break`, but\n"
+"- the outer loop continues its execution, moving on to the next letter `c`\n"
+"- which is executed in full since it does not trigger the `break` statement."
+
+#. https://futurecoder.io/course/#MoreOnReturn
+#.     # __code0__:
+#.     def double_numbers(numbers):
+#.         doubles = []
+#.         for x in numbers:
+#.             doubles.append(x * 2)
+#.         return doubles
+#.     assert_equal(double_numbers([1, 2, 3]), [2, 4, 6])
+#.     # __code1__:
+#.     __program_indented__
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.assert_equal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.double_numbers
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.doubles
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.numbers
+msgid "pages.MoreOnReturn.steps.return_ends_whole_function.text"
+msgstr ""
+"At first it may look intuitive to `return` one value for each iteration in a `for` loop.\n"
+"But it doesn't work like that!\n"
+"If you inspect the code with `snoop` or Python tutor you can see that the function returns 2 in the first\n"
+"loop iteration and then ends immediately.\n"
+"\n"
+"Even when there's only one `return` statement, it will get executed only once and return one value.\n"
+"If you want to return several values, return a list:\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"What happens if there are nested loops? Try the following function:\n"
+"\n"
+"    __copyable__\n"
+"__code1__"
+
+#. https://futurecoder.io/course/#MoreOnReturn
+msgid "pages.MoreOnReturn.title"
+msgstr "`return` ends the function call"
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+#.     # __code0__:
+#.     def quadruple(x):
+#.         x = double(x)
+#.         x = double(x)
+#.         return x
+#.     def quadruple(x):
+#.         return double(double(x))
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.double
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.quadruple
+msgid "pages.ReturningValuesFromFunctions.steps.final_text.text"
+msgstr ""
+"Well done! Here are two possible solutions:\n"
+"\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+msgid "pages.ReturningValuesFromFunctions.steps.first_return.text"
+msgstr ""
+"Functions can be especially useful when they *return* values, rather than just printing them. Try this example:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+msgid "pages.ReturningValuesFromFunctions.steps.losing_return_value.text"
+msgstr ""
+"Here we passed `number` (which has value `5`) as the argument `x` to the function `double`, and `double` *returned*\n"
+"`x * 2`, i.e. `5 * 2`, i.e. `10`, which became the value of the variable `twice`. The special keyword `return` inside\n"
+"`double` makes `double(number)` an expression with a value - specifically the value which was returned.\n"
+"It's a bit like `twice = double(number)` is equivalent to `twice = number * 2`, although that's not\n"
+"exactly what happens.\n"
+"\n"
+"Note that `double(number)` *didn't change `number`*. At the end, `number` is still `5`. Rather, `double(number)`\n"
+"returned a new value. It's crucial that the program made use of that returned value, in this case by storing\n"
+"it in a variable. Immediately printing it with `print(double(number))` also works. On the other hand,\n"
+"try this:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
+msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.0.text"
+msgstr "To multiply by 4, multiply by 2 twice."
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
+msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.1.text"
+msgstr "That means you need to call `double` twice."
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
+msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.10.text"
+msgstr "Look at the definition of `double` for an example."
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
+msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.11.text"
+msgstr "Make sure that you don't call `quadruple` inside the function body of `quadruple`. Check your indentation."
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
+msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.2.text"
+msgstr "Make sure you use the returned value from `double` each time."
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
+msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.3.text"
+msgstr "Make sure you have all the parts of a function definition."
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
+msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.4.text"
+msgstr "That includes `def`, `()`, and `:`."
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
+msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.5.text"
+msgstr "Make sure your function is named `quadruple`."
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
+msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.6.text"
+msgstr "Make sure it accepts one parameter called `x` in between the parentheses `()`."
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
+msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.7.text"
+msgstr "Use the parameter inside the function body."
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
+msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.8.text"
+msgstr "Make sure the body is indented."
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
+msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.hints.9.text"
+msgstr "Make sure you `return` something at the end."
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.quadruple_exercise
+msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.messages.used_multiply.text"
+msgstr ""
+"You cannot use `*`, `+`, or even any numbers inside `quadruple`.\n"
+"You must call `double` to solve the problem."
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.requirements"
+msgstr "Write a program which defines a function called `quadruple` as described above."
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+msgid "pages.ReturningValuesFromFunctions.steps.quadruple_exercise.text"
+msgstr ""
+"Here `double(number)` still returned `10`, but we didn't make use of that so it was lost. `number` is still `5`.\n"
+"\n"
+"Write a function `quadruple` which takes one argument `x` and returns that argument multiplied by 4.\n"
+"You must only use the `double` function - no numbers or multiplication are allowed directly in the body\n"
+"of `quadruple`."
+
+#. https://futurecoder.io/course/#ReturningValuesFromFunctions
+msgid "pages.ReturningValuesFromFunctions.title"
+msgstr "Returning Values From Functions"
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.hints.0.text"
+msgstr "`string` should be surrounded by one space and `level` exclamation marks (`!`) on each side."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.hints.1.text"
+msgstr "Include the definition of `surround` from before in your program and call it in `alert`."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.hints.10.text"
+msgstr "Think of how you would build up strings with `+=`. Repeatedly update the same variable, building up your result."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.hints.11.text"
+msgstr "That is, write `something = surround(something, '!')` in your loop."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.hints.12.text"
+msgstr "Make sure you `return` something at the end of `alert`."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.hints.13.text"
+msgstr "Make sure you don't `return` inside the loop, but after it. Check your indentation."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.hints.14.text"
+msgstr "Make sure that you don't call `alert` inside the function body of `alert`. Check your indentation."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.hints.2.text"
+msgstr "Use `surround` for the spaces."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.hints.3.text"
+msgstr "Use `surround` for the exclamation marks."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.hints.4.text"
+msgstr "You're not allowed to combine several exclamation marks into one string, so call `surround` several times."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.hints.5.text"
+msgstr "That is, call `surround` once for each pair of exclamation marks."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.hints.6.text"
+msgstr "So call `surround(..., '!')` several times."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.hints.7.text"
+msgstr "Use a loop to call it several times."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.hints.8.text"
+msgstr "Use `range(n)` to make your loop have `n` iterations."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.hints.9.text"
+msgstr "Make sure you use the return value from `surround`."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.messages.catch_return_inside_loop.text"
+msgstr ""
+"In the `alert` function, you placed your `return` statement at the wrong place!\n"
+"Pay attention to your indentations in `alert`. You might be ending a loop too early with `return`."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
+msgid "pages.TestingFunctions.steps.alert_exercise.messages.used_format.text"
+msgstr ""
+"You cannot use string concatenation/formatting/interpolation/multiplication or f-strings in `alert`.\n"
+"You must call `surround` to solve the problem."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#.     # __code0__:
+#.     assert_equal(alert("Warning", 2), "!! Warning !!")
+#.     assert_equal(alert("DANGER", 4), "!!!! DANGER !!!!")
+#.     # __code1__:
+#.     def alert(string, level):
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22%21%21%21%21+DANGER+%21%21%21%21%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22%21%21+Warning+%21%21%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22DANGER%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Warning%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.alert
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.assert_equal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.level
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.string
+msgid "pages.TestingFunctions.steps.alert_exercise.text"
+msgstr ""
+"Perfect! Now write a function `alert` that passes these tests:\n"
+"\n"
+"__code0__\n"
+"\n"
+"The body of `alert` is not allowed to contain `+`. Use `surround` instead. Your function should start like this:\n"
+"\n"
+"__code1__"
+
+#. https://futurecoder.io/course/#TestingFunctions
+msgid "pages.TestingFunctions.steps.complete_quadruple_tests.requirements"
+msgstr ""
+"Type in the program above.\n"
+"Then change the last two lines by adding one argument to each `assert_equal` call to make the tests pass.\n"
+"Don't touch the function definitions."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#.     # __code0__:
+#.     def double(x):
+#.         return x * 2
+#.     def quadruple(x):
+#.         return double(double(x))
+#.     assert_equal(quadruple(2))
+#.     assert_equal(quadruple(5))
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.assert_equal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.double
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.quadruple
+msgid "pages.TestingFunctions.steps.complete_quadruple_tests.text"
+msgstr ""
+"Excellent! Our tests failed! Of course that's not usually a good thing, but it tells us that the tests are\n"
+"doing their job. They will make sure that our implementation of `double` is correct.\n"
+"\n"
+"Let's practice this new concept. Below is the function `quadruple` from before with some incomplete tests.\n"
+"Fix the program by adding the missing arguments to `assert_equal`.\n"
+"\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#TestingFunctions
+msgid "pages.TestingFunctions.steps.final_text.text"
+msgstr "Great work! These tools will be very helpful in coming chapters."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#.     # __code0__:
+#.     def assert_equal(actual, expected):
+#.         if actual == expected:
+#.             print("OK")
+#.         else:
+#.             print(f"Error! {repr(actual)} != {repr(expected)}")
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22OK%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.actual
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.assert_equal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.expected
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.f%22Error%21+%7Brepr%28actual%29%7D+%21%3D+%7Brepr%28expected%29%7D%22
+msgid "pages.TestingFunctions.steps.introducing_assert_equal.text"
+msgstr ""
+"An important part of writing programs is testing that they work correctly. You can do this manually, e.g. by checking that\n"
+"`print(double(5))` prints `10`, but this kind of thing can get tedious quickly.\n"
+"It's helpful to actually write programs that test your programs. This is called *automated testing*,\n"
+"and the programs are called *tests*.\n"
+"\n"
+"Here's a simple function `assert_equal` to help us write tests:\n"
+"\n"
+"__code0__\n"
+"\n"
+"\n"
+"(What's that function `repr`? Try `print(f\"{'abc'} {repr('abc')}\")` to see one difference, but don't worry about it too much.)\n"
+"\n"
+"This isn't a standard part of python (although similar functions are), but we've added it to your coding environment\n"
+"so you can always use it. Here's an example of using it for you to try out:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TestingFunctions
+msgid "pages.TestingFunctions.steps.make_tests_fail.requirements"
+msgstr "Run the program from the previous step, but replace `x * 2` with `x * 3`. Keep the rest the same."
+
+#. https://futurecoder.io/course/#TestingFunctions
+msgid "pages.TestingFunctions.steps.make_tests_fail.text"
+msgstr ""
+"The OKs tell us that the tests passed. Our `double` function seems to be working correctly. Change it to return\n"
+"`x * 3` instead and see what happens."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.surround_exercise
+msgid "pages.TestingFunctions.steps.surround_exercise.hints.0.text"
+msgstr "The argument `sides` should be added before and after `string`."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.surround_exercise
+msgid "pages.TestingFunctions.steps.surround_exercise.hints.1.text"
+msgstr "Use string concatenation to do this."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.surround_exercise
+msgid "pages.TestingFunctions.steps.surround_exercise.hints.2.text"
+msgstr "Make sure the body is indented."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.surround_exercise
+msgid "pages.TestingFunctions.steps.surround_exercise.hints.3.text"
+msgstr "Make sure you `return` something at the end."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.surround_exercise
+msgid "pages.TestingFunctions.steps.surround_exercise.hints.4.text"
+msgstr "Make sure that you don't call `surround` inside the function body of `surround`. Check your indentation."
+
+#. https://futurecoder.io/course/#TestingFunctions
+#.     # __code0__:
+#.     assert_equal(surround("more", "++"), "++more++")
+#.     assert_equal(surround("the same", "="), "=the same=")
+#.     # __code1__:
+#.     def surround(string, sides):
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22%2B%2Bmore%2B%2B%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22%3Dthe+same%3D%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22more%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22the+same%22
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.assert_equal
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.sides
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.string
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.surround
+msgid "pages.TestingFunctions.steps.surround_exercise.text"
+msgstr ""
+"Another useful thing about the tests is that anyone can read them and see clear, unambiguous examples\n"
+"of what the function does. This is helpful when a function is complicated and difficult to describe in English.\n"
+"\n"
+"For example, here are some tests:\n"
+"\n"
+"__code0__\n"
+"\n"
+"I don't need to explain what `surround` does, you can see for yourself.\n"
+"\n"
+"Write a function `surround` that passes these tests and starts like this:\n"
+"\n"
+"__code1__"
+
+#. https://futurecoder.io/course/#TestingFunctions
+msgid "pages.TestingFunctions.title"
+msgstr "Testing Functions"

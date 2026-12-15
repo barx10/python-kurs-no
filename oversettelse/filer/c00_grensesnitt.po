@@ -1,0 +1,523 @@
+#
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "chapters.a_bit_more_about_strings.title"
+msgstr "A Bit More About Strings"
+
+msgid "chapters.boolean operators.title"
+msgstr "Boolean Operators"
+
+msgid "chapters.dictionaries.title"
+msgstr "Dictionaries"
+
+msgid "chapters.for_loops.title"
+msgstr "For Loops"
+
+msgid "chapters.functions.title"
+msgstr "Functions"
+
+msgid "chapters.if_statements.title"
+msgstr "If Statements"
+
+msgid "chapters.lists.title"
+msgstr "Lists"
+
+msgid "chapters.nested_loops.title"
+msgstr "Nested Loops"
+
+msgid "chapters.string_basics.title"
+msgstr "String Basics"
+
+msgid "chapters.the_shell.title"
+msgstr "The Shell"
+
+msgid "chapters.tic_tac_toe_project.title"
+msgstr "Tic Tac Toe Project"
+
+msgid "chapters.variables.title"
+msgstr "Variables"
+
+msgid "frontend.are_you_sure"
+msgstr "Are you sure?"
+
+msgid "frontend.ask_for_help"
+msgstr "Ask for Help"
+
+msgid "frontend.assessment"
+msgstr "Assessment"
+
+msgid "frontend.assessment_description"
+msgstr "When you run code that doesn't pass the current step, this section will *sometimes* explain what's wrong."
+
+msgid "frontend.assessment_lint"
+msgstr "Found the following generic problem(s) in your code:"
+
+msgid "frontend.assessment_passed_tests"
+msgstr "On the bright side, your code passed ${num} test(s)!"
+
+msgid "frontend.cancel"
+msgstr "Cancel"
+
+msgid "frontend.chat_on_discord"
+msgstr "Chat on Discord"
+
+msgid "frontend.click_for_error_details"
+msgstr "Click for error details"
+
+msgid "frontend.click_to_expand"
+msgstr "Click to expand"
+
+msgid "frontend.contact_directly"
+msgstr "Alternatively, you can contact us directly:"
+
+msgid "frontend.copy_warning"
+msgstr ""
+"**STOP!**\n"
+"\n"
+"Try to avoid copy pasting code. You will learn, absorb, and remember better if you type in the code yourself.\n"
+"\n"
+"When copying is appropriate, there will be a button to click to make it easy. If there's no button, try typing.\n"
+"\n"
+"Having said that, we're not going to force you. Copy if you really want to."
+
+msgid "frontend.copying_solution_not_allowed"
+msgstr "Copying from the hints/solution area is not allowed!"
+
+msgid "frontend.current_page"
+msgstr "(current)"
+
+msgid "frontend.description"
+msgstr "Description"
+
+msgid "frontend.developer_mode"
+msgstr "Developer mode"
+
+msgid "frontend.developer_mode_description"
+msgstr "Enables the \"Reverse step\" and \"Skip step\" buttons."
+
+msgid "frontend.did_you_mean"
+msgstr "Did you mean..."
+
+msgid "frontend.error_has_been_reported"
+msgstr "The error has been reported."
+
+msgid "frontend.error_traceback"
+msgstr "Error traceback:"
+
+msgid "frontend.exercise_requirement"
+msgstr "This step is an exercise. You need to figure out what code will produce the correct result. Many different correct answers are possible."
+
+msgid "frontend.exercise_stdin"
+msgstr "Your program needs to receive input from the user via the `input()` function. When it's tested for correctness, different user inputs will be simulated."
+
+msgid "frontend.feedback"
+msgstr "Feedback"
+
+msgid "frontend.feedback_email_placeholder"
+msgstr "Email (optional)"
+
+msgid "frontend.function_exercise"
+msgstr ""
+"Define a function starting like this:\n"
+"\n"
+"${header}\n"
+"\n"
+"Then fill in the indented body with your implementation.\n"
+"\n"
+"The function will be called with different arguments to test that it works generally. You can also call the function yourself to test it as you work, but it doesn't affect the assessment."
+
+msgid "frontend.function_exercise_goal"
+msgstr "Your function needs to `${print_or_return}` the correct result."
+
+msgid "frontend.get_another_hint"
+msgstr "Get another hint"
+
+msgid "frontend.get_hint"
+msgstr "Get a hint"
+
+msgid "frontend.give_feedback"
+msgstr "Give feedback"
+
+msgid "frontend.give_feedback_from_menu"
+msgstr "Give feedback from the top-left menu."
+
+msgid "frontend.give_feedback_instructions"
+msgstr ""
+"Tell us what you like or don't like! If you're reporting a bug, give a detailed description of the problem:\n"
+"\n"
+"- What were you doing before and when the problem occurred?\n"
+"- What steps can someone take to reproduce it?\n"
+"- What do you observe happening, and what do you expect to happen instead?"
+
+msgid "frontend.hidden_solution_instructions"
+msgstr "Above is an example solution, but it's hidden. Click the Reveal button repeatedly to reveal the solution bit by bit. Try to stop when you think you've revealed enough and can fill in the remaining gaps yourself. Then type a solution in the editor and run it. Your solution doesn't have to be the same as the one above."
+
+msgid "frontend.hints_and_solution"
+msgstr "Hints and Solution"
+
+msgid "frontend.hints_progress"
+msgstr "Shown ${numHints} of ${totalHints} hints"
+
+msgid "frontend.internal_error_start"
+msgstr "Oops, something went wrong! ${maybeErrorReported} Here's what you can do:"
+
+msgid "frontend.loading_wait"
+msgstr "Loading..."
+
+msgid "frontend.login_or_sign_up"
+msgstr "Login / Sign up"
+
+msgid "frontend.new"
+msgstr "New"
+
+msgid "frontend.next"
+msgstr "Next"
+
+msgid "frontend.no"
+msgstr "No"
+
+msgid "frontend.no_hints_available"
+msgstr "This step doesn't have any hints. Try reading the instructions and requirements again. You can still check the solution if you're really stuck."
+
+msgid "frontend.no_input_variables"
+msgstr "This exercise has no input variables."
+
+msgid "frontend.non_function_exercise"
+msgstr ""
+"Your code *must* start by assigning value(s) to input variable(s), e.g:\n"
+"\n"
+"${inputs}\n"
+"\n"
+"The values are just examples, you can choose different ones. Your code will be tested automatically with different values to check that it works generally."
+
+msgid "frontend.ok"
+msgstr "OK"
+
+msgid "frontend.open_github_issue"
+msgstr "Open an issue on GitHub"
+
+msgid "frontend.output_prediction_correct"
+msgstr "Correct!"
+
+msgid "frontend.output_prediction_error_choice"
+msgstr "Error"
+
+msgid "frontend.output_prediction_question"
+msgstr "What do you think the result will be?"
+
+msgid "frontend.output_prediction_wrong_once"
+msgstr "Oops, that's not right. You can try one more time!"
+
+msgid "frontend.output_prediction_wrong_twice"
+msgstr "Sorry, wrong answer. Try again next time!"
+
+msgid "frontend.parsons_solution_instructions"
+msgstr "Above is an example solution with the lines out of order. You can drag them around to reorder them. Finding a correct order is up to you, and we won't will tell you if you get it right. Experimenting and running partial solutions in the editor may help you figure it out. You still need to type a correct solution into the editor and run it to continue."
+
+msgid "frontend.previous"
+msgstr "Previous"
+
+msgid "frontend.program_in_text"
+msgstr "The exact code that you need to run is shown in the text above, in one piece."
+
+msgid "frontend.question_wizard"
+msgstr "Question Wizard"
+
+msgid "frontend.question_wizard_expected_output"
+msgstr ""
+"Good, now enter the output you expect/want from your program below. What would it show if it worked correctly? If it's not supposed to output anything, then add some `print()` calls to your code so that it would output something useful.\n"
+"\n"
+"When you're done, click 'Run' again to generate your question."
+
+msgid "frontend.question_wizard_intro"
+msgstr ""
+"If you need help, there are many sites like [Stack Overflow](https://stackoverflow.com/) and [reddit](https://www.reddit.com/r/learnpython/) where you can ask questions. This is a tool to help you write a good quality question that is likely to get answers.\n"
+"\n"
+"Enter and run your code on the right. If you don't have any code because you don't know where to get started, I'm afraid this tool can't help you. You can still ask for help, but it might be good to first read [What types of questions should I avoid asking?](https://stackoverflow.com/help/dont-ask)\n"
+"\n"
+"If your question is about servers (e.g. Django or Flask), web requests, databases, or a package that can't be imported here, then this tool won't work. However, just because your current code *involves* those things, that doesn't mean that's what your question is *about*. If you're having a general Python/programming/logic problem, then extract that problem from the other stuff. Python with Django is still Python. If you can't do that, then read [How to create a Minimal, Reproducible Example](https://stackoverflow.com/help/minimal-reproducible-example) before asking your question."
+
+msgid "frontend.refresh_and_try_again"
+msgstr "Reload/refresh the page and try again."
+
+msgid "frontend.repeated_frames_description"
+msgstr "${name} at line ${lineno} (${count} times)"
+
+msgid "frontend.requirements"
+msgstr "Requirements"
+
+msgid "frontend.requirements_description"
+msgstr "You need to run some code according to the instructions above. In case those aren't clear enough, here's some extra clarification:"
+
+msgid "frontend.reveal"
+msgstr "Reveal"
+
+msgid "frontend.reverse_step"
+msgstr "Reverse step"
+
+msgid "frontend.run"
+msgstr "Run"
+
+msgid "frontend.send_email_to"
+msgstr "Email"
+
+msgid "frontend.settings"
+msgstr "Settings"
+
+msgid "frontend.show_shuffled_solution"
+msgstr "Show shuffled solution"
+
+msgid "frontend.show_solution"
+msgstr "Show solution"
+
+msgid "frontend.show_unscrambled_solution"
+msgstr "Show unscrambled solution"
+
+msgid "frontend.sign_out"
+msgstr "Sign out"
+
+msgid "frontend.similar_frames_skipped"
+msgstr "Similar frames skipped:"
+
+msgid "frontend.skip_step"
+msgstr "Skip step"
+
+msgid "frontend.stop"
+msgstr "Stop"
+
+msgid "frontend.submit"
+msgstr "Submit"
+
+msgid "frontend.table_of_contents"
+msgstr "Table of Contents"
+
+msgid "frontend.title"
+msgstr "Title"
+
+msgid "frontend.toc_instructions"
+msgstr ""
+"Below are links to different pages in the course. You can start anywhere and go in any order, and your progress on each page will be recorded.\n"
+"\n"
+"If you're completely new to programming, or you have doubts, just start at the beginning and click Next as you finish each page."
+
+msgid "frontend.try_running_code_again"
+msgstr "Try running the code again."
+
+msgid "frontend.try_using_different_browser"
+msgstr "Try using a different browser."
+
+msgid "frontend.verbatim"
+msgstr "This step has only one correct answer. You must run exactly the correct code, so check your spelling carefully. Only a few kinds of details (such as spaces in certain places) will be ignored, as they don't make any difference to the program."
+
+msgid "frontend.yes"
+msgstr "Yes"
+
+msgid "linting_messages.pyflakes.ImportShadowedByLoopVar.message_format"
+msgstr ""
+"**Import `{0}` shadowed by loop variable**\n"
+"\n"
+"The name of the loop variable `{0}` should be changed as it redefines the `{0}` module imported earlier.\n"
+"Choose a different loop variable to avoid this error."
+
+msgid "linting_messages.pyflakes.ImportStarNotPermitted.message_format"
+msgstr ""
+"**Import made using `*` **\n"
+"\n"
+"`from {0} import *` imports everything from the module `{0}` into the current namespace.\n"
+"This creates a bunch of invisible unknown variables.\n"
+"It makes it hard to read and understand code and see where things come from.\n"
+"\n"
+"Avoid this kind of import and instead explicitly import exactly the names you need."
+
+msgid "linting_messages.pyflakes.IsLiteral.message_format"
+msgstr ""
+"**`is` comparison with literal**\n"
+"\n"
+"You used the `is`/`is not` operator to compare with a literal (e.g. a string or number).\n"
+"You should have rather used the `==` / `!=` operator.\n"
+"\n"
+"The `is` operator checks if two expressions refer to the exact same object.\n"
+"You rarely want to use them, certainly not for basic data types like strings and numbers.\n"
+"In those cases they will seem to work sometimes (e.g. for small numbers) and mysteriously\n"
+"fail on other occasions."
+
+msgid "linting_messages.pyflakes.MultiValueRepeatedKeyLiteral.message_format"
+msgstr ""
+"**Dictionary key `{0}` repeated with different values**\n"
+"\n"
+"A dictionary cannot have multiple entries for the same key.\n"
+"Check your code again and change the repeated key to something unique."
+
+msgid "linting_messages.pyflakes.RedefinedWhileUnused.message_format"
+msgstr ""
+"**Redefined `{0}` without using it**\n"
+"\n"
+"You defined `{0}` on line `{1}`, but before ever using it you redefined it,\n"
+"overwriting the original definition.\n"
+"\n"
+"In general your functions and classes should have different names.\n"
+"Check that you use everything you define, e.g. that you called your functions."
+
+msgid "linting_messages.pyflakes.UnusedImport.message_format"
+msgstr ""
+"**Unused import `{0}`**\n"
+"\n"
+"You imported `{0}` but never used it. Did you forget to use it?\n"
+"Maybe you used the wrong variable in its place? If you don't need the import, just remove it entirely."
+
+msgid "linting_messages.pyflakes.UnusedVariable.message_format"
+msgstr ""
+"**Unused variable `{0}`**\n"
+"\n"
+"You defined a variable `{0}` but never used it. Did you forget to use it?\n"
+"Maybe you used the wrong variable in its place? If you don't need it, just remove it entirely."
+
+msgid "misc_terms.blank_result"
+msgstr "<nothing>"
+
+msgid "misc_terms.case_sensitive"
+msgstr "Python is case sensitive! That means that small and capital letters matter and changing them changes the meaning of the program. The strings `'hello'` and `'Hello'` are different, as are the variable names `word` and `Word`."
+
+msgid "misc_terms.code_should_start_like"
+msgstr ""
+"Your code should start like this:\n"
+"\n"
+"{expected_start}\n"
+
+msgid "misc_terms.copy_button"
+msgstr "Copy"
+
+msgid "misc_terms.disallowed_default_label"
+msgstr "more than {max_count} {label}"
+
+msgid "misc_terms.disallowed_default_message"
+msgstr "Well done, you have found a solution! However, for this exercise and your learning, you're not allowed to use {label}."
+
+msgid "misc_terms.expected_mode_birdseye"
+msgstr "With your code in the editor, click the `birdseye` button."
+
+msgid "misc_terms.expected_mode_pythontutor"
+msgstr "With your code in the editor, click the Python Tutor button."
+
+msgid "misc_terms.expected_mode_shell"
+msgstr "Type your code directly in the shell **after `>>>` and press Enter**. Don't type in the editor, which is above the shell. Don't press 'Run' or other buttons at the top."
+
+msgid "misc_terms.expected_mode_snoop"
+msgstr "With your code in the editor, click the `snoop` button."
+
+msgid "misc_terms.incorrect_mode"
+msgstr "The code is correct, but you didn't run it as instructed."
+
+msgid "misc_terms.invalid_inputs"
+msgstr "The values of your input variables are invalid, try using values like the example."
+
+msgid "misc_terms.must_define_function"
+msgstr "You must define a function `{function_name}`"
+
+msgid "misc_terms.no_more_test_inputs"
+msgstr "No more test inputs - solution should have finished by now"
+
+msgid "misc_terms.not_a_function"
+msgstr "`{function_name}` is not a function."
+
+msgid "misc_terms.q_wiz_debugger"
+msgstr "It's great that you're using a debugger! Solving the problem on your own is ideal. If you can't, use the 'Run' button to generate the question."
+
+msgid "misc_terms.q_wiz_final_message"
+msgstr ""
+"\n"
+"Great! Here's some final tips:\n"
+"\n"
+"- Make sure the output is showing the problem you have and not something else.\n"
+"- Reduce your code to a **minimal** example. Remove any code that isn't directly related to the problem.\n"
+"- Run your code through the `snoop`, `birdseye`, and Python Tutor debuggers to understand what it's doing.\n"
+"- Search for your problem online.\n"
+"- Read [How do I ask a good question?](https://stackoverflow.com/help/how-to-ask)\n"
+"\n"
+"If you're really ready, copy and paste the below into the question website,\n"
+"and replace the first line with a description of your problem.\n"
+"\n"
+"You can still change your code or expected output and click Run again to regenerate the question.\n"
+"\n"
+"    __copyable__\n"
+"    *Explain what you're trying to do and why*\n"
+"\n"
+"    Here's my code:\n"
+"\n"
+"{}\n"
+"\n"
+"    This is the result:\n"
+"\n"
+"{}\n"
+"\n"
+"    The expected output is:\n"
+"\n"
+"{}\n"
+
+msgid "misc_terms.q_wiz_input_and_add"
+msgstr ""
+"and add\n"
+"\n"
+"    {list_line}\n"
+"\n"
+"to the top of your code."
+
+msgid "misc_terms.q_wiz_input_message_start"
+msgstr "`input()` makes it harder to ask and answer questions about code. Replace calls to input with strings so that everyone can run the code instantly and get the same results."
+
+msgid "misc_terms.q_wiz_input_replace_with"
+msgstr ""
+"Replace:\n"
+"\n"
+"{original_lines}\n"
+"\n"
+"with\n"
+"\n"
+"{replaced_lines}"
+
+msgid "misc_terms.q_wiz_no_output"
+msgstr "Your code didn't output anything. Add some `print()` calls so that at least it outputs *something*. Use code to show readers exactly where the problem is."
+
+msgid "misc_terms.q_wiz_same_as_expected_output"
+msgstr "Your output is the same as your expected output! If your problem is still there, adjust your code and/or your expected output so that the two outputs don't match. Make it clear what would be different if the code worked the way you want it to."
+
+msgid "misc_terms.signature_should_be"
+msgstr ""
+"The signature should be:\n"
+"\n"
+"    def {function_name}{needed_signature}:\n"
+"\n"
+"not:\n"
+"\n"
+"    def {function_name}{actual_signature}:"
+
+msgid "misc_terms.string_spaces_differ"
+msgstr "Check that the strings in your code have the correct spaces. For example, `'Hello'` is different from `'Hello '` because of the space at the end."
+
+msgid "misc_terms.syntax_error_at_line"
+msgstr "at line"
+
+msgid "misc_terms.when_it_should_output"
+msgstr "when it should output:"
+
+msgid "misc_terms.which_is_correct"
+msgstr "which is correct!"
+
+msgid "misc_terms.your_code_outputs"
+msgstr "Your code outputs:"
+
+msgid "misc_terms.your_code_outputs_given_values"
+msgstr ""
+"Given these values:\n"
+"\n"
+"{given_values}\n"
+"\n"
+"your code outputs:"
+
+#. Special choice at the end of all output prediction multiple choice questions
+msgid "output_predictions.Error"
+msgstr "Error"
