@@ -165,6 +165,15 @@ msgstr "Viser ${numHints} av ${totalHints} hint"
 msgid "frontend.internal_error_start"
 msgstr "Oi, noe gikk galt! ${maybeErrorReported} Dette kan du gjøre:"
 
+msgid "frontend.load_progress"
+msgstr "Last inn fremgang"
+
+msgid "frontend.load_progress_confirm"
+msgstr "Hvis du laster inn en fil, erstattes fremgangen som er lagret i denne nettleseren. Vil du fortsette?"
+
+msgid "frontend.load_progress_invalid"
+msgstr "Dette er ikke en gyldig fremgangsfil."
+
 msgid "frontend.loading_wait"
 msgstr "Laster ..."
 
@@ -224,6 +233,12 @@ msgstr "Forrige"
 msgid "frontend.program_in_text"
 msgstr "Den nøyaktige koden du må kjøre, vises i teksten ovenfor, i ett stykke."
 
+msgid "frontend.progress_only_in_browser"
+msgstr "Fremgangen din lagres bare i denne nettleseren. Lagre den jevnlig til en fil, slik at du ikke mister den."
+
+msgid "frontend.progress_saved"
+msgstr "Fremgang lagret"
+
 msgid "frontend.question_wizard"
 msgstr "Spørsmålsveiviser"
 
@@ -253,6 +268,12 @@ msgstr "Krav"
 msgid "frontend.requirements_description"
 msgstr "Du må kjøre kode i tråd med instruksjonene ovenfor. Hvis de ikke er tydelige nok, kommer en ekstra forklaring her:"
 
+msgid "frontend.reset_progress"
+msgstr "Slett fremgang"
+
+msgid "frontend.reset_progress_confirm"
+msgstr "Dette sletter all fremgang i denne nettleseren. Lagre en fil først hvis du vil beholde den. Vil du slette fremgangen?"
+
 msgid "frontend.reveal"
 msgstr "Avslør"
 
@@ -261,6 +282,9 @@ msgstr "Gå tilbake et steg"
 
 msgid "frontend.run"
 msgstr "Kjør"
+
+msgid "frontend.save_progress"
+msgstr "Lagre fremgang"
 
 msgid "frontend.send_email_to"
 msgstr "E-post"
@@ -309,6 +333,9 @@ msgstr "Prøv å kjøre koden på nytt."
 
 msgid "frontend.try_using_different_browser"
 msgstr "Prøv en annen nettleser."
+
+msgid "frontend.unsaved_changes"
+msgstr "Ulagrede endringer"
 
 msgid "frontend.verbatim"
 msgstr "Dette steget har bare ett riktig svar. Du må kjøre nøyaktig riktig kode, så sjekk stavingen nøye. Bare noen få typer detaljer (som mellomrom på bestemte steder) blir ignorert, siden de ikke har noen betydning for programmet."

@@ -2,52 +2,15 @@ import {ipush, iremove, iset, redact} from "../frontendlib";
 import {animateScroll, scroller} from "react-scroll";
 import _ from "lodash";
 import {terminalRef} from "../RunCode";
-import firebase from "firebase/app";
-import "firebase/auth";
-import "firebase/analytics";
 import pagesUrl from "./pages.json.load_by_url"
 import axios from "axios";
 import terms from "../terms.json"
-import * as Sentry from "@sentry/react";
-import {wrapAsync} from "../frontendlib/sentry";
 import pRetry from 'p-retry';
 import localforage from "localforage";
-import {languageConfig} from "../languages";
-
-export const disableFirebase = !!process.env.REACT_APP_DISABLE_FIREBASE;
-export const disableLogin = disableFirebase || !!process.env.REACT_APP_DISABLE_LOGIN;
-
-const firebaseConfig = !process.env.REACT_APP_FIREBASE_STAGING ? languageConfig.firebaseConfig : {
-  apiKey: "AIzaSyC3S9l7lI3f3IiiWURO_AGmWBTLP0lKeC0",
-  authDomain: "futurecoder-staging.firebaseapp.com",
-  databaseURL: "https://futurecoder-staging-default-rtdb.firebaseio.com",
-  projectId: "futurecoder-staging",
-  storageBucket: "futurecoder-staging.appspot.com",
-  messagingSenderId: "513885780206",
-  appId: "1:513885780206:web:1144315640a5ba46c01bff"
-};
-const firebaseApp = !disableFirebase && firebase.initializeApp(firebaseConfig);
-
-let {databaseURL} = firebaseConfig;
-
-if (!disableFirebase && process.env.REACT_APP_USE_FIREBASE_EMULATORS && window.location.hostname === "localhost") {
-  // firebase.database().useEmulator("localhost", 9009);
-  databaseURL = "http://localhost:9009";
-  firebase.auth().useEmulator("http://localhost:9099");
-}
-
-let firebaseAnalytics;
-export const isProduction = !disableFirebase && window.location.hostname.endsWith("futurecoder.io");
-if (isProduction) {
-  firebase.analytics.isSupported().then((isSupported) => {
-    if (isSupported) {
-      firebaseAnalytics = firebase.analytics(firebaseApp);
-    }
-  });
-}
 
 const initialState = {
   error: null,
+  savedAt: null,
   route: "main",
   previousRoute: "main",
   pages: {
@@ -146,7 +109,6 @@ const afterSetPage = (pageSlug, state = localState) => {
       }),
     120,
   )
-  updateDatabase({pageSlug});
   window.location.hash = pageSlug;
 }
 
@@ -182,7 +144,7 @@ export const moveStep = (delta) => {
   if (delta > 0) {
     animateStep(stepIndex);
   }
-  setUserStateAndDatabase(["pagesProgress", localState.user.pageSlug, "step_name"], step.name);
+  setUserState(["pagesProgress", localState.user.pageSlug, "step_name"], step.name);
   setState("assistant", initialState.assistant);
 };
 
@@ -204,19 +166,11 @@ const loadPages = makeAction(
   },
 )
 
-const debouncedSaveEditorContent = _.debounce(
-  editorContent => updateDatabase({editorContent}),
-  3000,
-  {maxWait: 15000},
-);
-
 export function setEditorContent(editorContent) {
   setState("editorContent", editorContent);
-  // noinspection JSValidateTypes
-  debouncedSaveEditorContent(editorContent);
 }
 
-pRetry(() => wrapAsync(axios.get, "axios_get")(pagesUrl), {retries: 3})
+pRetry(() => axios.get(pagesUrl), {retries: 3})
   .then((response) => loadPages(response.data));
 
 const loadUser = makeAction(
@@ -246,31 +200,6 @@ export const signOut = makeAction(
   },
 );
 
-if (!disableFirebase) {
-  firebase.auth().onAuthStateChanged(async (user) => {
-    if (user) {
-      // TODO ideally we'd set a listener on the user instead of just getting it once
-      //   to sync changes made on multiple devices
-      await updateUserData(user);
-    } else {
-      await firebase.auth().signInAnonymously();
-    }
-  });
-}
-
-export const updateUserData = async (user) => {
-  Sentry.setUser({id: user.uid});
-  const userData = await databaseRequest("GET");
-  // loadUser should be called on the local store data first
-  // for proper merging with the firebase user data in loadUserAndPages
-  await loadUserFromLocalStorePromise;
-  loadUser({
-    uid: user.uid,
-    email: user.email,
-    ...userData,
-  });
-}
-
 export const initialUser = {uid: "__futurecoder_offline__"}
 
 export const localStore = localforage.createInstance({name: "futurecoder"});
@@ -279,38 +208,12 @@ const loadUserFromLocalStorePromise = localStore.getItem("user").then(user => {
   loadUser(user || initialUser);
 });
 
-export const databaseRequest = wrapAsync(async function databaseRequest(method, data={}, endpoint="users") {
-  if (disableFirebase) {
-    return;
-  }
-  const currentUser = firebase.auth().currentUser;
-  if (!currentUser) {
-    return;
-  }
-  const auth = await currentUser.getIdToken();
-  const response = await pRetry(() =>
-      axios.request({
-        url: `${databaseURL}/${endpoint}/${currentUser.uid}.json`,
-        params: {auth},
-        method,
-        data,
-      }),
-    {retries: 3},
-  )
-  return response.data;
-});
-
-export const updateDatabase = (updates) => {
-  return databaseRequest("PATCH", updates);
-}
-
-const setUserStateAndDatabase = (path, value) => {
+const setUserState = (path, value) => {
   if (typeof path === "string") {
     path = [path];
   }
   setState(["user", ...path], value);
-  updateDatabase({[path.join("/")]: value});
-}
+};
 
 let loadedPromiseResolve;
 export const loadedPromise = new Promise((resolve) => {loadedPromiseResolve = resolve});
@@ -326,7 +229,6 @@ const loadUserAndPages = (state, previousUser = {}) => {
   } = state;
 
   developerMode = developerMode || previousUser.developerMode || false;
-  const updates = {developerMode};
 
   const hash = window.location.hash.substring(1);
 
@@ -352,15 +254,10 @@ const loadUserAndPages = (state, previousUser = {}) => {
       const currentIndex =  findStepIndex(step_name);
       if (previousIndex > currentIndex) {
         step_name = progress.step_name;
-        updates[`pagesProgress/${slug}/step_name`] = step_name;
       }
     }
     pagesProgress[slug] = {step_name};
   });
-
-  migrateUserState(pages, pagesProgress, updates);
-
-  updateDatabase(updates);
 
   state = {...state, user: {...state.user, pagesProgress, pageSlug, developerMode}};
   if (!specialHash(hash)) {
@@ -370,18 +267,6 @@ const loadUserAndPages = (state, previousUser = {}) => {
   loadedPromiseResolve();
 
   return state;
-}
-
-function migrateUserState(pages, pagesProgress, updates) {
-  const oldSlug = "GettingElementsAtPosition";
-  const newSlug = "GettingElementsAtPositionExercises";
-  const {step_name} = pagesProgress[oldSlug];
-  if (!pages[oldSlug].step_names.includes(step_name)) {
-    pagesProgress[oldSlug] = {step_name: "final_text"};
-    pagesProgress[newSlug] = {step_name};
-    updates[`pagesProgress/${oldSlug}/step_name`] = "final_text";
-    updates[`pagesProgress/${newSlug}/step_name`] = step_name;
-  }
 }
 
 export const showHint = makeAction(
@@ -493,8 +378,69 @@ export const revealSolutionToken = makeAction(
 )
 
 export const setDeveloperMode = (value) => {
-  setUserStateAndDatabase("developerMode", value);
+  setUserState("developerMode", value);
 }
+
+const PROGRESS_FORMAT = "python-kurs-no";
+const SAVED_KEY = "python-kurs-no.sist_lagret";
+
+// Det som lagres i fremgangsfilen
+export const progressSnapshot = (state = localState) => ({
+  pageSlug: state.user.pageSlug,
+  pagesProgress: state.user.pagesProgress,
+  editorContent: state.editorContent || "",
+});
+
+export const progressHash = (state = localState) => {
+  const text = JSON.stringify(progressSnapshot(state));
+  let hash = 0;
+  for (let i = 0; i < text.length; i++) {
+    hash = (hash * 31 + text.charCodeAt(i)) | 0;
+  }
+  return String(hash);
+};
+
+export const lastSavedHash = () => window.localStorage.getItem(SAVED_KEY);
+
+export const saveProgressToFile = () => {
+  const data = {format: PROGRESS_FORMAT, version: 1, savedAt: new Date().toISOString(), ...progressSnapshot()};
+  const blob = new Blob([JSON.stringify(data, null, 2)], {type: "application/json"});
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = `python-fremgang-${data.savedAt.slice(0, 10)}.json`;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  window.localStorage.setItem(SAVED_KEY, progressHash());
+  // Utløser ny rendering slik at knappen viser at alt er lagret
+  setState("savedAt", data.savedAt);
+};
+
+const importProgress = makeAction(
+  "IMPORT_PROGRESS",
+  (state, {value: {editorContent, ...user}}) => {
+    state = iset(state, "editorContent", editorContent || "");
+    return loadUserAndPages({...state, user: {...initialState.user, ...initialUser, ...user}}, {});
+  },
+);
+
+export const loadProgressFromFile = async (file) => {
+  let data;
+  try {
+    data = JSON.parse(await file.text());
+  } catch {
+    throw new Error(terms.load_progress_invalid);
+  }
+  if (data?.format !== PROGRESS_FORMAT || typeof data.pagesProgress !== "object" || !data.pagesProgress) {
+    throw new Error(terms.load_progress_invalid);
+  }
+  const {pageSlug, pagesProgress, editorContent} = data;
+  importProgress({pageSlug, pagesProgress, editorContent});
+  window.localStorage.setItem(SAVED_KEY, progressHash());
+  setState("savedAt", new Date().toISOString());
+};
 
 export const reorderSolutionLines = makeAction(
   "REORDER_SOLUTION_LINES",
@@ -510,7 +456,6 @@ export const reorderSolutionLines = makeAction(
 
 export function logEvent(name, data = {}) {
   console.log("Logging event", name, data);
-  firebaseAnalytics?.logEvent(name, data);
 }
 
 export function postCodeEntry(codeEntry) {
