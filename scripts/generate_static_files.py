@@ -141,7 +141,16 @@ def main():
             ]:
                 tar.add(core_dir.parent / arcname, arcname=arcname, recursive=True, filter=tarfile_filter)
             arcname = f"friendly_traceback/locales/{t.current_language}/LC_MESSAGES/friendly_tb_{t.current_language}.mo"
-            source_path = Path(site_packages) / arcname
+            # Egen oversettelse av feilforklaringene ligger i repoet som .po og kompileres her.
+            # Finnes den ikke, brukes oversettelsen som følger med pakken.
+            po_path = core_dir.parent / f"translations/friendly_traceback/friendly_tb_{t.current_language}.po"
+            if po_path.exists():
+                import polib  # importeres her så polib ikke tas med i core_imports.txt
+
+                source_path = po_path.with_suffix(".mo")
+                polib.pofile(str(po_path)).save_as_mofile(str(source_path))
+            else:
+                source_path = Path(site_packages) / arcname
             if source_path.exists():
                 tar.add(source_path, arcname=arcname)
 
