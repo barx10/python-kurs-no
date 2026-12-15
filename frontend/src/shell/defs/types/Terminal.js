@@ -37,7 +37,7 @@ const labelTypes = {
 }
 
 const commandTypes = {
-  onCommand: PropTypes.func,
+  onCommand: PropTypes.object.func,
   commandCallback: PropTypes.func
 }
 

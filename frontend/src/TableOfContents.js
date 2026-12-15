@@ -3,6 +3,7 @@ import "./css/toc.scss"
 import chapters from "./chapters.json"
 import {bookState} from "./book/store";
 import terms from "./terms.json"
+import {LoadProgressButton, SaveProgressButton} from "./ProgressButtons";
 
 export const TableOfContents = () => {
   const current = bookState.user.pageSlug;
@@ -12,6 +13,8 @@ export const TableOfContents = () => {
         <div className="container">
           <h1>futurecoder</h1>
           <div dangerouslySetInnerHTML={{__html: terms.toc_instructions}}/>
+          <p>{terms.progress_only_in_browser}</p>
+          <p><SaveProgressButton/> <LoadProgressButton/></p>
         </div>
       </div>
 
