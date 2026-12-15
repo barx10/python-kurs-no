@@ -83,7 +83,7 @@ msgstr ""
 
 #. https://futurecoder.io/course/#BasicForLoopExercises
 msgid "pages.BasicForLoopExercises.title"
-msgstr "Grunnleggende øvelser med for-løkker"
+msgstr "Grunnleggende oppgaver med for-løkker"
 
 #. https://futurecoder.io/course/#BasicTerminology
 msgid "pages.BasicTerminology.steps.final_text.text"
@@ -163,7 +163,7 @@ msgstr ""
 #. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.temp
 msgid "pages.BuildingUpStrings.steps.name_triangle.text"
 msgstr ""
-"Python bryr seg ikke om at `hello` står både til venstre og til høyre for `=`. Det gjør bare det det alltid ville gjort hvis variablene var forskjellige: det beregner `hello + '!'`, som akkurat nå er `'Hello' + '!'`, altså `'Hello!'`, og det blir den nye verdien til `hello`. Hvis det hjelper, kan du tenke på den linjen som delt i to steg:\n"
+"Python bryr seg ikke om at `hello` står både til venstre og til høyre for `=`. Python gjør bare det samme som når variablene er forskjellige: den beregner `hello + '!'`, som akkurat nå er `'Hello' + '!'`, altså `'Hello!'`, og det blir den nye verdien til `hello`. Hvis det hjelper, kan du tenke på den linjen som delt i to steg:\n"
 "\n"
 "__code0__\n"
 "\n"
@@ -397,7 +397,7 @@ msgstr "Bruk én løkke til å lage en rekke mellomrom, og en andre løkke til �
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 msgid "pages.BuildingUpStringsExercises.steps.name_box_2.text"
 msgstr ""
-"Du blir flink til dette! Det ser ut til at du trenger en større utfordring. Kanskje navnet i stedet for å stå i en boks, selv skal være boksen? Skriv et program som skriver ut dette:\n"
+"Du blir flink til dette! Det ser ut til at du trenger en større utfordring. Kanskje navnet selv skal være boksen, i stedet for å stå inni den? Skriv et program som skriver ut dette:\n"
 "\n"
 "    +World+\n"
 "    W     W\n"
@@ -529,7 +529,7 @@ msgstr ""
 
 #. https://futurecoder.io/course/#BuildingUpStringsExercises
 msgid "pages.BuildingUpStringsExercises.title"
-msgstr "Øvelser i å bygge opp strenger"
+msgstr "Oppgaver i å bygge opp strenger"
 
 #. https://futurecoder.io/course/#Indentation
 msgid "pages.Indentation.steps.final_text.text"

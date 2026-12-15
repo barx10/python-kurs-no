@@ -115,10 +115,10 @@ msgstr ""
 "\n"
 "**Lærdommen her er å være ekstra forsiktig når du kombinerer operatorer.** Bruk enten parenteser for å være sikker, eller\n"
 "del opp uttrykket i mindre deler og tilordne hver del til en variabel.\n"
-"Det gjør koden tydelig, lett å lese og entydig, og det sparer deg for vonde feil.\n"
+"Det gjør koden tydelig, lett å lese og entydig, og det sparer deg for vanskelige feil.\n"
 "\n"
-"Tid for en oppgave. Tenk deg at du lager et program som skal spille bondesjakk,\n"
-"også kalt tre på rad. Hvis du aldri har hørt om bondesjakk, kan du lese reglene\n"
+"Tid for en oppgave. Tenk deg at du lager et program som skal spille tre på rad\n"
+"(også kalt bondesjakk). Hvis du aldri har hørt om tre på rad, kan du lese reglene\n"
 "og spille noen runder [her](https://gametable.org/games/tic-tac-toe/).\n"
 "\n"
 "Vi må sjekke om noen har vunnet spillet. Funksjonen vår `all_equal` er allerede nyttig for å sjekke rader.\n"
@@ -358,7 +358,7 @@ msgstr ""
 
 #. https://futurecoder.io/course/#IntroducingAnd
 msgid "pages.IntroducingAnd.title"
-msgstr "Innføring i `and`"
+msgstr "Introduksjon til `and`"
 
 #. https://futurecoder.io/course/#IntroducingNotPage
 msgid "pages.IntroducingNotPage.steps.IntroducingNot.text"
@@ -570,7 +570,7 @@ msgstr ""
 
 #. https://futurecoder.io/course/#IntroducingNotPage
 msgid "pages.IntroducingNotPage.title"
-msgstr "Innføring i `not`"
+msgstr "Introduksjon til `not`"
 
 #. https://futurecoder.io/course/#IntroducingOr
 #.     # __code0__:
@@ -880,7 +880,7 @@ msgstr "Godt jobbet!"
 
 #. https://futurecoder.io/course/#IntroducingOr
 msgid "pages.IntroducingOr.title"
-msgstr "Innføring i `or`"
+msgstr "Introduksjon til `or`"
 
 #. https://futurecoder.io/course/#MultiLineExpressions
 msgid "pages.MultiLineExpressions.steps.final_text.text"
