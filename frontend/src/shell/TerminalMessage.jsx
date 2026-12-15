@@ -20,7 +20,7 @@ export default class TerminalMessage extends Component {
     if (content.type === "syntax_error") {
       return <div
         className="traceback"
-        style={{...sourceStyles, color: "red"}}
+        style={{...sourceStyles, color: "var(--ide-error)"}}
       >
         {content.text}
         <FriendlyMessage friendly={content.friendly}/>
@@ -31,10 +31,10 @@ export default class TerminalMessage extends Component {
       return <InternalError ranCode canGiveFeedback/>
     }
 
-    let color = "white";
+    let color = "var(--ide-fg)";
     if (typeof content === "object") {
       if (["stderr", "traceback"].includes(content.type) || content.type.includes("error")) {
-        color = "red";
+        color = "var(--ide-error)";
       }
       content = content.text;
     }

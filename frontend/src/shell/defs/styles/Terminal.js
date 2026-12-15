@@ -12,7 +12,7 @@ const terminalStyles = {
     padding: '14px 18px 18px',
     height: '100%',
     fontSize: '14.5px',
-    color: '#e2e8f0',
+    color: 'var(--ide-fg)',
     fontFamily: mono
   },
   inputArea: {
@@ -28,8 +28,8 @@ const terminalStyles = {
     width: '100%',
     background: 'transparent',
     fontSize: '14.5px',
-    color: '#f8fafc',
-    caretColor: '#fbbf24',
+    color: 'var(--ide-fg)',
+    caretColor: 'var(--ide-caret)',
     fontFamily: mono,
     outline: 'none' // Fix for outline showing up on some browsers
   }

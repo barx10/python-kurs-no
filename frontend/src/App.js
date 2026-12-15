@@ -26,7 +26,7 @@ import Popup from "reactjs-popup";
 import AceEditor from "react-ace";
 import Collapsible from 'react-collapsible';
 import "ace-builds/src-noconflict/mode-python";
-import "ace-builds/src-noconflict/theme-tomorrow_night";
+import {CodeThemePicker, codeThemeStyle, useCodeTheme} from "./codeThemes";
 import {FontAwesomeIcon} from '@fortawesome/react-fontawesome'
 import {
   faArrowLeft,
@@ -161,6 +161,7 @@ const EditorButtons = (
   </div>;
 
 const Editor = ({readOnly, value}) => {
+  const codeTheme = useCodeTheme();
   const editorRef = React.useRef(null);
   const containerRef = React.useRef(null);
   React.useEffect(() => {
@@ -180,7 +181,7 @@ const Editor = ({readOnly, value}) => {
       <div className="pane-label">Editor</div>
       <AceEditor
         mode="python"
-        theme="tomorrow_night"
+        theme={codeTheme.ace}
         onChange={setEditorContent}
         onLoad={(editor) => {
           editorRef.current = editor;
@@ -489,6 +490,7 @@ function AppMain(
     previousRoute,
     running,
   }) {
+  const codeTheme = useCodeTheme();
   const isQuestionWizard = route === "question";
   const fullIde = route === "ide";
 
@@ -535,7 +537,8 @@ function AppMain(
 
     }
 
-    <div className={`ide ide-${fullIde ? 'full' : 'half'}`}>
+    <div className={`ide ide-${fullIde ? 'full' : 'half'} ide-tone-${codeTheme.tone}`}
+         style={codeThemeStyle(codeTheme)}>
       <div className="ide-toolbar">
         {!showEditor && <span className="ide-title">Python-skall</span>}
         <EditorButtons {...{
@@ -547,6 +550,7 @@ function AppMain(
           disabled: cantUseEditor,
           running,
         }}/>
+        <CodeThemePicker current={codeTheme}/>
         <a className="full-ide-button"
            title={fullIde ? "Vis teksten igjen" : "Bare editor og skall"}
            aria-label={fullIde ? "Vis teksten igjen" : "Bare editor og skall"}
