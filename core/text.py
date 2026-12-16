@@ -80,14 +80,13 @@ def clean_program(program, cls):
         source = program = clean_solution_function(func, source)
 
     tree = ast.parse(source)
-    if not any(
-        isinstance(node, ast.Return) for node in ast.walk(tree)
-    ) and not getattr(cls, "no_returns_stdout", False):
+    func_node = function_node(func, tree)
+    # Bare return i selve løsningen teller, ikke i hjelpefunksjoner definert inni den.
+    if not har_egen_return(func_node) and not getattr(cls, "no_returns_stdout", False):
         func = returns_stdout(func)
     func = add_stdin_input_arg(func)
     func = NoMethodWrapper(func)
     cls.solution = func
-    func_node = function_node(func, tree)
 
     if cls.is_function_exercise:
         cls.show_solution_program = ast.get_source_segment(source, func_node)
@@ -107,6 +106,17 @@ def clean_program(program, cls):
 
     compile(program, "<program>", "exec")  # check validity
     return program
+
+
+def har_egen_return(func_node):
+    noder = list(func_node.body)
+    while noder:
+        node = noder.pop()
+        if isinstance(node, ast.Return):
+            return True
+        if not isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.Lambda, ast.ClassDef)):
+            noder.extend(ast.iter_child_nodes(node))
+    return False
 
 
 def basic_signature(func):
@@ -914,7 +924,9 @@ def load_chapters():
             for page in pages.values()
             if page.__module__ == full_module_name
         ]
-        yield dict(slug=slug, title=title, level=level, pages=chapter_pages)
+        # Nummeret hentes fra filnavnet, så kapittel 18 beholder nummeret sitt selv om 15 til 17 mangler.
+        number = int(module_name[1:3])
+        yield dict(slug=slug, title=title, level=level, number=number, pages=chapter_pages)
 
 
 @cache

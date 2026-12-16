@@ -186,9 +186,16 @@ Gemini kan starte på manus 14 med en gang, siden malen har et eget eksempel. Ma
 
 ## Rekkefølge og milepæler
 
-Status: milepæl 1, 2 og 3 er ferdige og publisert. Kapittel 13 og 14 ligger i `core/chapters/`.
+Status: milepæl 1, 2 og 3 er ferdige og publisert. Kapittel 13, 14 og 18 ligger i `core/chapters/`. Neste kapittel er 19 (Statistikk og simulering).
 
-**Endring i arbeidsdelingen:** Gemini er ikke lenger med. Claude skriver resten av kapitlene alene, direkte som kapittelfiler, uten manus. Neste kapittel er 18 (Matematikk med Python). Bruk kapittel 14 og klassen `Oving` i `core/text.py` som mønster, og følg reglene i `plan/manus/MAL.md` (frø for tilfeldige tall, import under gitte variabler, ingen uendelige løkker i typiske feil).
+**Endring i arbeidsdelingen:** Gemini er ikke lenger med. Claude skriver resten av kapitlene alene, direkte som kapittelfiler, uten manus. Bruk kapittel 14 og klassen `Oving` i `core/text.py` som mønster, og følg reglene i `plan/manus/MAL.md` (frø for tilfeldige tall, import under gitte variabler, ingen uendelige løkker i typiske feil).
+
+Erfaringer fra kapittel 18:
+
+* Programoppgaver kan ha hjelpefunksjoner (`def f(x)`) inni løsningen. Kursmotoren ser nå bare etter `return` i selve løsningen, ikke i hjelpefunksjoner.
+* Innholdsfortegnelsen henter kapittelnummeret fra filnavnet (`c18_...` gir 18), så numrene stemmer selv om 15 til 17 mangler.
+* Gale fasiter i typiske feil må ikke gi overløp eller unntak for testverdiene, for eksempel Newton-steg med feil parenteser.
+* Et `VerbatimStep` med bare én linje kjøres som i skallet og skriver ut `None` i tillegg. Bruk minst to linjer.
 
 | Milepæl | Innhold | Hvorfor i denne rekkefølgen |
 | --- | --- | --- |

@@ -9239,5 +9239,1207 @@
             "result": []
         },
         "step": "naermest_maal"
+    },
+    {
+        "get_solution": "program",
+        "page": "Funksjoner og verditabeller",
+        "program": [
+            "def f(x):",
+            "    return x ** 2 - 3 * x",
+            "",
+            "print(f(0))",
+            "print(f(4))"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "0\n4",
+                "choices": [
+                    "0\n4",
+                    "0\n-4",
+                    "-2\n4",
+                    "0\n28",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "0\n4\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "funksjon_i_python"
+    },
+    {
+        "page": "Funksjoner og verditabeller",
+        "program": [
+            "def f(x):",
+            "    return x ^ 2 - 4 * x + 3"
+        ],
+        "response": {
+            "message": "<p>I Python betyr <code>^</code> ikke \u00abopph\u00f8yd i\u00bb. Det er en helt annen operasjon. Bruk <code>**</code> for potenser.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "andregradsfunksjon"
+    },
+    {
+        "page": "Funksjoner og verditabeller",
+        "program": [
+            "def f(x):",
+            "    print(x ** 2 - 4 * x + 3)"
+        ],
+        "response": {
+            "message": "<p>Funksjonen skal <em>returnere</em> verdien med <code>return</code>, ikke skrive den ut med <code>print</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "andregradsfunksjon"
+    },
+    {
+        "get_solution": "program",
+        "page": "Funksjoner og verditabeller",
+        "program": [
+            "def f(x):",
+            "    return x ** 2 - 4 * x + 3"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "andregradsfunksjon"
+    },
+    {
+        "get_solution": "program",
+        "page": "Funksjoner og verditabeller",
+        "program": [
+            "def f(x):",
+            "    return 2 * x + 1",
+            "",
+            "for x in range(-2, 3):",
+            "    print(x, f(x))"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "-2 -3\n-1 -1\n0 1\n1 3\n2 5",
+                "choices": [
+                    "-2 -3\n-1 -1\n0 1\n1 3\n2 5",
+                    "-2 -3\n-1 -1\n0 1\n1 3",
+                    "-2 -4\n-1 -2\n0 0\n1 2\n2 4",
+                    "-3\n-1\n1\n3\n5",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "-2 -3\n-1 -1\n0 1\n1 3\n2 5\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "verditabell_eksempel"
+    },
+    {
+        "page": "Funksjoner og verditabeller",
+        "program": [
+            "start = 0",
+            "slutt = 4",
+            "def f(x):",
+            "    return x ** 2 - 4 * x + 3",
+            "",
+            "for x in range(start, slutt):",
+            "    print(x, f(x))"
+        ],
+        "response": {
+            "message": "<p>Den siste linjen mangler. <code>range(start, slutt)</code> stopper f\u00f8r <code>slutt</code>, s\u00e5 du m\u00e5 legge til <code>1</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "0 3\n1 0\n2 -1\n3 0\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "verditabell"
+    },
+    {
+        "get_solution": [
+            "def f(x):",
+            "    return x ** 2 - 4 * x + 3",
+            "",
+            "for x in range(start, slutt + 1):",
+            "    print(x, f(x))"
+        ],
+        "page": "Funksjoner og verditabeller",
+        "program": [
+            "start = 0",
+            "slutt = 4",
+            "def f(x):",
+            "    return x ** 2 - 4 * x + 3",
+            "",
+            "for x in range(start, slutt + 1):",
+            "    print(x, f(x))"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "0 3\n1 0\n2 -1\n3 0\n4 3\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "verditabell"
+    },
+    {
+        "get_solution": "program",
+        "page": "Funksjoner og verditabeller",
+        "program": [
+            "print(0.1 + 0.2)",
+            "print(round(0.1 + 0.2, 4))"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "0.30000000000000004\n0.3",
+                "choices": [
+                    "0.3\n0.3",
+                    "0.30000000000000004\n0.3",
+                    "0.3\n0.30000000000000004",
+                    "0.30000000000000004\n0.30000000000000004",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "0.30000000000000004\n0.3\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "flyttall_unoyaktig"
+    },
+    {
+        "get_solution": "program",
+        "page": "Funksjoner og verditabeller",
+        "program": [
+            "for i in range(5):",
+            "    x = i * 0.5",
+            "    print(x, x ** 2)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "0.0 0.0\n0.5 0.25\n1.0 1.0\n1.5 2.25\n2.0 4.0",
+                "choices": [
+                    "0.0 0.0\n0.5 0.25\n1.0 1.0\n1.5 2.25\n2.0 4.0",
+                    "0 0\n1 1\n2 4\n3 9\n4 16",
+                    "0.0 0.0\n0.5 0.25\n1.0 1.0\n1.5 2.25",
+                    "0.0 0.0\n0.5 1.0\n1.0 2.0\n1.5 3.0\n2.0 4.0",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "0.0 0.0\n0.5 0.25\n1.0 1.0\n1.5 2.25\n2.0 4.0\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "halve_steg"
+    },
+    {
+        "get_solution": "program",
+        "page": "Summer og f\u00f8lger",
+        "program": [
+            "summen = 0",
+            "for k in range(1, 6):",
+            "    summen = summen + k",
+            "print(summen)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "15",
+                "choices": [
+                    "15",
+                    "10",
+                    "5",
+                    "120",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "15\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "summere_i_lokke"
+    },
+    {
+        "get_solution": "program",
+        "page": "Summer og f\u00f8lger",
+        "program": [
+            "tall = range(1, 101)",
+            "print(sum(tall))"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "5050",
+                "choices": [
+                    "5050",
+                    "4950",
+                    "10100",
+                    "100",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "5050\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "innebygd_sum"
+    },
+    {
+        "page": "Summer og f\u00f8lger",
+        "program": [
+            "def sum_kvadrater(n):",
+            "    summen = 0",
+            "    for k in range(1, n):",
+            "        summen = summen + k ** 2",
+            "    return summen"
+        ],
+        "response": {
+            "message": "<p>Det siste leddet mangler. <code>range(1, n)</code> stopper f\u00f8r <code>n</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "sum_kvadrater"
+    },
+    {
+        "page": "Summer og f\u00f8lger",
+        "program": [
+            "def sum_kvadrater(n):",
+            "    summen = 0",
+            "    for k in range(1, n + 1):",
+            "        summen = summen + k",
+            "    return summen"
+        ],
+        "response": {
+            "message": "<p>Du legger sammen tallene, men hvert ledd skal opph\u00f8yes i andre f\u00f8rst.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "sum_kvadrater"
+    },
+    {
+        "get_solution": "program",
+        "page": "Summer og f\u00f8lger",
+        "program": [
+            "def sum_kvadrater(n):",
+            "    summen = 0",
+            "    for k in range(1, n + 1):",
+            "        summen = summen + k ** 2",
+            "    return summen"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "sum_kvadrater"
+    },
+    {
+        "page": "Summer og f\u00f8lger",
+        "program": [
+            "def aritmetisk_folge(a1, d, n):",
+            "    folge = []",
+            "    ledd = a1",
+            "    for _ in range(n):",
+            "        ledd = ledd + d",
+            "        folge.append(ledd)",
+            "    return folge"
+        ],
+        "response": {
+            "message": "<p>Det f\u00f8rste leddet i listen skal v\u00e6re <code>a1</code>. Legg leddet til i listen <em>f\u00f8r</em> du \u00f8ker det med <code>d</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "aritmetisk_folge"
+    },
+    {
+        "get_solution": "program",
+        "page": "Summer og f\u00f8lger",
+        "program": [
+            "def aritmetisk_folge(a1, d, n):",
+            "    folge = []",
+            "    ledd = a1",
+            "    for _ in range(n):",
+            "        folge.append(ledd)",
+            "        ledd = ledd + d",
+            "    return folge"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "aritmetisk_folge"
+    },
+    {
+        "page": "Summer og f\u00f8lger",
+        "program": [
+            "def delsum(n):",
+            "    summen = 0",
+            "    for k in range(n):",
+            "        summen = summen + 1 / 2 ** k",
+            "    return round(summen, 6)"
+        ],
+        "response": {
+            "message": "<p>F\u00f8rste ledd skal v\u00e6re <code>1/2</code>, alts\u00e5 <code>k = 1</code>. N\u00e5r <code>k</code> starter p\u00e5 <code>0</code>, kommer <code>1 / 2 ** 0 = 1</code> med i summen.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "delsum"
+    },
+    {
+        "get_solution": "program",
+        "page": "Summer og f\u00f8lger",
+        "program": [
+            "def delsum(n):",
+            "    summen = 0",
+            "    for k in range(1, n + 1):",
+            "        summen = summen + 1 / 2 ** k",
+            "    return round(summen, 6)"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "delsum"
+    },
+    {
+        "page": "Summer og f\u00f8lger",
+        "program": [
+            "grense = 2",
+            "summen = 0",
+            "n = 0",
+            "while summen < grense:",
+            "    n = n + 1",
+            "    summen = summen + 1 / n",
+            "print(n)"
+        ],
+        "response": {
+            "message": "<p>Summen skal bli <em>st\u00f8rre enn</em> <code>grense</code>. Med <code>while summen &lt; grense:</code> stopper l\u00f8kken allerede n\u00e5r summen er lik <code>grense</code>. Pr\u00f8v med <code>grense = 1</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "4\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "harmonisk_rekke"
+    },
+    {
+        "get_solution": [
+            "summen = 0",
+            "n = 0",
+            "while summen <= grense:",
+            "    n = n + 1",
+            "    summen = summen + 1 / n",
+            "print(n)"
+        ],
+        "page": "Summer og f\u00f8lger",
+        "program": [
+            "grense = 2",
+            "summen = 0",
+            "n = 0",
+            "while summen <= grense:",
+            "    n = n + 1",
+            "    summen = summen + 1 / n",
+            "print(n)"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "4\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "harmonisk_rekke"
+    },
+    {
+        "get_solution": "program",
+        "page": "Halveringsmetoden",
+        "program": [
+            "def f(x):",
+            "    return x ** 2 - 2",
+            "",
+            "print(f(1), f(2))",
+            "print(f(1) * f(2) < 0)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "-1 2\nTrue",
+                "choices": [
+                    "-1 2\nTrue",
+                    "-1 2\nFalse",
+                    "1 2\nFalse",
+                    "-1 -2\nTrue",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "-1 2\nTrue\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "fortegn"
+    },
+    {
+        "page": "Halveringsmetoden",
+        "program": [
+            "start = -3",
+            "slutt = 3",
+            "def f(x):",
+            "    return x ** 2 - 2",
+            "",
+            "for x in range(start, slutt):",
+            "    if f(x) * f(x + 1) > 0:",
+            "        print(x, x + 1)"
+        ],
+        "response": {
+            "message": "<p>Produktet <code>f(x) * f(x + 1)</code> er <em>negativt</em> n\u00e5r fortegnene er ulike. Sjekk om det er mindre enn <code>0</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "-3 -2\n-1 0\n0 1\n2 3\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "fortegnsskifte"
+    },
+    {
+        "get_solution": [
+            "def f(x):",
+            "    return x ** 2 - 2",
+            "",
+            "for x in range(start, slutt):",
+            "    if f(x) * f(x + 1) < 0:",
+            "        print(x, x + 1)"
+        ],
+        "page": "Halveringsmetoden",
+        "program": [
+            "start = -3",
+            "slutt = 3",
+            "def f(x):",
+            "    return x ** 2 - 2",
+            "",
+            "for x in range(start, slutt):",
+            "    if f(x) * f(x + 1) < 0:",
+            "        print(x, x + 1)"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "-2 -1\n1 2\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "fortegnsskifte"
+    },
+    {
+        "get_solution": "program",
+        "page": "Halveringsmetoden",
+        "program": [
+            "def f(x):",
+            "    return x ** 2 - 2",
+            "",
+            "a = 1",
+            "b = 2",
+            "m = (a + b) / 2",
+            "if f(a) * f(m) < 0:",
+            "    b = m",
+            "else:",
+            "    a = m",
+            "print(a, b)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "1 1.5",
+                "choices": [
+                    "1 1.5",
+                    "1.5 2",
+                    "1 2",
+                    "1.25 1.5",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "1 1.5\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "en_halvering"
+    },
+    {
+        "get_solution": "program",
+        "page": "Halveringsmetoden",
+        "program": [
+            "def f(x):",
+            "    return x ** 2 - 2",
+            "",
+            "a = 1",
+            "b = 2",
+            "for i in range(10):",
+            "    m = (a + b) / 2",
+            "    if f(a) * f(m) < 0:",
+            "        b = m",
+            "    else:",
+            "        a = m",
+            "    print(a, b)"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "1 1.5\n1.25 1.5\n1.375 1.5\n1.375 1.4375\n1.40625 1.4375\n1.40625 1.421875\n1.4140625 1.421875\n1.4140625 1.41796875\n1.4140625 1.416015625\n1.4140625 1.4150390625\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "halveringslokke"
+    },
+    {
+        "page": "Halveringsmetoden",
+        "program": [
+            "a = 1",
+            "b = 2",
+            "def f(x):",
+            "    return x ** 2 - 2",
+            "",
+            "while b - a > 0.000001:",
+            "    m = (a + b) / 2",
+            "    if f(a) * f(m) < 0:",
+            "        a = m",
+            "    else:",
+            "        b = m",
+            "print(round((a + b) / 2, 4))"
+        ],
+        "response": {
+            "message": "<p>N\u00e5r <code>f(a)</code> og <code>f(m)</code> har ulikt fortegn, ligger nullpunktet mellom <code>a</code> og <code>m</code>. Da er det <code>b</code> som skal flyttes til <code>m</code>, ikke <code>a</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "1.5\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "halvering"
+    },
+    {
+        "page": "Halveringsmetoden",
+        "program": [
+            "a = 1",
+            "b = 2",
+            "def f(x):",
+            "    return x ** 2 - 2",
+            "",
+            "while b - a > 0.000001:",
+            "    m = (a + b) / 2",
+            "    if f(a) * f(m) < 0:",
+            "        b = m",
+            "    else:",
+            "        a = m",
+            "print((a + b) / 2)"
+        ],
+        "response": {
+            "message": "<p>Rund av svaret til fire desimaler med <code>round(..., 4)</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "1.4142136573791504\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "halvering"
+    },
+    {
+        "get_solution": [
+            "def f(x):",
+            "    return x ** 2 - 2",
+            "",
+            "while b - a > 0.000001:",
+            "    m = (a + b) / 2",
+            "    if f(a) * f(m) < 0:",
+            "        b = m",
+            "    else:",
+            "        a = m",
+            "print(round((a + b) / 2, 4))"
+        ],
+        "page": "Halveringsmetoden",
+        "program": [
+            "a = 1",
+            "b = 2",
+            "def f(x):",
+            "    return x ** 2 - 2",
+            "",
+            "while b - a > 0.000001:",
+            "    m = (a + b) / 2",
+            "    if f(a) * f(m) < 0:",
+            "        b = m",
+            "    else:",
+            "        a = m",
+            "print(round((a + b) / 2, 4))"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "1.4142\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "halvering"
+    },
+    {
+        "page": "Halveringsmetoden",
+        "program": [
+            "a = 1",
+            "b = 2",
+            "def f(x):",
+            "    return x ** 3 + x",
+            "",
+            "while b - a > 0.000001:",
+            "    m = (a + b) / 2",
+            "    if f(a) * f(m) < 0:",
+            "        b = m",
+            "    else:",
+            "        a = m",
+            "print(round((a + b) / 2, 4))"
+        ],
+        "response": {
+            "message": "<p>Husk at likningen m\u00e5 skrives om slik at h\u00f8yre side er <code>0</code>. Da blir <code>f(x) = x\u00b3 + x - 5</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "2.0\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "tredjegradslikning"
+    },
+    {
+        "get_solution": [
+            "def f(x):",
+            "    return x ** 3 + x - 5",
+            "",
+            "while b - a > 0.000001:",
+            "    m = (a + b) / 2",
+            "    if f(a) * f(m) < 0:",
+            "        b = m",
+            "    else:",
+            "        a = m",
+            "print(round((a + b) / 2, 4))"
+        ],
+        "page": "Halveringsmetoden",
+        "program": [
+            "a = 1",
+            "b = 2",
+            "def f(x):",
+            "    return x ** 3 + x - 5",
+            "",
+            "while b - a > 0.000001:",
+            "    m = (a + b) / 2",
+            "    if f(a) * f(m) < 0:",
+            "        b = m",
+            "    else:",
+            "        a = m",
+            "print(round((a + b) / 2, 4))"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "1.516\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "tredjegradslikning"
+    },
+    {
+        "get_solution": "program",
+        "page": "Newtons metode",
+        "program": [
+            "def f(x):",
+            "    return x ** 2 - 2",
+            "",
+            "def fder(x):",
+            "    return 2 * x",
+            "",
+            "x = 1",
+            "x = x - f(x) / fder(x)",
+            "print(x)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "1.5",
+                "choices": [
+                    "1.5",
+                    "0.5",
+                    "2.0",
+                    "1.0",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "1.5\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "ett_newtonsteg"
+    },
+    {
+        "get_solution": "program",
+        "page": "Newtons metode",
+        "program": [
+            "def f(x):",
+            "    return x ** 2 - 2",
+            "",
+            "def fder(x):",
+            "    return 2 * x",
+            "",
+            "x = 1",
+            "for i in range(5):",
+            "    x = x - f(x) / fder(x)",
+            "    print(x)"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "1.5\n1.4166666666666667\n1.4142156862745099\n1.4142135623746899\n1.4142135623730951\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "newtonlokke"
+    },
+    {
+        "page": "Newtons metode",
+        "program": [
+            "def kvadratrot(a):",
+            "    x = a",
+            "    for _ in range(20):",
+            "        x = x - (x ** 2 - a) / (2 * x)",
+            "        return round(x, 6)"
+        ],
+        "response": {
+            "message": "<p>Pass p\u00e5 innrykket til <code>return</code>. N\u00e5 stopper funksjonen etter bare ett steg.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "kvadratrot"
+    },
+    {
+        "get_solution": "program",
+        "page": "Newtons metode",
+        "program": [
+            "def kvadratrot(a):",
+            "    x = a",
+            "    for _ in range(20):",
+            "        x = x - (x ** 2 - a) / (2 * x)",
+            "    return round(x, 6)"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "kvadratrot"
+    },
+    {
+        "get_solution": [
+            "def f(x):",
+            "    return x ** 3 - 2 * x - 5",
+            "",
+            "def fder(x):",
+            "    return 3 * x ** 2 - 2",
+            "",
+            "x = x0",
+            "while abs(f(x)) > 0.000001:",
+            "    x = x - f(x) / fder(x)",
+            "print(round(x, 4))"
+        ],
+        "page": "Newtons metode",
+        "program": [
+            "x0 = 2",
+            "def f(x):",
+            "    return x ** 3 - 2 * x - 5",
+            "",
+            "def fder(x):",
+            "    return 3 * x ** 2 - 2",
+            "",
+            "x = x0",
+            "while abs(f(x)) > 0.000001:",
+            "    x = x - f(x) / fder(x)",
+            "print(round(x, 4))"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "2.0946\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "newton_likning"
+    },
+    {
+        "get_solution": "program",
+        "page": "Newtons metode",
+        "program": [
+            "def f(x):",
+            "    return x ** 2 - 2",
+            "",
+            "def fder(x):",
+            "    return 2 * x",
+            "",
+            "x = 0",
+            "x = x - f(x) / fder(x)",
+            "print(x)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Feil",
+                "choices": [
+                    "0",
+                    "1.4142",
+                    "-2.0",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "data": [
+                        {
+                            "didyoumean": [],
+                            "exception": {
+                                "message": "division by zero",
+                                "type": "ZeroDivisionError"
+                            },
+                            "frames": [
+                                {
+                                    "filename": "/my_program.py",
+                                    "lineno": 8,
+                                    "lines": [
+                                        {
+                                            "is_current": true,
+                                            "lineno": 8,
+                                            "text": "<span class=\"n\">x</span> <span class=\"o\">=</span> <span class=\"n\">x</span> <span class=\"o\">-</span> <span class=\"n n-ExecutingNode\">f</span><span class=\"p p-ExecutingNode\">(</span><span class=\"n n-ExecutingNode\">x</span><span class=\"p p-ExecutingNode\">)</span><span class=\" -ExecutingNode\"> </span><span class=\"o o-ExecutingNode\">/</span><span class=\" -ExecutingNode\"> </span><span class=\"n n-ExecutingNode\">fder</span><span class=\"p p-ExecutingNode\">(</span><span class=\"n n-ExecutingNode\">x</span><span class=\"p p-ExecutingNode\">)</span>",
+                                            "type": "line"
+                                        }
+                                    ],
+                                    "name": "<module>",
+                                    "type": "frame",
+                                    "variables": [
+                                        {
+                                            "name": "<span class=\"mi\">2</span> <span class=\"o\">*</span> <span class=\"n\">x</span>\n",
+                                            "value": "<span class=\"mi\">0</span>\n"
+                                        },
+                                        {
+                                            "name": "<span class=\"n\">x</span>\n",
+                                            "value": "<span class=\"mi\">0</span>\n"
+                                        },
+                                        {
+                                            "name": "<span class=\"n\">x</span> <span class=\"o\">**</span> <span class=\"mi\">2</span>\n",
+                                            "value": "<span class=\"mi\">0</span>\n"
+                                        },
+                                        {
+                                            "name": "<span class=\"n\">x</span> <span class=\"o\">**</span> <span class=\"mi\">2</span> <span class=\"o\">-</span> <span class=\"mi\">2</span>\n",
+                                            "value": "<span class=\"o\">-</span><span class=\"mi\">2</span>\n"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "friendly": "<p>A <code>ZeroDivisionError</code> occurs when you are attempting to divide a value\nby zero either directly or by using some other mathematical operation.</p>\n<p>You are dividing by the following term</p>\n<pre><code> fder(x)\n</code></pre>\n<p>which is equal to zero.</p>",
+                            "tail": ""
+                        }
+                    ],
+                    "text": [
+                        "Traceback (most recent call last):",
+                        " File \"/my_program.py\", line 8, in <module>",
+                        "       7 | x = 0",
+                        "-->    8 | x = x - f(x) / fder(x)",
+                        "                   ^^^^^^^^^^^^^^",
+                        "2 * x = 0",
+                        "x = 0",
+                        "x ** 2 = 0",
+                        "x ** 2 - 2 = -2",
+                        "",
+                        "ZeroDivisionError: division by zero"
+                    ],
+                    "type": "traceback"
+                }
+            ]
+        },
+        "step": "newton_feiler"
+    },
+    {
+        "get_solution": "program",
+        "page": "Numerisk derivasjon",
+        "program": [
+            "def f(x):",
+            "    return x ** 2",
+            "",
+            "a = 3",
+            "h = 1",
+            "print((f(a + h) - f(a)) / h)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "7.0",
+                "choices": [
+                    "7.0",
+                    "6.0",
+                    "9.0",
+                    "16.0",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "7.0\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "stigningstall"
+    },
+    {
+        "get_solution": "program",
+        "page": "Numerisk derivasjon",
+        "program": [
+            "def f(x):",
+            "    return x ** 2",
+            "",
+            "a = 3",
+            "for h in [1, 0.1, 0.01, 0.001]:",
+            "    print(h, round((f(a + h) - f(a)) / h, 4))"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "1 7.0\n0.1 6.1\n0.01 6.01\n0.001 6.001",
+                "choices": [
+                    "1 7.0\n0.1 6.1\n0.01 6.01\n0.001 6.001",
+                    "1 7.0\n0.1 7.0\n0.01 7.0\n0.001 7.0",
+                    "1 6.0\n0.1 6.0\n0.01 6.0\n0.001 6.0",
+                    "1 7.0\n0.1 6.9\n0.01 6.99\n0.001 6.999",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "1 7.0\n0.1 6.1\n0.01 6.01\n0.001 6.001\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "mindre_h"
+    },
+    {
+        "page": "Numerisk derivasjon",
+        "program": [
+            "a = 2",
+            "def f(x):",
+            "    return x ** 3",
+            "",
+            "h = 0.0001",
+            "print(round(f(a + h) - f(a) / h, 2))"
+        ],
+        "response": {
+            "message": "<p>Sjekk parentesene. Python deler f\u00f8r det trekker fra, s\u00e5 du m\u00e5 ha parentes rundt <code>f(a + h) - f(a)</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "-79992.0\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "derivert_tredjegrad"
+    },
+    {
+        "get_solution": [
+            "def f(x):",
+            "    return x ** 3",
+            "",
+            "h = 0.0001",
+            "print(round((f(a + h) - f(a)) / h, 2))"
+        ],
+        "page": "Numerisk derivasjon",
+        "program": [
+            "a = 2",
+            "def f(x):",
+            "    return x ** 3",
+            "",
+            "h = 0.0001",
+            "print(round((f(a + h) - f(a)) / h, 2))"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "12.0\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "derivert_tredjegrad"
+    },
+    {
+        "get_solution": "program",
+        "page": "Numerisk derivasjon",
+        "program": [
+            "def f(x):",
+            "    return x ** 3",
+            "",
+            "a = 2",
+            "h = 0.1",
+            "print(round((f(a + h) - f(a)) / h, 4))",
+            "print(round((f(a + h) - f(a - h)) / (2 * h), 4))"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "12.61\n12.01",
+                "choices": [
+                    "12.61\n12.01",
+                    "12.01\n12.61",
+                    "12.61\n12.61",
+                    "12.0\n12.0",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "12.61\n12.01\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "symmetrisk_differanse"
+    },
+    {
+        "page": "Numerisk derivasjon",
+        "program": [
+            "a = 4",
+            "import math",
+            "",
+            "def f(x):",
+            "    return math.sqrt(x)",
+            "",
+            "h = 0.001",
+            "print(round((f(a + h) - f(a - h)) / 2 * h, 4))"
+        ],
+        "response": {
+            "message": "<p>Sett parentes rundt <code>2 * h</code>. Uten parentes deler Python p\u00e5 <code>2</code> og ganger deretter med <code>h</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "0.0\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "derivert_kvadratrot"
+    },
+    {
+        "get_solution": [
+            "import math",
+            "",
+            "def f(x):",
+            "    return math.sqrt(x)",
+            "",
+            "h = 0.001",
+            "print(round((f(a + h) - f(a - h)) / (2 * h), 4))"
+        ],
+        "page": "Numerisk derivasjon",
+        "program": [
+            "a = 4",
+            "import math",
+            "",
+            "def f(x):",
+            "    return math.sqrt(x)",
+            "",
+            "h = 0.001",
+            "print(round((f(a + h) - f(a - h)) / (2 * h), 4))"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "0.25\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "derivert_kvadratrot"
+    },
+    {
+        "page": "Numerisk derivasjon",
+        "program": [
+            "def fart(t):",
+            "    return round(4.9 * t ** 2, 2)"
+        ],
+        "response": {
+            "message": "<p>Funksjonen returnerer strekningen <code>s(t)</code>, men oppgaven sp\u00f8r etter farten, alts\u00e5 den deriverte.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "fart_fritt_fall"
+    },
+    {
+        "get_solution": "program",
+        "page": "Numerisk derivasjon",
+        "program": [
+            "def fart(t):",
+            "    h = 0.001",
+            "    return round((4.9 * (t + h) ** 2 - 4.9 * (t - h) ** 2) / (2 * h), 2)"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "fart_fritt_fall"
     }
 ]
