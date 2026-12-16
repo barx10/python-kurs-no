@@ -48,7 +48,7 @@ msgid "chapters.nested_loops.title"
 msgstr "Nested Loops"
 
 msgid "chapters.statistikk_og_simulering.title"
-msgstr "Statistikk Og Simulering"
+msgstr "Statistikk og simulering"
 
 msgid "chapters.string_basics.title"
 msgstr "String Basics"
@@ -45637,7 +45637,9 @@ msgstr "Husk å øke `antall` med `1` for hvert kast inni løkken."
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_til_sekser
 msgid "pages.TilfeldigeTallMedRandom.steps.kast_til_sekser.hints.5.text"
-msgstr "Når løkken er ferdig (fordi `terning` ble `6`), returnerer du `antall`."
+msgstr ""
+"Når du har fått en sekser og løkken er ferdig, returnerer du `antall` etter løkken. Med `while True:` må du øke "
+"`antall` før `break`, ellers blir sekseren ikke talt med."
 
 #. https://futurecoder.io/course/#TilfeldigeTallMedRandom
 #. 
