@@ -186,7 +186,7 @@ Gemini kan starte på manus 14 med en gang, siden malen har et eget eksempel. Ma
 
 ## Rekkefølge og milepæler
 
-Status: milepæl 1, 2 og 3 er ferdige og publisert. Kapittel 13, 14 og 18 ligger i `core/chapters/`. Neste kapittel er 19 (Statistikk og simulering).
+Status: milepæl 1, 2 og 3 er ferdige og publisert. Kapittel 13, 14, 18 og 19 ligger i `core/chapters/`. Milepæl 5 er ferdig. Neste kapittel er 15 (Tekst og tall fra brukeren).
 
 **Endring i arbeidsdelingen:** Gemini er ikke lenger med. Claude skriver resten av kapitlene alene, direkte som kapittelfiler, uten manus. Bruk kapittel 14 og klassen `Oving` i `core/text.py` som mønster, og følg reglene i `plan/manus/MAL.md` (frø for tilfeldige tall, import under gitte variabler, ingen uendelige løkker i typiske feil).
 
@@ -196,6 +196,12 @@ Erfaringer fra kapittel 18:
 * Innholdsfortegnelsen henter kapittelnummeret fra filnavnet (`c18_...` gir 18), så numrene stemmer selv om 15 til 17 mangler.
 * Gale fasiter i typiske feil må ikke gi overløp eller unntak for testverdiene, for eksempel Newton-steg med feil parenteser.
 * Et `VerbatimStep` med bare én linje kjøres som i skallet og skriver ut `None` i tillegg. Bruk minst to linjer.
+
+Erfaringer fra kapittel 19:
+
+* Sammenlign aldri ordbøker i testene. Utskriften avhenger av rekkefølgen nøklene ble lagt inn i.
+* Renteoppgaver kan runde ulikt med løkke og med potens (`1157.625`). Be om én multiplikasjon per år, eller unngå avrunding på grensen.
+* Oppgaver med frø må si nøyaktig hvilke kall eleven skal gjøre og i hvilken rekkefølge (for eksempel `x` før `y`).
 
 | Milepæl | Innhold | Hvorfor i denne rekkefølgen |
 | --- | --- | --- |

@@ -38,6 +38,9 @@ msgstr "Moduler og tilfeldige tall"
 msgid "chapters.nested_loops.title"
 msgstr "Nested Loops"
 
+msgid "chapters.statistikk_og_simulering.title"
+msgstr "Statistikk Og Simulering"
+
 msgid "chapters.string_basics.title"
 msgstr "String Basics"
 
@@ -1762,6 +1765,19 @@ msgstr "\"how are you\""
 msgid "code_bits.\"invoice.pdf\""
 msgstr "\"invoice.pdf\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.telle_med_ordbok
+#. 
+#. svar = ["ja", "nei", "ja", "ja"]
+#. antall = {}
+#. for valg in svar:
+#.     if valg in antall:
+#.         antall[valg] = antall[valg] + 1
+#.     else:
+#.         antall[valg] = 1
+#. print(antall)
+msgid "code_bits.\"ja\""
+msgstr "\"ja\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.introduce_f_strings
 #. 
 #. name = "Alice"
@@ -1786,6 +1802,19 @@ msgstr "\"lunch\""
 #.     assert_equal(surround("the same", "="), "=the same=")
 msgid "code_bits.\"more\""
 msgstr "\"more\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.telle_med_ordbok
+#. 
+#. svar = ["ja", "nei", "ja", "ja"]
+#. antall = {}
+#. for valg in svar:
+#.     if valg in antall:
+#.         antall[valg] = antall[valg] + 1
+#.     else:
+#.         antall[valg] = 1
+#. print(antall)
+msgid "code_bits.\"nei\""
+msgstr "\"nei\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.surround_exercise.text
 #. 
@@ -5483,6 +5512,47 @@ msgstr "__program_indented__"
 msgid "code_bits.a1"
 msgstr "a1"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.doblingstid
+#. 
+#. rente = 5
+#. belop = 1000
+#. aar = 0
+#. while belop < 2000:
+#.     belop = belop * (1 + rente / 100)
+#.     aar = aar + 1
+#. print(aar)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.renteeksempel
+#. 
+#. belop = 1000
+#. for aar in range(1, 4):
+#.     belop = belop * 1.05
+#.     print(aar, round(belop, 2))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.rentetabell
+#. 
+#. belop = 1000
+#. rente = 5
+#. aar = 3
+#. faktor = 1 + rente / 100
+#. for i in range(1, aar + 1):
+#.     belop = belop * faktor
+#.     print(i, round(belop, 2))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.rentetabell.text
+#. 
+#.     belop = 1000
+#.     rente = 5
+#.     aar = 3
+msgid "code_bits.aar"
+msgstr "aar"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.introducing_assert_equal.text
 #. 
 #.     def assert_equal(actual, expected):
@@ -5650,6 +5720,34 @@ msgstr "all_equal2"
 msgid "code_bits.all_numbers"
 msgstr "all_numbers"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.andel_kron
+#. 
+#. import random
+#. 
+#. def andel_kron(antall):
+#.     kron = 0
+#.     for _ in range(antall):
+#.         if random.random() < 0.5:
+#.             kron = kron + 1
+#.     return round(kron / antall, 3)
+msgid "code_bits.andel_kron"
+msgstr "andel_kron"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.sum_sju
+#. 
+#. import random
+#. 
+#. def andel_sju(antall):
+#.     sju = 0
+#.     for _ in range(antall):
+#.         terning1 = random.randint(1, 6)
+#.         terning2 = random.randint(1, 6)
+#.         if terning1 + terning2 == 7:
+#.             sju = sju + 1
+#.     return round(sju / antall, 3)
+msgid "code_bits.andel_sju"
+msgstr "andel_sju"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.fast_fro
 #. 
 #. import random
@@ -5662,6 +5760,94 @@ msgstr "all_numbers"
 msgid "code_bits.andre"
 msgstr "andre"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.anslag_pi
+#. 
+#. import random
+#. 
+#. def anslag_pi(antall):
+#.     inne = 0
+#.     for _ in range(antall):
+#.         x = random.random()
+#.         y = random.random()
+#.         if x ** 2 + y ** 2 <= 1:
+#.             inne = inne + 1
+#.     return round(4 * inne / antall, 3)
+msgid "code_bits.anslag_pi"
+msgstr "anslag_pi"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.anslag_pi
+#. 
+#. import random
+#. 
+#. def anslag_pi(antall):
+#.     inne = 0
+#.     for _ in range(antall):
+#.         x = random.random()
+#.         y = random.random()
+#.         if x ** 2 + y ** 2 <= 1:
+#.             inne = inne + 1
+#.     return round(4 * inne / antall, 3)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.konvergens
+#. 
+#. import random
+#. 
+#. random.seed(7)
+#. for antall in [100, 1000, 10000, 100000]:
+#.     inne = 0
+#.     for _ in range(antall):
+#.         x = random.random()
+#.         y = random.random()
+#.         if x ** 2 + y ** 2 <= 1:
+#.             inne = inne + 1
+#.     print(antall, round(4 * inne / antall, 4))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.andel_kron
+#. 
+#. import random
+#. 
+#. def andel_kron(antall):
+#.     kron = 0
+#.     for _ in range(antall):
+#.         if random.random() < 0.5:
+#.             kron = kron + 1
+#.     return round(kron / antall, 3)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.store_talls_lov
+#. 
+#. import random
+#. 
+#. random.seed(3)
+#. for antall in [10, 100, 1000, 10000]:
+#.     seksere = 0
+#.     for _ in range(antall):
+#.         if random.randint(1, 6) == 6:
+#.             seksere = seksere + 1
+#.     print(antall, round(seksere / antall, 3))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.sum_sju
+#. 
+#. import random
+#. 
+#. def andel_sju(antall):
+#.     sju = 0
+#.     for _ in range(antall):
+#.         terning1 = random.randint(1, 6)
+#.         terning2 = random.randint(1, 6)
+#.         if terning1 + terning2 == 7:
+#.             sju = sju + 1
+#.     return round(sju / antall, 3)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_terninger
 #. 
 #. import random
@@ -5717,6 +5903,38 @@ msgstr "andre"
 #. 
 #.     priser = [20, 35, 10]
 #.     antall = [2, 1, 3]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.telle_med_ordbok
+#. 
+#. svar = ["ja", "nei", "ja", "ja"]
+#. antall = {}
+#. for valg in svar:
+#.     if valg in antall:
+#.         antall[valg] = antall[valg] + 1
+#.     else:
+#.         antall[valg] = 1
+#. print(antall)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.typetall
+#. 
+#. def typetall(tall):
+#.     antall = {}
+#.     for verdi in tall:
+#.         if verdi in antall:
+#.             antall[verdi] = antall[verdi] + 1
+#.         else:
+#.             antall[verdi] = 1
+#.     beste = None
+#.     flest = 0
+#.     for verdi in antall:
+#.         if antall[verdi] > flest:
+#.             flest = antall[verdi]
+#.             beste = verdi
+#.     return beste
 msgid "code_bits.antall"
 msgstr "antall"
 
@@ -6445,6 +6663,47 @@ msgstr "assert_equal"
 msgid "code_bits.begrens"
 msgstr "begrens"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.doblingstid
+#. 
+#. rente = 5
+#. belop = 1000
+#. aar = 0
+#. while belop < 2000:
+#.     belop = belop * (1 + rente / 100)
+#.     aar = aar + 1
+#. print(aar)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.renteeksempel
+#. 
+#. belop = 1000
+#. for aar in range(1, 4):
+#.     belop = belop * 1.05
+#.     print(aar, round(belop, 2))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.rentetabell
+#. 
+#. belop = 1000
+#. rente = 5
+#. aar = 3
+#. faktor = 1 + rente / 100
+#. for i in range(1, aar + 1):
+#.     belop = belop * faktor
+#.     print(i, round(belop, 2))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.rentetabell.text
+#. 
+#.     belop = 1000
+#.     rente = 5
+#.     aar = 3
+msgid "code_bits.belop"
+msgstr "belop"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
 #. 
 #. def naermest_maal(gjetninger, maal):
@@ -6452,6 +6711,25 @@ msgstr "begrens"
 #.     for gjetning in gjetninger:
 #.         if abs(gjetning - maal) < abs(beste - maal):
 #.             beste = gjetning
+#.     return beste
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.typetall
+#. 
+#. def typetall(tall):
+#.     antall = {}
+#.     for verdi in tall:
+#.         if verdi in antall:
+#.             antall[verdi] = antall[verdi] + 1
+#.         else:
+#.             antall[verdi] = 1
+#.     beste = None
+#.     flest = 0
+#.     for verdi in antall:
+#.         if antall[verdi] > flest:
+#.             flest = antall[verdi]
+#.             beste = verdi
 #.     return beste
 msgid "code_bits.beste"
 msgstr "beste"
@@ -8933,6 +9211,35 @@ msgstr "consonants"
 msgid "code_bits.cube"
 msgstr "cube"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.logistisk_vekst
+#. 
+#. elever = 500
+#. dager = 10
+#. smittet = 1
+#. for _ in range(dager):
+#.     smittet = smittet + 0.5 * smittet * (1 - smittet / elever)
+#. print(round(smittet))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.logistisk_vekst.text
+#. 
+#.     elever = 500
+#.     dager = 10
+msgid "code_bits.dager"
+msgstr "dager"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.statistics_modul
+#. 
+#. import statistics
+#. 
+#. data = [4, 8, 6, 5, 3, 7]
+#. print(statistics.mean(data))
+#. print(statistics.median(data))
+#. print(round(statistics.pstdev(data), 2))
+msgid "code_bits.data"
+msgstr "data"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SummerOgFolger.steps.delsum
 #. 
 #. def delsum(n):
@@ -9797,6 +10104,33 @@ msgstr "elev"
 #. elever = ["Nora", "Emil", "Sara", "Lukas"]
 #. valgt = random.choice(elever)
 #. print(valgt)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.logistisk_vekst
+#. 
+#. elever = 500
+#. dager = 10
+#. smittet = 1
+#. for _ in range(dager):
+#.     smittet = smittet + 0.5 * smittet * (1 - smittet / elever)
+#. print(round(smittet))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.logistisk_vekst.text
+#. 
+#.     elever = 500
+#.     dager = 10
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.smittemodell
+#. 
+#. elever = 500
+#. smittet = 1
+#. smittet = smittet + 0.5 * smittet * (1 - smittet / elever)
+#. print(smittet)
 msgid "code_bits.elever"
 msgstr "elever"
 
@@ -11343,6 +11677,18 @@ msgstr "f'{player} to play:'"
 msgid "code_bits.f'{player} wins!'"
 msgstr "f'{player} wins!'"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.rentetabell
+#. 
+#. belop = 1000
+#. rente = 5
+#. aar = 3
+#. faktor = 1 + rente / 100
+#. for i in range(1, aar + 1):
+#.     belop = belop * faktor
+#.     print(i, round(belop, 2))
+msgid "code_bits.faktor"
+msgstr "faktor"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.NumeriskDerivasjon.steps.fart_fritt_fall
 #. 
 #. def fart(t):
@@ -11565,6 +11911,25 @@ msgstr "first"
 #.     return "\n".join(joined_rows)
 msgid "code_bits.first_row"
 msgstr "first_row"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.typetall
+#. 
+#. def typetall(tall):
+#.     antall = {}
+#.     for verdi in tall:
+#.         if verdi in antall:
+#.             antall[verdi] = antall[verdi] + 1
+#.         else:
+#.             antall[verdi] = 1
+#.     beste = None
+#.     flest = 0
+#.     for verdi in antall:
+#.         if antall[verdi] > flest:
+#.             flest = antall[verdi]
+#.             beste = verdi
+#.     return beste
+msgid "code_bits.flest"
+msgstr "flest"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SummerOgFolger.steps.aritmetisk_folge
 #. 
@@ -12175,6 +12540,13 @@ msgstr "game_board"
 msgid "code_bits.german"
 msgstr "german"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.gjennomsnitt
+#. 
+#. def gjennomsnitt(tall):
+#.     return round(sum(tall) / len(tall), 2)
+msgid "code_bits.gjennomsnitt"
+msgstr "gjennomsnitt"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
 #. 
 #. def naermest_maal(gjetninger, maal):
@@ -12483,6 +12855,37 @@ msgstr "index"
 #. print(indices[3])
 msgid "code_bits.indices"
 msgstr "indices"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.anslag_pi
+#. 
+#. import random
+#. 
+#. def anslag_pi(antall):
+#.     inne = 0
+#.     for _ in range(antall):
+#.         x = random.random()
+#.         y = random.random()
+#.         if x ** 2 + y ** 2 <= 1:
+#.             inne = inne + 1
+#.     return round(4 * inne / antall, 3)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.konvergens
+#. 
+#. import random
+#. 
+#. random.seed(7)
+#. for antall in [100, 1000, 10000, 100000]:
+#.     inne = 0
+#.     for _ in range(antall):
+#.         x = random.random()
+#.         y = random.random()
+#.         if x ** 2 + y ** 2 <= 1:
+#.             inne = inne + 1
+#.     print(antall, round(4 * inne / antall, 4))
+msgid "code_bits.inne"
+msgstr "inne"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.negative_index_concatenation_exercise.text
 #. 
@@ -13013,6 +13416,13 @@ msgstr "joined_row"
 msgid "code_bits.joined_rows"
 msgstr "joined_rows"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.gjennomsnitt_eksempel
+#. 
+#. karakterer = [4, 5, 3, 6, 4]
+#. print(sum(karakterer) / len(karakterer))
+msgid "code_bits.karakterer"
+msgstr "karakterer"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_terninger
 #. 
 #. import random
@@ -13126,6 +13536,19 @@ msgstr "kopi"
 #. print(kort)
 msgid "code_bits.kort"
 msgstr "kort"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.andel_kron
+#. 
+#. import random
+#. 
+#. def andel_kron(antall):
+#.     kron = 0
+#.     for _ in range(antall):
+#.         if random.random() < 0.5:
+#.             kron = kron + 1
+#.     return round(kron / antall, 3)
+msgid "code_bits.kron"
+msgstr "kron"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.NewtonsMetode.steps.kvadratrot
 #. 
@@ -14306,6 +14729,19 @@ msgstr "make_english_to_german"
 #. 
 #. h = 0.001
 #. print(round((f(a + h) - f(a - h)) / (2 * h), 4))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
+#. 
+#. import math
+#. 
+#. def standardavvik(tall):
+#.     snitt = sum(tall) / len(tall)
+#.     summen = 0
+#.     for x in tall:
+#.         summen = summen + (x - snitt) ** 2
+#.     return round(math.sqrt(summen / len(tall)), 2)
 msgid "code_bits.math"
 msgstr "math"
 
@@ -14332,6 +14768,19 @@ msgstr "math"
 #.     print(name + " went to " + meal + " with " + friend + '.')
 msgid "code_bits.meal"
 msgstr "meal"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.median
+#. 
+#. def median(tall):
+#.     sortert = sorted(tall)
+#.     n = len(sortert)
+#.     midt = n // 2
+#.     if n % 2 == 0:
+#.         return (sortert[midt - 1] + sortert[midt]) / 2
+#.     else:
+#.         return sortert[midt]
+msgid "code_bits.median"
+msgstr "median"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv
 #. 
@@ -14376,6 +14825,19 @@ msgstr "mengde"
 #.         )
 msgid "code_bits.middle"
 msgstr "middle"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.median
+#. 
+#. def median(tall):
+#.     sortert = sorted(tall)
+#.     n = len(sortert)
+#.     midt = n // 2
+#.     if n % 2 == 0:
+#.         return (sortert[midt - 1] + sortert[midt]) / 2
+#.     else:
+#.         return sortert[midt]
+msgid "code_bits.midt"
+msgstr "midt"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
 #. 
@@ -17988,6 +18450,99 @@ msgstr "radius"
 msgid "code_bits.randint"
 msgstr "randint"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.anslag_pi
+#. 
+#. import random
+#. 
+#. def anslag_pi(antall):
+#.     inne = 0
+#.     for _ in range(antall):
+#.         x = random.random()
+#.         y = random.random()
+#.         if x ** 2 + y ** 2 <= 1:
+#.             inne = inne + 1
+#.     return round(4 * inne / antall, 3)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.konvergens
+#. 
+#. import random
+#. 
+#. random.seed(7)
+#. for antall in [100, 1000, 10000, 100000]:
+#.     inne = 0
+#.     for _ in range(antall):
+#.         x = random.random()
+#.         y = random.random()
+#.         if x ** 2 + y ** 2 <= 1:
+#.             inne = inne + 1
+#.     print(antall, round(4 * inne / antall, 4))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.tilfeldig_punkt
+#. 
+#. import random
+#. 
+#. x = random.random()
+#. y = random.random()
+#. print(x, y)
+#. print(x ** 2 + y ** 2 <= 1)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.andel_kron
+#. 
+#. import random
+#. 
+#. def andel_kron(antall):
+#.     kron = 0
+#.     for _ in range(antall):
+#.         if random.random() < 0.5:
+#.             kron = kron + 1
+#.     return round(kron / antall, 3)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.random_random
+#. 
+#. import random
+#. 
+#. print(random.random())
+#. print(random.random())
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.store_talls_lov
+#. 
+#. import random
+#. 
+#. random.seed(3)
+#. for antall in [10, 100, 1000, 10000]:
+#.     seksere = 0
+#.     for _ in range(antall):
+#.         if random.randint(1, 6) == 6:
+#.             seksere = seksere + 1
+#.     print(antall, round(seksere / antall, 3))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.sum_sju
+#. 
+#. import random
+#. 
+#. def andel_sju(antall):
+#.     sju = 0
+#.     for _ in range(antall):
+#.         terning1 = random.randint(1, 6)
+#.         terning2 = random.randint(1, 6)
+#.         if terning1 + terning2 == 7:
+#.             sju = sju + 1
+#.     return round(sju / antall, 3)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.fast_fro
 #. 
 #. import random
@@ -18113,6 +18668,44 @@ msgstr "randint"
 #. print(valgt)
 msgid "code_bits.random"
 msgstr "random"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.doblingstid
+#. 
+#. rente = 5
+#. belop = 1000
+#. aar = 0
+#. while belop < 2000:
+#.     belop = belop * (1 + rente / 100)
+#.     aar = aar + 1
+#. print(aar)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.doblingstid.text
+#. 
+#.     rente = 5
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.rentetabell
+#. 
+#. belop = 1000
+#. rente = 5
+#. aar = 3
+#. faktor = 1 + rente / 100
+#. for i in range(1, aar + 1):
+#.     belop = belop * faktor
+#.     print(i, round(belop, 2))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.rentetabell.text
+#. 
+#.     belop = 1000
+#.     rente = 5
+#.     aar = 3
+msgid "code_bits.rente"
+msgstr "rente"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.cleanup_shopping_cart
 #. 
@@ -19195,6 +19788,20 @@ msgstr "rows"
 msgid "code_bits.say_hello"
 msgstr "say_hello"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.store_talls_lov
+#. 
+#. import random
+#. 
+#. random.seed(3)
+#. for antall in [10, 100, 1000, 10000]:
+#.     seksere = 0
+#.     for _ in range(antall):
+#.         if random.randint(1, 6) == 6:
+#.             seksere = seksere + 1
+#.     print(antall, round(seksere / antall, 3))
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.tell_seksere
 #. 
 #. import random
@@ -19764,6 +20371,21 @@ msgstr "sirkel_omkrets"
 msgid "code_bits.size"
 msgstr "size"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.sum_sju
+#. 
+#. import random
+#. 
+#. def andel_sju(antall):
+#.     sju = 0
+#.     for _ in range(antall):
+#.         terning1 = random.randint(1, 6)
+#.         terning2 = random.randint(1, 6)
+#.         if terning1 + terning2 == 7:
+#.             sju = sju + 1
+#.     return round(sju / antall, 3)
+msgid "code_bits.sju"
+msgstr "sju"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
 #. 
 #. import random
@@ -19833,6 +20455,39 @@ msgstr "slutt"
 msgid "code_bits.small_numbers"
 msgstr "small_numbers"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.logistisk_vekst
+#. 
+#. elever = 500
+#. dager = 10
+#. smittet = 1
+#. for _ in range(dager):
+#.     smittet = smittet + 0.5 * smittet * (1 - smittet / elever)
+#. print(round(smittet))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.smittemodell
+#. 
+#. elever = 500
+#. smittet = 1
+#. smittet = smittet + 0.5 * smittet * (1 - smittet / elever)
+#. print(smittet)
+msgid "code_bits.smittet"
+msgstr "smittet"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
+#. 
+#. import math
+#. 
+#. def standardavvik(tall):
+#.     snitt = sum(tall) / len(tall)
+#.     summen = 0
+#.     for x in tall:
+#.         summen = summen + (x - snitt) ** 2
+#.     return round(math.sqrt(summen / len(tall)), 2)
+msgid "code_bits.snitt"
+msgstr "snitt"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingNewLists.steps.filter_numbers.text
 #. 
 #.     some_list += [element]
@@ -19893,6 +20548,27 @@ msgstr "small_numbers"
 msgid "code_bits.some_list"
 msgstr "some_list"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.median
+#. 
+#. def median(tall):
+#.     sortert = sorted(tall)
+#.     n = len(sortert)
+#.     midt = n // 2
+#.     if n % 2 == 0:
+#.         return (sortert[midt - 1] + sortert[midt]) / 2
+#.     else:
+#.         return sortert[midt]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.midterste_element
+#. 
+#. tall = [9, 1, 3, 7, 5]
+#. sortert = sorted(tall)
+#. print(sortert[len(sortert) // 2])
+msgid "code_bits.sortert"
+msgstr "sortert"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStringsExercises.steps.diagonal_name_bonus_challenge
 #. 
 #. name = 'World'
@@ -19933,6 +20609,19 @@ msgstr "spaces"
 #. print(sqrt(16))
 msgid "code_bits.sqrt"
 msgstr "sqrt"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
+#. 
+#. import math
+#. 
+#. def standardavvik(tall):
+#.     snitt = sum(tall) / len(tall)
+#.     summen = 0
+#.     for x in tall:
+#.         summen = summen + (x - snitt) ** 2
+#.     return round(math.sqrt(summen / len(tall)), 2)
+msgid "code_bits.standardavvik"
+msgstr "standardavvik"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Halveringsmetoden.steps.fortegnsskifte
 #. 
@@ -19988,6 +20677,17 @@ msgstr "sqrt"
 #.     slutt = 4
 msgid "code_bits.start"
 msgstr "start"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.statistics_modul
+#. 
+#. import statistics
+#. 
+#. data = [4, 8, 6, 5, 3, 7]
+#. print(statistics.mean(data))
+#. print(statistics.median(data))
+#. print(round(statistics.pstdev(data), 2))
+msgid "code_bits.statistics"
+msgstr "statistics"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.double_subscripting.text
 #. 
@@ -20818,6 +21518,19 @@ msgstr "sum_kvadrater"
 #. for k in range(1, 6):
 #.     summen = summen + k
 #. print(summen)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
+#. 
+#. import math
+#. 
+#. def standardavvik(tall):
+#.     snitt = sum(tall) / len(tall)
+#.     summen = 0
+#.     for x in tall:
+#.         summen = summen + (x - snitt) ** 2
+#.     return round(math.sqrt(summen / len(tall)), 2)
 msgid "code_bits.summen"
 msgstr "summen"
 
@@ -20905,6 +21618,19 @@ msgstr "surround"
 #.     print('Feil, prøv igjen:')
 #.     svar = input()
 #. print('Velkommen inn!')
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.telle_med_ordbok
+#. 
+#. svar = ["ja", "nei", "ja", "ja"]
+#. antall = {}
+#. for valg in svar:
+#.     if valg in antall:
+#.         antall[valg] = antall[valg] + 1
+#.     else:
+#.         antall[valg] = 1
+#. print(antall)
 msgid "code_bits.svar"
 msgstr "svar"
 
@@ -20999,6 +21725,34 @@ msgstr "swap_keys_values"
 #. 
 #. ------
 #. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.gjennomsnitt
+#. 
+#. def gjennomsnitt(tall):
+#.     return round(sum(tall) / len(tall), 2)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.median
+#. 
+#. def median(tall):
+#.     sortert = sorted(tall)
+#.     n = len(sortert)
+#.     midt = n // 2
+#.     if n % 2 == 0:
+#.         return (sortert[midt - 1] + sortert[midt]) / 2
+#.     else:
+#.         return sortert[midt]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.midterste_element
+#. 
+#. tall = [9, 1, 3, 7, 5]
+#. sortert = sorted(tall)
+#. print(sortert[len(sortert) // 2])
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SummerOgFolger.steps.innebygd_sum
 #. 
 #. tall = range(1, 101)
@@ -21013,6 +21767,38 @@ msgstr "swap_keys_values"
 #. tall = [1, 2, 3, 4]
 #. resultat = random.shuffle(tall)
 #. print(resultat)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
+#. 
+#. import math
+#. 
+#. def standardavvik(tall):
+#.     snitt = sum(tall) / len(tall)
+#.     summen = 0
+#.     for x in tall:
+#.         summen = summen + (x - snitt) ** 2
+#.     return round(math.sqrt(summen / len(tall)), 2)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.typetall
+#. 
+#. def typetall(tall):
+#.     antall = {}
+#.     for verdi in tall:
+#.         if verdi in antall:
+#.             antall[verdi] = antall[verdi] + 1
+#.         else:
+#.             antall[verdi] = 1
+#.     beste = None
+#.     flest = 0
+#.     for verdi in antall:
+#.         if antall[verdi] > flest:
+#.             flest = antall[verdi]
+#.             beste = verdi
+#.     return beste
 msgid "code_bits.tall"
 msgstr "tall"
 
@@ -21105,6 +21891,36 @@ msgstr "temperaturer"
 #.     return antall
 msgid "code_bits.terning"
 msgstr "terning"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.sum_sju
+#. 
+#. import random
+#. 
+#. def andel_sju(antall):
+#.     sju = 0
+#.     for _ in range(antall):
+#.         terning1 = random.randint(1, 6)
+#.         terning2 = random.randint(1, 6)
+#.         if terning1 + terning2 == 7:
+#.             sju = sju + 1
+#.     return round(sju / antall, 3)
+msgid "code_bits.terning1"
+msgstr "terning1"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.sum_sju
+#. 
+#. import random
+#. 
+#. def andel_sju(antall):
+#.     sju = 0
+#.     for _ in range(antall):
+#.         terning1 = random.randint(1, 6)
+#.         terning2 = random.randint(1, 6)
+#.         if terning1 + terning2 == 7:
+#.             sju = sju + 1
+#.     return round(sju / antall, 3)
+msgid "code_bits.terning2"
+msgstr "terning2"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.text
 #. 
@@ -21735,6 +22551,25 @@ msgstr "trekk_gruppe"
 msgid "code_bits.twice"
 msgstr "twice"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.typetall
+#. 
+#. def typetall(tall):
+#.     antall = {}
+#.     for verdi in tall:
+#.         if verdi in antall:
+#.             antall[verdi] = antall[verdi] + 1
+#.         else:
+#.             antall[verdi] = 1
+#.     beste = None
+#.     flest = 0
+#.     for verdi in antall:
+#.         if antall[verdi] > flest:
+#.             flest = antall[verdi]
+#.             beste = verdi
+#.     return beste
+msgid "code_bits.typetall"
+msgstr "typetall"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.capitalise
 #. 
 #. sentence = 'HELLO THERE'
@@ -21769,6 +22604,19 @@ msgstr "twice"
 #. print(new_sentence)
 msgid "code_bits.upper"
 msgstr "upper"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.telle_med_ordbok
+#. 
+#. svar = ["ja", "nei", "ja", "ja"]
+#. antall = {}
+#. for valg in svar:
+#.     if valg in antall:
+#.         antall[valg] = antall[valg] + 1
+#.     else:
+#.         antall[valg] = 1
+#. print(antall)
+msgid "code_bits.valg"
+msgstr "valg"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element
 #. 
@@ -21865,6 +22713,25 @@ msgstr "variasjonsbredde"
 #. 
 #. def begrens(verdi, nedre, ovre):
 #.     return min(max(verdi, nedre), ovre)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.typetall
+#. 
+#. def typetall(tall):
+#.     antall = {}
+#.     for verdi in tall:
+#.         if verdi in antall:
+#.             antall[verdi] = antall[verdi] + 1
+#.         else:
+#.             antall[verdi] = 1
+#.     beste = None
+#.     flest = 0
+#.     for verdi in antall:
+#.         if antall[verdi] > flest:
+#.             flest = antall[verdi]
+#.             beste = verdi
+#.     return beste
 msgid "code_bits.verdi"
 msgstr "verdi"
 
@@ -33450,6 +34317,88 @@ msgstr ""
 msgid "pages.ModifyingWhileIterating.title"
 msgstr "Modifying While Iterating"
 
+#. https://futurecoder.io/course/#MonteCarloPi
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.anslag_pi
+msgid "pages.MonteCarloPi.steps.anslag_pi.hints.0.text"
+msgstr "Lag en teller `inne = 0` før løkken."
+
+#. https://futurecoder.io/course/#MonteCarloPi
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.anslag_pi
+msgid "pages.MonteCarloPi.steps.anslag_pi.hints.1.text"
+msgstr "For hvert punkt trekker du `x = random.random()` og deretter `y = random.random()`."
+
+#. https://futurecoder.io/course/#MonteCarloPi
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.anslag_pi
+msgid "pages.MonteCarloPi.steps.anslag_pi.hints.2.text"
+msgstr "Hvis `x ** 2 + y ** 2 <= 1`, øker du `inne` med 1."
+
+#. https://futurecoder.io/course/#MonteCarloPi
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.anslag_pi
+msgid "pages.MonteCarloPi.steps.anslag_pi.hints.3.text"
+msgstr "Andelen inne er `inne / antall`."
+
+#. https://futurecoder.io/course/#MonteCarloPi
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.anslag_pi
+msgid "pages.MonteCarloPi.steps.anslag_pi.hints.4.text"
+msgstr "Returner `round(4 * inne / antall, 3)`."
+
+#. https://futurecoder.io/course/#MonteCarloPi
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.anslag_pi
+msgid "pages.MonteCarloPi.steps.anslag_pi.messages.glemt_fire.text"
+msgstr "Andelen er et anslag for `π/4`. Gang med `4` for å få et anslag for π."
+
+#. https://futurecoder.io/course/#MonteCarloPi
+msgid "pages.MonteCarloPi.steps.anslag_pi.requirements"
+msgstr ""
+"Funksjonen `anslag_pi(antall)` skal trekke `antall` punkter med `random.random()` (først `x`, så `y`) og *returnere* 4"
+" ganger andelen med `x ** 2 + y ** 2 <= 1`, rundet av til tre desimaler."
+
+#. https://futurecoder.io/course/#MonteCarloPi
+msgid "pages.MonteCarloPi.steps.anslag_pi.text"
+msgstr ""
+"Andelen punkter inni kvartsirkelen er omtrent `π/4`. Ganger vi andelen med `4`, får vi et anslag for π.\n"
+"\n"
+"Skriv en funksjon `anslag_pi(antall)` som trekker `antall` tilfeldige punkter og returnerer `4` ganger andelen som havner inni kvartsirkelen, rundet av til tre desimaler.\n"
+"\n"
+"Trekk `x` først og deretter `y`, begge med `random.random()`. Ikke kall `random.seed` selv."
+
+#. https://futurecoder.io/course/#MonteCarloPi
+msgid "pages.MonteCarloPi.steps.final_text.text"
+msgstr ""
+"Anslaget blir bedre med flere punkter, men sakte. For å få én desimal til riktig må du omtrent gange antallet punkter med 100.\n"
+"\n"
+"Metoden kalles *Monte Carlo-metoden*, etter kasinoet i Monaco. Den brukes i fysikk, økonomi og værvarsling, der det finnes for mange muligheter til å regne ut alt nøyaktig.\n"
+"\n"
+"På den siste siden lager vi modeller for vekst."
+
+#. https://futurecoder.io/course/#MonteCarloPi
+msgid "pages.MonteCarloPi.steps.konvergens.text"
+msgstr ""
+"Hvor mange punkter trengs for et godt anslag? Kjør programmet og sammenlign med `math.pi = 3.14159...`:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#MonteCarloPi
+msgid "pages.MonteCarloPi.steps.tilfeldig_punkt.text"
+msgstr ""
+"Tenk deg et kvadrat med sider `1`, og en kvartsirkel med radius `1` inni kvadratet, med sentrum i hjørnet `(0, 0)`.\n"
+"\n"
+"Kvadratet har areal `1`, og kvartsirkelen har areal `π/4`. Hvis vi kaster mange tilfeldige punkter i kvadratet, vil derfor omtrent `π/4` av dem havne inni kvartsirkelen.\n"
+"\n"
+"Et punkt `(x, y)` ligger inni sirkelen når avstanden til sentrum er høyst `1`, altså når `x² + y² <= 1`. Kjør programmet noen ganger:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#MonteCarloPi
+msgid "pages.MonteCarloPi.title"
+msgstr "Et anslag for π"
+
 #. https://futurecoder.io/course/#MoreListFunctionsAndMethods
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MoreListFunctionsAndMethods.steps.average_exercise
@@ -35372,6 +36321,279 @@ msgstr ""
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 msgid "pages.ReturningValuesFromFunctions.title"
 msgstr "Returning Values From Functions"
+
+#. https://futurecoder.io/course/#Sentralmaal
+msgid "pages.Sentralmaal.steps.final_text.text"
+msgstr ""
+"Bra! Gjennomsnitt og median er to *sentralmål*. De sier noe om hvor midten av dataene ligger.\n"
+"\n"
+"Prøv selv i skallet: hva er gjennomsnittet og medianen av `[1, 2, 3, 4, 100]`? Hvilket av dem beskriver de fleste tallene best?\n"
+"\n"
+"På neste side finner vi typetallet og ser på hvor mye tallene sprer seg."
+
+#. https://futurecoder.io/course/#Sentralmaal
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.gjennomsnitt
+msgid "pages.Sentralmaal.steps.gjennomsnitt.hints.0.text"
+msgstr "Summen av tallene finner du med `sum(tall)`."
+
+#. https://futurecoder.io/course/#Sentralmaal
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.gjennomsnitt
+msgid "pages.Sentralmaal.steps.gjennomsnitt.hints.1.text"
+msgstr "Antall tall finner du med `len(tall)`."
+
+#. https://futurecoder.io/course/#Sentralmaal
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.gjennomsnitt
+msgid "pages.Sentralmaal.steps.gjennomsnitt.hints.2.text"
+msgstr "Del summen på antallet."
+
+#. https://futurecoder.io/course/#Sentralmaal
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.gjennomsnitt
+msgid "pages.Sentralmaal.steps.gjennomsnitt.hints.3.text"
+msgstr "Rund av med `round(..., 2)` og returner svaret."
+
+#. https://futurecoder.io/course/#Sentralmaal
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.gjennomsnitt
+msgid "pages.Sentralmaal.steps.gjennomsnitt.messages.ikke_avrundet.text"
+msgstr "Husk å runde av svaret til to desimaler med `round(..., 2)`."
+
+#. https://futurecoder.io/course/#Sentralmaal
+msgid "pages.Sentralmaal.steps.gjennomsnitt.requirements"
+msgstr ""
+"Funksjonen `gjennomsnitt(tall)` skal *returnere* gjennomsnittet av tallene i listen, rundet av til to desimaler."
+
+#. https://futurecoder.io/course/#Sentralmaal
+msgid "pages.Sentralmaal.steps.gjennomsnitt.text"
+msgstr ""
+"Skriv en funksjon `gjennomsnitt(tall)` som tar imot en ikke-tom liste med tall og returnerer gjennomsnittet, rundet av til to desimaler.\n"
+"\n"
+"For eksempel skal `gjennomsnitt([2, 3, 3])` returnere `2.67`."
+
+#. https://futurecoder.io/course/#Sentralmaal
+msgid "pages.Sentralmaal.steps.gjennomsnitt_eksempel.text"
+msgstr ""
+"I statistikk beskriver vi et datasett med noen få tall. Det mest kjente er *gjennomsnittet*: summen av alle verdiene delt på antall verdier.\n"
+"\n"
+"Du kjenner allerede `sum`, og `len` gir antall elementer i en liste. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#Sentralmaal
+msgid "pages.Sentralmaal.steps.heltallsdivisjon.text"
+msgstr ""
+"Gjennomsnittet kan bli trukket mye opp eller ned av én ekstrem verdi. Derfor bruker vi ofte *medianen* i tillegg: den midterste verdien når tallene står i stigende rekkefølge.\n"
+"\n"
+"For å finne midten trenger vi et heltall vi kan bruke som indeks. Operatoren `//` deler og runder *ned* til et heltall. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#Sentralmaal
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.median
+msgid "pages.Sentralmaal.steps.median.hints.0.text"
+msgstr "Start med å sortere listen: `sortert = sorted(tall)`."
+
+#. https://futurecoder.io/course/#Sentralmaal
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.median
+msgid "pages.Sentralmaal.steps.median.hints.1.text"
+msgstr "Lagre `n = len(sortert)` og `midt = n // 2`."
+
+#. https://futurecoder.io/course/#Sentralmaal
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.median
+msgid "pages.Sentralmaal.steps.median.hints.2.text"
+msgstr "Hvis `n` er et oddetall, er medianen `sortert[midt]`."
+
+#. https://futurecoder.io/course/#Sentralmaal
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.median
+msgid "pages.Sentralmaal.steps.median.hints.3.text"
+msgstr "Med for eksempel seks tall er `midt = 3`. De to midterste tallene har da indeks `2` og `3`."
+
+#. https://futurecoder.io/course/#Sentralmaal
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.median
+msgid "pages.Sentralmaal.steps.median.hints.4.text"
+msgstr "De to midterste tallene er altså `sortert[midt - 1]` og `sortert[midt]`."
+
+#. https://futurecoder.io/course/#Sentralmaal
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.median
+msgid "pages.Sentralmaal.steps.median.hints.5.text"
+msgstr "Returner `(sortert[midt - 1] + sortert[midt]) / 2` når `n % 2 == 0`."
+
+#. https://futurecoder.io/course/#Sentralmaal
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.median
+msgid "pages.Sentralmaal.steps.median.messages.bare_ett_midttall.text"
+msgstr "Når antallet er et partall, skal medianen være gjennomsnittet av de *to* midterste tallene."
+
+#. https://futurecoder.io/course/#Sentralmaal
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.median
+msgid "pages.Sentralmaal.steps.median.messages.ikke_sortert.text"
+msgstr "Medianen er det midterste tallet etter at tallene er *sortert*. Bruk `sorted(tall)` først."
+
+#. https://futurecoder.io/course/#Sentralmaal
+msgid "pages.Sentralmaal.steps.median.requirements"
+msgstr "Funksjonen `median(tall)` skal *returnere* medianen av tallene i listen."
+
+#. https://futurecoder.io/course/#Sentralmaal
+msgid "pages.Sentralmaal.steps.median.text"
+msgstr ""
+"Skriv en funksjon `median(tall)` som returnerer medianen av en ikke-tom liste med tall.\n"
+"\n"
+"- Hvis antallet er *oddetall*, er medianen det midterste tallet i den sorterte listen.\n"
+"- Hvis antallet er *partall*, finnes det to midterste tall. Da er medianen gjennomsnittet av dem.\n"
+"\n"
+"For eksempel skal `median([9, 1, 3, 7, 5])` returnere `5`, og `median([4, 8, 6, 5, 3, 7])` skal returnere `5.5`. Den sorterte listen er `[3, 4, 5, 6, 7, 8]`, og de to midterste tallene er `5` og `6`.\n"
+"\n"
+"Du kan sjekke om et tall `n` er et partall med `n % 2 == 0`."
+
+#. https://futurecoder.io/course/#Sentralmaal
+msgid "pages.Sentralmaal.steps.midterste_element.text"
+msgstr ""
+"Med fem tall har de indeksene `0`, `1`, `2`, `3` og `4`. Midten er indeks `2`, som er nettopp `5 // 2`.\n"
+"\n"
+"Husk at `sorted` fra kapittel 6 gir en ny liste i stigende rekkefølge. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#Sentralmaal
+msgid "pages.Sentralmaal.title"
+msgstr "Gjennomsnitt og median"
+
+#. https://futurecoder.io/course/#Simulering
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.andel_kron
+msgid "pages.Simulering.steps.andel_kron.hints.0.text"
+msgstr "Lag en teller `kron = 0` før løkken."
+
+#. https://futurecoder.io/course/#Simulering
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.andel_kron
+msgid "pages.Simulering.steps.andel_kron.hints.1.text"
+msgstr "Bruk `for _ in range(antall):` for å kaste `antall` ganger."
+
+#. https://futurecoder.io/course/#Simulering
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.andel_kron
+msgid "pages.Simulering.steps.andel_kron.hints.2.text"
+msgstr "Inni løkken øker du `kron` med 1 hvis `random.random() < 0.5`."
+
+#. https://futurecoder.io/course/#Simulering
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.andel_kron
+msgid "pages.Simulering.steps.andel_kron.hints.3.text"
+msgstr "Andelen er antall kron delt på antall kast: `kron / antall`."
+
+#. https://futurecoder.io/course/#Simulering
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.andel_kron
+msgid "pages.Simulering.steps.andel_kron.hints.4.text"
+msgstr "Returner `round(kron / antall, 3)`."
+
+#. https://futurecoder.io/course/#Simulering
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.andel_kron
+msgid "pages.Simulering.steps.andel_kron.messages.returnerer_antall.text"
+msgstr "Funksjonen returnerer *antall* kron. Andelen får du ved å dele på antall kast."
+
+#. https://futurecoder.io/course/#Simulering
+msgid "pages.Simulering.steps.andel_kron.requirements"
+msgstr ""
+"Funksjonen `andel_kron(antall)` skal kaste en mynt `antall` ganger med `random.random() < 0.5` og *returnere* andelen "
+"kron, rundet av til tre desimaler."
+
+#. https://futurecoder.io/course/#Simulering
+msgid "pages.Simulering.steps.andel_kron.text"
+msgstr ""
+"Et tall fra `random.random()` er mindre enn `0.5` i halvparten av tilfellene. Det kan vi bruke til å simulere et myntkast: under `0.5` er kron, ellers mynt.\n"
+"\n"
+"Skriv en funksjon `andel_kron(antall)` som kaster en mynt `antall` ganger på denne måten og returnerer *andelen* kron, rundet av til tre desimaler. Bruk `random.random() < 0.5` for hvert kast.\n"
+"\n"
+"Testene setter et fast frø før de kaller funksjonen din. Ikke kall `random.seed` selv."
+
+#. https://futurecoder.io/course/#Simulering
+msgid "pages.Simulering.steps.final_text.text"
+msgstr ""
+"Flott! Simulering er nyttig når sannsynligheten er vanskelig å regne ut for hånd. Du lar datamaskinen gjøre forsøket mange ganger og ser på andelen.\n"
+"\n"
+"Prøv gjerne å endre programmet ditt så det finner andelen for sum 12. Hva forventer du?\n"
+"\n"
+"På neste side bruker vi tilfeldige tall til å finne et tall som ikke har noe med sannsynlighet å gjøre: π."
+
+#. https://futurecoder.io/course/#Simulering
+msgid "pages.Simulering.steps.random_random.text"
+msgstr ""
+"I kapittel 14 brukte du `random.randint` og `random.choice`. Til simuleringer trenger vi også `random.random()`, som gir et tilfeldig desimaltall fra og med `0` og opp til (men ikke med) `1`.\n"
+"\n"
+"Kjør programmet et par ganger:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#Simulering
+msgid "pages.Simulering.steps.store_talls_lov.text"
+msgstr ""
+"Sannsynligheten for å få seks på en terning er `1/6 ≈ 0.167`. Hvor nær kommer en simulering? Programmet under kaster terningen 10, 100, 1000 og 10 000 ganger og skriver ut andelen seksere. Frøet er satt, så du får samme tall hver gang.\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#Simulering
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.sum_sju
+msgid "pages.Simulering.steps.sum_sju.hints.0.text"
+msgstr "Lag en teller `sju = 0` før løkken."
+
+#. https://futurecoder.io/course/#Simulering
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.sum_sju
+msgid "pages.Simulering.steps.sum_sju.hints.1.text"
+msgstr "Inni løkken kaster du to terninger: `terning1 = random.randint(1, 6)` og `terning2 = random.randint(1, 6)`."
+
+#. https://futurecoder.io/course/#Simulering
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.sum_sju
+msgid "pages.Simulering.steps.sum_sju.hints.2.text"
+msgstr "Øk telleren hvis `terning1 + terning2 == 7`."
+
+#. https://futurecoder.io/course/#Simulering
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.sum_sju
+msgid "pages.Simulering.steps.sum_sju.hints.3.text"
+msgstr "Etter løkken returnerer du `round(sju / antall, 3)`."
+
+#. https://futurecoder.io/course/#Simulering
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.sum_sju
+msgid "pages.Simulering.steps.sum_sju.messages.en_terning_dobbel.text"
+msgstr "Du kaster én terning og dobler den. Da kan summen aldri bli 7. Kast to terninger hver for seg."
+
+#. https://futurecoder.io/course/#Simulering
+msgid "pages.Simulering.steps.sum_sju.requirements"
+msgstr ""
+"Funksjonen `andel_sju(antall)` skal kaste to terninger `antall` ganger med `random.randint(1, 6)` og *returnere* "
+"andelen kast med sum 7, rundet av til tre desimaler."
+
+#. https://futurecoder.io/course/#Simulering
+msgid "pages.Simulering.steps.sum_sju.text"
+msgstr ""
+"Med få kast kan andelen bomme mye, men med mange kast kommer den nær sannsynligheten. Dette kalles *store talls lov*.\n"
+"\n"
+"Nå skal du simulere to terninger. Skriv en funksjon `andel_sju(antall)` som kaster to terninger `antall` ganger og returnerer andelen kast der summen av øynene er `7`, rundet av til tre desimaler.\n"
+"\n"
+"Kast hver terning med `random.randint(1, 6)`, den første terningen først.\n"
+"\n"
+"Svaret bør ligge nær `6/36 ≈ 0.167`, fordi 6 av de 36 mulige utfallene gir sum 7."
+
+#. https://futurecoder.io/course/#Simulering
+msgid "pages.Simulering.title"
+msgstr "Simulering med tilfeldige tall"
 
 #. https://futurecoder.io/course/#SingleAndDoubleQuotesInStrings
 #. 
@@ -37669,6 +38891,175 @@ msgstr ""
 msgid "pages.Types.title"
 msgstr "Types"
 
+#. https://futurecoder.io/course/#TypetallOgSpredning
+msgid "pages.TypetallOgSpredning.steps.final_text.text"
+msgstr ""
+"Svarene stemmer med dine egne funksjoner.\n"
+"\n"
+"`statistics` har også `statistics.mode` for typetall og `statistics.stdev`. `stdev` deler på `n - 1` i stedet for `n`, og brukes når dataene er et *utvalg* fra en større gruppe. For dataene over gir den `1.87`. Regneark og GeoGebra viser ofte begge variantene, så sjekk hvilken du bruker.\n"
+"\n"
+"På neste side lager vi våre egne data med tilfeldige tall."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
+msgid "pages.TypetallOgSpredning.steps.standardavvik.hints.0.text"
+msgstr "Importer `math` øverst i programmet."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
+msgid "pages.TypetallOgSpredning.steps.standardavvik.hints.1.text"
+msgstr "Regn ut `snitt = sum(tall) / len(tall)`."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
+msgid "pages.TypetallOgSpredning.steps.standardavvik.hints.2.text"
+msgstr "Lag en variabel `summen = 0` og gå gjennom alle verdiene i `tall`."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
+msgid "pages.TypetallOgSpredning.steps.standardavvik.hints.3.text"
+msgstr "For hver verdi `x` legger du `(x - snitt) ** 2` til `summen`."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
+msgid "pages.TypetallOgSpredning.steps.standardavvik.hints.4.text"
+msgstr "Etter løkken deler du `summen` på `len(tall)`."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
+msgid "pages.TypetallOgSpredning.steps.standardavvik.hints.5.text"
+msgstr "Ta kvadratroten med `math.sqrt(...)` og rund av med `round(..., 2)`."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
+msgid "pages.TypetallOgSpredning.steps.standardavvik.messages.delt_paa_n_minus_en.text"
+msgstr ""
+"Du deler på `len(tall) - 1`. Det er standardavviket for et *utvalg*, som du får vite mer om etter denne oppgaven. I "
+"denne oppgaven skal du dele på `len(tall)`."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
+msgid "pages.TypetallOgSpredning.steps.standardavvik.messages.glemt_rot.text"
+msgstr ""
+"Du har regnet ut gjennomsnittet av de kvadrerte avvikene. Det siste steget er å ta kvadratroten med `math.sqrt`."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+msgid "pages.TypetallOgSpredning.steps.standardavvik.requirements"
+msgstr ""
+"Funksjonen `standardavvik(tall)` skal *returnere* standardavviket av tallene i listen, der summen av kvadrerte avvik "
+"deles på antall verdier, rundet av til to desimaler."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+msgid "pages.TypetallOgSpredning.steps.standardavvik.text"
+msgstr ""
+"To klasser kan ha samme gjennomsnitt på en prøve, men i den ene ligger alle nær snittet og i den andre er det store forskjeller. *Standardavviket* måler hvor mye verdiene sprer seg rundt gjennomsnittet.\n"
+"\n"
+"Slik regner du det ut:\n"
+"\n"
+"1. Finn gjennomsnittet `snitt`.\n"
+"2. Regn ut `(x - snitt) ** 2` for hver verdi `x`, og legg sammen.\n"
+"3. Del summen på antall verdier.\n"
+"4. Ta kvadratroten av svaret.\n"
+"\n"
+"Skriv en funksjon `standardavvik(tall)` som returnerer standardavviket, rundet av til to desimaler. For eksempel skal `standardavvik([4, 8, 6, 5, 3, 7])` returnere `1.71`."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+msgid "pages.TypetallOgSpredning.steps.statistics_modul.text"
+msgstr ""
+"Nå har du skrevet alt selv. I praksis bruker vi ofte modulen `statistics` fra standardbiblioteket, som har ferdige funksjoner for det samme. Sammenlign med svarene dine:\n"
+"\n"
+"__program_indented__"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.telle_med_ordbok
+msgid "pages.TypetallOgSpredning.steps.telle_med_ordbok.output_prediction_choices.0"
+msgstr "{'ja': 3, 'nei': 1}"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.telle_med_ordbok
+msgid "pages.TypetallOgSpredning.steps.telle_med_ordbok.output_prediction_choices.1"
+msgstr "{'ja': 1, 'nei': 1}"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.telle_med_ordbok
+msgid "pages.TypetallOgSpredning.steps.telle_med_ordbok.output_prediction_choices.2"
+msgstr "{'ja': 3, 'nei': 1, 'ja': 3}"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.telle_med_ordbok
+msgid "pages.TypetallOgSpredning.steps.telle_med_ordbok.output_prediction_choices.3"
+msgstr "{'nei': 1, 'ja': 3}"
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+msgid "pages.TypetallOgSpredning.steps.telle_med_ordbok.text"
+msgstr ""
+"*Typetallet* er verdien som forekommer flest ganger. For å finne det må vi telle hvor mange ganger hver verdi forekommer. En ordbok fra kapittel 12 passer godt: nøklene er verdiene, og verdiene i ordboken er antallet.\n"
+"\n"
+"Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.typetall
+msgid "pages.TypetallOgSpredning.steps.typetall.hints.0.text"
+msgstr "Tell først hvor mange ganger hver verdi forekommer, i en ordbok slik som i forrige steg."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.typetall
+msgid "pages.TypetallOgSpredning.steps.typetall.hints.1.text"
+msgstr "Deretter må du finne nøkkelen med størst antall."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.typetall
+msgid "pages.TypetallOgSpredning.steps.typetall.hints.2.text"
+msgstr "Lag to variabler før en ny løkke: `beste = None` og `flest = 0`."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.typetall
+msgid "pages.TypetallOgSpredning.steps.typetall.hints.3.text"
+msgstr "Gå gjennom ordboken med `for verdi in antall:`."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.typetall
+msgid "pages.TypetallOgSpredning.steps.typetall.hints.4.text"
+msgstr "Hvis `antall[verdi] > flest`, oppdaterer du både `flest` og `beste`."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.typetall
+msgid "pages.TypetallOgSpredning.steps.typetall.hints.5.text"
+msgstr "Returner `beste` til slutt."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.typetall
+msgid "pages.TypetallOgSpredning.steps.typetall.messages.returnerer_antallet.text"
+msgstr "Funksjonen returnerer *hvor mange ganger* typetallet forekommer. Den skal returnere selve verdien."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+msgid "pages.TypetallOgSpredning.steps.typetall.requirements"
+msgstr "Funksjonen `typetall(tall)` skal *returnere* den verdien som forekommer flest ganger i listen."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+msgid "pages.TypetallOgSpredning.steps.typetall.text"
+msgstr ""
+"Skriv en funksjon `typetall(tall)` som returnerer den verdien som forekommer flest ganger i listen `tall`. Du kan anta at det bare finnes én slik verdi.\n"
+"\n"
+"For eksempel skal `typetall([2, 3, 3, 5, 3, 2])` returnere `3`."
+
+#. https://futurecoder.io/course/#TypetallOgSpredning
+msgid "pages.TypetallOgSpredning.title"
+msgstr "Typetall og spredning"
+
 #. https://futurecoder.io/course/#UnderstandingProgramsWithPythonTutor
 msgid "pages.UnderstandingProgramsWithPythonTutor.steps.final_text.text"
 msgstr ""
@@ -38396,6 +39787,221 @@ msgstr ""
 #. https://futurecoder.io/course/#UsingVariables
 msgid "pages.UsingVariables.title"
 msgstr "Using Variables and `print()`"
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.doblingstid
+msgid "pages.Vekstmodeller.steps.doblingstid.hints.0.text"
+msgstr "Sett `belop = 1000` og en teller `aar = 0` før løkken."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.doblingstid
+msgid "pages.Vekstmodeller.steps.doblingstid.hints.1.text"
+msgstr "Løkken skal gå så lenge `belop < 2000`."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.doblingstid
+msgid "pages.Vekstmodeller.steps.doblingstid.hints.2.text"
+msgstr "Inni løkken ganger du `belop` med `1 + rente / 100`."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.doblingstid
+msgid "pages.Vekstmodeller.steps.doblingstid.hints.3.text"
+msgstr "I samme runde øker du `aar` med 1."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.doblingstid
+msgid "pages.Vekstmodeller.steps.doblingstid.hints.4.text"
+msgstr "Etter løkken skriver du ut `aar`."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#.     # __code0__:
+#.     rente = 5
+#. 
+#.     # __code1__:
+#.     15
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.rente
+msgid "pages.Vekstmodeller.steps.doblingstid.text"
+msgstr ""
+"Hvor mange år tar det før pengene er doblet? Her vet du ikke antall år på forhånd, så bruk en `while`-løkke.\n"
+"\n"
+"Skriv et program som starter med `1000` kroner og finner hvor mange hele år det tar før beløpet er *minst* `2000` kroner med `rente` prosent rente. Skriv ut antall år. For eksempel skal\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"gi:\n"
+"\n"
+"__code1__\n"
+"\n"
+"Programmet skal starte med `rente`."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+msgid "pages.Vekstmodeller.steps.final_text.text"
+msgstr ""
+"Gratulerer! Du har fullført kapittel 19. Nå kan du\n"
+"\n"
+"- regne ut gjennomsnitt, median, typetall og standardavvik selv, og med `statistics`,\n"
+"- simulere myntkast og terningkast og se store talls lov i praksis,\n"
+"- anslå π med Monte Carlo-metoden,\n"
+"- lage modeller for eksponentiell og logistisk vekst.\n"
+"\n"
+"Prøv å skrive ut antallet smittede for hver dag i den logistiske modellen. Da ser du den typiske S-formen: sakte start, rask vekst og så en flat topp."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.logistisk_vekst
+msgid "pages.Vekstmodeller.steps.logistisk_vekst.hints.0.text"
+msgstr "Sett `smittet = 1` før løkken."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.logistisk_vekst
+msgid "pages.Vekstmodeller.steps.logistisk_vekst.hints.1.text"
+msgstr "Bruk `for _ in range(dager):`."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.logistisk_vekst
+msgid "pages.Vekstmodeller.steps.logistisk_vekst.hints.2.text"
+msgstr "Inni løkken regner du ut `smittet = smittet + 0.5 * smittet * (1 - smittet / elever)`."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.logistisk_vekst
+msgid "pages.Vekstmodeller.steps.logistisk_vekst.hints.3.text"
+msgstr "Etter løkken skriver du ut `round(smittet)`."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.logistisk_vekst
+msgid "pages.Vekstmodeller.steps.logistisk_vekst.messages.eksponentiell.text"
+msgstr ""
+"Du har glemt faktoren `(1 - smittet / elever)`. Uten den vokser antallet smittede forbi antall elever på skolen."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#.     # __code0__:
+#.     elever = 500
+#.     dager = 10
+#. 
+#.     # __code1__:
+#.     54
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.dager
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.elever
+msgid "pages.Vekstmodeller.steps.logistisk_vekst.text"
+msgstr ""
+"Skriv et program som bruker modellen med `r = 0.5`, starter med `1` smittet og regner ut ett nytt antall per dag i `dager` dager. Skriv til slutt ut antallet smittede, rundet av til et heltall med `round`. For eksempel skal\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"gi:\n"
+"\n"
+"__code1__\n"
+"\n"
+"Programmet skal starte med `elever` og `dager`."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+msgid "pages.Vekstmodeller.steps.renteeksempel.text"
+msgstr ""
+"Når du setter penger i banken, får du rente hvert år. Med 5 % rente blir beløpet ganget med *vekstfaktoren* `1.05` hvert år. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.rentetabell
+msgid "pages.Vekstmodeller.steps.rentetabell.hints.0.text"
+msgstr "Regn ut vekstfaktoren `faktor = 1 + rente / 100` før løkken."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.rentetabell
+msgid "pages.Vekstmodeller.steps.rentetabell.hints.1.text"
+msgstr "Bruk `for i in range(1, aar + 1):` slik at årene starter på 1."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.rentetabell
+msgid "pages.Vekstmodeller.steps.rentetabell.hints.2.text"
+msgstr "Inni løkken ganger du `belop` med `faktor`."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.rentetabell
+msgid "pages.Vekstmodeller.steps.rentetabell.hints.3.text"
+msgstr "Skriv ut årstallet og `round(belop, 2)` på samme linje."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.rentetabell
+msgid "pages.Vekstmodeller.steps.rentetabell.messages.bare_renten.text"
+msgstr ""
+"Du ganger med `rente / 100`, som bare gir selve renten. Vekstfaktoren er `1 + rente / 100`, slik at det gamle beløpet "
+"også blir med."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.rentetabell
+msgid "pages.Vekstmodeller.steps.rentetabell.messages.rente_som_faktor.text"
+msgstr "Renten er i prosent. Vekstfaktoren for 5 % er `1.05`, ikke `5`. Bruk `1 + rente / 100`."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+#. 
+#.     # __code0__:
+#.     belop = 1000
+#.     rente = 5
+#.     aar = 3
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.aar
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.belop
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.rente
+msgid "pages.Vekstmodeller.steps.rentetabell.text"
+msgstr ""
+"Etter tre år er beløpet `1157.62` kroner. Det er mer enn `1150`, fordi du også får rente på rentene. Det kalles *renters rente*.\n"
+"\n"
+"Skriv et program som skriver ut år og saldo for hvert år fra `1` til og med `aar`, når du setter inn `belop` kroner med `rente` prosent rente. Gang med vekstfaktoren `1 + rente / 100` én gang for hvert år, og rund av saldoen til to desimaler i utskriften. For eksempel skal\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"gi:\n"
+"\n"
+"    1 1050.0\n"
+"    2 1102.5\n"
+"    3 1157.62\n"
+"\n"
+"Programmet skal starte med `belop`, `rente` og `aar`."
+
+#. https://futurecoder.io/course/#Vekstmodeller
+msgid "pages.Vekstmodeller.steps.smittemodell.text"
+msgstr ""
+"Mange tommelfingerregler sier at doblingstiden er omtrent `72 / rente` år. Sjekk med `rente = 5`!\n"
+"\n"
+"Penger kan vokse i det uendelige, men en sykdom på en skole kan ikke smitte flere elever enn det finnes. Da passer en *logistisk modell* bedre:\n"
+"\n"
+"    ny = smittet + r · smittet · (1 - smittet / elever)\n"
+"\n"
+"Når få er smittet, er parentesen nær `1`, og veksten er nesten eksponentiell. Når nesten alle er smittet, går parentesen mot `0`, og veksten stopper.\n"
+"\n"
+"Hva blir antallet etter én dag, med én smittet, `r = 0.5` og 500 elever?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#Vekstmodeller
+msgid "pages.Vekstmodeller.title"
+msgstr "Vekstmodeller"
 
 #. https://futurecoder.io/course/#Verditabeller
 #. 
