@@ -9242,6 +9242,811 @@
     },
     {
         "get_solution": "program",
+        "page": "Tekst eller tall?",
+        "program": [
+            "a = \"3\"",
+            "b = \"4\"",
+            "print(a + b)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "34",
+                "choices": [
+                    "34",
+                    "7",
+                    "3 4",
+                    "12",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "34\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "tekst_pluss_tekst"
+    },
+    {
+        "get_solution": "program",
+        "page": "Tekst eller tall?",
+        "program": [
+            "print(int(\"3\") + int(\"4\"))",
+            "print(float(\"2.5\") * 2)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "7\n5.0",
+                "choices": [
+                    "7\n5.0",
+                    "34\n5.0",
+                    "7\n2.52.5",
+                    "7\n5",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "7\n5.0\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "int_og_float"
+    },
+    {
+        "get_solution": "program",
+        "page": "Tekst eller tall?",
+        "program": [
+            "alder = input()",
+            "print(alder + 1)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Feil",
+                "choices": [
+                    "16",
+                    "151",
+                    "15",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 15>\n",
+                    "type": "stdout"
+                },
+                {
+                    "data": [
+                        {
+                            "didyoumean": [],
+                            "exception": {
+                                "message": "can only concatenate str (not \"int\") to str",
+                                "type": "TypeError"
+                            },
+                            "frames": [
+                                {
+                                    "filename": "/my_program.py",
+                                    "lineno": 2,
+                                    "lines": [
+                                        {
+                                            "is_current": true,
+                                            "lineno": 2,
+                                            "text": "<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n n-ExecutingNode\">alder</span><span class=\" -ExecutingNode\"> </span><span class=\"o o-ExecutingNode\">+</span><span class=\" -ExecutingNode\"> </span><span class=\"mi mi-ExecutingNode\">1</span><span class=\"p\">)</span>",
+                                            "type": "line"
+                                        }
+                                    ],
+                                    "name": "<module>",
+                                    "type": "frame",
+                                    "variables": [
+                                        {
+                                            "name": "<span class=\"n\">alder</span>\n",
+                                            "value": "<span class=\"s1\">&#39;15&#39;</span>\n"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "friendly": "<p>A <code>TypeError</code> is usually caused by trying\nto combine two incompatible types of objects,\nby calling a function with the wrong type of object,\nor by trying to do an operation not allowed on a given type of object.</p>\n<p>You tried to concatenate (add) two different types of objects:\na string (<code>str</code>) and an integer (<code>int</code>).\nPerhaps you forgot to convert the string <code>alder</code> into an integer (<code>int</code>).</p>",
+                            "tail": ""
+                        }
+                    ],
+                    "text": [
+                        "Traceback (most recent call last):",
+                        " File \"/my_program.py\", line 2, in <module>",
+                        "       1 | alder = input()",
+                        "-->    2 | print(alder + 1)",
+                        "                 ^^^^^^^^^",
+                        "alder = '15'",
+                        "",
+                        "TypeError: can only concatenate str (not \"int\") to str"
+                    ],
+                    "type": "traceback"
+                }
+            ]
+        },
+        "step": "input_er_tekst"
+    },
+    {
+        "get_solution": "program",
+        "page": "Tekst eller tall?",
+        "program": [
+            "alder = int(input())",
+            "print(f\"Neste \u00e5r er du {alder + 1} \u00e5r.\")"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 15>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Neste \u00e5r er du 16 \u00e5r.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "neste_aar"
+    },
+    {
+        "page": "Tekst eller tall?",
+        "program": [
+            "tall1 = int(input())",
+            "regneart = input()",
+            "tall2 = int(input())",
+            "if regneart == \"+\":",
+            "    print(tall1 + tall2)",
+            "elif regneart == \"-\":",
+            "    print(tall1 - tall2)",
+            "elif regneart == \"*\":",
+            "    print(tall1 * tall2)",
+            "else:",
+            "    print(tall1 / tall2)"
+        ],
+        "response": {
+            "message": "<p>Bruk <code>float(input())</code> for tallene. Da blir svaret et desimaltall, og brukeren kan ogs\u00e5 skrive tall som <code>2.5</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 3>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: *>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 4>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "12\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "kalkulator"
+    },
+    {
+        "get_solution": "program",
+        "page": "Tekst eller tall?",
+        "program": [
+            "tall1 = float(input())",
+            "regneart = input()",
+            "tall2 = float(input())",
+            "if regneart == \"+\":",
+            "    print(tall1 + tall2)",
+            "elif regneart == \"-\":",
+            "    print(tall1 - tall2)",
+            "elif regneart == \"*\":",
+            "    print(tall1 * tall2)",
+            "else:",
+            "    print(tall1 / tall2)"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 3>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: *>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 4>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "12.0\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "kalkulator"
+    },
+    {
+        "get_solution": "program",
+        "page": "Rydde i tekst",
+        "program": [
+            "svar = \"  ja \"",
+            "print(svar == \"ja\")",
+            "print(svar.strip() == \"ja\")"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "False\nTrue",
+                "choices": [
+                    "False\nTrue",
+                    "True\nTrue",
+                    "False\nFalse",
+                    "True\nFalse",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "False\nTrue\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "mellomrom"
+    },
+    {
+        "get_solution": "program",
+        "page": "Rydde i tekst",
+        "program": [
+            "svar = \"  JA \"",
+            "svar = svar.strip().lower()",
+            "print(\"[\" + svar + \"]\")"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "[ja]",
+                "choices": [
+                    "[ja]",
+                    "[  ja ]",
+                    "[  JA ]",
+                    "[Ja]",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "[ja]\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "strip_og_lower"
+    },
+    {
+        "page": "Rydde i tekst",
+        "program": [
+            "svar = input().strip()",
+            "if svar == \"ja\":",
+            "    print(\"Du svarte ja.\")",
+            "else:",
+            "    print(\"Du svarte nei.\")"
+        ],
+        "response": {
+            "message": "<p>Hva skjer hvis brukeren skriver <code>JA</code> med store bokstaver? Bruk <code>lower()</code> for \u00e5 gj\u00f8re bokstavene sm\u00e5.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: ja>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Du svarte ja.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "ja_eller_nei"
+    },
+    {
+        "page": "Rydde i tekst",
+        "program": [
+            "svar = input().lower()",
+            "if svar == \"ja\":",
+            "    print(\"Du svarte ja.\")",
+            "else:",
+            "    print(\"Du svarte nei.\")"
+        ],
+        "response": {
+            "message": "<p>Hva skjer hvis brukeren skriver et mellomrom f\u00f8r <code>ja</code>? Bruk <code>strip()</code> for \u00e5 fjerne mellomrommene.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: ja>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Du svarte ja.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "ja_eller_nei"
+    },
+    {
+        "get_solution": "program",
+        "page": "Rydde i tekst",
+        "program": [
+            "svar = input().strip().lower()",
+            "if svar == \"ja\":",
+            "    print(\"Du svarte ja.\")",
+            "else:",
+            "    print(\"Du svarte nei.\")"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: ja>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Du svarte ja.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "ja_eller_nei"
+    },
+    {
+        "get_solution": "program",
+        "page": "Rydde i tekst",
+        "program": [
+            "tekst = \"3,5\"",
+            "tekst = tekst.replace(\",\", \".\")",
+            "print(tekst)",
+            "print(float(tekst) * 2)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "3.5\n7.0",
+                "choices": [
+                    "3.5\n7.0",
+                    "3,5\n7.0",
+                    "3.5\n3.53.5",
+                    "3.5\n7",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "3.5\n7.0\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "desimalkomma"
+    },
+    {
+        "page": "Rydde i tekst",
+        "program": [
+            "tekst = input()",
+            "pris = float(tekst.replace(\",\", \".\"))",
+            "print(pris * 3)"
+        ],
+        "response": {
+            "message": "<p>Rund av svaret til to desimaler med <code>round(..., 2)</code>. Desimaltall er ikke helt n\u00f8yaktige i Python, s\u00e5 uten avrunding kan du f\u00e5 svar som <code>0.30000000000000004</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 99,90>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "299.70000000000005\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "norsk_desimaltall"
+    },
+    {
+        "get_solution": "program",
+        "page": "Rydde i tekst",
+        "program": [
+            "tekst = input()",
+            "pris = float(tekst.replace(\",\", \".\"))",
+            "print(round(pris * 3, 2))"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 99,90>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "299.7\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "norsk_desimaltall"
+    },
+    {
+        "get_solution": "program",
+        "page": "Dele opp tekst med <code>split</code>",
+        "program": [
+            "setning = \"Python er g\u00f8y\"",
+            "ordliste = setning.split()",
+            "print(ordliste)",
+            "print(len(ordliste))"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "['Python', 'er', 'g\u00f8y']\n3",
+                "choices": [
+                    "['Python', 'er', 'g\u00f8y']\n3",
+                    "Python er g\u00f8y\n3",
+                    "['Python er g\u00f8y']\n1",
+                    "['Python', 'er', 'g\u00f8y']\n13",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "['Python', 'er', 'g\u00f8y']\n3\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "forste_split"
+    },
+    {
+        "page": "Dele opp tekst med <code>split</code>",
+        "program": [
+            "def antall_ord(tekst):",
+            "    return len(tekst.split(\" \"))"
+        ],
+        "response": {
+            "message": "<p>Med <code>split(\" \")</code> blir hvert enkelt mellomrom et skille, s\u00e5 du f\u00e5r tomme strenger i listen. Skriv <code>split()</code> uten noe mellom parentesene.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "antall_ord"
+    },
+    {
+        "get_solution": "program",
+        "page": "Dele opp tekst med <code>split</code>",
+        "program": [
+            "def antall_ord(tekst):",
+            "    return len(tekst.split())"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "antall_ord"
+    },
+    {
+        "get_solution": "program",
+        "page": "Dele opp tekst med <code>split</code>",
+        "program": [
+            "dato = \"17.05.2026\"",
+            "deler = dato.split(\".\")",
+            "print(deler)",
+            "print(int(deler[2]) - 1814)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "['17', '05', '2026']\n212",
+                "choices": [
+                    "['17', '05', '2026']\n212",
+                    "['17.05.2026']\n212",
+                    "['17', '05', '2026']\n2026",
+                    "[17, 5, 2026]\n212",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "['17', '05', '2026']\n212\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "split_med_skilletegn"
+    },
+    {
+        "page": "Dele opp tekst med <code>split</code>",
+        "program": [
+            "def tell_ord(tekst, ordet):",
+            "    antall = 0",
+            "    for del_ord in tekst.lower().split():",
+            "        if del_ord == ordet:",
+            "            antall = antall + 1",
+            "    return antall"
+        ],
+        "response": {
+            "message": "<p>Du gj\u00f8r teksten om til sm\u00e5 bokstaver, men ikke ordet du leter etter. Bruk <code>.lower()</code> p\u00e5 <code>ordet</code> ogs\u00e5.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "tell_ord"
+    },
+    {
+        "page": "Dele opp tekst med <code>split</code>",
+        "program": [
+            "def tell_ord(tekst, ordet):",
+            "    antall = 0",
+            "    for del_ord in tekst.split():",
+            "        if del_ord == ordet:",
+            "            antall = antall + 1",
+            "    return antall"
+        ],
+        "response": {
+            "message": "<p><code>\"Hei\"</code> og <code>\"hei\"</code> er forskjellige strenger. Gj\u00f8r b\u00e5de teksten og ordet om til sm\u00e5 bokstaver med <code>.lower()</code> f\u00f8r du sammenligner.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "tell_ord"
+    },
+    {
+        "get_solution": "program",
+        "page": "Dele opp tekst med <code>split</code>",
+        "program": [
+            "def tell_ord(tekst, ordet):",
+            "    antall = 0",
+            "    for del_ord in tekst.lower().split():",
+            "        if del_ord == ordet.lower():",
+            "            antall = antall + 1",
+            "    return antall"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "tell_ord"
+    },
+    {
+        "get_solution": "program",
+        "page": "En linje med tall",
+        "program": [
+            "linje = \"3 7 2 9\"",
+            "deler = linje.split()",
+            "print(deler)",
+            "print(deler[0] + deler[1])"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "['3', '7', '2', '9']\n37",
+                "choices": [
+                    "['3', '7', '2', '9']\n37",
+                    "[3, 7, 2, 9]\n10",
+                    "['3', '7', '2', '9']\n10",
+                    "['3 7 2 9']\n37",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "['3', '7', '2', '9']\n37\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "tall_som_tekst"
+    },
+    {
+        "get_solution": "program",
+        "page": "En linje med tall",
+        "program": [
+            "linje = \"3 7 2 9\"",
+            "tall = []",
+            "for bit in linje.split():",
+            "    tall.append(int(bit))",
+            "print(tall)",
+            "print(sum(tall))"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "[3, 7, 2, 9]\n21",
+                "choices": [
+                    "[3, 7, 2, 9]\n21",
+                    "['3', '7', '2', '9']\n21",
+                    "[3, 7, 2, 9]\n3729",
+                    "21\n21",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "[3, 7, 2, 9]\n21\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "gjor_om_til_tall"
+    },
+    {
+        "page": "En linje med tall",
+        "program": [
+            "linje = input()",
+            "tall = []",
+            "for bit in linje.split():",
+            "    tall.append(int(bit))",
+            "print(sum(tall) / len(tall))"
+        ],
+        "response": {
+            "message": "<p>Rund av svaret til to desimaler med <code>round(..., 2)</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 3 7 2 9>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "5.25\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "gjennomsnitt_linje"
+    },
+    {
+        "get_solution": "program",
+        "page": "En linje med tall",
+        "program": [
+            "linje = input()",
+            "tall = []",
+            "for bit in linje.split():",
+            "    tall.append(int(bit))",
+            "print(round(sum(tall) / len(tall), 2))"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 3 7 2 9>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "5.25\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "gjennomsnitt_linje"
+    },
+    {
+        "page": "En linje med tall",
+        "program": [
+            "deler = input().split()",
+            "print(f\"St\u00f8rste: {max(deler)}\")",
+            "print(f\"Minste: {min(deler)}\")"
+        ],
+        "response": {
+            "message": "<p>Tallene er fortsatt tekst. Tekst sammenlignes tegn for tegn, s\u00e5 <code>\"3\"</code> regnes som st\u00f8rre enn <code>\"10\"</code>. Gj\u00f8r hver bit om til et tall med <code>int(...)</code> f\u00f8rst.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 3 10 2>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "St\u00f8rste: 3\nMinste: 10\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "storst_og_minst"
+    },
+    {
+        "get_solution": "program",
+        "page": "En linje med tall",
+        "program": [
+            "linje = input()",
+            "tall = []",
+            "for bit in linje.split():",
+            "    tall.append(int(bit))",
+            "print(f\"St\u00f8rste: {max(tall)}\")",
+            "print(f\"Minste: {min(tall)}\")"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 3 10 2>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "St\u00f8rste: 10\nMinste: 2\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "storst_og_minst"
+    },
+    {
+        "get_solution": "program",
         "page": "Funksjoner og verditabeller",
         "program": [
             "def f(x):",
@@ -10788,7 +11593,7 @@
             "passed": true,
             "result": [
                 {
-                    "text": "0.9661375102052462\n0.5242742816982081\n",
+                    "text": "0.6171412161794838\n0.9735017005627974\n",
                     "type": "stdout"
                 }
             ]

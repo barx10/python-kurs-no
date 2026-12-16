@@ -44,6 +44,9 @@ msgstr "Statistikk Og Simulering"
 msgid "chapters.string_basics.title"
 msgstr "String Basics"
 
+msgid "chapters.tekst_og_tall_fra_brukeren.title"
+msgstr "Tekst og tall fra brukeren"
+
 msgid "chapters.the_shell.title"
 msgstr "The Shell"
 
@@ -52,6 +55,22 @@ msgstr "Tic Tac Toe Project"
 
 msgid "chapters.variables.title"
 msgstr "Variables"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.strip_og_lower
+#. 
+#. svar = "  JA "
+#. svar = svar.strip().lower()
+#. print("[" + svar + "]")
+msgid "code_bits.\"  JA \""
+msgstr "\"  JA \""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.mellomrom
+#. 
+#. svar = "  ja "
+#. print(svar == "ja")
+#. print(svar.strip() == "ja")
+msgid "code_bits.\"  ja \""
+msgstr "\"  ja \""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.introduce_f_strings.requirements
 #. 
@@ -860,6 +879,26 @@ msgstr "\"Charlie\""
 msgid "code_bits.\"DANGER\""
 msgstr "\"DANGER\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.ja_eller_nei
+#. 
+#. svar = input().strip().lower()
+#. if svar == "ja":
+#.     print("Du svarte ja.")
+#. else:
+#.     print("Du svarte nei.")
+msgid "code_bits.\"Du svarte ja.\""
+msgstr "\"Du svarte ja.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.ja_eller_nei
+#. 
+#. svar = input().strip().lower()
+#. if svar == "ja":
+#.     print("Du svarte ja.")
+#. else:
+#.     print("Du svarte nei.")
+msgid "code_bits.\"Du svarte nei.\""
+msgstr "\"Du svarte nei.\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element
 #. 
 #. import random
@@ -1269,6 +1308,15 @@ msgstr "\"OK\""
 #. test()
 msgid "code_bits.\"OK, here's your cart so far:\""
 msgstr "\"OK, here's your cart so far:\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.forste_split
+#. 
+#. setning = "Python er gøy"
+#. ordliste = setning.split()
+#. print(ordliste)
+#. print(len(ordliste))
+msgid "code_bits.\"Python er gøy\""
+msgstr "\"Python er gøy\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.StringMethodsUnderstandingMutation.steps.string_lower_upper
 #. 
@@ -1765,6 +1813,24 @@ msgstr "\"how are you\""
 msgid "code_bits.\"invoice.pdf\""
 msgstr "\"invoice.pdf\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.ja_eller_nei
+#. 
+#. svar = input().strip().lower()
+#. if svar == "ja":
+#.     print("Du svarte ja.")
+#. else:
+#.     print("Du svarte nei.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.mellomrom
+#. 
+#. svar = "  ja "
+#. print(svar == "ja")
+#. print(svar.strip() == "ja")
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.telle_med_ordbok
 #. 
 #. svar = ["ja", "nei", "ja", "ja"]
@@ -5156,6 +5222,20 @@ msgstr "'you'"
 msgid "code_bits.Hello"
 msgstr "Hello"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.storst_og_minst.text
+#. 
+#.     Største: 10
+#.     Minste: 2
+msgid "code_bits.Minste"
+msgstr "Minste"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.storst_og_minst.text
+#. 
+#.     Største: 10
+#.     Minste: 2
+msgid "code_bits.Største"
+msgstr "Største"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.text
 #. 
 #.     def total_cost_per_item(quantities, prices):
@@ -5579,6 +5659,20 @@ msgstr "actual"
 msgid "code_bits.age"
 msgstr "age"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.input_er_tekst
+#. 
+#. alder = input()
+#. print(alder + 1)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.neste_aar
+#. 
+#. alder = int(input())
+#. print(f"Neste år er du {alder + 1} år.")
+msgid "code_bits.alder"
+msgstr "alder"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 #. 
 #. def surround(string, sides):
@@ -5775,6 +5869,17 @@ msgstr "andre"
 msgid "code_bits.anslag_pi"
 msgstr "anslag_pi"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.tell_ord
+#. 
+#. def tell_ord(tekst, ordet):
+#.     antall = 0
+#.     for del_ord in tekst.lower().split():
+#.         if del_ord == ordet.lower():
+#.             antall = antall + 1
+#.     return antall
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.anslag_pi
 #. 
 #. import random
@@ -5968,6 +6073,13 @@ msgstr "antall_grupper"
 #.     return seksere
 msgid "code_bits.antall_kast"
 msgstr "antall_kast"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.antall_ord
+#. 
+#. def antall_ord(tekst):
+#.     return len(tekst.split())
+msgid "code_bits.antall_ord"
+msgstr "antall_ord"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.sidelengde_i_kvadrat
 #. 
@@ -6786,6 +6898,38 @@ msgstr "beste"
 #. print(big_numbers)
 msgid "code_bits.big_numbers"
 msgstr "big_numbers"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.gjennomsnitt_linje
+#. 
+#. linje = input()
+#. tall = []
+#. for bit in linje.split():
+#.     tall.append(int(bit))
+#. print(round(sum(tall) / len(tall), 2))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.gjor_om_til_tall
+#. 
+#. linje = "3 7 2 9"
+#. tall = []
+#. for bit in linje.split():
+#.     tall.append(int(bit))
+#. print(tall)
+#. print(sum(tall))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.storst_og_minst
+#. 
+#. linje = input()
+#. tall = []
+#. for bit in linje.split():
+#.     tall.append(int(bit))
+#. print(f"Største: {max(tall)}")
+#. print(f"Minste: {min(tall)}")
+msgid "code_bits.bit"
+msgstr "bit"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
 #. 
@@ -9240,6 +9384,44 @@ msgstr "dager"
 msgid "code_bits.data"
 msgstr "data"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.split_med_skilletegn
+#. 
+#. dato = "17.05.2026"
+#. deler = dato.split(".")
+#. print(deler)
+#. print(int(deler[2]) - 1814)
+msgid "code_bits.dato"
+msgstr "dato"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.tell_ord
+#. 
+#. def tell_ord(tekst, ordet):
+#.     antall = 0
+#.     for del_ord in tekst.lower().split():
+#.         if del_ord == ordet.lower():
+#.             antall = antall + 1
+#.     return antall
+msgid "code_bits.del_ord"
+msgstr "del_ord"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.split_med_skilletegn
+#. 
+#. dato = "17.05.2026"
+#. deler = dato.split(".")
+#. print(deler)
+#. print(int(deler[2]) - 1814)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.tall_som_tekst
+#. 
+#. linje = "3 7 2 9"
+#. deler = linje.split()
+#. print(deler)
+#. print(deler[0] + deler[1])
+msgid "code_bits.deler"
+msgstr "deler"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SummerOgFolger.steps.delsum
 #. 
 #. def delsum(n):
@@ -10862,6 +11044,17 @@ msgstr "f\"Hello {name}!\""
 msgid "code_bits.f\"Hello {person_name}!\""
 msgstr "f\"Hello {person_name}!\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.storst_og_minst
+#. 
+#. linje = input()
+#. tall = []
+#. for bit in linje.split():
+#.     tall.append(int(bit))
+#. print(f"Største: {max(tall)}")
+#. print(f"Minste: {min(tall)}")
+msgid "code_bits.f\"Minste: {min(tall)}\""
+msgstr "f\"Minste: {min(tall)}\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_elev
 #. 
 #. import random
@@ -10871,6 +11064,24 @@ msgstr "f\"Hello {person_name}!\""
 #.     return f"Neste ut er {navn}!"
 msgid "code_bits.f\"Neste ut er {navn}!\""
 msgstr "f\"Neste ut er {navn}!\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.neste_aar
+#. 
+#. alder = int(input())
+#. print(f"Neste år er du {alder + 1} år.")
+msgid "code_bits.f\"Neste år er du {alder + 1} år.\""
+msgstr "f\"Neste år er du {alder + 1} år.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.storst_og_minst
+#. 
+#. linje = input()
+#. tall = []
+#. for bit in linje.split():
+#.     tall.append(int(bit))
+#. print(f"Største: {max(tall)}")
+#. print(f"Minste: {min(tall)}")
+msgid "code_bits.f\"Største: {max(tall)}\""
+msgstr "f\"Største: {max(tall)}\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
 #. 
@@ -14158,6 +14369,47 @@ msgstr "line"
 msgid "code_bits.lines"
 msgstr "lines"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.gjennomsnitt_linje
+#. 
+#. linje = input()
+#. tall = []
+#. for bit in linje.split():
+#.     tall.append(int(bit))
+#. print(round(sum(tall) / len(tall), 2))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.gjor_om_til_tall
+#. 
+#. linje = "3 7 2 9"
+#. tall = []
+#. for bit in linje.split():
+#.     tall.append(int(bit))
+#. print(tall)
+#. print(sum(tall))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.storst_og_minst
+#. 
+#. linje = input()
+#. tall = []
+#. for bit in linje.split():
+#.     tall.append(int(bit))
+#. print(f"Største: {max(tall)}")
+#. print(f"Minste: {min(tall)}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.tall_som_tekst
+#. 
+#. linje = "3 7 2 9"
+#. deler = linje.split()
+#. print(deler)
+#. print(deler[0] + deler[1])
+msgid "code_bits.linje"
+msgstr "linje"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.EqualsVsIs.steps.final_text.text
 #. 
 #.     list2 = list1.copy()
@@ -16175,6 +16427,26 @@ msgstr "nums"
 msgid "code_bits.opposite_dna"
 msgstr "opposite_dna"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.tell_ord
+#. 
+#. def tell_ord(tekst, ordet):
+#.     antall = 0
+#.     for del_ord in tekst.lower().split():
+#.         if del_ord == ordet.lower():
+#.             antall = antall + 1
+#.     return antall
+msgid "code_bits.ordet"
+msgstr "ordet"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.forste_split
+#. 
+#. setning = "Python er gøy"
+#. ordliste = setning.split()
+#. print(ordliste)
+#. print(len(ordliste))
+msgid "code_bits.ordliste"
+msgstr "ordliste"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingDictionaries.steps.dna_part1
 #. 
 #. def substitute(string):
@@ -18055,6 +18327,14 @@ msgstr "print_words"
 msgid "code_bits.printed"
 msgstr "printed"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.norsk_desimaltall
+#. 
+#. tekst = input()
+#. pris = float(tekst.replace(",", "."))
+#. print(round(pris * 3, 2))
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv
 #. 
 #. priser = [20, 35, 10]
@@ -18668,6 +18948,22 @@ msgstr "randint"
 #. print(valgt)
 msgid "code_bits.random"
 msgstr "random"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.kalkulator
+#. 
+#. tall1 = float(input())
+#. regneart = input()
+#. tall2 = float(input())
+#. if regneart == "+":
+#.     print(tall1 + tall2)
+#. elif regneart == "-":
+#.     print(tall1 - tall2)
+#. elif regneart == "*":
+#.     print(tall1 * tall2)
+#. else:
+#.     print(tall1 / tall2)
+msgid "code_bits.regneart"
+msgstr "regneart"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.doblingstid
 #. 
@@ -20093,6 +20389,15 @@ msgstr "sentence"
 #. print(total)
 msgid "code_bits.separator"
 msgstr "separator"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.forste_split
+#. 
+#. setning = "Python er gøy"
+#. ordliste = setning.split()
+#. print(ordliste)
+#. print(len(ordliste))
+msgid "code_bits.setning"
+msgstr "setning"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.sidelengde_i_kvadrat
 #. 
@@ -21621,6 +21926,32 @@ msgstr "surround"
 #. 
 #. ------
 #. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.ja_eller_nei
+#. 
+#. svar = input().strip().lower()
+#. if svar == "ja":
+#.     print("Du svarte ja.")
+#. else:
+#.     print("Du svarte nei.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.mellomrom
+#. 
+#. svar = "  ja "
+#. print(svar == "ja")
+#. print(svar.strip() == "ja")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.strip_og_lower
+#. 
+#. svar = "  JA "
+#. svar = svar.strip().lower()
+#. print("[" + svar + "]")
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.telle_med_ordbok
 #. 
 #. svar = ["ja", "nei", "ja", "ja"]
@@ -21683,6 +22014,38 @@ msgstr "swap_keys_values"
 #.     if x < 0:
 #.         continue
 #.     print(x)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.gjennomsnitt_linje
+#. 
+#. linje = input()
+#. tall = []
+#. for bit in linje.split():
+#.     tall.append(int(bit))
+#. print(round(sum(tall) / len(tall), 2))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.gjor_om_til_tall
+#. 
+#. linje = "3 7 2 9"
+#. tall = []
+#. for bit in linje.split():
+#.     tall.append(int(bit))
+#. print(tall)
+#. print(sum(tall))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.storst_og_minst
+#. 
+#. linje = input()
+#. tall = []
+#. for bit in linje.split():
+#.     tall.append(int(bit))
+#. print(f"Største: {max(tall)}")
+#. print(f"Minste: {min(tall)}")
 #. 
 #. ------
 #. 
@@ -21802,6 +22165,38 @@ msgstr "swap_keys_values"
 msgid "code_bits.tall"
 msgstr "tall"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.kalkulator
+#. 
+#. tall1 = float(input())
+#. regneart = input()
+#. tall2 = float(input())
+#. if regneart == "+":
+#.     print(tall1 + tall2)
+#. elif regneart == "-":
+#.     print(tall1 - tall2)
+#. elif regneart == "*":
+#.     print(tall1 * tall2)
+#. else:
+#.     print(tall1 / tall2)
+msgid "code_bits.tall1"
+msgstr "tall1"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.kalkulator
+#. 
+#. tall1 = float(input())
+#. regneart = input()
+#. tall2 = float(input())
+#. if regneart == "+":
+#.     print(tall1 + tall2)
+#. elif regneart == "-":
+#.     print(tall1 - tall2)
+#. elif regneart == "*":
+#.     print(tall1 * tall2)
+#. else:
+#.     print(tall1 / tall2)
+msgid "code_bits.tall2"
+msgstr "tall2"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.while_true
 #. 
 #. while True:
@@ -21810,8 +22205,54 @@ msgstr "tall"
 #.         break
 #.     print('Du skrev: ' + tekst)
 #. print('Ferdig!')
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.antall_ord
+#. 
+#. def antall_ord(tekst):
+#.     return len(tekst.split())
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.tell_ord
+#. 
+#. def tell_ord(tekst, ordet):
+#.     antall = 0
+#.     for del_ord in tekst.lower().split():
+#.         if del_ord == ordet.lower():
+#.             antall = antall + 1
+#.     return antall
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.desimalkomma
+#. 
+#. tekst = "3,5"
+#. tekst = tekst.replace(",", ".")
+#. print(tekst)
+#. print(float(tekst) * 2)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.norsk_desimaltall
+#. 
+#. tekst = input()
+#. pris = float(tekst.replace(",", "."))
+#. print(round(pris * 3, 2))
 msgid "code_bits.tekst"
 msgstr "tekst"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.tell_ord
+#. 
+#. def tell_ord(tekst, ordet):
+#.     antall = 0
+#.     for del_ord in tekst.lower().split():
+#.         if del_ord == ordet.lower():
+#.             antall = antall + 1
+#.     return antall
+msgid "code_bits.tell_ord"
+msgstr "tell_ord"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.tell_seksere
 #. 
@@ -27117,6 +27558,165 @@ msgstr ""
 msgid "pages.DefiningFunctions.title"
 msgstr "Defining Functions"
 
+#. https://futurecoder.io/course/#DeleOppTekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.antall_ord
+msgid "pages.DeleOppTekst.steps.antall_ord.hints.0.text"
+msgstr "Del teksten opp i en liste med `tekst.split()`."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.antall_ord
+msgid "pages.DeleOppTekst.steps.antall_ord.hints.1.text"
+msgstr "Antall ord er lengden av listen."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.antall_ord
+msgid "pages.DeleOppTekst.steps.antall_ord.hints.2.text"
+msgstr "Bruk `len(...)` og returner svaret."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.antall_ord
+msgid "pages.DeleOppTekst.steps.antall_ord.hints.3.text"
+msgstr "Ikke skriv noe mellom parentesene i `split()`. Da håndterer Python flere mellomrom på rad for deg."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.antall_ord
+msgid "pages.DeleOppTekst.steps.antall_ord.messages.split_mellomrom.text"
+msgstr ""
+"Med `split(\" \")` blir hvert enkelt mellomrom et skille, så du får tomme strenger i listen. Skriv `split()` uten noe "
+"mellom parentesene."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+msgid "pages.DeleOppTekst.steps.antall_ord.requirements"
+msgstr "Funksjonen `antall_ord(tekst)` skal *returnere* antall ord i `tekst`."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+msgid "pages.DeleOppTekst.steps.antall_ord.text"
+msgstr ""
+"Skriv en funksjon `antall_ord(tekst)` som returnerer hvor mange ord det er i `tekst`. Ordene er skilt med ett eller flere mellomrom.\n"
+"\n"
+"For eksempel skal `antall_ord(\"Python er gøy\")` returnere `3`, og `antall_ord(\"  mange   mellomrom \")` skal returnere `2`."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+msgid "pages.DeleOppTekst.steps.final_text.text"
+msgstr ""
+"Bra jobbet! Med `split` kan du gjøre om en linje tekst til en liste du kan gå gjennom med en løkke.\n"
+"\n"
+"Prøv `\"Hei, hei!\".split()` i skallet. Tegnsettingen blir med i ordene, så `\"Hei,\"` og `\"hei!\"` er ikke like. Det kan du rydde bort med `replace`.\n"
+"\n"
+"På den siste siden leser vi inn mange tall på én linje."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.forste_split
+msgid "pages.DeleOppTekst.steps.forste_split.output_prediction_choices.0"
+msgstr ""
+"['Python', 'er', 'gøy']\n"
+"3"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.forste_split
+msgid "pages.DeleOppTekst.steps.forste_split.output_prediction_choices.1"
+msgstr ""
+"Python er gøy\n"
+"3"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.forste_split
+msgid "pages.DeleOppTekst.steps.forste_split.output_prediction_choices.2"
+msgstr ""
+"['Python er gøy']\n"
+"1"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.forste_split
+msgid "pages.DeleOppTekst.steps.forste_split.output_prediction_choices.3"
+msgstr ""
+"['Python', 'er', 'gøy']\n"
+"13"
+
+#. https://futurecoder.io/course/#DeleOppTekst
+msgid "pages.DeleOppTekst.steps.forste_split.text"
+msgstr ""
+"Metoden `split()` deler en streng opp i en liste av ord. Den deler der det er mellomrom. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#DeleOppTekst
+msgid "pages.DeleOppTekst.steps.split_med_skilletegn.text"
+msgstr ""
+"Du kan også gi `split` et annet skilletegn. En dato som `17.05.2026` kan deles ved punktumene. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#DeleOppTekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.tell_ord
+msgid "pages.DeleOppTekst.steps.tell_ord.hints.0.text"
+msgstr "Gjør både `tekst` og `ordet` om til små bokstaver med `.lower()`."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.tell_ord
+msgid "pages.DeleOppTekst.steps.tell_ord.hints.1.text"
+msgstr "Del teksten opp i ord med `.split()`."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.tell_ord
+msgid "pages.DeleOppTekst.steps.tell_ord.hints.2.text"
+msgstr "Lag en teller som starter på `0`."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.tell_ord
+msgid "pages.DeleOppTekst.steps.tell_ord.hints.3.text"
+msgstr "Gå gjennom ordene med en `for`-løkke."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.tell_ord
+msgid "pages.DeleOppTekst.steps.tell_ord.hints.4.text"
+msgstr "Øk telleren hver gang et ord er likt `ordet`."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.tell_ord
+msgid "pages.DeleOppTekst.steps.tell_ord.hints.5.text"
+msgstr "Returner telleren."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.tell_ord
+msgid "pages.DeleOppTekst.steps.tell_ord.messages.bare_teksten_lower.text"
+msgstr "Du gjør teksten om til små bokstaver, men ikke ordet du leter etter. Bruk `.lower()` på `ordet` også."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.tell_ord
+msgid "pages.DeleOppTekst.steps.tell_ord.messages.glemt_lower.text"
+msgstr ""
+"`\"Hei\"` og `\"hei\"` er forskjellige strenger. Gjør både teksten og ordet om til små bokstaver med `.lower()` før du"
+" sammenligner."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+msgid "pages.DeleOppTekst.steps.tell_ord.requirements"
+msgstr ""
+"Funksjonen `tell_ord(tekst, ordet)` skal *returnere* hvor mange ganger `ordet` forekommer i `tekst`, uten å skille "
+"mellom store og små bokstaver."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+msgid "pages.DeleOppTekst.steps.tell_ord.text"
+msgstr ""
+"Bitene fra `split` er alltid strenger, så vi brukte `int(...)` for å regne med årstallet. 2026 er 212 år etter 1814.\n"
+"\n"
+"Skriv en funksjon `tell_ord(tekst, ordet)` som returnerer hvor mange ganger `ordet` forekommer i `tekst`. Store og små bokstaver skal ikke ha noe å si.\n"
+"\n"
+"For eksempel skal `tell_ord(\"Hei hei sa han\", \"hei\")` returnere `2`."
+
+#. https://futurecoder.io/course/#DeleOppTekst
+msgid "pages.DeleOppTekst.title"
+msgstr "Dele opp tekst med `split`"
+
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.cleanup_shopping_cart
@@ -27389,6 +27989,153 @@ msgstr ""
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 msgid "pages.DictionaryKeysAndValues.title"
 msgstr "Iterating over Dictionary Keys"
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+msgid "pages.EnLinjeMedTall.steps.final_text.text"
+msgstr ""
+"Gratulerer! Du har fullført kapittel 15. Nå kan du\n"
+"\n"
+"- gjøre tekst om til tall med `int` og `float`,\n"
+"- rydde i tekst med `strip`, `lower` og `replace`,\n"
+"- dele opp tekst med `split`,\n"
+"- lese inn mange tall på én linje.\n"
+"\n"
+"Programmene dine krasjer fortsatt hvis brukeren skriver noe som ikke er et tall. I kapittel 16 lærer du å håndtere slike feil."
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.gjennomsnitt_linje
+msgid "pages.EnLinjeMedTall.steps.gjennomsnitt_linje.hints.0.text"
+msgstr "Les inn hele linjen med `linje = input()`."
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.gjennomsnitt_linje
+msgid "pages.EnLinjeMedTall.steps.gjennomsnitt_linje.hints.1.text"
+msgstr "Lag en tom liste `tall = []`."
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.gjennomsnitt_linje
+msgid "pages.EnLinjeMedTall.steps.gjennomsnitt_linje.hints.2.text"
+msgstr "Gå gjennom `linje.split()` med en `for`-løkke."
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.gjennomsnitt_linje
+msgid "pages.EnLinjeMedTall.steps.gjennomsnitt_linje.hints.3.text"
+msgstr "Gjør hver bit om til et heltall med `int(...)` og legg den til i listen med `.append(...)`."
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.gjennomsnitt_linje
+msgid "pages.EnLinjeMedTall.steps.gjennomsnitt_linje.hints.4.text"
+msgstr "Gjennomsnittet er `sum(tall) / len(tall)`."
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.gjennomsnitt_linje
+msgid "pages.EnLinjeMedTall.steps.gjennomsnitt_linje.hints.5.text"
+msgstr "Skriv ut svaret med `round(..., 2)`."
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.gjennomsnitt_linje
+msgid "pages.EnLinjeMedTall.steps.gjennomsnitt_linje.messages.ikke_avrundet.text"
+msgstr "Rund av svaret til to desimaler med `round(..., 2)`."
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+msgid "pages.EnLinjeMedTall.steps.gjennomsnitt_linje.requirements"
+msgstr ""
+"Programmet skal lese inn én linje med hele tall skilt med mellomrom og skrive ut gjennomsnittet, rundet av til to "
+"desimaler."
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+#. 
+#.     # __code0__:
+#.     5.25
+msgid "pages.EnLinjeMedTall.steps.gjennomsnitt_linje.text"
+msgstr ""
+"Nå er det ekte tall i listen, uten anførselstegn, og `sum` fungerer.\n"
+"\n"
+"Skriv et program som leser inn én linje med hele tall skilt med mellomrom, og skriver ut gjennomsnittet av tallene, rundet av til to desimaler. Du kan anta at brukeren skriver minst ett tall.\n"
+"\n"
+"For eksempel skal inndataene `3 7 2 9` gi:\n"
+"\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+msgid "pages.EnLinjeMedTall.steps.gjor_om_til_tall.text"
+msgstr ""
+"Bitene er fortsatt tekst, så `+` setter dem sammen til `\"37\"`. Vi må gjøre hver bit om til et tall. Det kan vi gjøre i en løkke som bygger en ny liste.\n"
+"\n"
+"Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.storst_og_minst
+msgid "pages.EnLinjeMedTall.steps.storst_og_minst.hints.0.text"
+msgstr "Gjør linjen om til en liste med heltall, slik som i forrige oppgave."
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.storst_og_minst
+msgid "pages.EnLinjeMedTall.steps.storst_og_minst.hints.1.text"
+msgstr "Det største tallet finner du med `max(tall)`."
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.storst_og_minst
+msgid "pages.EnLinjeMedTall.steps.storst_og_minst.hints.2.text"
+msgstr "Det minste tallet finner du med `min(tall)`."
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.storst_og_minst
+msgid "pages.EnLinjeMedTall.steps.storst_og_minst.hints.3.text"
+msgstr "Skriv ut svarene med f-strenger, for eksempel `print(f\"Største: {max(tall)}\")`."
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.storst_og_minst
+msgid "pages.EnLinjeMedTall.steps.storst_og_minst.messages.sammenligner_tekst.text"
+msgstr ""
+"Tallene er fortsatt tekst. Tekst sammenlignes tegn for tegn, så `\"3\"` regnes som større enn `\"10\"`. Gjør hver bit "
+"om til et tall med `int(...)` først."
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+msgid "pages.EnLinjeMedTall.steps.storst_og_minst.requirements"
+msgstr "Programmet skal lese inn én linje med hele tall og skrive ut `Største: <tall>` og `Minste: <tall>`."
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+#. 
+#.     # __code0__:
+#.     Største: 10
+#.     Minste: 2
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.Minste
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.St%C3%B8rste
+msgid "pages.EnLinjeMedTall.steps.storst_og_minst.text"
+msgstr ""
+"Skriv et program som leser inn én linje med hele tall skilt med mellomrom, og skriver ut det største og det minste tallet på to linjer. For eksempel skal inndataene `3 10 2` gi:\n"
+"\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+msgid "pages.EnLinjeMedTall.steps.tall_som_tekst.text"
+msgstr ""
+"Ofte er det lettere for brukeren å skrive alle tallene på én linje, som `3 7 2 9`, enn å trykke Enter etter hvert tall. Da kan vi bruke `split`.\n"
+"\n"
+"Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#EnLinjeMedTall
+msgid "pages.EnLinjeMedTall.title"
+msgstr "En linje med tall"
 
 #. https://futurecoder.io/course/#EqualsVsIs
 #. 
@@ -36322,6 +37069,198 @@ msgstr ""
 msgid "pages.ReturningValuesFromFunctions.title"
 msgstr "Returning Values From Functions"
 
+#. https://futurecoder.io/course/#RyddeITekst
+msgid "pages.RyddeITekst.steps.desimalkomma.text"
+msgstr ""
+"I Norge skriver vi desimaltall med komma, som `3,5`. Python bruker punktum, og `float(\"3,5\")` gir en feilmelding.\n"
+"\n"
+"Metoden `replace(gammel, ny)` gir en ny streng der all `gammel` tekst er byttet ut med `ny`. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#RyddeITekst
+msgid "pages.RyddeITekst.steps.final_text.text"
+msgstr ""
+"Flott! `strip`, `lower` og `replace` gir alle en *ny* streng. Den gamle strengen endres ikke. Derfor må du skrive `tekst = tekst.replace(\",\", \".\")` og ikke bare `tekst.replace(\",\", \".\")`.\n"
+"\n"
+"På neste side deler vi opp tekst i biter."
+
+#. https://futurecoder.io/course/#RyddeITekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.ja_eller_nei
+msgid "pages.RyddeITekst.steps.ja_eller_nei.hints.0.text"
+msgstr "Les inn svaret med `input()`."
+
+#. https://futurecoder.io/course/#RyddeITekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.ja_eller_nei
+msgid "pages.RyddeITekst.steps.ja_eller_nei.hints.1.text"
+msgstr "Rydd opp i svaret med `.strip()` og `.lower()`."
+
+#. https://futurecoder.io/course/#RyddeITekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.ja_eller_nei
+msgid "pages.RyddeITekst.steps.ja_eller_nei.hints.2.text"
+msgstr "Lagre det ryddede svaret i en variabel, for eksempel `svar = input().strip().lower()`."
+
+#. https://futurecoder.io/course/#RyddeITekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.ja_eller_nei
+msgid "pages.RyddeITekst.steps.ja_eller_nei.hints.3.text"
+msgstr "Sjekk med `if svar == \"ja\":`."
+
+#. https://futurecoder.io/course/#RyddeITekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.ja_eller_nei
+msgid "pages.RyddeITekst.steps.ja_eller_nei.hints.4.text"
+msgstr "Bruk `else` for alle andre svar."
+
+#. https://futurecoder.io/course/#RyddeITekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.ja_eller_nei
+msgid "pages.RyddeITekst.steps.ja_eller_nei.messages.glemt_lower.text"
+msgstr "Hva skjer hvis brukeren skriver `JA` med store bokstaver? Bruk `lower()` for å gjøre bokstavene små."
+
+#. https://futurecoder.io/course/#RyddeITekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.ja_eller_nei
+msgid "pages.RyddeITekst.steps.ja_eller_nei.messages.glemt_strip.text"
+msgstr "Hva skjer hvis brukeren skriver et mellomrom før `ja`? Bruk `strip()` for å fjerne mellomrommene."
+
+#. https://futurecoder.io/course/#RyddeITekst
+msgid "pages.RyddeITekst.steps.ja_eller_nei.requirements"
+msgstr ""
+"Programmet skal lese inn et svar og skrive ut `Du svarte ja.` hvis svaret er `ja` etter at mellomrom og store "
+"bokstaver er ryddet bort, ellers `Du svarte nei.`"
+
+#. https://futurecoder.io/course/#RyddeITekst
+msgid "pages.RyddeITekst.steps.ja_eller_nei.text"
+msgstr ""
+"Klammeparentesene i utskriften viser hvor strengen starter og slutter, så du ser at mellomrommene er borte.\n"
+"\n"
+"Skriv et program som leser inn et svar fra brukeren. Hvis svaret er `ja`, uansett mellomrom før og etter og uansett store eller små bokstaver, skal programmet skrive ut `Du svarte ja.` Ellers skal det skrive ut `Du svarte nei.`\n"
+"\n"
+"For eksempel skal både `ja`, ` Ja` og `JA ` gi:\n"
+"\n"
+"    Du svarte ja."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.mellomrom
+msgid "pages.RyddeITekst.steps.mellomrom.output_prediction_choices.0"
+msgstr ""
+"False\n"
+"True"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.mellomrom
+msgid "pages.RyddeITekst.steps.mellomrom.output_prediction_choices.1"
+msgstr ""
+"True\n"
+"True"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.mellomrom
+msgid "pages.RyddeITekst.steps.mellomrom.output_prediction_choices.2"
+msgstr ""
+"False\n"
+"False"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.mellomrom
+msgid "pages.RyddeITekst.steps.mellomrom.output_prediction_choices.3"
+msgstr ""
+"True\n"
+"False"
+
+#. https://futurecoder.io/course/#RyddeITekst
+msgid "pages.RyddeITekst.steps.mellomrom.text"
+msgstr ""
+"Brukere skriver ikke alltid slik vi forventer. Noen trykker mellomrom før eller etter svaret, og noen skriver med store bokstaver.\n"
+"\n"
+"Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#RyddeITekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.norsk_desimaltall
+msgid "pages.RyddeITekst.steps.norsk_desimaltall.hints.0.text"
+msgstr "Les inn prisen med `input()`."
+
+#. https://futurecoder.io/course/#RyddeITekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.norsk_desimaltall
+msgid "pages.RyddeITekst.steps.norsk_desimaltall.hints.1.text"
+msgstr "Bytt ut komma med punktum med `.replace(\",\", \".\")`."
+
+#. https://futurecoder.io/course/#RyddeITekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.norsk_desimaltall
+msgid "pages.RyddeITekst.steps.norsk_desimaltall.hints.2.text"
+msgstr "Gjør teksten om til et desimaltall med `float(...)`."
+
+#. https://futurecoder.io/course/#RyddeITekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.norsk_desimaltall
+msgid "pages.RyddeITekst.steps.norsk_desimaltall.hints.3.text"
+msgstr "Gang med `3`."
+
+#. https://futurecoder.io/course/#RyddeITekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.norsk_desimaltall
+msgid "pages.RyddeITekst.steps.norsk_desimaltall.hints.4.text"
+msgstr "Skriv ut svaret med `round(..., 2)`."
+
+#. https://futurecoder.io/course/#RyddeITekst
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.norsk_desimaltall
+msgid "pages.RyddeITekst.steps.norsk_desimaltall.messages.ikke_avrundet.text"
+msgstr ""
+"Rund av svaret til to desimaler med `round(..., 2)`. Desimaltall er ikke helt nøyaktige i Python, så uten avrunding "
+"kan du få svar som `0.30000000000000004`."
+
+#. https://futurecoder.io/course/#RyddeITekst
+msgid "pages.RyddeITekst.steps.norsk_desimaltall.requirements"
+msgstr ""
+"Programmet skal lese inn en pris som kan ha desimalkomma, og skrive ut tre ganger prisen, rundet av til to desimaler."
+
+#. https://futurecoder.io/course/#RyddeITekst
+#. 
+#.     # __code0__:
+#.     299.7
+msgid "pages.RyddeITekst.steps.norsk_desimaltall.text"
+msgstr ""
+"Skriv et program som leser inn prisen for én vare og skriver ut hva tre slike varer koster til sammen, rundet av til to desimaler. Brukeren kan skrive prisen med komma eller punktum.\n"
+"\n"
+"For eksempel skal inndataene `99,90` gi:\n"
+"\n"
+"__code0__"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.strip_og_lower
+msgid "pages.RyddeITekst.steps.strip_og_lower.output_prediction_choices.0"
+msgstr "[ja]"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.strip_og_lower
+msgid "pages.RyddeITekst.steps.strip_og_lower.output_prediction_choices.1"
+msgstr "[  ja ]"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.strip_og_lower
+msgid "pages.RyddeITekst.steps.strip_og_lower.output_prediction_choices.2"
+msgstr "[  JA ]"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.strip_og_lower
+msgid "pages.RyddeITekst.steps.strip_og_lower.output_prediction_choices.3"
+msgstr "[Ja]"
+
+#. https://futurecoder.io/course/#RyddeITekst
+msgid "pages.RyddeITekst.steps.strip_og_lower.text"
+msgstr ""
+"For Python er `\"  ja \"` og `\"ja\"` to forskjellige strenger. Metoden `strip()` fjerner mellomrom i starten og slutten av en streng.\n"
+"\n"
+"I kapittel 5 så du `lower()`, som gjør alle bokstavene små. Vi kan bruke flere metoder etter hverandre. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#RyddeITekst
+msgid "pages.RyddeITekst.title"
+msgstr "Rydde i tekst"
+
 #. https://futurecoder.io/course/#Sentralmaal
 msgid "pages.Sentralmaal.steps.final_text.text"
 msgstr ""
@@ -37174,6 +38113,142 @@ msgstr ""
 #. https://futurecoder.io/course/#SummerOgFolger
 msgid "pages.SummerOgFolger.title"
 msgstr "Summer og følger"
+
+#. https://futurecoder.io/course/#TekstEllerTall
+msgid "pages.TekstEllerTall.steps.final_text.text"
+msgstr ""
+"Bra! Husk regelen: `input()` gir alltid tekst. Skal du regne med svaret, må du bruke `int(...)` eller `float(...)`.\n"
+"\n"
+"Hva skjer hvis brukeren skriver `tre` i stedet for `3`? Prøv i kalkulatoren din. Det ser vi nærmere på i kapittel 16."
+
+#. https://futurecoder.io/course/#TekstEllerTall
+msgid "pages.TekstEllerTall.steps.input_er_tekst.text"
+msgstr ""
+"`input()` gir *alltid* en streng, også når brukeren skriver et tall. Kjør programmet og skriv inn alderen din:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TekstEllerTall
+msgid "pages.TekstEllerTall.steps.int_og_float.text"
+msgstr ""
+"For tekst betyr `+` å sette sammen. For å regne må vi først gjøre teksten om til et tall:\n"
+"\n"
+"- `int(tekst)` gir et heltall.\n"
+"- `float(tekst)` gir et desimaltall.\n"
+"\n"
+"Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TekstEllerTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.kalkulator
+msgid "pages.TekstEllerTall.steps.kalkulator.hints.0.text"
+msgstr "Les inn første tall med `tall1 = float(input())`."
+
+#. https://futurecoder.io/course/#TekstEllerTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.kalkulator
+msgid "pages.TekstEllerTall.steps.kalkulator.hints.1.text"
+msgstr "Regnearten er tekst, så den leser du inn med bare `regneart = input()`."
+
+#. https://futurecoder.io/course/#TekstEllerTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.kalkulator
+msgid "pages.TekstEllerTall.steps.kalkulator.hints.2.text"
+msgstr "Les inn andre tall på samme måte som det første."
+
+#. https://futurecoder.io/course/#TekstEllerTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.kalkulator
+msgid "pages.TekstEllerTall.steps.kalkulator.hints.3.text"
+msgstr "Bruk `if`, `elif` og `else` for å sjekke hvilken regneart brukeren skrev, for eksempel `if regneart == \"+\":`."
+
+#. https://futurecoder.io/course/#TekstEllerTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.kalkulator
+msgid "pages.TekstEllerTall.steps.kalkulator.hints.4.text"
+msgstr "Under hver betingelse skriver du ut svaret, for eksempel `print(tall1 + tall2)`."
+
+#. https://futurecoder.io/course/#TekstEllerTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.kalkulator
+msgid "pages.TekstEllerTall.steps.kalkulator.messages.brukte_int.text"
+msgstr "Bruk `float(input())` for tallene. Da blir svaret et desimaltall, og brukeren kan også skrive tall som `2.5`."
+
+#. https://futurecoder.io/course/#TekstEllerTall
+msgid "pages.TekstEllerTall.steps.kalkulator.requirements"
+msgstr ""
+"Programmet skal lese inn et tall, en regneart (`+`, `-`, `*` eller `/`) og et tall til, og skrive ut svaret som et "
+"desimaltall."
+
+#. https://futurecoder.io/course/#TekstEllerTall
+#. 
+#.     # __code0__:
+#.     12.0
+msgid "pages.TekstEllerTall.steps.kalkulator.text"
+msgstr ""
+"Nå skal du lage en liten kalkulator. Programmet skal lese inn tre linjer:\n"
+"\n"
+"1. et tall,\n"
+"2. en regneart, som er ett av tegnene `+`, `-`, `*` eller `/`,\n"
+"3. et tall til.\n"
+"\n"
+"Programmet skal skrive ut svaret. Bruk `float(input())` for tallene, slik at brukeren også kan skrive desimaltall. For eksempel skal inndataene `3`, `*` og `4` gi:\n"
+"\n"
+"__code0__\n"
+"\n"
+"Du kan anta at brukeren aldri deler på `0`."
+
+#. https://futurecoder.io/course/#TekstEllerTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.neste_aar
+msgid "pages.TekstEllerTall.steps.neste_aar.hints.0.text"
+msgstr "Les inn svaret med `input()`."
+
+#. https://futurecoder.io/course/#TekstEllerTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.neste_aar
+msgid "pages.TekstEllerTall.steps.neste_aar.hints.1.text"
+msgstr "Gjør svaret om til et heltall med `int(...)`."
+
+#. https://futurecoder.io/course/#TekstEllerTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.neste_aar
+msgid "pages.TekstEllerTall.steps.neste_aar.hints.2.text"
+msgstr "Du kan skrive begge deler på én linje: `alder = int(input())`."
+
+#. https://futurecoder.io/course/#TekstEllerTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.neste_aar
+msgid "pages.TekstEllerTall.steps.neste_aar.hints.3.text"
+msgstr "Bruk en f-streng til utskriften: `f\"Neste år er du {alder + 1} år.\"`."
+
+#. https://futurecoder.io/course/#TekstEllerTall
+msgid "pages.TekstEllerTall.steps.neste_aar.requirements"
+msgstr "Programmet skal lese inn en alder med `input()` og skrive ut `Neste år er du <alder + 1> år.`"
+
+#. https://futurecoder.io/course/#TekstEllerTall
+msgid "pages.TekstEllerTall.steps.neste_aar.text"
+msgstr ""
+"Du fikk `TypeError`, fordi Python ikke kan legge sammen en streng og et tall. Løsningen er å gjøre svaret om til et tall med en gang: `alder = int(input())`.\n"
+"\n"
+"Skriv et program som leser inn alderen til brukeren og skriver ut hvor gammel brukeren blir neste år. Hvis brukeren skriver `15`, skal programmet skrive ut:\n"
+"\n"
+"    Neste år er du 16 år."
+
+#. https://futurecoder.io/course/#TekstEllerTall
+msgid "pages.TekstEllerTall.steps.tekst_pluss_tekst.text"
+msgstr ""
+"I Python er `\"3\"` og `3` to forskjellige ting. Det første er en streng, altså tekst, og det andre er et heltall. Det har stor betydning for hva `+` gjør.\n"
+"\n"
+"Hva tror du programmet skriver ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TekstEllerTall
+msgid "pages.TekstEllerTall.title"
+msgstr "Tekst eller tall?"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.enumerate_fra_en
 msgid "pages.TelleMedEnumerate.steps.enumerate_fra_en.output_prediction_choices.0"

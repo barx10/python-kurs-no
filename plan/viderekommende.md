@@ -186,7 +186,7 @@ Gemini kan starte på manus 14 med en gang, siden malen har et eget eksempel. Ma
 
 ## Rekkefølge og milepæler
 
-Status: milepæl 1, 2 og 3 er ferdige og publisert. Kapittel 13, 14, 18 og 19 ligger i `core/chapters/`. Milepæl 5 er ferdig. Neste kapittel er 15 (Tekst og tall fra brukeren).
+Status: milepæl 1, 2 og 3 er ferdige og publisert. Kapittel 13, 14, 15, 18 og 19 ligger i `core/chapters/`. Milepæl 5 er ferdig. Forsiden er delt i nivåene Nybegynner og Viderekommende, etter mønster fra eksamenstreningen (hjelpehefte-norsk-eksamen). Lærersiden i milepæl 4 gjenstår. Neste kapittel er 16 (Når noe går galt).
 
 **Endring i arbeidsdelingen:** Gemini er ikke lenger med. Claude skriver resten av kapitlene alene, direkte som kapittelfiler, uten manus. Bruk kapittel 14 og klassen `Oving` i `core/text.py` som mønster, og følg reglene i `plan/manus/MAL.md` (frø for tilfeldige tall, import under gitte variabler, ingen uendelige løkker i typiske feil).
 
@@ -202,6 +202,13 @@ Erfaringer fra kapittel 19:
 * Sammenlign aldri ordbøker i testene. Utskriften avhenger av rekkefølgen nøklene ble lagt inn i.
 * Renteoppgaver kan runde ulikt med løkke og med potens (`1157.625`). Be om én multiplikasjon per år, eller unngå avrunding på grensen.
 * Oppgaver med frø må si nøyaktig hvilke kall eleven skal gjøre og i hvilken rekkefølge (for eksempel `x` før `y`).
+
+Erfaringer fra kapittel 15:
+
+* Programoppgaver med `input` skrives som tester med `stdin_input`. Forventet utskrift starter med en linje `<input: ...>` for hvert svar. Hjelpefunksjonene `inndata` og `med_ekko` i kapittelfilen lager dette.
+* En gal fasit kan ikke krasje på testverdiene (for eksempel `float("3,5")`). Velg typiske feil som gir feil svar, ikke unntak.
+* Et nytt kapittel foran et annet endrer utskriften i steg med tilfeldige tall uten frø senere i kurset. Det er ventet når transkriptet oppdateres.
+* Kapitler som ikke er skrevet ennå, vises på forsiden som «Kommer». Oppdater `homepage/index.html` når et kapittel blir ferdig.
 
 | Milepæl | Innhold | Hvorfor i denne rekkefølgen |
 | --- | --- | --- |
