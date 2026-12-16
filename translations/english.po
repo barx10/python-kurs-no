@@ -29,6 +29,9 @@ msgstr "Lists"
 msgid "chapters.mer_om_lokker.title"
 msgstr "Mer om løkker"
 
+msgid "chapters.moduler_og_tilfeldige_tall.title"
+msgstr "Moduler og tilfeldige tall"
+
 msgid "chapters.nested_loops.title"
 msgstr "Nested Loops"
 
@@ -851,6 +854,16 @@ msgstr "\"Charlie\""
 msgid "code_bits.\"DANGER\""
 msgstr "\"DANGER\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element
+#. 
+#. import random
+#. 
+#. elever = ["Nora", "Emil", "Sara", "Lukas"]
+#. valgt = random.choice(elever)
+#. print(valgt)
+msgid "code_bits.\"Emil\""
+msgstr "\"Emil\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.english_to_french
 #. 
 #. def print_words(french):
@@ -1173,6 +1186,16 @@ msgstr "\"I can't process \""
 msgid "code_bits.\"It's a draw!\""
 msgstr "\"It's a draw!\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element
+#. 
+#. import random
+#. 
+#. elever = ["Nora", "Emil", "Sara", "Lukas"]
+#. valgt = random.choice(elever)
+#. print(valgt)
+msgid "code_bits.\"Lukas\""
+msgstr "\"Lukas\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.InteractiveProgramsWithInput.steps.convert_input_to_int
 #. 
 #. super_secret_number = 7
@@ -1197,6 +1220,16 @@ msgstr "\"It's a draw!\""
 #.         print("Nope!")
 msgid "code_bits.\"Nope!\""
 msgstr "\"Nope!\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element
+#. 
+#. import random
+#. 
+#. elever = ["Nora", "Emil", "Sara", "Lukas"]
+#. valgt = random.choice(elever)
+#. print(valgt)
+msgid "code_bits.\"Nora\""
+msgstr "\"Nora\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.introducing_assert_equal.text
 #. 
@@ -1255,6 +1288,16 @@ msgstr "\"Python rocks!\""
 #.     word = "Python"
 msgid "code_bits.\"Python\""
 msgstr "\"Python\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element
+#. 
+#. import random
+#. 
+#. elever = ["Nora", "Emil", "Sara", "Lukas"]
+#. valgt = random.choice(elever)
+#. print(valgt)
+msgid "code_bits.\"Sara\""
+msgstr "\"Sara\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise
 #. 
@@ -5592,6 +5635,58 @@ msgstr "all_equal2"
 msgid "code_bits.all_numbers"
 msgstr "all_numbers"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.fast_fro
+#. 
+#. import random
+#. 
+#. random.seed(42)
+#. forste = random.randint(1, 6)
+#. random.seed(42)
+#. andre = random.randint(1, 6)
+#. print(forste == andre)
+msgid "code_bits.andre"
+msgstr "andre"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_terninger
+#. 
+#. import random
+#. 
+#. def kast_terninger(antall):
+#.     kast = []
+#.     for _ in range(antall):
+#.         kast.append(random.randint(1, 6))
+#.     return kast
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_til_sekser
+#. 
+#. import random
+#. 
+#. def kast_til_sekser():
+#.     antall = 0
+#.     terning = 0
+#.     while terning != 6:
+#.         terning = random.randint(1, 6)
+#.         antall += 1
+#.     return antall
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_gruppe
+#. 
+#. import random
+#. 
+#. def trekk_gruppe(elever, antall):
+#.     kopi = list(elever)
+#.     random.shuffle(kopi)
+#.     gruppe = []
+#.     for i in range(antall):
+#.         gruppe.append(kopi[i])
+#.     return gruppe
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv
 #. 
 #. priser = [20, 35, 10]
@@ -5609,6 +5704,46 @@ msgstr "all_numbers"
 #.     antall = [2, 1, 3]
 msgid "code_bits.antall"
 msgstr "antall"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.hele_grupper
+#. 
+#. import math
+#. 
+#. def antall_grupper(antall_elever, gruppestorrelse):
+#.     return math.floor(antall_elever / gruppestorrelse)
+msgid "code_bits.antall_elever"
+msgstr "antall_elever"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.hele_grupper
+#. 
+#. import math
+#. 
+#. def antall_grupper(antall_elever, gruppestorrelse):
+#.     return math.floor(antall_elever / gruppestorrelse)
+msgid "code_bits.antall_grupper"
+msgstr "antall_grupper"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.tell_seksere
+#. 
+#. import random
+#. 
+#. def tell_seksere(antall_kast):
+#.     seksere = 0
+#.     for _ in range(antall_kast):
+#.         if random.randint(1, 6) == 6:
+#.             seksere += 1
+#.     return seksere
+msgid "code_bits.antall_kast"
+msgstr "antall_kast"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.sidelengde_i_kvadrat
+#. 
+#. import math
+#. 
+#. def sidelengde(areal):
+#.     return round(math.sqrt(areal), 2)
+msgid "code_bits.areal"
+msgstr "areal"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority.text
 #. 
@@ -6275,6 +6410,24 @@ msgstr "antall"
 #.     )
 msgid "code_bits.assert_equal"
 msgstr "assert_equal"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.begrens_tall
+#. 
+#. def begrens(verdi, nedre, ovre):
+#.     return min(max(verdi, nedre), ovre)
+msgid "code_bits.begrens"
+msgstr "begrens"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
+#. 
+#. def naermest_maal(gjetninger, maal):
+#.     beste = gjetninger[0]
+#.     for gjetning in gjetninger:
+#.         if abs(gjetning - maal) < abs(beste - maal):
+#.             beste = gjetning
+#.     return beste
+msgid "code_bits.beste"
+msgstr "beste"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingNewLists.steps.filter_numbers
 #. 
@@ -9552,6 +9705,64 @@ msgstr "doubles"
 msgid "code_bits.element"
 msgstr "element"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+#. 
+#. import random
+#. 
+#. def skriv_rekkefolge(elever):
+#.     kopi = list(elever)
+#.     random.shuffle(kopi)
+#.     for nummer, elev in enumerate(kopi, 1):
+#.         print(f"{nummer}. {elev}")
+msgid "code_bits.elev"
+msgstr "elev"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+#. 
+#. import random
+#. 
+#. def skriv_rekkefolge(elever):
+#.     kopi = list(elever)
+#.     random.shuffle(kopi)
+#.     for nummer, elev in enumerate(kopi, 1):
+#.         print(f"{nummer}. {elev}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_elev
+#. 
+#. import random
+#. 
+#. def trekk_elev(elever):
+#.     navn = random.choice(elever)
+#.     return f"Neste ut er {navn}!"
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_gruppe
+#. 
+#. import random
+#. 
+#. def trekk_gruppe(elever, antall):
+#.     kopi = list(elever)
+#.     random.shuffle(kopi)
+#.     gruppe = []
+#.     for i in range(antall):
+#.         gruppe.append(kopi[i])
+#.     return gruppe
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element
+#. 
+#. import random
+#. 
+#. elever = ["Nora", "Emil", "Sara", "Lukas"]
+#. valgt = random.choice(elever)
+#. print(valgt)
+msgid "code_bits.elever"
+msgstr "elever"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 #. 
 #. def make_english_to_german(english_to_french, french_to_german):
@@ -10034,6 +10245,16 @@ msgstr "f\"Hello {name}!\""
 msgid "code_bits.f\"Hello {person_name}!\""
 msgstr "f\"Hello {person_name}!\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_elev
+#. 
+#. import random
+#. 
+#. def trekk_elev(elever):
+#.     navn = random.choice(elever)
+#.     return f"Neste ut er {navn}!"
+msgid "code_bits.f\"Neste ut er {navn}!\""
+msgstr "f\"Neste ut er {navn}!\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
 #. 
 #. people = ['Alice', 'Bob', 'Charlie']
@@ -10111,6 +10332,18 @@ msgstr "f\"{letter} {number}\""
 #.     print(f"{name} went to {meal} with {friend}.")
 msgid "code_bits.f\"{name} went to {meal} with {friend}.\""
 msgstr "f\"{name} went to {meal} with {friend}.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+#. 
+#. import random
+#. 
+#. def skriv_rekkefolge(elever):
+#.     kopi = list(elever)
+#.     random.shuffle(kopi)
+#.     for nummer, elev in enumerate(kopi, 1):
+#.         print(f"{nummer}. {elev}")
+msgid "code_bits.f\"{nummer}. {elev}\""
+msgstr "f\"{nummer}. {elev}\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TheFullTicTacToeGame.steps.the_full_game
 #. 
@@ -11311,6 +11544,18 @@ msgstr "format_board"
 msgid "code_bits.forsok"
 msgstr "forsok"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.fast_fro
+#. 
+#. import random
+#. 
+#. random.seed(42)
+#. forste = random.randint(1, 6)
+#. random.seed(42)
+#. andre = random.randint(1, 6)
+#. print(forste == andre)
+msgid "code_bits.forste"
+msgstr "forste"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingBreak.steps.final_text.text
 #. 
 #.     for thing in things:
@@ -11568,6 +11813,28 @@ msgstr "game_board"
 msgid "code_bits.german"
 msgstr "german"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
+#. 
+#. def naermest_maal(gjetninger, maal):
+#.     beste = gjetninger[0]
+#.     for gjetning in gjetninger:
+#.         if abs(gjetning - maal) < abs(beste - maal):
+#.             beste = gjetning
+#.     return beste
+msgid "code_bits.gjetning"
+msgstr "gjetning"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
+#. 
+#. def naermest_maal(gjetninger, maal):
+#.     beste = gjetninger[0]
+#.     for gjetning in gjetninger:
+#.         if abs(gjetning - maal) < abs(beste - maal):
+#.             beste = gjetning
+#.     return beste
+msgid "code_bits.gjetninger"
+msgstr "gjetninger"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.gjettespill
 #. 
 #. hemmelig = 7
@@ -11648,6 +11915,29 @@ msgstr "greet"
 #.     grense = 20
 msgid "code_bits.grense"
 msgstr "grense"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_gruppe
+#. 
+#. import random
+#. 
+#. def trekk_gruppe(elever, antall):
+#.     kopi = list(elever)
+#.     random.shuffle(kopi)
+#.     gruppe = []
+#.     for i in range(antall):
+#.         gruppe.append(kopi[i])
+#.     return gruppe
+msgid "code_bits.gruppe"
+msgstr "gruppe"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.hele_grupper
+#. 
+#. import math
+#. 
+#. def antall_grupper(antall_elever, gruppestorrelse):
+#.     return math.floor(antall_elever / gruppestorrelse)
+msgid "code_bits.gruppestorrelse"
+msgstr "gruppestorrelse"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.InteractiveProgramsWithInput.steps.convert_input_to_int
 #. 
@@ -12343,6 +12633,44 @@ msgstr "joined_row"
 msgid "code_bits.joined_rows"
 msgstr "joined_rows"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_terninger
+#. 
+#. import random
+#. 
+#. def kast_terninger(antall):
+#.     kast = []
+#.     for _ in range(antall):
+#.         kast.append(random.randint(1, 6))
+#.     return kast
+msgid "code_bits.kast"
+msgstr "kast"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_terninger
+#. 
+#. import random
+#. 
+#. def kast_terninger(antall):
+#.     kast = []
+#.     for _ in range(antall):
+#.         kast.append(random.randint(1, 6))
+#.     return kast
+msgid "code_bits.kast_terninger"
+msgstr "kast_terninger"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_til_sekser
+#. 
+#. import random
+#. 
+#. def kast_til_sekser():
+#.     antall = 0
+#.     terning = 0
+#.     while terning != 6:
+#.         terning = random.randint(1, 6)
+#.         antall += 1
+#.     return antall
+msgid "code_bits.kast_til_sekser"
+msgstr "kast_til_sekser"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.avocado_or_lawyer
 #. 
 #. def swap_keys_values(d):
@@ -12382,6 +12710,42 @@ msgstr "joined_rows"
 #.     print(key)
 msgid "code_bits.key"
 msgstr "key"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+#. 
+#. import random
+#. 
+#. def skriv_rekkefolge(elever):
+#.     kopi = list(elever)
+#.     random.shuffle(kopi)
+#.     for nummer, elev in enumerate(kopi, 1):
+#.         print(f"{nummer}. {elev}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_gruppe
+#. 
+#. import random
+#. 
+#. def trekk_gruppe(elever, antall):
+#.     kopi = list(elever)
+#.     random.shuffle(kopi)
+#.     gruppe = []
+#.     for i in range(antall):
+#.         gruppe.append(kopi[i])
+#.     return gruppe
+msgid "code_bits.kopi"
+msgstr "kopi"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.stokk_en_liste
+#. 
+#. import random
+#. 
+#. kort = ["A", "K", "D", "J"]
+#. random.shuffle(kort)
+#. print(kort)
+msgid "code_bits.kort"
+msgstr "kort"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.nested_dictionaries
 #. 
@@ -13053,6 +13417,17 @@ msgstr "list1"
 msgid "code_bits.list2"
 msgstr "list2"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
+#. 
+#. def naermest_maal(gjetninger, maal):
+#.     beste = gjetninger[0]
+#.     for gjetning in gjetninger:
+#.         if abs(gjetning - maal) < abs(beste - maal):
+#.             beste = gjetning
+#.     return beste
+msgid "code_bits.maal"
+msgstr "maal"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TheFullTicTacToeGame.steps.the_full_game
 #. 
 #. def winning_line(strings):
@@ -13437,6 +13812,88 @@ msgstr "make_cube"
 msgid "code_bits.make_english_to_german"
 msgstr "make_english_to_german"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.avrunde_med_round
+#. 
+#. import math
+#. 
+#. rot = math.sqrt(2)
+#. print(round(rot, 2))
+#. print(round(rot))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.forste_import
+#. 
+#. import math
+#. 
+#. print(math.sqrt(16))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.hypotenus
+#. 
+#. a = 3
+#. b = 4
+#. import math
+#. print(round(math.sqrt(a ** 2 + b ** 2), 2))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.sidelengde_i_kvadrat
+#. 
+#. import math
+#. 
+#. def sidelengde(areal):
+#.     return round(math.sqrt(areal), 2)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.hele_grupper
+#. 
+#. import math
+#. 
+#. def antall_grupper(antall_elever, gruppestorrelse):
+#.     return math.floor(antall_elever / gruppestorrelse)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.konstanten_pi
+#. 
+#. import math
+#. 
+#. print(math.pi)
+#. print(round(math.pi, 2))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.rund_ned_med_floor
+#. 
+#. import math
+#. 
+#. print(math.floor(3.9))
+#. print(round(3.9))
+#. print(math.floor(-2.1))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_areal
+#. 
+#. import math
+#. 
+#. def sirkel_areal(radius):
+#.     return round(math.pi * radius ** 2, 2)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_omkrets
+#. 
+#. import math
+#. 
+#. def sirkel_omkrets(radius):
+#.     return round(2 * math.pi * radius, 2)
+msgid "code_bits.math"
+msgstr "math"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.introduce_f_strings
 #. 
 #. name = "Alice"
@@ -13504,6 +13961,17 @@ msgstr "mengde"
 #.         )
 msgid "code_bits.middle"
 msgstr "middle"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
+#. 
+#. def naermest_maal(gjetninger, maal):
+#.     beste = gjetninger[0]
+#.     for gjetning in gjetninger:
+#.         if abs(gjetning - maal) < abs(beste - maal):
+#.             beste = gjetning
+#.     return beste
+msgid "code_bits.naermest_maal"
+msgstr "naermest_maal"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BasicForLoopExercises.steps.loop_exercise_1
 #. 
@@ -14029,6 +14497,16 @@ msgstr "name"
 #. 
 #. ------
 #. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_elev
+#. 
+#. import random
+#. 
+#. def trekk_elev(elever):
+#.     navn = random.choice(elever)
+#.     return f"Neste ut er {navn}!"
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.forste_zip
 #. 
 #. navn = ['Ola', 'Kari', 'Ahmed']
@@ -14037,6 +14515,13 @@ msgstr "name"
 #.     print(f'{person}: {p}')
 msgid "code_bits.navn"
 msgstr "navn"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.begrens_tall
+#. 
+#. def begrens(verdi, nedre, ovre):
+#.     return min(max(verdi, nedre), ovre)
+msgid "code_bits.nedre"
+msgstr "nedre"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.avocado_or_lawyer
 #. 
@@ -14683,6 +15168,18 @@ msgstr "number"
 msgid "code_bits.numbers"
 msgstr "numbers"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+#. 
+#. import random
+#. 
+#. def skriv_rekkefolge(elever):
+#.     kopi = list(elever)
+#.     random.shuffle(kopi)
+#.     for nummer, elev in enumerate(kopi, 1):
+#.         print(f"{nummer}. {elev}")
+msgid "code_bits.nummer"
+msgstr "nummer"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.append_vs_concatenate
 #. 
 #. nums = [1, 2, 3]
@@ -14833,6 +15330,13 @@ msgstr "opposite_dna"
 #.     assert_equal(substitute(original, {'A': 'T', 'T': 'A', 'C': 'G', 'G': 'C'}), expected)
 msgid "code_bits.original"
 msgstr "original"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.begrens_tall
+#. 
+#. def begrens(verdi, nedre, ovre):
+#.     return min(max(verdi, nedre), ovre)
+msgid "code_bits.ovre"
+msgstr "ovre"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
 #. 
@@ -15926,6 +16430,14 @@ msgstr "player2"
 msgid "code_bits.players"
 msgstr "players"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.finn_storste_med_max
+#. 
+#. print(max(12, 4, 9))
+#. poeng = [14, 27, 19, 27]
+#. print(max(poeng))
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.forste_zip
 #. 
 #. navn = ['Ola', 'Kari', 'Ahmed']
@@ -17034,6 +17546,159 @@ msgstr "quantities"
 msgid "code_bits.quantity"
 msgstr "quantity"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_areal
+#. 
+#. import math
+#. 
+#. def sirkel_areal(radius):
+#.     return round(math.pi * radius ** 2, 2)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_omkrets
+#. 
+#. import math
+#. 
+#. def sirkel_omkrets(radius):
+#.     return round(2 * math.pi * radius, 2)
+msgid "code_bits.radius"
+msgstr "radius"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.tilfeldig_intervall
+#. 
+#. from random import randint
+#. 
+#. print(randint(10, 20))
+#. print(randint(-5, 5))
+msgid "code_bits.randint"
+msgstr "randint"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.fast_fro
+#. 
+#. import random
+#. 
+#. random.seed(42)
+#. forste = random.randint(1, 6)
+#. random.seed(42)
+#. andre = random.randint(1, 6)
+#. print(forste == andre)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.forste_terningkast
+#. 
+#. import random
+#. 
+#. terning = random.randint(1, 6)
+#. print(terning)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_terninger
+#. 
+#. import random
+#. 
+#. def kast_terninger(antall):
+#.     kast = []
+#.     for _ in range(antall):
+#.         kast.append(random.randint(1, 6))
+#.     return kast
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_til_sekser
+#. 
+#. import random
+#. 
+#. def kast_til_sekser():
+#.     antall = 0
+#.     terning = 0
+#.     while terning != 6:
+#.         terning = random.randint(1, 6)
+#.         antall += 1
+#.     return antall
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.tell_seksere
+#. 
+#. import random
+#. 
+#. def tell_seksere(antall_kast):
+#.     seksere = 0
+#.     for _ in range(antall_kast):
+#.         if random.randint(1, 6) == 6:
+#.             seksere += 1
+#.     return seksere
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+#. 
+#. import random
+#. 
+#. def skriv_rekkefolge(elever):
+#.     kopi = list(elever)
+#.     random.shuffle(kopi)
+#.     for nummer, elev in enumerate(kopi, 1):
+#.         print(f"{nummer}. {elev}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.shuffle_returnerer_none
+#. 
+#. import random
+#. 
+#. tall = [1, 2, 3, 4]
+#. resultat = random.shuffle(tall)
+#. print(resultat)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.stokk_en_liste
+#. 
+#. import random
+#. 
+#. kort = ["A", "K", "D", "J"]
+#. random.shuffle(kort)
+#. print(kort)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_elev
+#. 
+#. import random
+#. 
+#. def trekk_elev(elever):
+#.     navn = random.choice(elever)
+#.     return f"Neste ut er {navn}!"
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_gruppe
+#. 
+#. import random
+#. 
+#. def trekk_gruppe(elever, antall):
+#.     kopi = list(elever)
+#.     random.shuffle(kopi)
+#.     gruppe = []
+#.     for i in range(antall):
+#.         gruppe.append(kopi[i])
+#.     return gruppe
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element
+#. 
+#. import random
+#. 
+#. elever = ["Nora", "Emil", "Sara", "Lukas"]
+#. valgt = random.choice(elever)
+#. print(valgt)
+msgid "code_bits.random"
+msgstr "random"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.cleanup_shopping_cart
 #. 
 #. def total_cost(quantities, prices):
@@ -17187,6 +17852,16 @@ msgstr "quantity"
 msgid "code_bits.result"
 msgstr "result"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.shuffle_returnerer_none
+#. 
+#. import random
+#. 
+#. tall = [1, 2, 3, 4]
+#. resultat = random.shuffle(tall)
+#. print(resultat)
+msgid "code_bits.resultat"
+msgstr "resultat"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.final_text.text
 #. 
 #.     reverse = swap_keys_values(letters)
@@ -17203,6 +17878,16 @@ msgstr "reverse"
 #.     print('---')
 msgid "code_bits.right"
 msgstr "right"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.avrunde_med_round
+#. 
+#. import math
+#. 
+#. rot = math.sqrt(2)
+#. print(round(rot, 2))
+#. print(round(rot))
+msgid "code_bits.rot"
+msgstr "rot"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingAnd.steps.TicTacToeWinningRow
 #. 
@@ -18095,6 +18780,19 @@ msgstr "rows"
 msgid "code_bits.say_hello"
 msgstr "say_hello"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.tell_seksere
+#. 
+#. import random
+#. 
+#. def tell_seksere(antall_kast):
+#.     seksere = 0
+#.     for _ in range(antall_kast):
+#.         if random.randint(1, 6) == 6:
+#.             seksere += 1
+#.     return seksere
+msgid "code_bits.seksere"
+msgstr "seksere"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningCompoundStatements.steps.final_text.text
 #. 
 #.     sentence = 'Hello World'
@@ -18374,6 +19072,15 @@ msgstr "sentence"
 msgid "code_bits.separator"
 msgstr "separator"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.sidelengde_i_kvadrat
+#. 
+#. import math
+#. 
+#. def sidelengde(areal):
+#.     return round(math.sqrt(areal), 2)
+msgid "code_bits.sidelengde"
+msgstr "sidelengde"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 #. 
 #. def surround(string, sides):
@@ -18399,6 +19106,24 @@ msgstr "separator"
 #.     def surround(string, sides):
 msgid "code_bits.sides"
 msgstr "sides"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_areal
+#. 
+#. import math
+#. 
+#. def sirkel_areal(radius):
+#.     return round(math.pi * radius ** 2, 2)
+msgid "code_bits.sirkel_areal"
+msgstr "sirkel_areal"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_omkrets
+#. 
+#. import math
+#. 
+#. def sirkel_omkrets(radius):
+#.     return round(2 * math.pi * radius, 2)
+msgid "code_bits.sirkel_omkrets"
+msgstr "sirkel_omkrets"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.upside_down_triangle_exercise
 #. 
@@ -18624,6 +19349,18 @@ msgstr "sides"
 msgid "code_bits.size"
 msgstr "size"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+#. 
+#. import random
+#. 
+#. def skriv_rekkefolge(elever):
+#.     kopi = list(elever)
+#.     random.shuffle(kopi)
+#.     for nummer, elev in enumerate(kopi, 1):
+#.         print(f"{nummer}. {elev}")
+msgid "code_bits.skriv_rekkefolge"
+msgstr "skriv_rekkefolge"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UnderstandingProgramsWithPythonTutor.steps.run_with_python_tutor
 #. 
 #. all_numbers = [2, 4, 8, 1, 9, 7]
@@ -18726,6 +19463,22 @@ msgstr "some_list"
 #. print(line)
 msgid "code_bits.spaces"
 msgstr "spaces"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.fra_modul_import
+#. 
+#. from math import sqrt
+#. 
+#. print(sqrt(25))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.glemt_modulnavn
+#. 
+#. import math
+#. 
+#. print(sqrt(16))
+msgid "code_bits.sqrt"
+msgstr "sqrt"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.nedtelling
 #. 
@@ -19663,6 +20416,13 @@ msgstr "swap_keys_values"
 #. 
 #. ------
 #. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde
+#. 
+#. def variasjonsbredde(tall):
+#.     return max(tall) - min(tall)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.doblinger
 #. 
 #. grense = 20
@@ -19692,6 +20452,16 @@ msgstr "swap_keys_values"
 #.     summen = summen + tall
 #.     tall = int(input())
 #. print(summen)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.shuffle_returnerer_none
+#. 
+#. import random
+#. 
+#. tall = [1, 2, 3, 4]
+#. resultat = random.shuffle(tall)
+#. print(resultat)
 msgid "code_bits.tall"
 msgstr "tall"
 
@@ -19706,6 +20476,19 @@ msgstr "tall"
 msgid "code_bits.tekst"
 msgstr "tekst"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.tell_seksere
+#. 
+#. import random
+#. 
+#. def tell_seksere(antall_kast):
+#.     seksere = 0
+#.     for _ in range(antall_kast):
+#.         if random.randint(1, 6) == 6:
+#.             seksere += 1
+#.     return seksere
+msgid "code_bits.tell_seksere"
+msgstr "tell_seksere"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStrings.steps.name_triangle.text
 #. 
 #.     temp = hello
@@ -19719,6 +20502,58 @@ msgstr "tekst"
 #.     hello = temp
 msgid "code_bits.temp"
 msgstr "temp"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell
+#. 
+#. def temp_forskjell(temp1, temp2):
+#.     return round(abs(temp1 - temp2), 1)
+msgid "code_bits.temp1"
+msgstr "temp1"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell
+#. 
+#. def temp_forskjell(temp1, temp2):
+#.     return round(abs(temp1 - temp2), 1)
+msgid "code_bits.temp2"
+msgstr "temp2"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell
+#. 
+#. def temp_forskjell(temp1, temp2):
+#.     return round(abs(temp1 - temp2), 1)
+msgid "code_bits.temp_forskjell"
+msgstr "temp_forskjell"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.finn_minste_med_min
+#. 
+#. print(min(12, 4, 9))
+#. temperaturer = [5, -2, 8, 1]
+#. print(min(temperaturer))
+msgid "code_bits.temperaturer"
+msgstr "temperaturer"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.forste_terningkast
+#. 
+#. import random
+#. 
+#. terning = random.randint(1, 6)
+#. print(terning)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_til_sekser
+#. 
+#. import random
+#. 
+#. def kast_til_sekser():
+#.     antall = 0
+#.     terning = 0
+#.     while terning != 6:
+#.         terning = random.randint(1, 6)
+#.         antall += 1
+#.     return antall
+msgid "code_bits.terning"
+msgstr "terning"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise.text
 #. 
@@ -20313,6 +21148,30 @@ msgstr "totals"
 msgid "code_bits.translations"
 msgstr "translations"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_elev
+#. 
+#. import random
+#. 
+#. def trekk_elev(elever):
+#.     navn = random.choice(elever)
+#.     return f"Neste ut er {navn}!"
+msgid "code_bits.trekk_elev"
+msgstr "trekk_elev"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_gruppe
+#. 
+#. import random
+#. 
+#. def trekk_gruppe(elever, antall):
+#.     kopi = list(elever)
+#.     random.shuffle(kopi)
+#.     gruppe = []
+#.     for i in range(antall):
+#.         gruppe.append(kopi[i])
+#.     return gruppe
+msgid "code_bits.trekk_gruppe"
+msgstr "trekk_gruppe"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.first_return
 #. 
 #. def double(x):
@@ -20359,6 +21218,16 @@ msgstr "twice"
 #. print(new_sentence)
 msgid "code_bits.upper"
 msgstr "upper"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element
+#. 
+#. import random
+#. 
+#. elever = ["Nora", "Emil", "Sara", "Lukas"]
+#. valgt = random.choice(elever)
+#. print(valgt)
+msgid "code_bits.valgt"
+msgstr "valgt"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority.hints.0.text
 #. 
@@ -20433,6 +21302,20 @@ msgstr "value1"
 #.         return value2
 msgid "code_bits.value2"
 msgstr "value2"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde
+#. 
+#. def variasjonsbredde(tall):
+#.     return max(tall) - min(tall)
+msgid "code_bits.variasjonsbredde"
+msgstr "variasjonsbredde"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.begrens_tall
+#. 
+#. def begrens(verdi, nedre, ovre):
+#.     return min(max(verdi, nedre), ovre)
+msgid "code_bits.verdi"
+msgstr "verdi"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingBirdseye.steps.birdseye_loop_example
 #. 
@@ -22040,6 +22923,197 @@ msgstr ""
 #. Special choice at the end of all output prediction multiple choice questions
 msgid "output_predictions.Error"
 msgstr "Error"
+
+#. https://futurecoder.io/course/#AImportereEnModul
+msgid "pages.AImportereEnModul.steps.avrunde_med_round.text"
+msgstr ""
+"Der fikk du `NameError: name 'sqrt' is not defined`. Hvis du støter på den feilen senere, sjekk om du mangler `math.` foran funksjonsnavnet eller glemte å importere funksjonen.\n"
+"\n"
+"Når vi tar kvadratroten av et tall som `2`, får vi et flyttall med mange desimaler (`1.4142135623730951`). Python har en innebygd funksjon som heter `round` for å runde av tall. Siden `round` er innebygd, trenger du ikke å importere den.\n"
+"\n"
+"`round(tall, 2)` runder av til to desimaler. Hvis du utelater det andre argumentet og bare skriver `round(tall)`, rundes tallet av til nærmeste heltall.\n"
+"\n"
+"Kjør dette programmet:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#AImportereEnModul
+msgid "pages.AImportereEnModul.steps.final_text.text"
+msgstr ""
+"Bra! Nå kan du hente verktøy fra en modul og runde av svar. Neste side handler om tilfeldige tall.\n"
+"\n"
+"I vanlige programmer står importene helt øverst. I oppgaver der koden skal starte med gitte variabler, som `a` og `b` her, setter du importen rett under variablene."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+msgid "pages.AImportereEnModul.steps.forste_import.text"
+msgstr ""
+"Python har mange ferdige verktøy som ligger samlet i *moduler* i standardbiblioteket. En modul er som en verktøykasse med ferdige funksjoner og verdier du kan bruke i programmene dine.\n"
+"\n"
+"For å bruke en modul må du først hente den inn med `import`. Modulen `math` inneholder matematiske verktøy, blant annet funksjonen `sqrt` som finner kvadratroten av et tall.\n"
+"\n"
+"Når du importerer en modul på denne måten, skriver du modulnavnet, et punktum og funksjonsnavnet, altså `math.sqrt(16)`. Kjør dette programmet:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#AImportereEnModul
+msgid "pages.AImportereEnModul.steps.fra_modul_import.text"
+msgstr ""
+"Legg merke til at `math.sqrt(16)` ga flyttallet `4.0`, ikke heltallet `4`. `math.sqrt` returnerer alltid et flyttall.\n"
+"\n"
+"Hvis du bare trenger én bestemt funksjon fra en modul, kan du importere den direkte med `from ... import ...`. Da slipper du å skrive modulnavnet foran hver gang du kaller funksjonen.\n"
+"\n"
+"Kjør dette programmet:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#AImportereEnModul
+msgid "pages.AImportereEnModul.steps.glemt_modulnavn.text"
+msgstr ""
+"Det er viktig å skille mellom `import math` og `from math import sqrt`.\n"
+"\n"
+"Når du bare skriver `import math`, kjenner Python navnet `math`, men ikke `sqrt` alene. Kjør programmet under for å se hva som skjer:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.hypotenus
+msgid "pages.AImportereEnModul.steps.hypotenus.hints.0.text"
+msgstr "Husk Pytagoras: hypotenusen i andre er summen av katetene i andre."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.hypotenus
+msgid "pages.AImportereEnModul.steps.hypotenus.hints.1.text"
+msgstr "Du kan opphøye et tall i andre med `**` (eller gange tallet med seg selv)."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.hypotenus
+msgid "pages.AImportereEnModul.steps.hypotenus.hints.2.text"
+msgstr "Først regner du ut `a ** 2 + b ** 2`."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.hypotenus
+msgid "pages.AImportereEnModul.steps.hypotenus.hints.3.text"
+msgstr "Kvadratroten finner du med en funksjon i modulen `math`."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.hypotenus
+msgid "pages.AImportereEnModul.steps.hypotenus.hints.4.text"
+msgstr "Bruk `math.sqrt(...)` på summen `a ** 2 + b ** 2`."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.hypotenus
+msgid "pages.AImportereEnModul.steps.hypotenus.hints.5.text"
+msgstr "Til slutt runder du av resultatet til to desimaler med `round(..., 2)` og skriver det ut med `print`."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.hypotenus
+msgid "pages.AImportereEnModul.steps.hypotenus.messages.feil_rekkefolge.text"
+msgstr "Pass på rekkefølgen. Hvert katet skal opphøyes i andre før du legger dem sammen og tar kvadratroten."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.hypotenus
+msgid "pages.AImportereEnModul.steps.hypotenus.messages.ikke_avrundet.text"
+msgstr "Husk å runde av resultatet til to desimaler med `round(..., 2)`."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#.     # __code0__:
+#.     a = 3
+#.     b = 4
+#. 
+#.     # __code1__:
+#.     5.0
+msgid "pages.AImportereEnModul.steps.hypotenus.text"
+msgstr ""
+"Variablene `a` og `b` er lengdene av katetene i en rettvinklet trekant. Skriv et program som regner ut og skriver ut lengden av hypotenusen, rundet av til to desimaler.\n"
+"\n"
+"For å opphøye et tall i andre i Python bruker du `**`. For eksempel er `3 ** 2` lik `9`.\n"
+"\n"
+"For eksempel skal\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"gi:\n"
+"\n"
+"__code1__\n"
+"\n"
+"Programmet skal starte med `a` og `b`. Skriv `import math` på linjen rett under dem."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.sidelengde_i_kvadrat
+msgid "pages.AImportereEnModul.steps.sidelengde_i_kvadrat.hints.0.text"
+msgstr "Du må importere `math` eller hente `sqrt` fra `math` øverst i programmet."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.sidelengde_i_kvadrat
+msgid "pages.AImportereEnModul.steps.sidelengde_i_kvadrat.hints.1.text"
+msgstr "Start funksjonen med `def sidelengde(areal):`."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.sidelengde_i_kvadrat
+msgid "pages.AImportereEnModul.steps.sidelengde_i_kvadrat.hints.2.text"
+msgstr "Inni funksjonen skal du ta kvadratroten av `areal`."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.sidelengde_i_kvadrat
+msgid "pages.AImportereEnModul.steps.sidelengde_i_kvadrat.hints.3.text"
+msgstr "Bruk `math.sqrt(areal)` (eller `sqrt(areal)` hvis du brukte `from math import sqrt`)."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.sidelengde_i_kvadrat
+msgid "pages.AImportereEnModul.steps.sidelengde_i_kvadrat.hints.4.text"
+msgstr "Rund av resultatet til to desimaler med `round(..., 2)`."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.sidelengde_i_kvadrat
+msgid "pages.AImportereEnModul.steps.sidelengde_i_kvadrat.hints.5.text"
+msgstr "Husk at funksjonen skal bruke `return`, ikke `print`."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.sidelengde_i_kvadrat
+msgid "pages.AImportereEnModul.steps.sidelengde_i_kvadrat.messages.ikke_avrundet.text"
+msgstr "Husk å runde av svaret til to desimaler med `round(..., 2)`."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.sidelengde_i_kvadrat
+msgid "pages.AImportereEnModul.steps.sidelengde_i_kvadrat.messages.skriver_ut.text"
+msgstr "Funksjonen din skriver ut svaret med `print`, men oppgaven ber om at den returnerer verdien med `return`."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+msgid "pages.AImportereEnModul.steps.sidelengde_i_kvadrat.requirements"
+msgstr "Funksjonen `sidelengde(areal)` skal *returnere* kvadratroten av `areal`, rundet av til to desimaler."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+msgid "pages.AImportereEnModul.steps.sidelengde_i_kvadrat.text"
+msgstr ""
+"Hvis du kjenner arealet av et kvadrat, finner du sidelengden ved å ta kvadratroten av arealet.\n"
+"\n"
+"Skriv en funksjon `sidelengde(areal)` som returnerer sidelengden av et kvadrat med areal `areal`, rundet av til to desimaler.\n"
+"\n"
+"For eksempel skal `sidelengde(2)` returnere `1.41`, og `sidelengde(16)` skal returnere `4.0`.\n"
+"\n"
+"Husk å importere `math` øverst i programmet."
+
+#. https://futurecoder.io/course/#AImportereEnModul
+msgid "pages.AImportereEnModul.title"
+msgstr "Å importere en modul"
 
 #. https://futurecoder.io/course/#AddingStrings
 #. 
@@ -26440,6 +27514,296 @@ msgstr ""
 #. https://futurecoder.io/course/#Indentation
 msgid "pages.Indentation.title"
 msgstr "Indentation"
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+msgid "pages.InnebygdeFunksjonerForTall.steps.absoluttverdi_med_abs.text"
+msgstr ""
+"Tidligere i kapitlet møtte du `round`, som er en innebygd funksjon du kan bruke uten `import`. Python har flere slike praktiske tallfunksjoner.\n"
+"\n"
+"Den første er `abs(tall)`, som finner *absoluttverdien* av et tall, altså avstanden fra tallet til `0`. Negative tall blir positive, mens positive tall og `0` forblir som de er.\n"
+"\n"
+"Kjør programmet under:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.begrens_tall
+msgid "pages.InnebygdeFunksjonerForTall.steps.begrens_tall.hints.0.text"
+msgstr "Tenk på problemet i to steg: først sørger du for at tallet ikke er for lite, deretter at det ikke er for stort."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.begrens_tall
+msgid "pages.InnebygdeFunksjonerForTall.steps.begrens_tall.hints.1.text"
+msgstr "Hva gir `max(verdi, nedre)` når `verdi` er `-20` og `nedre` er `0`?"
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.begrens_tall
+msgid "pages.InnebygdeFunksjonerForTall.steps.begrens_tall.hints.2.text"
+msgstr "`max(verdi, nedre)` sørger for at tallet er minst `nedre`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.begrens_tall
+msgid "pages.InnebygdeFunksjonerForTall.steps.begrens_tall.hints.3.text"
+msgstr "Lagre det første resultatet i en variabel, eller send det rett videre til `min`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.begrens_tall
+msgid "pages.InnebygdeFunksjonerForTall.steps.begrens_tall.hints.4.text"
+msgstr "Hva gir `min(tall, ovre)` når `tall` er `150` og `ovre` er `100`?"
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.begrens_tall
+msgid "pages.InnebygdeFunksjonerForTall.steps.begrens_tall.hints.5.text"
+msgstr "Kombiner `max(verdi, nedre)` og `min(..., ovre)`, og returner resultatet."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.begrens_tall
+msgid "pages.InnebygdeFunksjonerForTall.steps.begrens_tall.messages.byttet_min_max.text"
+msgstr ""
+"Her har `min` og `max` byttet plass. Test hva funksjonen din returnerer når `verdi = 45`, `nedre = 0` og `ovre = 100`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+msgid "pages.InnebygdeFunksjonerForTall.steps.begrens_tall.requirements"
+msgstr ""
+"Funksjonen `begrens(verdi, nedre, ovre)` skal *returnere* `verdi` begrenset til intervallet fra `nedre` til `ovre`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+msgid "pages.InnebygdeFunksjonerForTall.steps.begrens_tall.text"
+msgstr ""
+"I dataspill må verdier ofte holdes innenfor bestemte grenser. For eksempel kan helsepoeng ligge mellom `0` og `100`, slik at de aldri blir negative og aldri overstiger `100`.\n"
+"\n"
+"Skriv en funksjon `begrens(verdi, nedre, ovre)` som holder `verdi` mellom `nedre` og `ovre`:\n"
+"\n"
+"- Hvis `verdi` er mindre enn `nedre`, returner `nedre`.\n"
+"- Hvis `verdi` er større enn `ovre`, returner `ovre`.\n"
+"- Ellers returner `verdi`.\n"
+"\n"
+"Du kan løse oppgaven med `if`-setninger, men prøv gjerne å se om du får den til med bare `min` og `max`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+msgid "pages.InnebygdeFunksjonerForTall.steps.final_text.text"
+msgstr ""
+"Gratulerer! Du har fullført hele kapittel 14. Nå kan du importere verktøy fra standardbiblioteket, bruke `random` til "
+"spill og simuleringer, regne med `math` og bruke de innebygde funksjonene `round`, `abs`, `min` og `max`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+msgid "pages.InnebygdeFunksjonerForTall.steps.finn_minste_med_min.text"
+msgstr ""
+"En annen innebygd funksjon er `min`, som finner det minste tallet. Du kan enten sende inn flere tall som argumenter skilt med komma, eller sende inn én hel liste med tall.\n"
+"\n"
+"Kjør programmet under:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+msgid "pages.InnebygdeFunksjonerForTall.steps.finn_storste_med_max.text"
+msgstr ""
+"På samme måte finner den innebygde funksjonen `max` det største tallet. Den fungerer også både med flere argumenter og med en liste.\n"
+"\n"
+"Kjør programmet under:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
+msgid "pages.InnebygdeFunksjonerForTall.steps.naermest_maal.hints.0.text"
+msgstr "Start med å anta at det første elementet i listen er det beste så langt: `beste = gjetninger[0]`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
+msgid "pages.InnebygdeFunksjonerForTall.steps.naermest_maal.hints.1.text"
+msgstr "Gå gjennom alle tallene i `gjetninger` med en `for`-løkke."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
+msgid "pages.InnebygdeFunksjonerForTall.steps.naermest_maal.hints.2.text"
+msgstr "Avstanden fra en gjetning til `maal` finner du med `abs(gjetning - maal)`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
+msgid "pages.InnebygdeFunksjonerForTall.steps.naermest_maal.hints.3.text"
+msgstr "Sammenlign avstanden til den nåværende gjetningen med avstanden til `beste`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
+msgid "pages.InnebygdeFunksjonerForTall.steps.naermest_maal.hints.4.text"
+msgstr "Hvis `abs(gjetning - maal)` er mindre enn `abs(beste - maal)`, oppdaterer du `beste` til den nye gjetningen."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
+msgid "pages.InnebygdeFunksjonerForTall.steps.naermest_maal.hints.5.text"
+msgstr "Etter løkken returnerer du `beste`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
+msgid "pages.InnebygdeFunksjonerForTall.steps.naermest_maal.messages.startet_paa_null.text"
+msgstr ""
+"Pass på hva du setter `beste` til i starten. Tallet `0` trenger ikke å finnes i `gjetninger`, og kan ligge nærmere "
+"`maal` enn alle gjetningene. Start med `gjetninger[0]`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
+msgid "pages.InnebygdeFunksjonerForTall.steps.naermest_maal.messages.uten_abs.text"
+msgstr ""
+"Uten `abs` vil store negative forskjeller se mindre ut enn små positive forskjeller. Bruk `abs(...)` når du regner "
+"avstand."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+msgid "pages.InnebygdeFunksjonerForTall.steps.naermest_maal.requirements"
+msgstr ""
+"Funksjonen `naermest_maal(gjetninger, maal)` skal *returnere* den verdien i `gjetninger` som har minst avstand til "
+"`maal`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+msgid "pages.InnebygdeFunksjonerForTall.steps.naermest_maal.text"
+msgstr ""
+"Til slutt skal du kombinere `abs` med en løkke i en liten konkurranseoppgave.\n"
+"\n"
+"Flere spillere gjetter på et hemmelig tall `maal`. Du får gjetningene i en ikke-tom liste `gjetninger`. Skriv en funksjon `naermest_maal(gjetninger, maal)` som returnerer den gjetningen som er nærmest `maal`. Du kan anta at ingen to gjetninger er like nærme.\n"
+"\n"
+"For eksempel skal `naermest_maal([10, 18, 25], 20)` returnere `18`, fordi avstanden fra `18` til `20` er `2`, som er mindre enn både `10` (avstand `10`) og `25` (avstand `5`)."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell
+msgid "pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell.hints.0.text"
+msgstr "Du trenger ikke å importere noe i denne oppgaven, både `abs` og `round` er innebygde."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell
+msgid "pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell.hints.1.text"
+msgstr "Start funksjonen med `def temp_forskjell(temp1, temp2):`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell
+msgid "pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell.hints.2.text"
+msgstr "Regn først ut forskjellen `temp1 - temp2`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell
+msgid "pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell.hints.3.text"
+msgstr "Hvis `temp1` er mindre enn `temp2`, blir `temp1 - temp2` negativt. Bruk `abs(...)` for å gjøre svaret positivt."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell
+msgid "pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell.hints.4.text"
+msgstr "Rund av resultatet til én desimal med `round(..., 1)`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell
+msgid "pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell.hints.5.text"
+msgstr "Returner resultatet med `return`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell
+msgid "pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell.messages.abs_paa_hver.text"
+msgstr ""
+"Pass på hvor du plasserer `abs`. Mellom `-4.5` og `2.3` er avstanden `6.8`, ikke `2.2`. Trekk tallene fra hverandre "
+"først, og ta `abs` til slutt."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell
+msgid "pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell.messages.glemt_abs.text"
+msgstr "Forskjellen kan bli negativ hvis `temp1` er lavere enn `temp2`. Bruk `abs` for å få et ikke-negativt tall."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+msgid "pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell.requirements"
+msgstr ""
+"Funksjonen `temp_forskjell(temp1, temp2)` skal *returnere* den ikke-negative forskjellen mellom to temperaturer, "
+"rundet av til én desimal."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+msgid "pages.InnebygdeFunksjonerForTall.steps.temperaturforskjell.text"
+msgstr ""
+"Når vi vil vite hvor stor temperaturforskjellen er mellom to målinger, ønsker vi alltid et positivt svar (eller `0`), uansett om det ble varmere eller kaldere.\n"
+"\n"
+"Skriv en funksjon `temp_forskjell(temp1, temp2)` som returnerer forskjellen mellom `temp1` og `temp2` som et ikke-negativt tall, rundet av til én desimal.\n"
+"\n"
+"For eksempel skal både `temp_forskjell(12, 18)` og `temp_forskjell(18, 12)` returnere `6`, og `temp_forskjell(-4.5, 2.3)` skal returnere `6.8`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde
+msgid "pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde.hints.0.text"
+msgstr ""
+"Du trenger ikke en løkke her, fordi Python har innebygde funksjoner for å finne største og minste tall i en liste."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde
+msgid "pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde.hints.1.text"
+msgstr "Start funksjonen med `def variasjonsbredde(tall):`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde
+msgid "pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde.hints.2.text"
+msgstr "Finn det største tallet i listen med `max(tall)`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde
+msgid "pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde.hints.3.text"
+msgstr "Finn det minste tallet i listen med `min(tall)`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde
+msgid "pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde.hints.4.text"
+msgstr "Trekk det minste tallet fra det største tallet."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde
+msgid "pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde.hints.5.text"
+msgstr "Returner forskjellen med `return`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde
+msgid "pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde.messages.snudd.text"
+msgstr "Variasjonsbredden skal ikke være negativ. Trekk det minste tallet fra det største, ikke omvendt."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+msgid "pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde.requirements"
+msgstr ""
+"Funksjonen `variasjonsbredde(tall)` skal *returnere* forskjellen mellom det største og det minste tallet i listen "
+"`tall`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+msgid "pages.InnebygdeFunksjonerForTall.steps.variasjonsbredde.text"
+msgstr ""
+"I statistikk kalles forskjellen mellom den største og den minste verdien i et datasett for *variasjonsbredde*.\n"
+"\n"
+"Skriv en funksjon `variasjonsbredde(tall)` som tar imot en ikke-tom liste med tall og returnerer forskjellen mellom det største og det minste tallet i listen.\n"
+"\n"
+"For eksempel skal `variasjonsbredde([4, 9, 2, 7])` returnere `7`, fordi `9 - 2 = 7`."
+
+#. https://futurecoder.io/course/#InnebygdeFunksjonerForTall
+msgid "pages.InnebygdeFunksjonerForTall.title"
+msgstr "Innebygde funksjoner for tall"
 
 #. https://futurecoder.io/course/#InteractiveProgramsWithInput
 #. 
@@ -30937,6 +32301,225 @@ msgstr ""
 msgid "pages.MakingTheBoard.title"
 msgstr "Making the Board"
 
+#. https://futurecoder.io/course/#MatematikkMedMath
+msgid "pages.MatematikkMedMath.steps.final_text.text"
+msgstr ""
+"Bra jobbet! Nå kan du bruke `math.sqrt`, `math.pi` og `math.floor` til geometri og regning. På den siste siden i "
+"kapitlet blir du kjent med flere innebygde funksjoner for tall."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.hele_grupper
+msgid "pages.MatematikkMedMath.steps.hele_grupper.hints.0.text"
+msgstr "Importer `math` øverst i programmet."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.hele_grupper
+msgid "pages.MatematikkMedMath.steps.hele_grupper.hints.1.text"
+msgstr "Start funksjonen med `def antall_grupper(antall_elever, gruppestorrelse):`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.hele_grupper
+msgid "pages.MatematikkMedMath.steps.hele_grupper.hints.2.text"
+msgstr "Del `antall_elever` på `gruppestorrelse` med `/`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.hele_grupper
+msgid "pages.MatematikkMedMath.steps.hele_grupper.hints.3.text"
+msgstr "Resultatet av delingen kan bli et flyttall, for eksempel `5.75`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.hele_grupper
+msgid "pages.MatematikkMedMath.steps.hele_grupper.hints.4.text"
+msgstr "Bruk `math.floor(...)` for å runde ned til nærmeste hele gruppe."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.hele_grupper
+msgid "pages.MatematikkMedMath.steps.hele_grupper.hints.5.text"
+msgstr "Returner resultatet med `return`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.hele_grupper
+msgid "pages.MatematikkMedMath.steps.hele_grupper.messages.brukte_round.text"
+msgstr ""
+"`round` runder opp når desimalen er 0,5 eller høyere. Med 23 elever og grupper på 4 har vi bare nok til 5 hele "
+"grupper, ikke 6. Bruk `math.floor`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.hele_grupper
+msgid "pages.MatematikkMedMath.steps.hele_grupper.messages.ikke_rundet.text"
+msgstr "Funksjonen skal returnere et heltall som bare teller hele grupper. Rund ned med `math.floor`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+msgid "pages.MatematikkMedMath.steps.hele_grupper.requirements"
+msgstr ""
+"Funksjonen `antall_grupper(antall_elever, gruppestorrelse)` skal *returnere* antall hele grupper som et heltall, "
+"regnet ut med `math.floor`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+msgid "pages.MatematikkMedMath.steps.hele_grupper.text"
+msgstr ""
+"En klasse har `antall_elever` elever og skal deles inn i grupper med nøyaktig `gruppestorrelse` elever i hver gruppe.\n"
+"\n"
+"Skriv en funksjon `antall_grupper(antall_elever, gruppestorrelse)` som returnerer hvor mange *hele* grupper det blir plass til. Eventuelle elever som blir til overs, teller ikke som en hel gruppe.\n"
+"\n"
+"For eksempel skal `antall_grupper(23, 4)` returnere `5`, fordi `23 / 4` er `5.75`, som bare gir `5` hele grupper."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+msgid "pages.MatematikkMedMath.steps.konstanten_pi.text"
+msgstr ""
+"En modul inneholder ikke bare funksjoner. Den kan også inneholde ferdige konstanter, altså verdier som ikke endrer seg.\n"
+"\n"
+"I `math` finner du tallet pi som `math.pi`. Legg merke til at du ikke skriver parenteser `()` etter `math.pi`, fordi det er et tall, ikke en funksjon.\n"
+"\n"
+"Kjør programmet under:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+msgid "pages.MatematikkMedMath.steps.rund_ned_med_floor.text"
+msgstr ""
+"Noen ganger vil vi ikke runde til *nærmeste* heltall, men alltid runde *ned*. For eksempel: hvis du har penger nok til 3,9 billetter, har du bare råd til 3 hele billetter.\n"
+"\n"
+"Funksjonen `math.floor(tall)` runder alltid nedover på tallinjen og returnerer et heltall. Merk at for negative tall betyr «nedover» et tall som er enda lenger til venstre på tallinjen, så `-2.1` rundes ned til `-3`.\n"
+"\n"
+"Kjør dette programmet og sammenlign `math.floor` med `round`:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_areal
+msgid "pages.MatematikkMedMath.steps.sirkel_areal.hints.0.text"
+msgstr "Importer `math` eller `pi` fra `math`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_areal
+msgid "pages.MatematikkMedMath.steps.sirkel_areal.hints.1.text"
+msgstr "Start funksjonen med `def sirkel_areal(radius):`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_areal
+msgid "pages.MatematikkMedMath.steps.sirkel_areal.hints.2.text"
+msgstr "I Python skriver du `r²` som `radius ** 2` (eller `radius * radius`)."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_areal
+msgid "pages.MatematikkMedMath.steps.sirkel_areal.hints.3.text"
+msgstr "Gang `math.pi` med `radius ** 2`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_areal
+msgid "pages.MatematikkMedMath.steps.sirkel_areal.hints.4.text"
+msgstr "Rund av resultatet til to desimaler med `round(..., 2)`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_areal
+msgid "pages.MatematikkMedMath.steps.sirkel_areal.hints.5.text"
+msgstr "Returner svaret med `return`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_areal
+msgid "pages.MatematikkMedMath.steps.sirkel_areal.messages.ganget_med_to.text"
+msgstr "`radius * 2` gir det dobbelte av radius, ikke radius i andre. Bruk `radius ** 2`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_areal
+msgid "pages.MatematikkMedMath.steps.sirkel_areal.messages.pi_i_andre.text"
+msgstr "Bare `radius` skal opphøyes i andre, ikke `math.pi`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+msgid "pages.MatematikkMedMath.steps.sirkel_areal.requirements"
+msgstr ""
+"Funksjonen `sirkel_areal(radius)` skal *returnere* arealet av sirkelen regnet med `math.pi`, rundet av til to "
+"desimaler."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+msgid "pages.MatematikkMedMath.steps.sirkel_areal.text"
+msgstr ""
+"Arealet av en sirkel med radius `r` er gitt ved formelen `A = π · r²`.\n"
+"\n"
+"Skriv en funksjon `sirkel_areal(radius)` som returnerer arealet av sirkelen, rundet av til to desimaler.\n"
+"\n"
+"For eksempel skal `sirkel_areal(3)` returnere `28.27`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_omkrets
+msgid "pages.MatematikkMedMath.steps.sirkel_omkrets.hints.0.text"
+msgstr "Importer `math` (eller bruk `from math import pi`) øverst i programmet."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_omkrets
+msgid "pages.MatematikkMedMath.steps.sirkel_omkrets.hints.1.text"
+msgstr "Start funksjonen med `def sirkel_omkrets(radius):`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_omkrets
+msgid "pages.MatematikkMedMath.steps.sirkel_omkrets.hints.2.text"
+msgstr "Gang sammen `2`, pi fra modulen `math` og `radius`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_omkrets
+msgid "pages.MatematikkMedMath.steps.sirkel_omkrets.hints.3.text"
+msgstr "Husk at `math.pi` er en verdi, så ikke skriv parenteser etter `pi`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_omkrets
+msgid "pages.MatematikkMedMath.steps.sirkel_omkrets.hints.4.text"
+msgstr "Rund av svaret til to desimaler med `round(..., 2)`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_omkrets
+msgid "pages.MatematikkMedMath.steps.sirkel_omkrets.hints.5.text"
+msgstr "Returner det avrundede resultatet med `return`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_omkrets
+msgid "pages.MatematikkMedMath.steps.sirkel_omkrets.messages.brukte_3_14.text"
+msgstr "Bruk `math.pi` i stedet for `3.14`, ellers blir svaret unøyaktig."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+msgid "pages.MatematikkMedMath.steps.sirkel_omkrets.requirements"
+msgstr ""
+"Funksjonen `sirkel_omkrets(radius)` skal *returnere* omkretsen av sirkelen regnet med `math.pi`, rundet av til to "
+"desimaler."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+msgid "pages.MatematikkMedMath.steps.sirkel_omkrets.text"
+msgstr ""
+"Med `math.pi` slipper du å skrive `3.14` for hånd, og beregningene blir mye mer nøyaktige.\n"
+"\n"
+"Omkretsen av en sirkel med radius `r` er gitt ved formelen `O = 2 · π · r`.\n"
+"\n"
+"Skriv en funksjon `sirkel_omkrets(radius)` som regner ut og returnerer omkretsen av en sirkel med gitt `radius`, rundet av til to desimaler.\n"
+"\n"
+"For eksempel skal `sirkel_omkrets(5)` returnere `31.42`."
+
+#. https://futurecoder.io/course/#MatematikkMedMath
+msgid "pages.MatematikkMedMath.title"
+msgstr "Matematikk med `math`"
+
 #. https://futurecoder.io/course/#ModifyingWhileIterating
 msgid "pages.ModifyingWhileIterating.steps.final_text.text"
 msgstr ""
@@ -33738,6 +35321,470 @@ msgstr ""
 #. https://futurecoder.io/course/#TheFullTicTacToeGame
 msgid "pages.TheFullTicTacToeGame.title"
 msgstr "The Full Tic-Tac-Toe Game"
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+msgid "pages.TilfeldigeTallMedRandom.steps.fast_fro.text"
+msgstr ""
+"Tilfeldige tall i en datamaskin er ikke helt tilfeldige. De regnes ut fra en startverdi som kalles et *frø* (`seed`). Vanligvis velger Python et nytt frø automatisk, slik at du får nye tall hver gang.\n"
+"\n"
+"Når vi feilsøker eller tester et program, er det derimot nyttig å få nøyaktig de samme «tilfeldige» tallene hver gang. Da setter vi frøet selv med `random.seed(42)` (tallet kan være et hvilket som helst heltall).\n"
+"\n"
+"Hva tror du programmet under skriver ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+msgid "pages.TilfeldigeTallMedRandom.steps.final_text.text"
+msgstr ""
+"Flott jobbet! Du kan nå simulere tilfeldige hendelser med `random.randint` og bruke både `for`-løkker og `while`-løkker sammen med terningkast.\n"
+"\n"
+"Hvis en `while`-løkke aldri stopper, for eksempel fordi du glemte å kaste terningen på nytt inni løkken, trykker du på «Stopp».\n"
+"\n"
+"På neste side skal vi velge tilfeldige elementer fra lister."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+msgid "pages.TilfeldigeTallMedRandom.steps.forste_terningkast.text"
+msgstr ""
+"I spill, simuleringer og trekninger trenger vi ofte tilfeldige tall. Python har modulen `random` til dette.\n"
+"\n"
+"Funksjonen `random.randint(a, b)` returnerer et tilfeldig heltall fra og med `a` til og med `b`. Legg merke til at *begge* endepunktene er med, i motsetning til `range(1, 6)` som stopper på `5`.\n"
+"\n"
+"Kjør programmet under et par ganger og se at du får forskjellige terningkast:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_terninger
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_terninger.hints.0.text"
+msgstr "Importer `random` øverst i programmet."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_terninger
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_terninger.hints.1.text"
+msgstr ""
+"Start funksjonen med `def kast_terninger(antall):` og lag en tom liste for resultatene, for eksempel `kast = []`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_terninger
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_terninger.hints.2.text"
+msgstr "Bruk en `for`-løkke med `range(antall)` for å gjenta like mange ganger som `antall`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_terninger
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_terninger.hints.3.text"
+msgstr "Inni løkken kaster du terningen én gang med `random.randint(1, 6)`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_terninger
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_terninger.hints.4.text"
+msgstr "Legg hvert terningkast til i listen med metoden `.append(...)`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_terninger
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_terninger.hints.5.text"
+msgstr "Returner listen med `return` etter at løkken er ferdig (pass på innrykket)."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_terninger
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_terninger.messages.feil_intervall.text"
+msgstr "Husk at i `random.randint(a, b)` er det øverste tallet med. En vanlig terning går fra 1 til 6."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_terninger
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_terninger.messages.return_i_lokken.text"
+msgstr "Pass på innrykket til `return`. Nå stopper funksjonen etter bare ett kast."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_terninger.requirements"
+msgstr ""
+"Funksjonen `kast_terninger(antall)` skal *returnere* en liste med `antall` tilfeldige heltall fra 1 til 6, trukket med"
+" `random.randint(1, 6)`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_terninger.text"
+msgstr ""
+"Nå skal du lage din egen terningfunksjon.\n"
+"\n"
+"Skriv en funksjon `kast_terninger(antall)` som kaster en vanlig sekssidet terning `antall` ganger med `random.randint(1, 6)`, og returnerer en liste med alle resultatene.\n"
+"\n"
+"For eksempel kan `kast_terninger(4)` returnere `[3, 6, 1, 6]`, men tallene skal være tilfeldige. Hvis `antall` er `0`, skal funksjonen returnere en tom liste `[]`.\n"
+"\n"
+"Testene setter et fast frø før de kaller funksjonen din, slik at de kan sjekke svaret."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_til_sekser
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_til_sekser.hints.0.text"
+msgstr "Funksjonen tar ingen parametere, så første linje blir `def kast_til_sekser():`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_til_sekser
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_til_sekser.hints.1.text"
+msgstr "Lag en teller `antall = 0` før løkken starter."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_til_sekser
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_til_sekser.hints.2.text"
+msgstr ""
+"Du kan enten sette `terning = 0` og bruke `while terning != 6:`, eller bruke `while True:` og `break` når du får `6`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_til_sekser
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_til_sekser.hints.3.text"
+msgstr "Inni løkken henter du et nytt terningkast med `random.randint(1, 6)`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_til_sekser
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_til_sekser.hints.4.text"
+msgstr "Husk å øke `antall` med `1` for hvert kast inni løkken."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_til_sekser
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_til_sekser.hints.5.text"
+msgstr "Når løkken er ferdig (fordi `terning` ble `6`), returnerer du `antall`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.kast_til_sekser
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_til_sekser.messages.forste_kast_ikke_telt.text"
+msgstr "Her teller du ikke med det aller første kastet. Hva returnerer funksjonen hvis første kast blir `6`?"
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_til_sekser.requirements"
+msgstr ""
+"Funksjonen `kast_til_sekser()` skal kaste terningen med `random.randint(1, 6)` til den viser `6` og *returnere* hvor "
+"mange kast det tok."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+msgid "pages.TilfeldigeTallMedRandom.steps.kast_til_sekser.text"
+msgstr ""
+"I noen brettspill må du kaste terningen helt til du får en sekser. Her vet vi ikke på forhånd hvor mange kast det tar, så en `while`-løkke passer godt.\n"
+"\n"
+"Skriv en funksjon `kast_til_sekser()` uten parametere. Funksjonen skal kaste en sekssidet terning med `random.randint(1, 6)` helt til den får `6`, og returnere antall kast det tok (inkludert kastet som ga `6`).\n"
+"\n"
+"Hvis første kast blir `6`, skal funksjonen returnere `1`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.tell_seksere
+msgid "pages.TilfeldigeTallMedRandom.steps.tell_seksere.hints.0.text"
+msgstr "Du trenger en teller-variabel som starter på `0`, for eksempel `seksere = 0`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.tell_seksere
+msgid "pages.TilfeldigeTallMedRandom.steps.tell_seksere.hints.1.text"
+msgstr "Lag en `for`-løkke som kjører `antall_kast` ganger med `range(antall_kast)`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.tell_seksere
+msgid "pages.TilfeldigeTallMedRandom.steps.tell_seksere.hints.2.text"
+msgstr "Inni løkken trekker du ett terningkast med `random.randint(1, 6)`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.tell_seksere
+msgid "pages.TilfeldigeTallMedRandom.steps.tell_seksere.hints.3.text"
+msgstr "Sjekk med en `if`-setning om kastet er lik `6`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.tell_seksere
+msgid "pages.TilfeldigeTallMedRandom.steps.tell_seksere.hints.4.text"
+msgstr "Hvis kastet er `6`, øker du telleren med `1`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.tell_seksere
+msgid "pages.TilfeldigeTallMedRandom.steps.tell_seksere.hints.5.text"
+msgstr "Etter løkken returnerer du telleren med `return`."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeTallMedRandom.steps.tell_seksere
+msgid "pages.TilfeldigeTallMedRandom.steps.tell_seksere.messages.satt_fro.text"
+msgstr ""
+"Ikke sett `random.seed` inni funksjonen. Da gir funksjonen samme svar hver gang, også når den brukes utenfor testene."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+msgid "pages.TilfeldigeTallMedRandom.steps.tell_seksere.requirements"
+msgstr ""
+"Funksjonen `tell_seksere(antall_kast)` skal kaste en terning `antall_kast` ganger med `random.randint(1, 6)` og "
+"*returnere* antall seksere."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+msgid "pages.TilfeldigeTallMedRandom.steps.tell_seksere.text"
+msgstr ""
+"Hvor mange seksere får du hvis du kaster en terning mange ganger?\n"
+"\n"
+"Skriv en funksjon `tell_seksere(antall_kast)` som kaster en sekssidet terning `antall_kast` ganger med `random.randint(1, 6)` og returnerer hvor mange av kastene som ble `6`.\n"
+"\n"
+"Ikke kall `random.seed` inni funksjonen din. Testene setter frøet selv før de kaller funksjonen."
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+msgid "pages.TilfeldigeTallMedRandom.steps.tilfeldig_intervall.text"
+msgstr ""
+"Riktig! Når du setter samme frø på nytt, begynner tallrekken forfra igjen, så `forste` og `andre` blir helt like.\n"
+"\n"
+"`random.randint` fungerer for alle heltallsintervaller, også med større tall eller negative tall. Du kan også bruke `from random import randint` når du vil skrive kortere kode.\n"
+"\n"
+"Kjør programmet under for å se et tilfeldig tall mellom 10 og 20, og et tilfeldig tall mellom -5 og 5:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TilfeldigeTallMedRandom
+msgid "pages.TilfeldigeTallMedRandom.title"
+msgstr "Tilfeldige tall med `random`"
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+msgid "pages.TilfeldigeValgOgStokking.steps.final_text.text"
+msgstr ""
+"Kjempebra! Nå kan du både trekke enkeltelever med `random.choice` og stokke hele lister med `random.shuffle`. På neste"
+" side ser vi nærmere på modulen `math`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+msgid "pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge.hints.0.text"
+msgstr "Importer `random` øverst i programmet."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+msgid "pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge.hints.1.text"
+msgstr "Start funksjonen med `def skriv_rekkefolge(elever):`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+msgid "pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge.hints.2.text"
+msgstr "Lag først en kopi med `kopi = list(elever)`, slik at du ikke endrer den opprinnelige listen."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+msgid "pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge.hints.3.text"
+msgstr "Stokk kopien med `random.shuffle(kopi)` på en egen linje (ikke skriv `kopi = random.shuffle(kopi)`)."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+msgid "pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge.hints.4.text"
+msgstr "Gå gjennom den stokkede listen med `enumerate`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+msgid "pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge.hints.5.text"
+msgstr "Husk at nummereringen i utskriften skal starte på `1`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+msgid "pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge.hints.6.text"
+msgstr "Skriv ut nummeret, et punktum, et mellomrom og elevnavnet med en f-streng."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+msgid "pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge.messages.starter_paa_null.text"
+msgstr "Nummereringen skal starte på `1.`, ikke `0.`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
+msgid "pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge.messages.tilordnet_shuffle.text"
+msgstr "`random.shuffle` returnerer `None`. Skriv `random.shuffle(...)` på egen linje uten `... =` foran."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+msgid "pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge.requirements"
+msgstr ""
+"Funksjonen `skriv_rekkefolge(elever)` skal stokke en kopi av `elever` med `random.shuffle` og *skrive ut* en nummerert"
+" liste på formen `1. Navn`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+msgid "pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge.text"
+msgstr ""
+"`random.shuffle` returnerer alltid `None`. Derfor skal du aldri skrive `kort = random.shuffle(kort)`. Skriv bare `random.shuffle(kort)` på en egen linje, og bruk deretter `kort` som vanlig.\n"
+"\n"
+"Nå skal du lage en funksjon for tilfeldig presentasjonsrekkefølge i klasserommet.\n"
+"\n"
+"Skriv en funksjon `skriv_rekkefolge(elever)` som stokker navnene med `random.shuffle` og skriver ut hvert navn på en egen linje med nummer foran, fra `1.` og oppover. Funksjonen skal ikke endre listen den får inn, så stokk en kopi. En kopi av en liste lager du med `list(elever)`.\n"
+"\n"
+"For `elever = [\"Nora\", \"Emil\", \"Sara\"]` kan utskriften for eksempel bli:\n"
+"\n"
+"    1. Sara\n"
+"    2. Nora\n"
+"    3. Emil"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.shuffle_returnerer_none
+msgid "pages.TilfeldigeValgOgStokking.steps.shuffle_returnerer_none.output_prediction_choices.0"
+msgstr "None"
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+msgid "pages.TilfeldigeValgOgStokking.steps.shuffle_returnerer_none.text"
+msgstr ""
+"Legg godt merke til én viktig ting med `random.shuffle`: den endrer listen *direkte*, på samme måte som `liste.append(...)`. Den lager ikke en ny liste.\n"
+"\n"
+"Hva tror du skjer hvis noen prøver å tilordne resultatet av `random.shuffle(tall)` til en variabel? Kjør dette programmet og sjekk:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+msgid "pages.TilfeldigeValgOgStokking.steps.stokk_en_liste.text"
+msgstr ""
+"Hva hvis du ikke bare vil trekke én elev, men sette hele klassen i tilfeldig rekkefølge, eller stokke en kortstokk?\n"
+"\n"
+"Da kan du bruke `random.shuffle(liste)`. Den stokker elementene i listen i tilfeldig rekkefølge.\n"
+"\n"
+"Kjør programmet under et par ganger og se hvordan rekkefølgen endrer seg:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_elev
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_elev.hints.0.text"
+msgstr "Importer `random` øverst i programmet."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_elev
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_elev.hints.1.text"
+msgstr "Start funksjonen med `def trekk_elev(elever):`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_elev
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_elev.hints.2.text"
+msgstr "Bruk `random.choice(elever)` for å velge ett tilfeldig navn og lagre det i en variabel, for eksempel `navn`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_elev
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_elev.hints.3.text"
+msgstr "Sett variabelen inn i en f-streng som starter med `\"Neste ut er \"` og slutter med `\"!\"`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_elev
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_elev.hints.4.text"
+msgstr "Sjekk at stor forbokstav, mellomrom og utropstegn stemmer nøyaktig med `\"Neste ut er <navn>!\"`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_elev
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_elev.hints.5.text"
+msgstr "Bruk `return` for å returnere strengen fra funksjonen."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_elev
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_elev.messages.skriver_ut.text"
+msgstr "Funksjonen skal returnere strengen med `return`, ikke skrive den ut med `print`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_elev.requirements"
+msgstr ""
+"Funksjonen `trekk_elev(elever)` skal trekke et tilfeldig navn fra `elever` med `random.choice` og *returnere* `\"Neste"
+" ut er <navn>!\"`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_elev.text"
+msgstr ""
+"En lærer ønsker et lite program som trekker en tilfeldig elev som skal svare på neste spørsmål.\n"
+"\n"
+"Skriv en funksjon `trekk_elev(elever)` som tar imot en ikke-tom liste med elevnavn, trekker ett tilfeldig navn med `random.choice`, og returnerer strengen `\"Neste ut er <navn>!\"`.\n"
+"\n"
+"Hvis funksjonen for eksempel trekker `\"Sara\"`, skal den returnere `\"Neste ut er Sara!\"`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_gruppe
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_gruppe.hints.0.text"
+msgstr "Lag først en kopi av listen slik at du ikke endrer `elever`: `kopi = list(elever)`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_gruppe
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_gruppe.hints.1.text"
+msgstr "Stokk kopien med `random.shuffle(kopi)`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_gruppe
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_gruppe.hints.2.text"
+msgstr "Lag en tom liste `gruppe = []` som skal inneholde de trukne elevene."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_gruppe
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_gruppe.hints.3.text"
+msgstr "Bruk en `for`-løkke med `range(antall)` for å hente ut de første `antall` elementene fra `kopi`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_gruppe
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_gruppe.hints.4.text"
+msgstr "Inni løkken legger du til `kopi[i]` i `gruppe` med `.append(...)`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_gruppe
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_gruppe.hints.5.text"
+msgstr "Returner `gruppe` etter løkken."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_gruppe
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_gruppe.messages.brukte_choice.text"
+msgstr ""
+"Med `random.choice` i en løkke kan samme elev bli trukket flere ganger. Stokk en kopi av listen med `random.shuffle` i"
+" stedet."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_gruppe.requirements"
+msgstr ""
+"Funksjonen `trekk_gruppe(elever, antall)` skal stokke en kopi av `elever` med `random.shuffle` og *returnere* en liste"
+" med de `antall` første elevene, uten å endre `elever`."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+msgid "pages.TilfeldigeValgOgStokking.steps.trekk_gruppe.text"
+msgstr ""
+"Hvis du skal trekke en gruppe på tre *forskjellige* elever fra klassen, fungerer det dårlig å kalle `random.choice` tre ganger. Da kan den samme eleven bli trukket flere ganger.\n"
+"\n"
+"En mye bedre metode er å stokke en kopi av listen med `random.shuffle`, og deretter plukke ut de første elementene.\n"
+"\n"
+"Skriv en funksjon `trekk_gruppe(elever, antall)` som returnerer en ny liste med `antall` tilfeldige, ulike elever fra `elever`. Du kan anta at `antall` ikke er større enn antall elever i listen.\n"
+"\n"
+"Den opprinnelige listen `elever` skal ikke endres."
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+msgid "pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element.text"
+msgstr ""
+"Ofte har vi allerede en liste med alternativer, og vil trekke ett tilfeldig element fra listen. Til det bruker vi funksjonen `random.choice(liste)`.\n"
+"\n"
+"Kjør programmet under et par ganger for å trekke en tilfeldig elev fra listen:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TilfeldigeValgOgStokking
+msgid "pages.TilfeldigeValgOgStokking.title"
+msgstr "Tilfeldige valg og stokking"
 
 #. https://futurecoder.io/course/#ToListerMedZip
 msgid "pages.ToListerMedZip.steps.final_text.text"
