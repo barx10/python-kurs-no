@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <!-- Laget av scripts/lag_veiledninger.py. Rediger plan/laerer/ i stedet. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lærerveiledning for kapittel 7: Python-kurset</title>
+  <meta name="description" content="Lærerveiledning for kapittel 7, Litt mer om strenger, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:title" content="Lærerveiledning for kapittel 7: Python-kurset">
+  <meta property="og:description" content="Lærerveiledning for kapittel 7, Litt mer om strenger, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/static/logo/favicon_32px.png">
+  <link rel="stylesheet" href="/static/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold-hoved">Hopp til hovedinnholdet</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+          <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+        </svg>
+        <span>Python-kurset</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="/#innhold">Innhold</a>
+        <a class="nav-link" href="/for-laerere/" aria-current="page">For lærere</a>
+        <a class="nav-link" href="/personvern/">Personvern</a>
+        <a class="nav-link" href="/om/">Om</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-header" href="/course/">Start kurset</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobil-meny"
+          aria-label="Åpne meny"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobil-meny" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="/#innhold">Innhold</a></li>
+        <li><a class="mobile-nav-link" href="/for-laerere/" aria-current="page">For lærere</a></li>
+        <li><a class="mobile-nav-link" href="/personvern/">Personvern</a></li>
+        <li><a class="mobile-nav-link" href="/om/">Om</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innhold-hoved">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker"><a href="/for-laerere/#veiledninger">Lærerveiledning</a></p>
+        <h1 class="page-title">Kapittel 7: Litt mer om strenger</h1>
+        <p class="page-lead">
+          Veiledning for læreren. <a href="/course/#SingleAndDoubleQuotesInStrings">Åpne kapitlet i kurset</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <div class="container">
+        <article class="prose veiledning">
+<h2>Kort om kapitlet</h2>
+<p>Kapitlet viser når man bruker enkle og doble anførselstegn, og innfører f-strenger, der variabler og uttrykk settes inn i en streng med krøllparenteser. Kapitlet er kort, men f-strenger brukes i resten av kurset. Det bygger på strenger fra kapittel 2 og lister, <code>len</code> og indeksering fra kapittel 6.</p>
+<h2>Sider i kapitlet</h2>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Innhold</th>
+<th>Antall steg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/course/#SingleAndDoubleQuotesInStrings">Enkle og doble anførselstegn i strenger</a></td>
+<td>Apostrof i en streng, doble anførselstegn, skrive ut sitater</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="/course/#IntroducingFstrings">f-strenger</a></td>
+<td>Sette inn variabler og uttrykk, tall i tekst, rette et ødelagt program</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Mål</h2>
+<ul>
+<li>Eleven kan velge enkle eller doble anførselstegn slik at en apostrof eller et sitat kommer med i strengen.</li>
+<li>Eleven kan forklare at <code>'Hei'</code> og <code>&quot;Hei&quot;</code> er den samme strengen.</li>
+<li>Eleven kan bruke en f-streng til å sette inn variabler og uttrykk som <code>len(people)</code> i en tekst.</li>
+<li>Eleven kan forklare hvorfor <code>'Du er ' + 15 + ' år'</code> gir feil, og rette det med en f-streng.</li>
+</ul>
+<h2>Kompetansemål i LK20</h2>
+<h3>Matematikk 10. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«lese og forklare tekstbasert programkode i Python»</p>
+<p>Eleven forutsier hva f-strengene på siden «f-strenger» skriver ut, også når krøllparentesene inneholder et regneuttrykk.</p>
+</li>
+</ul>
+<h3>Valgfaget programmering, <code>PRG01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prg01-02/kompetansemaal-og-vurdering/kv304?lang=nob">Læreplan i valgfaget programmering</a></p>
+<ul>
+<li>
+<p>«utvikle og feilsøke dataprogram som løser definerte problemer, inkludert kontrollering eller simulering av fysiske objekter»</p>
+<p>I <code>fix_broken_program</code> finner og retter eleven flere feil i samme linje: feil anførselstegn, feil metode og feil indeksering.</p>
+</li>
+</ul>
+<h2>Tidsbruk</h2>
+<p>Bruk omtrent <strong>1 skoletime</strong> à 45 minutter. Raske elever er ferdige på 20 minutter.</p>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Anslag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Enkle og doble anførselstegn i strenger</td>
+<td>15 til 20 minutter</td>
+</tr>
+<tr>
+<td>f-strenger</td>
+<td>20 til 25 minutter</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Vanlige feil</h2>
+<ol>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>print('Special cases aren't special enough to break the rules.')</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at apostrofen avslutter strengen.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvor tror Python at strengen din slutter?»</li>
+<li><strong>Hva eleven gjør:</strong> Glemmer <code>f</code> foran strengen og får <code>{name}</code> ut i teksten.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser krøllparentesene, men ikke bokstaven som gjør strengen til en f-streng.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva er forskjellen på strengen din og strengen i eksempelet, helt i starten?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>'Hello ' + name + '. You are ' + age + ' years old.'</code> med tallet <code>age</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tror <code>+</code> virker mellom tekst og tall.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva slags verdi er <code>age</code>, og hva slags verdi er resten?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>{people[1]}</code> for den første personen eller <code>people.length()</code> for antallet.<br />
+<strong>Hvorfor det skjer:</strong> Eleven teller fra 1 eller husker skrivemåten fra et annet språk.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken funksjon brukte du for lengden av en liste i kapittel 6, og hvilken indeks har det første elementet?»</li>
+<li><strong>Hva eleven gjør:</strong> Mangler mellomrom rundt innsatte verdier, slik at teksten blir <code>There are3people</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at f-strengen tar med akkurat de tegnene som står i den.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Les utskriften høyt. Hvor mangler det et mellomrom?»</li>
+</ol>
+<h2>Uten maskin</h2>
+<h3>Oppgave 1: Les koden</h3>
+<p>Hva skrives ut?</p>
+<pre><code class="language-python">navn = 'Ada'
+alder = 36
+print(f'{navn} er {alder} år.')
+print(f'Om ti år er {navn} {alder + 10}.')
+print(f'{navn} har {len(navn)} bokstaver.')
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-text">Ada er 36 år.
+Om ti år er Ada 46.
+Ada har 3 bokstaver.
+</code></pre>
+<h3>Oppgave 2: Skriv koden</h3>
+<p>Programmet under gir feil. Rett det med en f-streng slik at det skriver ut <code>Det er 28 elever i klassen.</code></p>
+<pre><code class="language-python">antall = 28
+print('Det er ' + antall + ' elever i klassen.')
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-python">antall = 28
+print(f'Det er {antall} elever i klassen.')
+</code></pre>
+<h2>Utvidelser</h2>
+<ol>
+<li>
+<p><strong>Sitat i sitat.</strong> Skriv ut denne teksten nøyaktig med én <code>print</code>: <code>Hun sa: &quot;Nå er det din tur.&quot;</code></p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">print('Hun sa: &quot;Nå er det din tur.&quot;')
+</code></pre>
+<p>Utskriften blir <code>Hun sa: &quot;Nå er det din tur.&quot;</code>.</p>
+</li>
+<li>
+<p><strong>Nummerert handleliste.</strong> Skriv ut hver vare i listen med nummer foran, fra 1.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">varer = ['melk', 'brød', 'egg']
+for i in range(len(varer)):
+    print(f'{i + 1}. {varer[i]}')
+</code></pre>
+<p>Utskriften blir <code>1. melk</code>, <code>2. brød</code> og <code>3. egg</code> på hver sin linje.</p>
+</li>
+<li>
+<p><strong>Kvittering.</strong> Lag en kvittering ut fra to lister med varer og priser, med totalsummen til slutt.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">varer = ['melk', 'brød', 'egg']
+priser = [25, 39, 52]
+for i in range(len(varer)):
+    print(f'{varer[i]}: {priser[i]} kr')
+print(f'Totalt: {sum(priser)} kr')
+</code></pre>
+<p>Utskriften blir <code>melk: 25 kr</code>, <code>brød: 39 kr</code>, <code>egg: 52 kr</code> og <code>Totalt: 116 kr</code> på hver sin linje.</p>
+</li>
+</ol>
+<h2>Til læreren</h2>
+<ul>
+<li>Tastaturet kan sette inn typografiske anførselstegn hvis elevene skriver i et annet program og limer inn. Be dem skrive koden rett i editoren.</li>
+<li>Øvingen <code>fix_broken_program</code> er en god felles feilsøkingsoppgave. La elevene finne én feil hver og forklare den.</li>
+<li>f-strenger brukes i gangetabellen i kapittel 8. Elever som hopper over dette kapitlet, får problemer der.</li>
+</ul>
+
+          <nav class="veiledning-nav" aria-label="Andre veiledninger">
+            <a class="veiledning-forrige" href="/for-laerere/kapittel-6/">Forrige: kapittel 6, Lister</a>
+            <a class="veiledning-neste" href="/for-laerere/kapittel-8/">Neste: kapittel 8, Nøstede løkker</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+              <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+            </svg>
+            <span>Python-kurset</span>
+          </a>
+          <p>Gratis og interaktivt Python-kurs på bokmål for elever på ungdomsskole og videregående.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Bunnmeny">
+          <a class="footer-link" href="/course/">Start kurset</a>
+          <a class="footer-link" href="/for-laerere/" aria-current="page">For lærere</a>
+          <a class="footer-link" href="/personvern/">Personvern</a>
+          <a class="footer-link" href="/om/">Om</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a class="footer-link" href="https://www.laererliv.no/">Lærerliv</a> · Python-kurset er en gratis læringsressurs på norsk</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal-bar">
+    <span>© 2026 <a href="https://www.laererliv.no/">Lærerliv</a></span>
+  </div>
+
+  <script src="/static/js/site.js" defer></script>
+</body>
+</html>

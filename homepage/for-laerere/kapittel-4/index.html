@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <!-- Laget av scripts/lag_veiledninger.py. Rediger plan/laerer/ i stedet. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lærerveiledning for kapittel 4: Python-kurset</title>
+  <meta name="description" content="Lærerveiledning for kapittel 4, For-løkker, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:title" content="Lærerveiledning for kapittel 4: Python-kurset">
+  <meta property="og:description" content="Lærerveiledning for kapittel 4, For-løkker, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/static/logo/favicon_32px.png">
+  <link rel="stylesheet" href="/static/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold-hoved">Hopp til hovedinnholdet</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+          <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+        </svg>
+        <span>Python-kurset</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="/#innhold">Innhold</a>
+        <a class="nav-link" href="/for-laerere/" aria-current="page">For lærere</a>
+        <a class="nav-link" href="/personvern/">Personvern</a>
+        <a class="nav-link" href="/om/">Om</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-header" href="/course/">Start kurset</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobil-meny"
+          aria-label="Åpne meny"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobil-meny" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="/#innhold">Innhold</a></li>
+        <li><a class="mobile-nav-link" href="/for-laerere/" aria-current="page">For lærere</a></li>
+        <li><a class="mobile-nav-link" href="/personvern/">Personvern</a></li>
+        <li><a class="mobile-nav-link" href="/om/">Om</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innhold-hoved">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker"><a href="/for-laerere/#veiledninger">Lærerveiledning</a></p>
+        <h1 class="page-title">Kapittel 4: For-løkker</h1>
+        <p class="page-lead">
+          Veiledning for læreren. <a href="/course/#IntroducingForLoops">Åpne kapitlet i kurset</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <div class="container">
+        <article class="prose veiledning">
+<h2>Kort om kapitlet</h2>
+<p>Kapitlet innfører <code>for</code>-løkker over strenger, innrykk og mønsteret der eleven bygger opp en streng bit for bit med <code>line = line + char</code> og <code>+=</code>. Kapitlet har mange øvinger og er det første der eleven løser oppgaver uten ferdig kode. Det bygger på variabler og <code>print</code> fra kapittel 3.</p>
+<h2>Sider i kapitlet</h2>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Innhold</th>
+<th>Antall steg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/course/#IntroducingForLoops">Introduksjon til for-løkker</a></td>
+<td>Første <code>for</code>-løkke over strengen <code>name</code></td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="/course/#Indentation">Innrykk</a></td>
+<td>Kroppen i løkken, manglende og ujevnt innrykk</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="/course/#BasicForLoopExercises">Grunnleggende oppgaver med for-løkker</a></td>
+<td>To øvinger med <code>print</code> i løkken</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="/course/#BuildingUpStrings">Bygge opp strenger</a></td>
+<td><code>hello = hello + '!'</code>, trekant av bokstaver, tom streng</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="/course/#BuildingUpStringsExercises">Oppgaver i å bygge opp strenger</a></td>
+<td>Seks øvinger med trekanter, understreking, bokser og diagonal</td>
+<td>6</td>
+</tr>
+<tr>
+<td><a href="/course/#BasicTerminology">Grunnleggende terminologi</a></td>
+<td>Uttrykk, setning, tilordning, evaluering og iterasjon</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Mål</h2>
+<ul>
+<li>Eleven kan skrive en <code>for</code>-løkke over en streng og forklare hva løkkevariabelen er i hver runde.</li>
+<li>Eleven kan bruke innrykk til å vise hvilke linjer som hører til løkken.</li>
+<li>Eleven kan bygge opp en streng i en løkke med en tom startverdi og <code>+=</code>.</li>
+<li>Eleven kan forutsi hvordan rekkefølgen på linjene i løkken endrer utskriften.</li>
+<li>Eleven kan dele et mønster, som en boks rundt et navn, i mindre delproblemer.</li>
+</ul>
+<h2>Kompetansemål i LK20</h2>
+<h3>Matematikk 8. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1027?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«utforske hvordan algoritmer kan skapes, testes og forbedres ved hjelp av programmering»</p>
+<p>Eleven lager algoritmer for trekanter og bokser i øvingene <code>name_triangle_spaced</code> til <code>name_box_2</code> og tester dem på ulike navn.</p>
+</li>
+</ul>
+<h3>Matematikk 10. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«lese og forklare tekstbasert programkode i Python»</p>
+<p>På siden «Bygge opp strenger» forutsier eleven utskriften av trekantprogrammet og forklarer hva som skjer når to linjer bytter plass.</p>
+</li>
+</ul>
+<h3>Valgfaget programmering, <code>PRG01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prg01-02/kompetansemaal-og-vurdering/kv304?lang=nob">Læreplan i valgfaget programmering</a></p>
+<ul>
+<li>
+<p>«bruke grunnleggende prinsipper i programmering, slik som variabler, løkker, vilkår og funksjoner, og reflektere over bruken av disse»</p>
+<p>Eleven bruker løkker og variabler sammen og reflekterer over forskjellen på kode inni og etter løkken på siden «Innrykk».</p>
+</li>
+<li>
+<p>«analysere problemer, gjøre dem om til delproblemer og gjøre rede for hvordan noen av delproblemene kan løses med programmering»</p>
+<p>Hintene i <code>name_box</code> ber eleven først lage streklinjen, så navnelinjen og til slutt sette dem sammen.</p>
+</li>
+</ul>
+<h2>Tidsbruk</h2>
+<p>Bruk <strong>2 til 3 skoletimer</strong> à 45 minutter. Kapitlet har 9 øvinger. Raske elever kan bli ferdige på én skoletime.</p>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Anslag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Introduksjon til for-løkker</td>
+<td>5 minutter</td>
+</tr>
+<tr>
+<td>Innrykk</td>
+<td>10 minutter</td>
+</tr>
+<tr>
+<td>Grunnleggende oppgaver med for-løkker</td>
+<td>10 til 15 minutter</td>
+</tr>
+<tr>
+<td>Bygge opp strenger</td>
+<td>15 til 20 minutter</td>
+</tr>
+<tr>
+<td>Oppgaver i å bygge opp strenger</td>
+<td>40 til 60 minutter</td>
+</tr>
+<tr>
+<td>Grunnleggende terminologi</td>
+<td>5 minutter</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sett av 10 minutter til å følge trekantprogrammet runde for runde på tavla.</p>
+<h2>Vanlige feil</h2>
+<ol>
+<li><strong>Hva eleven gjør:</strong> Glemmer kolon eller innrykk etter <code>for character in name</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven har ikke sett at kroppen må stå på egen linje med innrykk etter <code>:</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilke linjer skal gjentas, og hvordan ser Python det?»</li>
+<li><strong>Hva eleven gjør:</strong> Rykker inn <code>print('---')</code> når den skulle stå etter løkken, eller omvendt.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at innrykket bestemmer om linjen kjøres én gang eller én gang per tegn.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvor mange ganger skal denne linjen kjøres?»</li>
+<li><strong>Hva eleven gjør:</strong> Setter <code>line = ''</code> inni løkken.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tenker at variabelen må lages der den brukes. Da starter strengen på nytt i hver runde.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva er <code>line</code> rett før du legger til tegnet i andre runde?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>print(line)</code> før <code>line = line + char</code> og mister siste linje i trekanten.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at rekkefølgen inni løkken betyr noe.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva er <code>line</code> når <code>print</code> kjøres i siste runde?»</li>
+<li><strong>Hva eleven gjør:</strong> I den baklengse trekanten skriver eleven <code>line = line + char</code> og prøver å snu på andre måter.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tror <code>+</code> er like vei begge veier, som for tall.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Er <code>'a' + 'b'</code> det samme som <code>'b' + 'a'</code>?»</li>
+<li><strong>Hva eleven gjør:</strong> I diagonal-oppgaven legger eleven til mellomrommet før <code>print</code> og får ett mellomrom for mye. Kurset sier at det er ett mellomrom for mye foran hver bokstav.<br />
+<strong>Hvorfor det skjer:</strong> Eleven har ikke tenkt på at første bokstav skal ha null mellomrom.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvor mange mellomrom skal <code>spaces</code> ha første gang <code>print</code> kjøres?»</li>
+<li><strong>Hva eleven gjør:</strong> Bruker <code>' '</code> når oppgaven trenger den tomme strengen <code>''</code>.<br />
+<strong>Hvorfor det skjer:</strong> Begge ser tomme ut på skjermen.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvor mange tegn er det mellom anførselstegnene?»</li>
+</ol>
+<h2>Uten maskin</h2>
+<h3>Oppgave 1: Les koden</h3>
+<p>Hva skrives ut?</p>
+<pre><code class="language-python">dyr = 'katt'
+linje = ''
+for tegn in dyr:
+    linje = tegn + linje
+print(linje)
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-text">ttak
+</code></pre>
+<h3>Oppgave 2: Ordne kodelinjene</h3>
+<p>Ordne linjene og sett inn innrykk slik at programmet skriver ut navnet med en strek under som er like lang som navnet.</p>
+<pre><code class="language-python">print(linje)
+linje = ''
+linje += '='
+print(navn)
+navn = 'Oslo'
+for _ in navn:
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-python">navn = 'Oslo'
+linje = ''
+for _ in navn:
+    linje += '='
+print(navn)
+print(linje)
+</code></pre>
+<p>Utskriften blir <code>Oslo</code> og deretter <code>====</code>.</p>
+<h2>Utvidelser</h2>
+<ol>
+<li>
+<p><strong>Stjerner rundt hver bokstav.</strong> Skriv ut hver bokstav i <code>navn</code> på egen linje med en stjerne foran og bak.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">navn = 'Ola'
+for tegn in navn:
+    print('*' + tegn + '*')
+</code></pre>
+<p>Utskriften blir <code>*O*</code>, <code>*l*</code> og <code>*a*</code> på hver sin linje.</p>
+</li>
+<li>
+<p><strong>Trapp.</strong> Skriv ut en trapp av <code>#</code> med like mange trinn som det er tegn i <code>navn</code>.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">navn = 'Oslo'
+trapp = ''
+for _ in navn:
+    trapp += '#'
+    print(trapp)
+</code></pre>
+<p>Utskriften blir <code>#</code>, <code>##</code>, <code>###</code> og <code>####</code> på hver sin linje.</p>
+</li>
+<li>
+<p><strong>Speilord.</strong> Skriv ut <code>navn</code> etterfulgt av <code>navn</code> baklengs, slik at <code>'Oslo'</code> blir <code>OsloolsO</code>.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">navn = 'Oslo'
+baklengs = ''
+for tegn in navn:
+    baklengs = tegn + baklengs
+print(navn + baklengs)
+</code></pre>
+<p>Utskriften blir <code>OsloolsO</code>.</p>
+</li>
+</ol>
+<h2>Til læreren</h2>
+<ul>
+<li>Trekantprogrammet på siden «Bygge opp strenger» egner seg godt for tavla. Lag en tabell med kolonnene <code>char</code> og <code>line</code> og fyll ut én rad per runde.</li>
+<li>Øvingen <code>name_box_2</code> og bonusoppgaven <code>diagonal_name_bonus_challenge</code> er krevende. Det er greit at noen elever hopper over dem.</li>
+<li>Variabelen <code>_</code> brukes når løkkevariabelen ikke trengs. Forklar at det er en vane, ikke en regel.</li>
+<li>Siden «Grunnleggende terminologi» har ingen oppgaver. Bruk begrepene uttrykk, setning og iterasjon aktivt i klassen etterpå.</li>
+</ul>
+
+          <nav class="veiledning-nav" aria-label="Andre veiledninger">
+            <a class="veiledning-forrige" href="/for-laerere/kapittel-3/">Forrige: kapittel 3, Variabler</a>
+            <a class="veiledning-neste" href="/for-laerere/kapittel-5/">Neste: kapittel 5, If-setninger</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+              <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+            </svg>
+            <span>Python-kurset</span>
+          </a>
+          <p>Gratis og interaktivt Python-kurs på bokmål for elever på ungdomsskole og videregående.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Bunnmeny">
+          <a class="footer-link" href="/course/">Start kurset</a>
+          <a class="footer-link" href="/for-laerere/" aria-current="page">For lærere</a>
+          <a class="footer-link" href="/personvern/">Personvern</a>
+          <a class="footer-link" href="/om/">Om</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a class="footer-link" href="https://www.laererliv.no/">Lærerliv</a> · Python-kurset er en gratis læringsressurs på norsk</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal-bar">
+    <span>© 2026 <a href="https://www.laererliv.no/">Lærerliv</a></span>
+  </div>
+
+  <script src="/static/js/site.js" defer></script>
+</body>
+</html>

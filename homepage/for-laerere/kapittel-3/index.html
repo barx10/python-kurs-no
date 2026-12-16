@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <!-- Laget av scripts/lag_veiledninger.py. Rediger plan/laerer/ i stedet. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lærerveiledning for kapittel 3: Python-kurset</title>
+  <meta name="description" content="Lærerveiledning for kapittel 3, Variabler, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:title" content="Lærerveiledning for kapittel 3: Python-kurset">
+  <meta property="og:description" content="Lærerveiledning for kapittel 3, Variabler, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/static/logo/favicon_32px.png">
+  <link rel="stylesheet" href="/static/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold-hoved">Hopp til hovedinnholdet</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+          <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+        </svg>
+        <span>Python-kurset</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="/#innhold">Innhold</a>
+        <a class="nav-link" href="/for-laerere/" aria-current="page">For lærere</a>
+        <a class="nav-link" href="/personvern/">Personvern</a>
+        <a class="nav-link" href="/om/">Om</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-header" href="/course/">Start kurset</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobil-meny"
+          aria-label="Åpne meny"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobil-meny" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="/#innhold">Innhold</a></li>
+        <li><a class="mobile-nav-link" href="/for-laerere/" aria-current="page">For lærere</a></li>
+        <li><a class="mobile-nav-link" href="/personvern/">Personvern</a></li>
+        <li><a class="mobile-nav-link" href="/om/">Om</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innhold-hoved">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker"><a href="/for-laerere/#veiledninger">Lærerveiledning</a></p>
+        <h1 class="page-title">Kapittel 3: Variabler</h1>
+        <p class="page-lead">
+          Veiledning for læreren. <a href="/course/#IntroducingVariables">Åpne kapitlet i kurset</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <div class="container">
+        <article class="prose veiledning">
+<h2>Kort om kapitlet</h2>
+<p>Kapitlet innfører variabler, tilordning med <code>=</code>, <code>print()</code> og editoren. Eleven skriver sitt første program med flere linjer og ser at Python kjører linjene ovenfra og ned. Kapitlet bygger på strengene fra kapittel 2 og skallet fra kapittel 1.</p>
+<h2>Sider i kapitlet</h2>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Innhold</th>
+<th>Antall steg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/course/#IntroducingVariables">Introduksjon til variabler</a></td>
+<td>Lage variabelen <code>word</code>, forskjellen på <code>word</code> og <code>'word'</code></td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="/course/#UsingVariables">Bruke variabler og <code>print()</code></a></td>
+<td>Egen variabel <code>your_name</code>, sette sammen variabler, endre verdi, <code>print</code></td>
+<td>7</td>
+</tr>
+<tr>
+<td><a href="/course/#WritingPrograms">Skrive programmer</a></td>
+<td>Første program i editoren</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="/course/#StoringCalculationsInVariables">Lagre utregninger i variabler</a></td>
+<td>Lagre et resultat i en variabel, variabelen husker ikke utregningen</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Mål</h2>
+<ul>
+<li>Eleven kan lage en variabel med <code>=</code> og bruke den i et uttrykk.</li>
+<li>Eleven kan forklare forskjellen på en variabel og en streng, for eksempel <code>word</code> og <code>'word'</code>.</li>
+<li>Eleven kan gi en variabel ny verdi og forutsi hva som skrives ut etterpå.</li>
+<li>Eleven kan skrive og kjøre et program med flere linjer i editoren og bruke <code>print</code>.</li>
+<li>Eleven kan forklare at en variabel ikke endres av seg selv når verdiene den ble regnet ut fra, endres.</li>
+</ul>
+<h2>Kompetansemål i LK20</h2>
+<h3>Matematikk 8. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1027?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«lage og forklare regneuttrykk med tall, variabler og konstanter knyttet til praktiske situasjoner»</p>
+<p>Siden «Lagre utregninger i variabler» viser at en variabel får verdien til uttrykket på høyre side av <code>=</code> i det øyeblikket linjen kjøres. Utvidelsene i denne veiledningen bruker variabler med tall.</p>
+</li>
+</ul>
+<h3>Matematikk 10. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«lese og forklare tekstbasert programkode i Python»</p>
+<p>Stegene med «Hva tror du resultatet blir?» lar eleven forutsi utskriften før programmet kjøres.</p>
+</li>
+</ul>
+<h3>Valgfaget programmering, <code>PRG01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prg01-02/kompetansemaal-og-vurdering/kv304?lang=nob">Læreplan i valgfaget programmering</a></p>
+<ul>
+<li>
+<p>«bruke grunnleggende prinsipper i programmering, slik som variabler, løkker, vilkår og funksjoner, og reflektere over bruken av disse»</p>
+<p>Eleven lager, bruker og endrer variabler og reflekterer over at <code>sentence</code> beholder verdien <code>'Hello World'</code> selv om <code>word</code> endres.</p>
+</li>
+</ul>
+<h2>Tidsbruk</h2>
+<p>Bruk omtrent <strong>1 skoletime</strong> à 45 minutter. Raske elever er ferdige på 20 minutter.</p>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Anslag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Introduksjon til variabler</td>
+<td>8 til 10 minutter</td>
+</tr>
+<tr>
+<td>Bruke variabler og <code>print()</code></td>
+<td>15 til 20 minutter</td>
+</tr>
+<tr>
+<td>Skrive programmer</td>
+<td>5 til 10 minutter</td>
+</tr>
+<tr>
+<td>Lagre utregninger i variabler</td>
+<td>5 til 10 minutter</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sett av 5 til 10 minutter til felles samtale om at <code>=</code> betyr «får verdien», ikke «er lik».</p>
+<h2>Vanlige feil</h2>
+<ol>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>'Alex' = your_name</code> eller <code>your name = 'Alex'</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven leser <code>=</code> som likhetstegnet i matematikken, der sidene kan byttes, eller vet ikke at et variabelnavn ikke kan ha mellomrom. Kurset sier at <code>your_name</code> må stå foran <code>=</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva skal få en verdi, og hvilken side av <code>=</code> står det på?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>your_name = Alex</code> uten anførselstegn.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at <code>Alex</code> uten anførselstegn er et variabelnavn. Kurset ber eleven sette en streng til høyre for <code>=</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva er forskjellen på <code>word</code> og <code>'word'</code> som du så på forrige side?»</li>
+<li><strong>Hva eleven gjør:</strong> Velger en tom streng <code>''</code> eller et navn som begynner med mellomrom, <code>' Alex'</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven prøver seg fram eller skriver mellomrom av vane. Kurset ber om en streng som ikke er tom og ikke begynner med mellomrom.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvor mange tegn har navnet ditt, og hvilket tegn kommer først?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>word + ' ' + your_name</code> i editoren og får ingen utskrift.<br />
+<strong>Hvorfor det skjer:</strong> Skallet viser verdien automatisk, men et program i editoren gjør det ikke.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva må du skrive rundt uttrykket for at programmet skal vise det?»</li>
+<li><strong>Hva eleven gjør:</strong> Tror <code>print(sentence)</code> skriver ut <code>Goodbye World</code> etter <code>word = 'Goodbye'</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tenker på variabler som formler i et regneark.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Når fikk <code>sentence</code> verdien sin, og hvilken verdi hadde <code>word</code> da?»</li>
+<li><strong>Hva eleven gjør:</strong> Får <code>NameError</code> fordi programmet bruker en variabel før linjen som lager den.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tror rekkefølgen ikke betyr noe, eller at variabler fra skallet finnes i programmet.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Les programmet ovenfra og ned. Finnes variabelen når Python kommer til denne linjen?»</li>
+</ol>
+<h2>Uten maskin</h2>
+<h3>Oppgave 1: Les koden</h3>
+<p>Hva skrives ut?</p>
+<pre><code class="language-python">ord1 = 'sol'
+ord2 = 'skinn'
+sammen = ord1 + ord2
+ord1 = 'regn'
+print(sammen)
+print(ord1 + ord2)
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-text">solskinn
+regnskinn
+</code></pre>
+<h3>Oppgave 2: Ordne kodelinjene</h3>
+<p>Ordne linjene slik at programmet skriver ut <code>Hei, Ola!</code>.</p>
+<pre><code class="language-python">print(hilsen + navn + '!')
+navn = 'Ola'
+hilsen = 'Hei, '
+</code></pre>
+<p><strong>Fasit:</strong> De to tilordningene må stå før <code>print</code>. Rekkefølgen mellom dem spiller ingen rolle.</p>
+<pre><code class="language-python">navn = 'Ola'
+hilsen = 'Hei, '
+print(hilsen + navn + '!')
+</code></pre>
+<h2>Utvidelser</h2>
+<ol>
+<li>
+<p><strong>Tre ganger samme navn.</strong> Lag variabelen <code>navn</code> og skriv ut navnet tre ganger på samme linje med mellomrom mellom.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">navn = 'Kari'
+print(navn + ' ' + navn + ' ' + navn)
+</code></pre>
+<p>Utskriften blir <code>Kari Kari Kari</code>.</p>
+</li>
+<li>
+<p><strong>Bytt verdiene.</strong> Variabelen <code>a</code> har verdien <code>'katt'</code> og <code>b</code> har verdien <code>'hund'</code>. Bytt verdiene slik at <code>a</code> blir <code>'hund'</code> og <code>b</code> blir <code>'katt'</code>. Bruk en tredje variabel.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">a = 'katt'
+b = 'hund'
+midlertidig = a
+a = b
+b = midlertidig
+print(a)
+print(b)
+</code></pre>
+<p>Utskriften blir <code>hund</code> og deretter <code>katt</code>.</p>
+</li>
+<li>
+<p><strong>Pris med variabler.</strong> En billett koster 120 kroner. Lag variablene <code>pris</code> og <code>antall</code>, regn ut totalprisen i variabelen <code>total</code> og skriv den ut. Endre så <code>antall</code> og skriv ut <code>total</code> på nytt. Forklar hvorfor tallet ikke endrer seg.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">pris = 120
+antall = 3
+total = pris * antall
+print(total)
+antall = 5
+print(total)
+</code></pre>
+<p>Utskriften blir <code>360</code> to ganger. <code>total</code> ble regnet ut før <code>antall</code> ble endret.</p>
+</li>
+</ol>
+<h2>Til læreren</h2>
+<ul>
+<li>Les <code>=</code> høyt som «får verdien». Det hjelper elevene å skille tilordning fra likhet i matematikken.</li>
+<li>Siden «Skrive programmer» har en liste over forskjellen på skallet og editoren. Gå gjennom den felles, fordi den forklarer mange feil senere.</li>
+<li>Utvidelse 2 er en klassisk tavleoppgave. La elevene tegne variablene som bokser og flytte lapper.</li>
+<li>Variabelnavnene i kurset er engelske. Elevene kan bruke norske navn uten æ, ø og å i egne programmer.</li>
+</ul>
+
+          <nav class="veiledning-nav" aria-label="Andre veiledninger">
+            <a class="veiledning-forrige" href="/for-laerere/kapittel-2/">Forrige: kapittel 2, Grunnleggende om strenger</a>
+            <a class="veiledning-neste" href="/for-laerere/kapittel-4/">Neste: kapittel 4, For-løkker</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+              <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+            </svg>
+            <span>Python-kurset</span>
+          </a>
+          <p>Gratis og interaktivt Python-kurs på bokmål for elever på ungdomsskole og videregående.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Bunnmeny">
+          <a class="footer-link" href="/course/">Start kurset</a>
+          <a class="footer-link" href="/for-laerere/" aria-current="page">For lærere</a>
+          <a class="footer-link" href="/personvern/">Personvern</a>
+          <a class="footer-link" href="/om/">Om</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a class="footer-link" href="https://www.laererliv.no/">Lærerliv</a> · Python-kurset er en gratis læringsressurs på norsk</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal-bar">
+    <span>© 2026 <a href="https://www.laererliv.no/">Lærerliv</a></span>
+  </div>
+
+  <script src="/static/js/site.js" defer></script>
+</body>
+</html>

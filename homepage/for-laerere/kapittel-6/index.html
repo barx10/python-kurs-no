@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <!-- Laget av scripts/lag_veiledninger.py. Rediger plan/laerer/ i stedet. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lærerveiledning for kapittel 6: Python-kurset</title>
+  <meta name="description" content="Lærerveiledning for kapittel 6, Lister, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:title" content="Lærerveiledning for kapittel 6: Python-kurset">
+  <meta property="og:description" content="Lærerveiledning for kapittel 6, Lister, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/static/logo/favicon_32px.png">
+  <link rel="stylesheet" href="/static/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold-hoved">Hopp til hovedinnholdet</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+          <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+        </svg>
+        <span>Python-kurset</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="/#innhold">Innhold</a>
+        <a class="nav-link" href="/for-laerere/" aria-current="page">For lærere</a>
+        <a class="nav-link" href="/personvern/">Personvern</a>
+        <a class="nav-link" href="/om/">Om</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-header" href="/course/">Start kurset</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobil-meny"
+          aria-label="Åpne meny"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobil-meny" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="/#innhold">Innhold</a></li>
+        <li><a class="mobile-nav-link" href="/for-laerere/" aria-current="page">For lærere</a></li>
+        <li><a class="mobile-nav-link" href="/personvern/">Personvern</a></li>
+        <li><a class="mobile-nav-link" href="/om/">Om</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innhold-hoved">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker"><a href="/for-laerere/#veiledninger">Lærerveiledning</a></p>
+        <h1 class="page-title">Kapittel 6: Lister</h1>
+        <p class="page-lead">
+          Veiledning for læreren. <a href="/course/#IntroducingLists">Åpne kapitlet i kurset</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <div class="container">
+        <article class="prose veiledning">
+<h2>Kort om kapitlet</h2>
+<p>Kapitlet er det lengste i kurset. Det innfører lister, indeksering, <code>range()</code> og <code>len()</code>, <code>break</code>, begrepene funksjon, metode, argument og returverdi, og en rekke funksjoner og metoder som <code>append</code>, <code>pop</code>, <code>remove</code>, <code>index</code>, <code>sorted</code>, <code>sum</code>, <code>count</code> og <code>in</code>. Til slutt kommer verktøyet Python Tutor, forskjellen på <code>==</code> og <code>is</code> og faren ved å endre en liste mens man går gjennom den. Kapitlet bygger på løkker og <code>if</code> fra kapittel 4 og 5.</p>
+<h2>Sider i kapitlet</h2>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Innhold</th>
+<th>Antall steg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/course/#IntroducingLists">Introduksjon til lister</a></td>
+<td>Lage lister, summere tall og sette sammen ord i en løkke</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="/course/#BuildingNewLists">Bygge nye lister</a></td>
+<td>Doble alle tall, filtrere med <code>append</code></td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="/course/#UsingBreak">Bruke <code>break</code> til å avslutte en løkke tidlig</a></td>
+<td>Sjekke om en liste inneholder en verdi</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="/course/#GettingElementsAtPosition">Hente elementer på en posisjon, <code>range()</code> og <code>len()</code></a></td>
+<td>Indeksering, <code>IndexError</code>, <code>range</code> og <code>len</code>, siste element</td>
+<td>11</td>
+</tr>
+<tr>
+<td><a href="/course/#GettingElementsAtPositionExercises">Oppgaver med <code>range()</code> og <code>len()</code></a></td>
+<td>Første indeks, to strenger side om side, ulik lengde</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="/course/#CallingFunctionsTerminology">Begreper: Å kalle funksjoner og metoder</a></td>
+<td>Funksjon, kall, argument, returverdi, <code>None</code> og metode</td>
+<td>7</td>
+</tr>
+<tr>
+<td><a href="/course/#FunctionsAndMethodsForLists">Funksjoner og metoder for lister</a></td>
+<td><code>append</code> mot <code>+</code>, indekstilordning, <code>index</code>, <code>pop</code>, <code>remove</code>, negative indekser</td>
+<td>9</td>
+</tr>
+<tr>
+<td><a href="/course/#MoreListFunctionsAndMethods">Flere funksjoner og metoder for lister</a></td>
+<td><code>sorted</code>, <code>in</code>, <code>sum</code>, <code>count</code> og korte oppgaver</td>
+<td>8</td>
+</tr>
+<tr>
+<td><a href="/course/#StringMethodsUnderstandingMutation">Strengmetoder og uforanderlighet</a></td>
+<td><code>in</code>, <code>count</code> og <code>index</code> på strenger, strenger kan ikke endres</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="/course/#HowToFindInformationWithGoogleAndMore">Hvordan finne informasjon med Google, og mer</a></td>
+<td>Søke etter funksjoner, <code>insert</code>, <code>dir</code></td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="/course/#UnderstandingProgramsWithPythonTutor">Forstå programmer med Python Tutor</a></td>
+<td>Følge et program med Python Tutor</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="/course/#EqualsVsIs"><code>==</code> mot <code>is</code>, og flere navn på samme verdi</a></td>
+<td>To like lister mot to navn på samme liste</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="/course/#ModifyingWhileIterating">Endre mens du går gjennom en liste</a></td>
+<td>Feil når listen endres i løkken, kopi eller ny liste</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Mål</h2>
+<ul>
+<li>Eleven kan lage en liste, gå gjennom den med en <code>for</code>-løkke og bygge en ny liste med <code>append</code>.</li>
+<li>Eleven kan hente et element med indeks, også det siste, og forklare <code>IndexError</code>.</li>
+<li>Eleven kan bruke <code>range(len(...))</code> til å gå gjennom indeksene i en liste eller streng.</li>
+<li>Eleven kan bruke <code>break</code> til å avslutte en løkke når svaret er funnet.</li>
+<li>Eleven kan bruke vanlige funksjoner og metoder for lister og skille mellom funksjon og metode.</li>
+<li>Eleven kan forklare hvorfor det går galt å fjerne elementer fra en liste mens løkken går gjennom den.</li>
+</ul>
+<h2>Kompetansemål i LK20</h2>
+<h3>Matematikk 8. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1027?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«utforske hvordan algoritmer kan skapes, testes og forbedres ved hjelp av programmering»</p>
+<p>Eleven lager algoritmer for å summere, doble og filtrere tall, og forbedrer søket i <code>list_contains_exercise</code> med <code>break</code>.</p>
+</li>
+</ul>
+<h3>Matematikk 10. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«lese og forklare tekstbasert programkode i Python»</p>
+<p>På sidene om funksjoner og metoder forutsier eleven resultatet av <code>pop</code>, <code>remove</code>, <code>index</code>, <code>sorted</code> og <code>count</code> før koden kjøres.</p>
+</li>
+</ul>
+<h3>Valgfaget programmering, <code>PRG01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prg01-02/kompetansemaal-og-vurdering/kv304?lang=nob">Læreplan i valgfaget programmering</a></p>
+<ul>
+<li>
+<p>«bruke grunnleggende prinsipper i programmering, slik som variabler, løkker, vilkår og funksjoner, og reflektere over bruken av disse»</p>
+<p>Eleven kaller funksjoner og metoder og lærer begrepene argument og returverdi på siden «Begreper: Å kalle funksjoner og metoder».</p>
+</li>
+<li>
+<p>«utvikle og feilsøke dataprogram som løser definerte problemer, inkludert kontrollering eller simulering av fysiske objekter»</p>
+<p>På siden «Endre mens du går gjennom en liste» bruker eleven Python Tutor til å finne ut hvorfor programmet hopper over tall.</p>
+</li>
+</ul>
+<h3>Informasjonsteknologi 1, <code>INF01-03</code></h3>
+<p><a href="https://www.udir.no/lk20/inf01-03/kompetansemaal-og-vurdering/kv977?lang=nob">Læreplan i informasjonsteknologi</a></p>
+<ul>
+<li>
+<p>«gjøre rede for og vurdere hvordan ulike typer informasjon kan representeres digitalt og struktureres ved hjelp av ulike datalagringsmetoder»</p>
+<p>Eleven lagrer tall og ord i lister, henter dem ut med indeks og ser forskjellen på lister, som kan endres, og strenger, som ikke kan det.</p>
+</li>
+</ul>
+<h2>Tidsbruk</h2>
+<p>Bruk <strong>4 til 6 skoletimer</strong> à 45 minutter. Kapitlet har 61 steg og mange korte oppgaver. Raske elever kan bli ferdige på 3 skoletimer. Del gjerne kapitlet i to: til og med «Oppgaver med <code>range()</code> og <code>len()</code>» og resten.</p>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Anslag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Introduksjon til lister</td>
+<td>15 til 20 minutter</td>
+</tr>
+<tr>
+<td>Bygge nye lister</td>
+<td>10 til 15 minutter</td>
+</tr>
+<tr>
+<td>Bruke <code>break</code> til å avslutte en løkke tidlig</td>
+<td>10 minutter</td>
+</tr>
+<tr>
+<td>Hente elementer på en posisjon, <code>range()</code> og <code>len()</code></td>
+<td>25 til 30 minutter</td>
+</tr>
+<tr>
+<td>Oppgaver med <code>range()</code> og <code>len()</code></td>
+<td>20 til 30 minutter</td>
+</tr>
+<tr>
+<td>Begreper: Å kalle funksjoner og metoder</td>
+<td>15 minutter</td>
+</tr>
+<tr>
+<td>Funksjoner og metoder for lister</td>
+<td>25 til 30 minutter</td>
+</tr>
+<tr>
+<td>Flere funksjoner og metoder for lister</td>
+<td>20 til 25 minutter</td>
+</tr>
+<tr>
+<td>Strengmetoder og uforanderlighet</td>
+<td>10 minutter</td>
+</tr>
+<tr>
+<td>Hvordan finne informasjon med Google, og mer</td>
+<td>10 minutter</td>
+</tr>
+<tr>
+<td>Forstå programmer med Python Tutor</td>
+<td>5 til 10 minutter</td>
+</tr>
+<tr>
+<td><code>==</code> mot <code>is</code>, og flere navn på samme verdi</td>
+<td>10 minutter</td>
+</tr>
+<tr>
+<td>Endre mens du går gjennom en liste</td>
+<td>15 minutter</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sett av 10 minutter til felles arbeid med indekser, gjerne med en rad nummererte bokser på tavla.</p>
+<h2>Vanlige feil</h2>
+<ol>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>words[len(words)]</code> for å hente det siste elementet.<br />
+<strong>Hvorfor det skjer:</strong> Eleven teller fra 1, slik vi gjør i hverdagen.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken indeks har det første elementet, og hvilken har da det siste når listen har fire elementer?»</li>
+<li><strong>Hva eleven gjør:</strong> I <code>index_exercise</code> skriver eleven ut alle indeksene der verdien finnes, eller den siste. Kurset sier at eleven er nesten i mål, men skriver ut alle eller den siste indeksen.<br />
+<strong>Hvorfor det skjer:</strong> Eleven glemmer å stoppe løkken når første treff er funnet.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva skal skje i løkken rett etter at du har funnet det første treffet?»</li>
+<li><strong>Hva eleven gjør:</strong> I <code>list_contains_exercise</code> setter eleven <code>found = False</code> i en <code>else</code> inni løkken.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tenker at hvert element som ikke passer, betyr at verdien ikke finnes.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvis verdien er det første elementet, hva skjer med <code>found</code> i de neste rundene?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>numbers = numbers.append(5)</code> og får <code>None</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tror metoden returnerer den nye listen.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva returnerer <code>append</code>, og hva skjer med listen selv?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>double += number * 2</code> i stedet for <code>double += [number * 2]</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at <code>+</code> mellom lister krever to lister.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva slags verdi står på hver side av <code>+=</code> her?»</li>
+<li><strong>Hva eleven gjør:</strong> I <code>zip_longest_exercise</code> henter eleven <code>string2[i]</code> uten å sjekke lengden og får <code>IndexError</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tester bare med to like lange strenger.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva er den største indeksen du kan bruke i den korteste strengen?»</li>
+<li><strong>Hva eleven gjør:</strong> Prøver <code>sentence.append('!')</code> eller tror <code>sentence.upper()</code> endrer <code>sentence</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven overfører det som gjelder for lister, til strenger.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Kan en streng endres, eller lager metoden en ny streng?»</li>
+<li><strong>Hva eleven gjør:</strong> Fjerner elementer fra listen i den samme løkken som går gjennom den.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at løkken hopper over elementet etter det som ble fjernet.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Kjør det i Python Tutor. Hvilket element ser løkken på etter at et element er fjernet?»</li>
+</ol>
+<h2>Uten maskin</h2>
+<h3>Oppgave 1: Les koden</h3>
+<p>Hva skrives ut?</p>
+<pre><code class="language-python">tall = [4, 8, 15, 16, 23, 42]
+print(len(tall))
+print(tall[2])
+print(tall[len(tall) - 1])
+tall.append(7)
+print(tall[-1])
+print(sum(tall))
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-text">6
+15
+42
+7
+115
+</code></pre>
+<h3>Oppgave 2: Skriv koden</h3>
+<p>Skriv et program som går gjennom listen <code>ordliste</code> og lager en ny liste med bare de ordene som har mer enn tre bokstaver.</p>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-python">ordliste = ['sol', 'regnbue', 'is', 'snø', 'torden']
+lange = []
+for ord_ in ordliste:
+    if len(ord_) &gt; 3:
+        lange.append(ord_)
+print(lange)
+</code></pre>
+<p>Utskriften blir <code>['regnbue', 'torden']</code>.</p>
+<h2>Utvidelser</h2>
+<ol>
+<li>
+<p><strong>Største tall uten <code>max</code>.</strong> Finn det største tallet i en liste med en løkke.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">tall = [3, 17, 8, 21, 5]
+storst = tall[0]
+for x in tall:
+    if x &gt; storst:
+        storst = x
+print(storst)
+</code></pre>
+<p>Utskriften blir <code>21</code>.</p>
+</li>
+<li>
+<p><strong>Snu en liste.</strong> Lag en ny liste med elementene i motsatt rekkefølge, uten <code>reverse</code> og uten negative indekser.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">tall = [1, 2, 3, 4]
+snudd = []
+for x in tall:
+    snudd = [x] + snudd
+print(snudd)
+</code></pre>
+<p>Utskriften blir <code>[4, 3, 2, 1]</code>.</p>
+</li>
+<li>
+<p><strong>Indeksen til det minste tallet.</strong> Skriv ut indeksen til det minste tallet i listen. Bruk <code>range(len(...))</code>.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">tall = [7, 3, 9, 1, 4]
+minste_indeks = 0
+for i in range(len(tall)):
+    if tall[i] &lt; tall[minste_indeks]:
+        minste_indeks = i
+print(minste_indeks)
+</code></pre>
+<p>Utskriften blir <code>3</code>.</p>
+</li>
+</ol>
+<h2>Til læreren</h2>
+<ul>
+<li>Del kapitlet over flere økter. Mange elever mister oversikten etter siden om <code>range()</code> og <code>len()</code>.</li>
+<li>Siden «Hvordan finne informasjon med Google, og mer» ber eleven søke på nettet. Søkeord på engelsk gir best treff. Si fra om skolen har regler for søk.</li>
+<li>Python Tutor åpnes fra kurset og viser lister som bokser med piler. Bruk det på tavla når klassen kommer til <code>==</code> mot <code>is</code>.</li>
+<li>Oppgavene på siden «Funksjoner og metoder for lister» har en liste der riktige og gale linjer er blandet. Be elevene forklare hvorfor de gale linjene er gale.</li>
+<li>I fasiten til oppgave 2 heter løkkevariabelen <code>ord_</code>, fordi <code>ord</code> er navnet på en innebygd funksjon i Python. Kodeeksemplene i kurset bruker engelske navn som <code>words</code> og <code>things</code>.</li>
+</ul>
+
+          <nav class="veiledning-nav" aria-label="Andre veiledninger">
+            <a class="veiledning-forrige" href="/for-laerere/kapittel-5/">Forrige: kapittel 5, If-setninger</a>
+            <a class="veiledning-neste" href="/for-laerere/kapittel-7/">Neste: kapittel 7, Litt mer om strenger</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+              <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+            </svg>
+            <span>Python-kurset</span>
+          </a>
+          <p>Gratis og interaktivt Python-kurs på bokmål for elever på ungdomsskole og videregående.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Bunnmeny">
+          <a class="footer-link" href="/course/">Start kurset</a>
+          <a class="footer-link" href="/for-laerere/" aria-current="page">For lærere</a>
+          <a class="footer-link" href="/personvern/">Personvern</a>
+          <a class="footer-link" href="/om/">Om</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a class="footer-link" href="https://www.laererliv.no/">Lærerliv</a> · Python-kurset er en gratis læringsressurs på norsk</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal-bar">
+    <span>© 2026 <a href="https://www.laererliv.no/">Lærerliv</a></span>
+  </div>
+
+  <script src="/static/js/site.js" defer></script>
+</body>
+</html>

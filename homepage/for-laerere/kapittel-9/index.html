@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <!-- Laget av scripts/lag_veiledninger.py. Rediger plan/laerer/ i stedet. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lærerveiledning for kapittel 9: Python-kurset</title>
+  <meta name="description" content="Lærerveiledning for kapittel 9, Funksjoner, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:title" content="Lærerveiledning for kapittel 9: Python-kurset">
+  <meta property="og:description" content="Lærerveiledning for kapittel 9, Funksjoner, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/static/logo/favicon_32px.png">
+  <link rel="stylesheet" href="/static/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold-hoved">Hopp til hovedinnholdet</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+          <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+        </svg>
+        <span>Python-kurset</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="/#innhold">Innhold</a>
+        <a class="nav-link" href="/for-laerere/" aria-current="page">For lærere</a>
+        <a class="nav-link" href="/personvern/">Personvern</a>
+        <a class="nav-link" href="/om/">Om</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-header" href="/course/">Start kurset</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobil-meny"
+          aria-label="Åpne meny"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobil-meny" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="/#innhold">Innhold</a></li>
+        <li><a class="mobile-nav-link" href="/for-laerere/" aria-current="page">For lærere</a></li>
+        <li><a class="mobile-nav-link" href="/personvern/">Personvern</a></li>
+        <li><a class="mobile-nav-link" href="/om/">Om</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innhold-hoved">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker"><a href="/for-laerere/#veiledninger">Lærerveiledning</a></p>
+        <h1 class="page-title">Kapittel 9: Funksjoner</h1>
+        <p class="page-lead">
+          Veiledning for læreren. <a href="/course/#DefiningFunctions">Åpne kapitlet i kurset</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <div class="container">
+        <article class="prose veiledning">
+<h2>Kort om kapitlet</h2>
+<p>Kapitlet lærer eleven å definere egne funksjoner med <code>def</code>, bruke parametere, kalle funksjoner fra andre funksjoner og returnere verdier med <code>return</code>. Eleven tester funksjonene med <code>assert_equal</code> og ser at <code>return</code> avslutter hele funksjonskallet. Kapitlet bygger på begrepene funksjon, argument og returverdi fra kapittel 6 og verktøyene <code>snoop</code>, Python Tutor og <code>birdseye</code>.</p>
+<h2>Sider i kapitlet</h2>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Innhold</th>
+<th>Antall steg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/course/#DefiningFunctions">Definere funksjoner</a></td>
+<td><code>def</code>, parametere, <code>print_twice</code> og flere parametere</td>
+<td>7</td>
+</tr>
+<tr>
+<td><a href="/course/#CallingFunctionsWithinFunctions">Kalle funksjoner inni funksjoner</a></td>
+<td>Funksjonskall i funksjoner, kallstakken i <code>snoop</code>, Python Tutor og <code>birdseye</code></td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="/course/#ReturningValuesFromFunctions">Returnere verdier fra funksjoner</a></td>
+<td><code>return</code>, returverdier som går tapt, <code>quadruple</code></td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="/course/#TestingFunctions">Teste funksjoner</a></td>
+<td><code>assert_equal</code>, tester som feiler, <code>surround</code> og <code>alert</code></td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="/course/#MoreOnReturn"><code>return</code> avslutter funksjonskallet</a></td>
+<td>Kode etter <code>return</code>, <code>return</code> i løkker, <code>return</code> mot <code>break</code></td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Mål</h2>
+<ul>
+<li>Eleven kan definere en funksjon med én eller flere parametere og kalle den med argumenter.</li>
+<li>Eleven kan forklare forskjellen på å skrive ut en verdi og å returnere den.</li>
+<li>Eleven kan kalle en funksjon fra en annen funksjon og bruke returverdien.</li>
+<li>Eleven kan skrive og lese tester med <code>assert_equal</code>.</li>
+<li>Eleven kan forklare at <code>return</code> avslutter hele funksjonen, også inni en løkke.</li>
+</ul>
+<h2>Kompetansemål i LK20</h2>
+<h3>Matematikk 10. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«lese og forklare tekstbasert programkode i Python»</p>
+<p>På siden «<code>return</code> avslutter funksjonskallet» forutsier eleven hva funksjoner med flere <code>return</code>-setninger returnerer.</p>
+</li>
+</ul>
+<h3>Valgfaget programmering, <code>PRG01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prg01-02/kompetansemaal-og-vurdering/kv304?lang=nob">Læreplan i valgfaget programmering</a></p>
+<ul>
+<li>
+<p>«bruke grunnleggende prinsipper i programmering, slik som variabler, løkker, vilkår og funksjoner, og reflektere over bruken av disse»</p>
+<p>Eleven lager egne funksjoner og reflekterer over hvorfor <code>alert</code> blir enklere når den bruker <code>surround</code>.</p>
+</li>
+<li>
+<p>«utvikle og feilsøke dataprogram som løser definerte problemer, inkludert kontrollering eller simulering av fysiske objekter»</p>
+<p>På siden «Teste funksjoner» skriver eleven tester, ser dem feile med vilje og bruker dem til å sjekke egne funksjoner.</p>
+</li>
+</ul>
+<h3>Informasjonsteknologi 1, <code>INF01-03</code></h3>
+<p><a href="https://www.udir.no/lk20/inf01-03/kompetansemaal-og-vurdering/kv977?lang=nob">Læreplan i informasjonsteknologi</a></p>
+<ul>
+<li>
+<p>«utvikle prosedyreorienterte programmer med prosedyrer med og uten parametre og returverdier»</p>
+<p>Eleven skriver funksjoner som bare skriver ut, som <code>print_twice</code>, og funksjoner som returnerer, som <code>quadruple</code>, <code>surround</code> og <code>alert</code>.</p>
+</li>
+<li>
+<p>«utforske, strukturere og kommentere programkode»</p>
+<p>Eleven utforsker kallstakken med <code>snoop</code>, Python Tutor og <code>birdseye</code> på siden «Kalle funksjoner inni funksjoner».</p>
+</li>
+</ul>
+<h2>Tidsbruk</h2>
+<p>Bruk <strong>2 til 3 skoletimer</strong> à 45 minutter. Raske elever kan bli ferdige på 1,5 skoletimer.</p>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Anslag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Definere funksjoner</td>
+<td>20 til 25 minutter</td>
+</tr>
+<tr>
+<td>Kalle funksjoner inni funksjoner</td>
+<td>15 til 20 minutter</td>
+</tr>
+<tr>
+<td>Returnere verdier fra funksjoner</td>
+<td>15 minutter</td>
+</tr>
+<tr>
+<td>Teste funksjoner</td>
+<td>25 til 35 minutter</td>
+</tr>
+<tr>
+<td><code>return</code> avslutter funksjonskallet</td>
+<td>15 minutter</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sett av 10 minutter til felles samtale om forskjellen på <code>print</code> og <code>return</code>.</p>
+<h2>Vanlige feil</h2>
+<ol>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>print(x * 2)</code> i funksjonen når oppgaven ber om å returnere verdien.<br />
+<strong>Hvorfor det skjer:</strong> Utskriften ser riktig ut, og eleven ser ikke at verdien går tapt.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva får den som kaller funksjonen tilbake når den ikke har <code>return</code>?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>return x * 4</code> i <code>quadruple</code>. Kurset sier at <code>*</code>, <code>+</code> og tall ikke er lov, og at eleven må kalle <code>double</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven løser regnestykket direkte og overser kravet om å bruke en annen funksjon.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva blir <code>double</code> av <code>double</code> av et tall?»</li>
+<li><strong>Hva eleven gjør:</strong> Endrer parameternavnet i <code>def</code>-linjen, men ikke inni funksjonen, eller omvendt.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at parameteren er en variabel som bare finnes i funksjonen.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilke linjer bruker parameteren, og har alle samme navn?»</li>
+<li><strong>Hva eleven gjør:</strong> Definerer funksjonen, men kaller den aldri, og lurer på hvorfor ingenting skjer.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tror at <code>def</code> kjører koden.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvor i programmet ber du Python om å bruke funksjonen?»</li>
+<li><strong>Hva eleven gjør:</strong> I <code>alert</code> legger eleven <code>return string</code> inni løkken. Kurset sier at <code>return</code> står på feil sted.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tror løkken fortsetter etter <code>return</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvor mange runder går løkken før <code>return</code> kjøres?»</li>
+<li><strong>Hva eleven gjør:</strong> Bruker <code>'!' * level</code> eller en f-streng i <code>alert</code>. Kurset sier at det ikke er lov i denne oppgaven.<br />
+<strong>Hvorfor det skjer:</strong> Eleven finner en kortere vei og overser at øvingen handler om å gjenbruke <code>surround</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken funksjon har du allerede som legger tegn på begge sider?»</li>
+<li><strong>Hva eleven gjør:</strong> Forventer at en funksjon kan returnere én verdi for hver runde i en løkke.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tenker på <code>return</code> som en <code>print</code> som sender verdier tilbake.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Kjør det med <code>snoop</code>. Hva skjer med løkken første gang <code>return</code> kjøres?»</li>
+</ol>
+<h2>Uten maskin</h2>
+<h3>Oppgave 1: Les koden</h3>
+<p>Hva skrives ut?</p>
+<pre><code class="language-python">def dobbel(x):
+    return x * 2
+
+
+def pluss_en(x):
+    return x + 1
+
+
+print(dobbel(pluss_en(3)))
+print(pluss_en(dobbel(3)))
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-text">8
+7
+</code></pre>
+<h3>Oppgave 2: Skriv koden</h3>
+<p>Skriv en funksjon <code>areal(lengde, bredde)</code> som returnerer arealet av et rektangel. Skriv ut arealet av et rektangel som er 4 ganger 7.</p>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-python">def areal(lengde, bredde):
+    return lengde * bredde
+
+
+print(areal(4, 7))
+</code></pre>
+<p>Utskriften blir <code>28</code>.</p>
+<h2>Utvidelser</h2>
+<ol>
+<li>
+<p><strong>Den største av to.</strong> Skriv en funksjon <code>storst(a, b)</code> som returnerer det største av to tall.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def storst(a, b):
+    if a &gt; b:
+        return a
+    return b
+
+
+print(storst(3, 9))
+print(storst(12, 5))
+</code></pre>
+<p>Utskriften blir <code>9</code> og deretter <code>12</code>.</p>
+</li>
+<li>
+<p><strong>Tell vokaler.</strong> Skriv en funksjon <code>antall_vokaler(tekst)</code> som returnerer hvor mange vokaler teksten har.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def antall_vokaler(tekst):
+    antall = 0
+    for tegn in tekst:
+        if tegn in 'aeiouyæøå':
+            antall += 1
+    return antall
+
+
+print(antall_vokaler('programmering'))
+</code></pre>
+<p>Utskriften blir <code>4</code>.</p>
+</li>
+<li>
+<p><strong>Avslutt tidlig.</strong> Skriv en funksjon <code>inneholder(liste, verdi)</code> som returnerer <code>True</code> så snart verdien er funnet, og <code>False</code> hvis den ikke finnes. Bruk <code>return</code> inni løkken.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def inneholder(liste, verdi):
+    for element in liste:
+        if element == verdi:
+            return True
+    return False
+
+
+print(inneholder([3, 5, 7], 5))
+print(inneholder([3, 5, 7], 4))
+</code></pre>
+<p>Utskriften blir <code>True</code> og deretter <code>False</code>. <code>return False</code> står etter løkken, fordi svaret først er sikkert når alle elementene er sjekket.</p>
+</li>
+</ol>
+<h2>Til læreren</h2>
+<ul>
+<li>La elevene si høyt hva en funksjon tar imot og hva den gir tilbake, før de skriver koden.</li>
+<li><code>assert_equal</code> er laget for kurset og finnes ikke i vanlig Python. Det skriver <code>OK</code> når testen består. Elevene kan bruke <code>print</code> i stedet når de programmerer utenfor kurset.</li>
+<li>Tegn kallstakken som en stabel med lapper på tavla når klassen ser på <code>print_twice</code> som kaller <code>print_many</code>.</li>
+<li>Utvidelse 3 er det samme mønsteret som <code>list_contains_exercise</code> i kapittel 6, nå som en funksjon. Be elevene sammenligne de to løsningene.</li>
+</ul>
+
+          <nav class="veiledning-nav" aria-label="Andre veiledninger">
+            <a class="veiledning-forrige" href="/for-laerere/kapittel-8/">Forrige: kapittel 8, Nøstede løkker</a>
+            <a class="veiledning-neste" href="/for-laerere/kapittel-10/">Neste: kapittel 10, Boolske operatorer</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+              <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+            </svg>
+            <span>Python-kurset</span>
+          </a>
+          <p>Gratis og interaktivt Python-kurs på bokmål for elever på ungdomsskole og videregående.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Bunnmeny">
+          <a class="footer-link" href="/course/">Start kurset</a>
+          <a class="footer-link" href="/for-laerere/" aria-current="page">For lærere</a>
+          <a class="footer-link" href="/personvern/">Personvern</a>
+          <a class="footer-link" href="/om/">Om</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a class="footer-link" href="https://www.laererliv.no/">Lærerliv</a> · Python-kurset er en gratis læringsressurs på norsk</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal-bar">
+    <span>© 2026 <a href="https://www.laererliv.no/">Lærerliv</a></span>
+  </div>
+
+  <script src="/static/js/site.js" defer></script>
+</body>
+</html>
