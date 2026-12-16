@@ -29,7 +29,7 @@ Kurset har ingen innlogging, ingen sporing og ingen analyseverktøy. Koden kjør
 | --- | --- |
 | `core/` | Kursinnholdet (kapitler og steg) og logikken som sjekker elevens kode |
 | `frontend/` | React-appen som serveres under `/course/` |
-| `homepage/` | Forsiden og sidene *For lærere*, *Om* og *Personvern* |
+| `homepage/` | Forsiden og sidene *For lærere*, *Om* og *Personvern*, og lærerveiledningene under `for-laerere/kapittel-NN/` |
 | `translations/` | Den norske oversettelsen (`locales/no`) |
 | `scripts/` | Skript for å generere filer og bygge hele nettstedet |
 | `tests/` | Tester som går gjennom alle stegene i kurset |
@@ -55,6 +55,16 @@ For å bygge hele nettstedet lokalt, kjør:
 ```
 
 Resultatet havner i `dist/`: forsiden ligger i roten og kurset under `/course/`. Kurset er bare på norsk, så du trenger ikke å oppgi språk.
+
+## Lærerveiledninger
+
+Veiledningene skrives i `plan/laerer/c13.md` til `c20.md`. Etter en endring lager du nettsidene på nytt og sjekker dem inn:
+
+```bash
+uv run --no-project --with markdown-it-py python scripts/lag_veiledninger.py
+```
+
+Sidene havner i `homepage/for-laerere/kapittel-13/` til `kapittel-20/`. Topp og bunn hentes fra `homepage/for-laerere/index.html`, så kjør skriptet også når den siden endres.
 
 ## Teste i nettleseren
 

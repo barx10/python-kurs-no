@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <!-- Laget av scripts/lag_veiledninger.py. Rediger plan/laerer/ i stedet. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lærerveiledning for kapittel 17: Python-kurset</title>
+  <meta name="description" content="Lærerveiledning for kapittel 17, Flere datastrukturer, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:title" content="Lærerveiledning for kapittel 17: Python-kurset">
+  <meta property="og:description" content="Lærerveiledning for kapittel 17, Flere datastrukturer, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/static/logo/favicon_32px.png">
+  <link rel="stylesheet" href="/static/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold-hoved">Hopp til hovedinnholdet</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+          <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+        </svg>
+        <span>Python-kurset</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="/#innhold">Innhold</a>
+        <a class="nav-link" href="/for-laerere/" aria-current="page">For lærere</a>
+        <a class="nav-link" href="/personvern/">Personvern</a>
+        <a class="nav-link" href="/om/">Om</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-header" href="/course/">Start kurset</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobil-meny"
+          aria-label="Åpne meny"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobil-meny" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="/#innhold">Innhold</a></li>
+        <li><a class="mobile-nav-link" href="/for-laerere/" aria-current="page">For lærere</a></li>
+        <li><a class="mobile-nav-link" href="/personvern/">Personvern</a></li>
+        <li><a class="mobile-nav-link" href="/om/">Om</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innhold-hoved">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker"><a href="/for-laerere/#veiledninger">Lærerveiledning</a></p>
+        <h1 class="page-title">Kapittel 17: Flere datastrukturer</h1>
+        <p class="page-lead">
+          Veiledning for læreren. <a href="/course/#TuplerOgUtpakking">Åpne kapitlet i kurset</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <div class="container">
+        <article class="prose veiledning">
+<h2>Kort om kapitlet</h2>
+<p>Kapitlet innfører tupler, mengder, sortering med <code>key</code> og <code>reverse</code> og listeforståelse med og uten <code>if</code>. Eleven bruker strukturene til utpakking, fjerning av duplikater, rangering og filtrering. Kapitlet bygger på lister fra kapittel 6, funksjoner fra kapittel 9, ordbøker fra kapittel 12, <code>min</code>, <code>max</code> og <code>sorted</code> fra tidligere arbeid og tekstbehandling fra kapittel 15.</p>
+<h2>Sider i kapitlet</h2>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Innhold</th>
+<th>Antall steg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/course/#TuplerOgUtpakking">Tupler og utpakking</a></td>
+<td>Uforanderlige tupler, samtidig bytte og flere returverdier</td>
+<td>6</td>
+</tr>
+<tr>
+<td><a href="/course/#MengderOgDuplikater">Mengder og duplikater</a></td>
+<td><code>set</code>, unike verdier, <code>add</code>, <code>remove</code>, snitt og forskjell</td>
+<td>6</td>
+</tr>
+<tr>
+<td><a href="/course/#SorteringMedKey">Sortering med <code>key</code> og <code>reverse</code></a></td>
+<td>Nye sorterte lister, lengde og poeng som sorteringsnøkkel</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="/course/#Listeforstaaelse">Listeforståelse</a></td>
+<td>Nye lister, filtrering med <code>if</code> og endring av hvert element</td>
+<td>6</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Mål</h2>
+<ul>
+<li>Eleven kan forklare forskjellen på en liste og en uforanderlig tuppel.</li>
+<li>Eleven kan pakke ut tupler og bytte verdier samtidig med <code>a, b = b, a</code>.</li>
+<li>Eleven kan bruke mengder til å fjerne duplikater og finne felles eller ulike elementer.</li>
+<li>Eleven kan bruke <code>sorted</code> med <code>key</code> og <code>reverse</code> uten å endre den opprinnelige listen.</li>
+<li>Eleven kan skrive listeforståelser som endrer elementer, filtrerer dem eller gjør begge deler.</li>
+</ul>
+<h2>Kompetansemål i LK20</h2>
+<h3>Matematikk 8. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1027?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«utforske hvordan algoritmer kan skapes, testes og forbedres ved hjelp av programmering»</p>
+<p>Eleven tester og forbedrer algoritmer for bytting, sortering og filtrering av tall og tekst.</p>
+</li>
+</ul>
+<h3>Valgfaget programmering, <code>PRG01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prg01-02/kompetansemaal-og-vurdering/kv304?lang=nob">Læreplan i valgfaget programmering</a></p>
+<ul>
+<li>
+<p>«bruke grunnleggende prinsipper i programmering, slik som variabler, løkker, vilkår og funksjoner, og reflektere over bruken av disse»</p>
+<p>Eleven sammenligner løkker med listeforståelse og bruker funksjoner, vilkår og variabler på nye datastrukturer.</p>
+</li>
+<li>
+<p>«analysere problemer, gjøre dem om til delproblemer og gjøre rede for hvordan noen av delproblemene kan løses med programmering»</p>
+<p>I <code>sortere_elever_etter_poeng</code> deles problemet inn i valg av sorteringsnøkkel, sortering og uthenting av navn.</p>
+</li>
+</ul>
+<h3>Informasjonsteknologi 1, <code>INF01-03</code></h3>
+<p><a href="https://www.udir.no/lk20/inf01-03/kompetansemaal-og-vurdering/kv977?lang=nob">Læreplan i informasjonsteknologi</a></p>
+<ul>
+<li>
+<p>«gjøre rede for og vurdere hvordan ulike typer informasjon kan representeres digitalt og struktureres ved hjelp av ulike datalagringsmetoder»</p>
+<p>Eleven velger mellom lister, tupler, mengder og ordbøker ut fra om data skal endres, ha rekkefølge eller inneholde duplikater.</p>
+</li>
+</ul>
+<h3>Informasjonsteknologi 2, <code>INF01-03</code></h3>
+<p><a href="https://www.udir.no/lk20/inf01-03/kompetansemaal-og-vurdering/kv978?lang=nob">Læreplan i informasjonsteknologi</a></p>
+<ul>
+<li>
+<p>«generalisere løsninger ved å utvikle og bruke gjenbrukbar programkode»</p>
+<p>Eleven lager gjenbrukbare funksjoner og hjelpefunksjoner for sortering og bearbeiding av samlinger.</p>
+</li>
+</ul>
+<h2>Tidsbruk</h2>
+<p>Bruk <strong>2 til 3 skoletimer</strong> à 45 minutter. Raske elever kan bli ferdig på omtrent 2 skoletimer. Elever som trenger å skrive ut mellomresultatene for å forstå nye datastrukturer, kan trenge lengre tid.</p>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Anslag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tupler og utpakking</td>
+<td>20 til 30 minutter</td>
+</tr>
+<tr>
+<td>Mengder og duplikater</td>
+<td>20 til 30 minutter</td>
+</tr>
+<tr>
+<td>Sortering med <code>key</code> og <code>reverse</code></td>
+<td>20 til 30 minutter</td>
+</tr>
+<tr>
+<td>Listeforståelse</td>
+<td>25 til 35 minutter</td>
+</tr>
+</tbody>
+</table></div>
+<p>Legg til omtrent 10 minutter til felles sammenligning av en vanlig <code>for</code>-løkke og en listeforståelse.</p>
+<h2>Vanlige feil</h2>
+<ol>
+<li><strong>Hva eleven gjør:</strong> Prøver <code>punkt[0] = 10</code> på en tuppel.<br />
+<strong>Hvorfor det skjer:</strong> Indekseringen ser lik ut som for en liste, og eleven antar at endring også er tillatt.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken datatype har <code>punkt</code>, og hva sa kapitlet om å endre elementer i den typen?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>liste[0] = liste[-1]</code> før <code>liste[-1] = liste[0]</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at den første tilordningen overskriver verdien som trengs i den andre.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken opprinnelig verdi finnes ikke lenger etter første linje, og hvordan kan begge byttes samtidig?»</li>
+<li><strong>Hva eleven gjør:</strong> Returnerer <code>[minste, storste]</code> når oppgaven ber om <code>(minste, storste)</code>.<br />
+<strong>Hvorfor det skjer:</strong> Parentesene oppfattes som valgfrie, og eleven ser ikke at lister og tupler er forskjellige datatyper.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilke parenteser brukte eksempelet for en tuppel, og hvilken type lager hakeparentesene dine?»</li>
+<li><strong>Hva eleven gjør:</strong> Bruker <code>{}</code> for en tom mengde eller skriver ut mengden og forventer fast rekkefølge.<br />
+<strong>Hvorfor det skjer:</strong> Mengder og ordbøker deler krøllparenteser, og utskriftsrekkefølgen kan se stabil ut i enkeltkjøringer.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken datatype lager <code>{}</code>, og hvordan kan du vise mengden sortert når rekkefølgen betyr noe?»</li>
+<li><strong>Hva eleven gjør:</strong> Bruker <code>|</code> når bare felles elementer skal være med.<br />
+<strong>Hvorfor det skjer:</strong> Eleven blander unionen, som samler alle, med snittet, som beholder bare felles elementer.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Skal et navn være med når det finnes i bare én liste, eller må det finnes i begge?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>key=len()</code> eller utelater <code>reverse=True</code> når lengste eller høyeste verdi skal først.<br />
+<strong>Hvorfor det skjer:</strong> Eleven blander funksjonen som sendes som argument med et funksjonskall, og standard sortering er stigende.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken funksjon skal <code>sorted</code> selv kalle, og hvilken retning gir standardinnstillingen?»</li>
+<li><strong>Hva eleven gjør:</strong> Returnerer hele tuplene i <code>toppliste</code> i stedet for bare navnene.<br />
+<strong>Hvorfor det skjer:</strong> Sorteringen er riktig, men eleven stopper før transformasjonen til ønsket resultat.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva inneholder hvert element i listen din nå, og hvilken del av tupelen skal legges i den nye listen?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>[x % 2 == 0 for x in tall]</code> for å filtrere partall.<br />
+<strong>Hvorfor det skjer:</strong> Eleven plasserer betingelsen som uttrykket som skal lagres, i stedet for som <code>if</code> etter <code>for</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilke verdier legger uttrykket før <code>for</code> i listen, og hvor skal betingelsen stå for å velge hvilke <code>x</code> som skal brukes?»</li>
+</ol>
+<h2>Uten maskin</h2>
+<h3>Oppgave 1: Les koden</h3>
+<p>Hva skrives ut?</p>
+<pre><code class="language-python">ordliste = ['banan', 'ki', 'appelsin', 'eple']
+print(sorted(ordliste, key=len))
+print(sorted(ordliste, key=len, reverse=True))
+print(ordliste)
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-text">['ki', 'eple', 'banan', 'appelsin']
+['appelsin', 'banan', 'eple', 'ki']
+['banan', 'ki', 'appelsin', 'eple']
+</code></pre>
+<h3>Oppgave 2: Skriv koden</h3>
+<p>Skriv en funksjon <code>positive_doble(tall)</code> som bruker listeforståelse til å returnere det dobbelte av alle positive tall i samme rekkefølge. Med <code>[3, -1, 5, 0]</code> skal resultatet bli <code>[6, 10]</code>.</p>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-python">def positive_doble(tall):
+    return [x * 2 for x in tall if x &gt; 0]
+
+print(positive_doble([3, -1, 5, 0]))
+</code></pre>
+<p>Funksjonskallet skriver ut <code>[6, 10]</code>.</p>
+<h2>Utvidelser</h2>
+<ol>
+<li>
+<p><strong>Finn unike ord.</strong> Skriv en funksjon som gjør <code>'Hei hei Python er gøy'</code> om til en sortert liste med unike ord i små bokstaver.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def unike_ord(tekst):
+    return sorted(set(tekst.lower().split()))
+
+print(unike_ord('Hei hei Python er gøy'))
+</code></pre>
+<p>Utskriften blir <code>['er', 'gøy', 'hei', 'python']</code>.</p>
+</li>
+<li>
+<p><strong>Ranger tupler etter poeng.</strong> Lag en hjelpefunksjon som henter poeng fra <code>(navn, poeng)</code>, og skriv ut navnene i fallende poengrekkefølge.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def hent_poeng(elev):
+    return elev[1]
+
+elever = [('Nora', 18), ('Emil', 25), ('Sara', 12)]
+for elev in sorted(elever, key=hent_poeng, reverse=True):
+    print(elev[0])
+</code></pre>
+<p>Utskriften blir <code>Emil</code>, <code>Nora</code> og <code>Sara</code> på separate linjer.</p>
+</li>
+<li>
+<p><strong>Kvadrer bare partallene.</strong> Bruk én listeforståelse med både uttrykk og <code>if</code> på <code>[1, 2, 3, 4, 5, 6]</code>.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">tall = [1, 2, 3, 4, 5, 6]
+kvadrater = [x ** 2 for x in tall if x % 2 == 0]
+print(kvadrater)
+</code></pre>
+<p>Utskriften blir <code>[4, 16, 36]</code>.</p>
+</li>
+</ol>
+<h2>Til læreren</h2>
+<ul>
+<li>Bruk <code>type({})</code> og <code>type(set())</code> i skallet for å gjøre forskjellen mellom tom ordbok og tom mengde synlig.</li>
+<li>Be alltid om <code>sorted(mengde)</code> når elevene skal sammenligne utskrifter. En mengde har ingen fast rekkefølge.</li>
+<li>La elevene skrive den vanlige <code>for</code>-løkken først og deretter oversette den til listeforståelse. Marker uttrykk, <code>for</code> og <code>if</code> med hver sin farge.</li>
+<li>I <code>bare_partall</code> er <code>%</code> forklart i selve oppgaveteksten. Repeter likevel at resten er <code>0</code> ved partall før elevene åpner hintene.</li>
+</ul>
+
+          <nav class="veiledning-nav" aria-label="Andre veiledninger">
+            <a class="veiledning-forrige" href="/for-laerere/kapittel-16/">Forrige: kapittel 16, Når noe går galt</a>
+            <a class="veiledning-neste" href="/for-laerere/kapittel-18/">Neste: kapittel 18, Matematikk med Python</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+              <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+            </svg>
+            <span>Python-kurset</span>
+          </a>
+          <p>Gratis og interaktivt Python-kurs på bokmål for elever på ungdomsskole og videregående.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Bunnmeny">
+          <a class="footer-link" href="/course/">Start kurset</a>
+          <a class="footer-link" href="/for-laerere/" aria-current="page">For lærere</a>
+          <a class="footer-link" href="/personvern/">Personvern</a>
+          <a class="footer-link" href="/om/">Om</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a class="footer-link" href="https://www.laererliv.no/">Lærerliv</a> · Python-kurset er en gratis læringsressurs på norsk</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal-bar">
+    <span>© 2026 <a href="https://www.laererliv.no/">Lærerliv</a></span>
+  </div>
+
+  <script src="/static/js/site.js" defer></script>
+</body>
+</html>

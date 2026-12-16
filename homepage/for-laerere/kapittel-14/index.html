@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <!-- Laget av scripts/lag_veiledninger.py. Rediger plan/laerer/ i stedet. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lærerveiledning for kapittel 14: Python-kurset</title>
+  <meta name="description" content="Lærerveiledning for kapittel 14, Moduler og tilfeldige tall, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:title" content="Lærerveiledning for kapittel 14: Python-kurset">
+  <meta property="og:description" content="Lærerveiledning for kapittel 14, Moduler og tilfeldige tall, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/static/logo/favicon_32px.png">
+  <link rel="stylesheet" href="/static/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold-hoved">Hopp til hovedinnholdet</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+          <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+        </svg>
+        <span>Python-kurset</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="/#innhold">Innhold</a>
+        <a class="nav-link" href="/for-laerere/" aria-current="page">For lærere</a>
+        <a class="nav-link" href="/personvern/">Personvern</a>
+        <a class="nav-link" href="/om/">Om</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-header" href="/course/">Start kurset</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobil-meny"
+          aria-label="Åpne meny"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobil-meny" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="/#innhold">Innhold</a></li>
+        <li><a class="mobile-nav-link" href="/for-laerere/" aria-current="page">For lærere</a></li>
+        <li><a class="mobile-nav-link" href="/personvern/">Personvern</a></li>
+        <li><a class="mobile-nav-link" href="/om/">Om</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innhold-hoved">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker"><a href="/for-laerere/#veiledninger">Lærerveiledning</a></p>
+        <h1 class="page-title">Kapittel 14: Moduler og tilfeldige tall</h1>
+        <p class="page-lead">
+          Veiledning for læreren. <a href="/course/#AImportereEnModul">Åpne kapitlet i kurset</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <div class="container">
+        <article class="prose veiledning">
+<h2>Kort om kapitlet</h2>
+<p>Kapitlet viser hvordan <code>math</code> og <code>random</code> hentes fra standardbiblioteket, og hvordan tilfeldige tall kan brukes i funksjoner og simuleringer. Det innfører også <code>round</code>, <code>abs</code>, <code>min</code>, <code>max</code> og <code>math.floor</code>. Eleven bør kunne lister, løkker og funksjoner fra kapittel 4, 6 og 9, og <code>while</code>, <code>break</code> og <code>enumerate</code> fra kapittel 13.</p>
+<h2>Sider i kapitlet</h2>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Innhold</th>
+<th>Antall steg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/course/#AImportereEnModul">Å importere en modul</a></td>
+<td><code>import</code>, <code>from ... import</code>, kvadratrot og avrunding</td>
+<td>6</td>
+</tr>
+<tr>
+<td><a href="/course/#TilfeldigeTallMedRandom">Tilfeldige tall med <code>random</code></a></td>
+<td><code>randint</code>, fast frø og terningfunksjoner</td>
+<td>6</td>
+</tr>
+<tr>
+<td><a href="/course/#TilfeldigeValgOgStokking">Tilfeldige valg og stokking</a></td>
+<td><code>choice</code>, <code>shuffle</code>, kopier og trekning uten duplikater</td>
+<td>6</td>
+</tr>
+<tr>
+<td><a href="/course/#MatematikkMedMath">Matematikk med <code>math</code></a></td>
+<td><code>pi</code>, sirkelberegninger og <code>floor</code></td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="/course/#InnebygdeFunksjonerForTall">Innebygde funksjoner for tall</a></td>
+<td><code>abs</code>, <code>min</code>, <code>max</code>, variasjonsbredde og begrensning</td>
+<td>7</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Mål</h2>
+<ul>
+<li>Eleven kan importere en hel modul eller enkeltfunksjoner og bruke riktig funksjonsnavn etterpå.</li>
+<li>Eleven kan lage reproduserbare tilfeldige resultater med et fast frø når programmet skal testes.</li>
+<li>Eleven kan bruke <code>random.randint</code>, <code>random.choice</code> og <code>random.shuffle</code> i egne funksjoner.</li>
+<li>Eleven kan stokke en kopi slik at den opprinnelige listen ikke endres.</li>
+<li>Eleven kan bruke <code>math.sqrt</code>, <code>math.pi</code> og <code>math.floor</code> i geometriske og praktiske beregninger.</li>
+<li>Eleven kan bruke <code>round</code>, <code>abs</code>, <code>min</code> og <code>max</code> til å bearbeide tall.</li>
+</ul>
+<h2>Kompetansemål i LK20</h2>
+<h3>Matematikk 8. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1027?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«regne med potenser og kvadratrøtter og forklare framgangsmåter og resultater»</p>
+<p>Øvingene <code>sidelengde_i_kvadrat</code> og <code>hypotenus</code> bruker potenser og kvadratrot i geometriske beregninger.</p>
+</li>
+</ul>
+<h3>Matematikk 9. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1028?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«bruke formlikhet og Pytagoras’ læresetning til utforsking av praktiske situasjoner»</p>
+<p>I <code>hypotenus</code> bruker eleven Pytagoras’ læresetning til å beregne en ukjent side i en rettvinklet trekant.</p>
+</li>
+<li>
+<p>«simulere utfall i tilfeldige forsøk og beregne sannsynligheten for at noe skal inntreffe, ved å bruke programmering»</p>
+<p>Terningfunksjonene på siden «Tilfeldige tall med <code>random</code>» simulerer utfall og teller bestemte resultater.</p>
+</li>
+</ul>
+<h3>Matematikk 1T, <code>MAT09-02</code></h3>
+<p><a href="https://www.udir.no/lk20/mat09-02/kompetansemaal-og-vurdering/kv979?lang=nob">Læreplan i matematikk T</a></p>
+<ul>
+<li>
+<p>«formulere og løse problemer ved hjelp av algoritmisk tenkning, ulike problemløsingsstrategier, digitale verktøy og programmering»</p>
+<p>Eleven løser geometriske problemer og tilfeldige forsøk med egne algoritmer og Python-funksjoner.</p>
+</li>
+</ul>
+<h3>Valgfaget programmering, <code>PRG01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prg01-02/kompetansemaal-og-vurdering/kv304?lang=nob">Læreplan i valgfaget programmering</a></p>
+<ul>
+<li>
+<p>«bruke grunnleggende prinsipper i programmering, slik som variabler, løkker, vilkår og funksjoner, og reflektere over bruken av disse»</p>
+<p>Øvingene kombinerer tellere, løkker, vilkår, lister og returverdier, og eleven må velge riktig modulfunksjon.</p>
+</li>
+</ul>
+<h3>Informasjonsteknologi 1, <code>INF01-03</code></h3>
+<p><a href="https://www.udir.no/lk20/inf01-03/kompetansemaal-og-vurdering/kv977?lang=nob">Læreplan i informasjonsteknologi</a></p>
+<ul>
+<li>
+<p>«utvikle prosedyreorienterte programmer med prosedyrer med og uten parametre og returverdier»</p>
+<p>Eleven skriver blant annet <code>kast_terninger(antall)</code>, <code>trekk_elev(elever)</code> og <code>kast_til_sekser()</code> med returverdier.</p>
+</li>
+</ul>
+<h2>Tidsbruk</h2>
+<p>Bruk <strong>4 til 5 skoletimer</strong> à 45 minutter. Kapitlet har 14 øvinger, og tiden varierer med hvor trygge elevene er på funksjoner og lister. Raske elever kan bruke omtrent 3 skoletimer.</p>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Anslag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Å importere en modul</td>
+<td>25 til 35 minutter</td>
+</tr>
+<tr>
+<td>Tilfeldige tall med <code>random</code></td>
+<td>30 til 40 minutter</td>
+</tr>
+<tr>
+<td>Tilfeldige valg og stokking</td>
+<td>30 til 40 minutter</td>
+</tr>
+<tr>
+<td>Matematikk med <code>math</code></td>
+<td>20 til 30 minutter</td>
+</tr>
+<tr>
+<td>Innebygde funksjoner for tall</td>
+<td>30 til 40 minutter</td>
+</tr>
+</tbody>
+</table></div>
+<p>Legg til omtrent 15 minutter til felles gjennomgang av frø, returverdier og endring av lister.</p>
+<h2>Vanlige feil</h2>
+<ol>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>import math</code> og deretter <code>sqrt(16)</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tror at alle navn i modulen blir tilgjengelige uten modulnavnet.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilket navn har du importert, og hvordan viste eksempelet at du når funksjonen gjennom det navnet?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>math.pi()</code> når omkrets eller areal skal beregnes.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tror at alt som hentes fra en modul er en funksjon.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Er <code>pi</code> en verdi eller noe du kaller, og hvordan ser du forskjellen på <code>pi</code> og <code>sqrt</code>?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>kopi = random.shuffle(kopi)</code> og får <code>None</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven forventer at stokkingen returnerer en ny liste.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken liste endrer <code>shuffle</code>, og hva viste steget <code>shuffle_returnerer_none</code> om returverdien?»</li>
+<li><strong>Hva eleven gjør:</strong> Stokker <code>elever</code> direkte selv om argumentlisten ikke skal endres.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at en funksjon kan endre listen den får inn.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvordan kan du beholde originalen og likevel stokke innholdet, og hvilken liste skal stå inni <code>shuffle</code>?»</li>
+<li><strong>Hva eleven gjør:</strong> Bruker <code>random.randint(1, 5)</code> for en sekssidet terning.<br />
+<strong>Hvorfor det skjer:</strong> Eleven overfører at <code>range</code> ikke tar med sluttverdien til <code>randint</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilke to endepunkter sa kapitlet at <code>randint</code> tar med?»</li>
+<li><strong>Hva eleven gjør:</strong> Kaller <code>random.seed</code> inne i funksjonen.<br />
+<strong>Hvorfor det skjer:</strong> Eleven bruker fast frø som en fast del av selve simuleringen i stedet for som et testverktøy.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva skjer med tallrekken hver gang funksjonen kalles, og hvem sa oppgaven at skal sette frøet?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>return</code> med innrykk inni løkken og får bare ett terningkast.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at en funksjon avsluttes ved første <code>return</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvor mange runder rekker løkken før denne linjen kjøres, og hvor skal svaret returneres?»</li>
+<li><strong>Hva eleven gjør:</strong> Bruker <code>round</code> eller <code>abs(temp1) - abs(temp2)</code> der oppgaven krever <code>math.floor</code> eller <code>abs(temp1 - temp2)</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven velger en kjent funksjon uten å prøve hvordan den virker på tallene i eksempelet.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva gir funksjonen din med tallene i eksempelet, og hvilket mellomresultat trenger du før avrunding eller absoluttverdi?»</li>
+</ol>
+<h2>Uten maskin</h2>
+<h3>Oppgave 1: Les koden</h3>
+<p>Hva skrives ut når frøet er <code>42</code>?</p>
+<pre><code class="language-python">import random
+
+random.seed(42)
+print(random.randint(1, 6))
+print(random.randint(1, 6))
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-text">6
+1
+</code></pre>
+<h3>Oppgave 2: Ordne kodelinjene</h3>
+<p>Ordne linjene slik at programmet regner ut arealet av en sirkel med radius <code>3</code> og skriver ut <code>28.27</code>.</p>
+<pre><code class="language-python">return round(math.pi * radius ** 2, 2)
+def sirkel_areal(radius):
+import math
+print(sirkel_areal(3))
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-python">import math
+
+def sirkel_areal(radius):
+    return round(math.pi * radius ** 2, 2)
+
+print(sirkel_areal(3))
+</code></pre>
+<h2>Utvidelser</h2>
+<ol>
+<li>
+<p><strong>Summer to terninger.</strong> Skriv en funksjon <code>kast_to()</code> som kaster to terninger med <code>random.randint(1, 6)</code> og returnerer summen. Test med frø <code>7</code>.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">import random
+
+def kast_to():
+    terning1 = random.randint(1, 6)
+    terning2 = random.randint(1, 6)
+    return terning1 + terning2
+
+random.seed(7)
+print(kast_to())
+</code></pre>
+<p>Utskriften blir <code>5</code>.</p>
+</li>
+<li>
+<p><strong>Trekk en presentasjonsgruppe.</strong> Stokk en kopi av <code>['Nora', 'Emil', 'Sara', 'Lukas']</code> med frø <code>4</code>, og skriv ut de to første navnene med <code>enumerate</code> fra <code>1</code>.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">import random
+
+elever = ['Nora', 'Emil', 'Sara', 'Lukas']
+kopi = list(elever)
+random.seed(4)
+random.shuffle(kopi)
+for nummer in range(2):
+    print(f'{nummer + 1}. {kopi[nummer]}')
+</code></pre>
+<p>Utskriften blir <code>1. Sara</code> og <code>2. Nora</code> på separate linjer.</p>
+</li>
+<li>
+<p><strong>Finn nærmeste og lengste avstand.</strong> Bruk <code>abs</code>, <code>min</code> og <code>max</code> på listen <code>avstander</code>, der hver avstand regnes fra gjetningene <code>[10, 18, 25]</code> til målet <code>20</code>. Skriv ut minste og største avstand.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">gjetninger = [10, 18, 25]
+maal = 20
+avstander = []
+for gjetning in gjetninger:
+    avstander.append(abs(gjetning - maal))
+print(min(avstander))
+print(max(avstander))
+</code></pre>
+<p>Utskriften blir <code>2</code> og <code>10</code> på separate linjer.</p>
+</li>
+</ol>
+<h2>Til læreren</h2>
+<ul>
+<li>Skill tydelig mellom frø som settes i en test og tilfeldige tall i det ferdige programmet. Be elevene forklare hvorfor samme frø gir samme tallrekke.</li>
+<li>I <code>kast_til_sekser</code> forutsetter hint 6 fremgangsmåten med <code>while terning != 6</code>. Elever som valgte <code>while True</code> og <code>break</code> i hint 3, kan trenge et hint om at <code>return</code> skal ligge etter løkken.</li>
+<li>Bruk utskrift før og etter <code>shuffle</code> for å vise at listen endres, og sammenlign med <code>sorted</code>, som lager en ny liste.</li>
+<li>Be elevene kontrollere <code>round</code>, <code>floor</code> og <code>abs</code> med både eksempelet i oppgaven og et negativt tall.</li>
+</ul>
+
+          <nav class="veiledning-nav" aria-label="Andre veiledninger">
+            <a class="veiledning-forrige" href="/for-laerere/kapittel-13/">Forrige: kapittel 13, Mer om løkker</a>
+            <a class="veiledning-neste" href="/for-laerere/kapittel-15/">Neste: kapittel 15, Tekst og tall fra brukeren</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+              <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+            </svg>
+            <span>Python-kurset</span>
+          </a>
+          <p>Gratis og interaktivt Python-kurs på bokmål for elever på ungdomsskole og videregående.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Bunnmeny">
+          <a class="footer-link" href="/course/">Start kurset</a>
+          <a class="footer-link" href="/for-laerere/" aria-current="page">For lærere</a>
+          <a class="footer-link" href="/personvern/">Personvern</a>
+          <a class="footer-link" href="/om/">Om</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a class="footer-link" href="https://www.laererliv.no/">Lærerliv</a> · Python-kurset er en gratis læringsressurs på norsk</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal-bar">
+    <span>© 2026 <a href="https://www.laererliv.no/">Lærerliv</a></span>
+  </div>
+
+  <script src="/static/js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <!-- Laget av scripts/lag_veiledninger.py. Rediger plan/laerer/ i stedet. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lærerveiledning for kapittel 15: Python-kurset</title>
+  <meta name="description" content="Lærerveiledning for kapittel 15, Tekst og tall fra brukeren, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:title" content="Lærerveiledning for kapittel 15: Python-kurset">
+  <meta property="og:description" content="Lærerveiledning for kapittel 15, Tekst og tall fra brukeren, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/static/logo/favicon_32px.png">
+  <link rel="stylesheet" href="/static/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold-hoved">Hopp til hovedinnholdet</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+          <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+        </svg>
+        <span>Python-kurset</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="/#innhold">Innhold</a>
+        <a class="nav-link" href="/for-laerere/" aria-current="page">For lærere</a>
+        <a class="nav-link" href="/personvern/">Personvern</a>
+        <a class="nav-link" href="/om/">Om</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-header" href="/course/">Start kurset</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobil-meny"
+          aria-label="Åpne meny"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobil-meny" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="/#innhold">Innhold</a></li>
+        <li><a class="mobile-nav-link" href="/for-laerere/" aria-current="page">For lærere</a></li>
+        <li><a class="mobile-nav-link" href="/personvern/">Personvern</a></li>
+        <li><a class="mobile-nav-link" href="/om/">Om</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innhold-hoved">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker"><a href="/for-laerere/#veiledninger">Lærerveiledning</a></p>
+        <h1 class="page-title">Kapittel 15: Tekst og tall fra brukeren</h1>
+        <p class="page-lead">
+          Veiledning for læreren. <a href="/course/#TekstEllerTall">Åpne kapitlet i kurset</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <div class="container">
+        <article class="prose veiledning">
+<h2>Kort om kapitlet</h2>
+<p>Kapitlet arbeider med omforming mellom strenger og tall, rydding av inndata og oppdeling av tekst i lister. Eleven lager blant annet en kalkulator, en ordteller og programmer som leser flere tall på én linje. Kapitlet bygger på strenger og <code>input</code> fra kapittel 2 og 3, lister fra kapittel 6, funksjoner fra kapittel 9 og avrunding og tallfunksjoner fra kapittel 14.</p>
+<h2>Sider i kapitlet</h2>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Innhold</th>
+<th>Antall steg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/course/#TekstEllerTall">Tekst eller tall?</a></td>
+<td>Strenger kontra tall, <code>int</code>, <code>float</code> og kalkulator</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="/course/#RyddeITekst">Rydde i tekst</a></td>
+<td><code>strip</code>, <code>lower</code> og <code>replace</code> på svar og desimaltall</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="/course/#DeleOppTekst">Dele opp tekst med <code>split</code></a></td>
+<td>Ordlister, skilletegn og telling uavhengig av bokstavstørrelse</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="/course/#EnLinjeMedTall">En linje med tall</a></td>
+<td>Omforming av hver tekstbit, gjennomsnitt, <code>min</code> og <code>max</code></td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Mål</h2>
+<ul>
+<li>Eleven kan forklare at <code>input()</code> alltid returnerer en streng.</li>
+<li>Eleven kan gjøre tekst om til heltall med <code>int</code> og desimaltall med <code>float</code> før beregninger.</li>
+<li>Eleven kan rydde inndata med <code>strip</code>, <code>lower</code> og <code>replace</code> og lagre den nye strengen.</li>
+<li>Eleven kan dele tekst i en liste med <code>split</code>, både med standard skilletegn og et valgt skilletegn.</li>
+<li>Eleven kan gjøre hver tekstbit om til et tall og bruke listen i beregninger.</li>
+</ul>
+<h2>Kompetansemål i LK20</h2>
+<h3>Matematikk 8. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1027?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«utforske hvordan algoritmer kan skapes, testes og forbedres ved hjelp av programmering»</p>
+<p>Eleven tester algoritmer for kalkulator og gjennomsnitt med ulike former for inndata og forbedrer dem med rydding og omforming.</p>
+</li>
+</ul>
+<h3>Valgfaget programmering, <code>PRG01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prg01-02/kompetansemaal-og-vurdering/kv304?lang=nob">Læreplan i valgfaget programmering</a></p>
+<ul>
+<li>
+<p>«bruke grunnleggende prinsipper i programmering, slik som variabler, løkker, vilkår og funksjoner, og reflektere over bruken av disse»</p>
+<p>Kalkulatoren, ordtelleren og gjennomsnittsprogrammet kombinerer variabler, vilkår, løkker og funksjoner med inndata.</p>
+</li>
+<li>
+<p>«analysere problemer, gjøre dem om til delproblemer og gjøre rede for hvordan noen av delproblemene kan løses med programmering»</p>
+<p>Siden «En linje med tall» deler problemet inn i oppdeling av tekst, omforming av hver bit og beregning på den ferdige listen.</p>
+</li>
+</ul>
+<h3>Informasjonsteknologi 1, <code>INF01-03</code></h3>
+<p><a href="https://www.udir.no/lk20/inf01-03/kompetansemaal-og-vurdering/kv977?lang=nob">Læreplan i informasjonsteknologi</a></p>
+<ul>
+<li>
+<p>«utforske, strukturere og kommentere programkode»</p>
+<p>Eleven strukturerer programmer med tydelige variabler og egne funksjoner for ordtelling og tallbehandling.</p>
+</li>
+</ul>
+<h2>Tidsbruk</h2>
+<p>Bruk <strong>2 til 3 skoletimer</strong> à 45 minutter. Raske elever kan bli ferdig på omtrent 1,5 skoletimer. Elever som er usikre på datatyper og løkker som bygger lister, kan trenge lengre tid.</p>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Anslag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tekst eller tall?</td>
+<td>20 til 30 minutter</td>
+</tr>
+<tr>
+<td>Rydde i tekst</td>
+<td>20 til 30 minutter</td>
+</tr>
+<tr>
+<td>Dele opp tekst med <code>split</code></td>
+<td>15 til 25 minutter</td>
+</tr>
+<tr>
+<td>En linje med tall</td>
+<td>20 til 30 minutter</td>
+</tr>
+</tbody>
+</table></div>
+<p>Bruk omtrent 10 minutter på en felles sammenligning av strengen <code>'3'</code> og heltallet <code>3</code>.</p>
+<h2>Vanlige feil</h2>
+<ol>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>alder = input()</code> og deretter <code>alder + 1</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser siffer i inndata og tror at verdien derfor er et tall.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken datatype sier kapitlet at <code>input()</code> alltid gir, og hvor må omformingen skje?»</li>
+<li><strong>Hva eleven gjør:</strong> Bruker <code>int(input())</code> i kalkulatoren som skal godta desimaltall.<br />
+<strong>Hvorfor det skjer:</strong> Eleven kjenner <code>int</code> best og ser ikke konsekvensen for inndata som <code>2.5</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilke eksempler skal programmet godta, og hvilken omforming passer til både heltall og desimaltall?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>svar.strip().lower()</code> uten å lagre resultatet, og sammenligner den gamle variabelen.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tror at metodene endrer strengen direkte.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva står igjen i <code>svar</code> etter denne linjen, og hvor blir den nye strengen av?»</li>
+<li><strong>Hva eleven gjør:</strong> Bruker <code>tekst.replace(',', '.')</code> uten tilordning, eller bruker punktum i <code>float('3,5')</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven blander norsk skrivemåte med Pythons krav til desimaltall og glemmer at <code>replace</code> gir en ny streng.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken tekst skal stå inni <code>float</code>, og hvilken variabel inneholder teksten etter byttet?»</li>
+<li><strong>Hva eleven gjør:</strong> Bruker <code>split(' ')</code> på tekst med flere mellomrom og teller tomme strenger som ord.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tror at et eksplisitt mellomrom alltid er den tryggeste standardinnstillingen.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilke listeelementer får du med <code>split(' ')</code>, og hva er annerledes når parentesene er tomme?»</li>
+<li><strong>Hva eleven gjør:</strong> Gjør bare selve teksten små med <code>.lower()</code>, men ikke ordet som søkes etter.<br />
+<strong>Hvorfor det skjer:</strong> Eleven glemmer at begge sidene av en sammenligning må være på samme form.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva sammenlignes hvis teksten er <code>hei</code> og søkeordet er <code>HEI</code>?»</li>
+<li><strong>Hva eleven gjør:</strong> Bruker <code>max</code> og <code>min</code> på listen fra <code>split()</code> uten å gjøre elementene om til tall.<br />
+<strong>Hvorfor det skjer:</strong> Utskriften av listen ser tallignende ut, men hvert element er fortsatt en streng.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvorfor kan <code>'3'</code> komme foran <code>'10'</code> i tekstsortering, og hvor må <code>int</code> brukes?»</li>
+</ol>
+<h2>Uten maskin</h2>
+<h3>Oppgave 1: Les koden</h3>
+<p>Hva skrives ut?</p>
+<pre><code class="language-python">linje = '3 7 2'
+deler = linje.split()
+print(deler)
+tall = []
+for bit in deler:
+    tall.append(int(bit))
+print(tall)
+print(sum(tall))
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-text">['3', '7', '2']
+[3, 7, 2]
+12
+</code></pre>
+<h3>Oppgave 2: Ordne kodelinjene</h3>
+<p>Ordne linjene slik at programmet skriver ut <code>25.0</code>.</p>
+<pre><code class="language-python">pris = float(tekst)
+tekst = ' 12,50 '
+print(round(pris * 2, 2))
+tekst = tekst.strip().replace(',', '.')
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-python">tekst = ' 12,50 '
+tekst = tekst.strip().replace(',', '.')
+pris = float(tekst)
+print(round(pris * 2, 2))
+</code></pre>
+<h2>Utvidelser</h2>
+<ol>
+<li>
+<p><strong>Tell et ord uten å la tegnsetting ødelegge.</strong> Skriv en funksjon som teller <code>hei</code> i teksten <code>'Hei, hei! Hallo.'</code> etter at komma, utropstegn og punktum er fjernet med <code>replace</code>.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">tekst = 'Hei, hei! Hallo.'
+tekst = tekst.replace(',', '').replace('!', '').replace('.', '')
+antall = 0
+for ordet in tekst.lower().split():
+    if ordet == 'hei':
+        antall = antall + 1
+print(antall)
+</code></pre>
+<p>Utskriften blir <code>2</code>.</p>
+</li>
+<li>
+<p><strong>Les desimaltall med komma på én linje.</strong> Gjør linjen <code>'2,5 3,5 4'</code> om til desimaltall, og skriv ut gjennomsnittet med to desimaler.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">linje = '2,5 3,5 4'
+tall = []
+for bit in linje.split():
+    tall.append(float(bit.replace(',', '.')))
+print(round(sum(tall) / len(tall), 2))
+</code></pre>
+<p>Utskriften blir <code>3.33</code>.</p>
+</li>
+<li>
+<p><strong>Lag en kalkulator på én linje.</strong> Skriv en funksjon <code>regn(linje)</code> som tar imot <code>'3,5 * 2'</code>, deler opp teksten og returnerer resultatet. Støtt <code>+</code>, <code>-</code>, <code>*</code> og <code>/</code>.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def regn(linje):
+    deler = linje.split()
+    tall1 = float(deler[0].replace(',', '.'))
+    regneart = deler[1]
+    tall2 = float(deler[2].replace(',', '.'))
+    if regneart == '+':
+        return tall1 + tall2
+    if regneart == '-':
+        return tall1 - tall2
+    if regneart == '*':
+        return tall1 * tall2
+    return tall1 / tall2
+
+print(regn('3,5 * 2'))
+</code></pre>
+<p>Utskriften blir <code>7.0</code>.</p>
+</li>
+</ol>
+<h2>Til læreren</h2>
+<ul>
+<li>Be elevene skrive <code>type(...)</code> i skallet dersom de er usikre på om en verdi er tekst eller tall. Bruk gjerne eksemplene <code>'3'</code> og <code>3</code> side ved side.</li>
+<li>Vis at <code>strip</code>, <code>lower</code> og <code>replace</code> returnerer nye strenger ved å skrive ut både originalen og resultatet.</li>
+<li>Bruk <code>'Hei, hei!'</code> til å vise at <code>split()</code> ikke fjerner tegnsetting. Det forbereder elevene på behovet for <code>replace</code>.</li>
+<li>La elevene teste kalkulatorprogrammer med både gyldige heltall, desimaltall og tekst. Behold feilmeldingene frem til kapittel 16, der de fanges.</li>
+</ul>
+
+          <nav class="veiledning-nav" aria-label="Andre veiledninger">
+            <a class="veiledning-forrige" href="/for-laerere/kapittel-14/">Forrige: kapittel 14, Moduler og tilfeldige tall</a>
+            <a class="veiledning-neste" href="/for-laerere/kapittel-16/">Neste: kapittel 16, Når noe går galt</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+              <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+            </svg>
+            <span>Python-kurset</span>
+          </a>
+          <p>Gratis og interaktivt Python-kurs på bokmål for elever på ungdomsskole og videregående.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Bunnmeny">
+          <a class="footer-link" href="/course/">Start kurset</a>
+          <a class="footer-link" href="/for-laerere/" aria-current="page">For lærere</a>
+          <a class="footer-link" href="/personvern/">Personvern</a>
+          <a class="footer-link" href="/om/">Om</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a class="footer-link" href="https://www.laererliv.no/">Lærerliv</a> · Python-kurset er en gratis læringsressurs på norsk</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal-bar">
+    <span>© 2026 <a href="https://www.laererliv.no/">Lærerliv</a></span>
+  </div>
+
+  <script src="/static/js/site.js" defer></script>
+</body>
+</html>
