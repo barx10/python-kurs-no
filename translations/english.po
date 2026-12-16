@@ -13310,9 +13310,9 @@ msgstr "expected"
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.NumeriskDerivasjon.steps.derivert_kvadratrot
 #. 
-#. a = 4
 #. import math
 #. 
+#. a = 4
 #. def f(x):
 #.     return math.sqrt(x)
 #. 
@@ -17941,9 +17941,10 @@ msgstr "make_english_to_german"
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.hypotenus
 #. 
+#. import math
+#. 
 #. a = 3
 #. b = 4
-#. import math
 #. print(round(math.sqrt(a ** 2 + b ** 2), 2))
 #. 
 #. ------
@@ -18005,9 +18006,9 @@ msgstr "make_english_to_german"
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.NumeriskDerivasjon.steps.derivert_kvadratrot
 #. 
-#. a = 4
 #. import math
 #. 
+#. a = 4
 #. def f(x):
 #.     return math.sqrt(x)
 #. 
@@ -29283,7 +29284,7 @@ msgid "pages.AImportereEnModul.steps.final_text.text"
 msgstr ""
 "Bra! Nå kan du hente verktøy fra en modul og runde av svar. Neste side handler om tilfeldige tall.\n"
 "\n"
-"I vanlige programmer står importene helt øverst. I oppgaver der koden skal starte med gitte variabler, som `a` og `b` her, setter du importen rett under variablene."
+"Importene står alltid helt øverst i programmet, også over variablene du får oppgitt i en oppgave."
 
 #. https://futurecoder.io/course/#AImportereEnModul
 msgid "pages.AImportereEnModul.steps.forste_import.text"
@@ -29387,7 +29388,7 @@ msgstr ""
 "\n"
 "__code1__\n"
 "\n"
-"Programmet skal starte med `a` og `b`. Skriv `import math` på linjen rett under dem."
+"Skriv `import math` øverst i programmet, over `a` og `b`."
 
 #. https://futurecoder.io/course/#AImportereEnModul
 #. 
@@ -40050,7 +40051,7 @@ msgstr "Plassen er `i + 1`, fordi `enumerate` begynner å telle på `0`."
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
 msgid "pages.MangeObjekter.steps.resultatliste.hints.5.text"
-msgstr "Skriv ut `f\"{i + 1}. {elev.navn} {elev.poeng}\"`."
+msgstr "Bruk en f-streng med plassen, et punktum, navnet og poengene."
 
 #. https://futurecoder.io/course/#MangeObjekter
 #. 
@@ -40863,7 +40864,7 @@ msgstr "Andelen inne er `inne / antall`."
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MonteCarloPi.steps.anslag_pi
 msgid "pages.MonteCarloPi.steps.anslag_pi.hints.4.text"
-msgstr "Returner `round(4 * inne / antall, 3)`."
+msgstr "Andelen er et anslag for `π/4`. Hva må du gjøre for å få et anslag for π?"
 
 #. https://futurecoder.io/course/#MonteCarloPi
 #. 
@@ -42255,7 +42256,7 @@ msgstr "Newtons metode"
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.NumeriskDerivasjon.steps.derivert_kvadratrot
 msgid "pages.NumeriskDerivasjon.steps.derivert_kvadratrot.hints.0.text"
-msgstr "Skriv `import math` rett under `a = ...`."
+msgstr "Skriv `import math` øverst, over `a = ...`."
 
 #. https://futurecoder.io/course/#NumeriskDerivasjon
 #. 
@@ -42315,7 +42316,7 @@ msgstr ""
 "\n"
 "Du kan sjekke svaret med derivasjonsregelen `f'(x) = 1 / (2√x)`.\n"
 "\n"
-"Programmet skal starte med `a`. Skriv `import math` på linjen rett under, og bruk `math.sqrt` i funksjonen `f`."
+"Skriv `import math` øverst i programmet, over `a`, og bruk `math.sqrt` i funksjonen `f`."
 
 #. https://futurecoder.io/course/#NumeriskDerivasjon
 #. 
@@ -42853,7 +42854,7 @@ msgstr "Ellers skriver du ut `f\"Feil. Svaret er {s['svar']}.\"`."
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
 msgid "pages.QuizProsjekt.steps.quiz.hints.6.text"
-msgstr "Etter løkken skriver du ut `f\"Du fikk {poeng} av {len(sporsmal)} poeng.\"`."
+msgstr "Etter løkken skriver du ut poengsummen. Antall spørsmål finner du med `len(sporsmal)`."
 
 #. https://futurecoder.io/course/#QuizProsjekt
 #. 
@@ -43388,7 +43389,9 @@ msgstr "De to midterste tallene er altså `sortert[midt - 1]` og `sortert[midt]`
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.median
 msgid "pages.Sentralmaal.steps.median.hints.5.text"
-msgstr "Returner `(sortert[midt - 1] + sortert[midt]) / 2` når `n % 2 == 0`."
+msgstr ""
+"Når `n` er et partall, er medianen gjennomsnittet av de to midterste tallene. Bruk `if` og `else` for å velge mellom "
+"de to tilfellene."
 
 #. https://futurecoder.io/course/#Sentralmaal
 #. 
@@ -43453,13 +43456,13 @@ msgstr "Inni løkken øker du `kron` med 1 hvis `random.random() < 0.5`."
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.andel_kron
 msgid "pages.Simulering.steps.andel_kron.hints.3.text"
-msgstr "Andelen er antall kron delt på antall kast: `kron / antall`."
+msgstr "Andelen er antall kron delt på antall kast."
 
 #. https://futurecoder.io/course/#Simulering
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.andel_kron
 msgid "pages.Simulering.steps.andel_kron.hints.4.text"
-msgstr "Returner `round(kron / antall, 3)`."
+msgstr "Husk å runde av til tre desimaler før du returnerer."
 
 #. https://futurecoder.io/course/#Simulering
 #. 

@@ -579,7 +579,7 @@ Lag en hjelpefunksjon `hent_poeng(elev)` som returnerer `elev.poeng`.
 Sorter med `rangert = sorted(elever, key=hent_poeng, reverse=True)`.
 Gå gjennom `rangert` med `for i, elev in enumerate(rangert):`.
 Plassen er `i + 1`, fordi `enumerate` begynner å telle på `0`.
-Skriv ut `f"{i + 1}. {elev.navn} {elev.poeng}"`.
+Bruk en f-streng med plassen, et punktum, navnet og poengene.
         """
 
         parsons_solution = True
@@ -761,7 +761,7 @@ Skriv ut `s["tekst"]` og les inn et svar med `input()`.
 Sammenlign `svar.strip().lower()` med `s["svar"]`.
 Hvis svaret er riktig, skriver du ut `Riktig!` og øker `poeng` med 1.
 Ellers skriver du ut `f"Feil. Svaret er {s['svar']}."`.
-Etter løkken skriver du ut `f"Du fikk {poeng} av {len(sporsmal)} poeng."`.
+Etter løkken skriver du ut poengsummen. Antall spørsmål finner du med `len(sporsmal)`.
         """
 
         parsons_solution = True

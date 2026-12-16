@@ -126,7 +126,7 @@ Lagre `n = len(sortert)` og `midt = n // 2`.
 Hvis `n` er et oddetall, er medianen `sortert[midt]`.
 Med for eksempel seks tall er `midt = 3`. De to midterste tallene har da indeks `2` og `3`.
 De to midterste tallene er altså `sortert[midt - 1]` og `sortert[midt]`.
-Returner `(sortert[midt - 1] + sortert[midt]) / 2` når `n % 2 == 0`.
+Når `n` er et partall, er medianen gjennomsnittet av de to midterste tallene. Bruk `if` og `else` for å velge mellom de to tilfellene.
         """
 
         parsons_solution = True
@@ -446,8 +446,8 @@ Testene setter et fast frø før de kaller funksjonen din. Ikke kall `random.see
 Lag en teller `kron = 0` før løkken.
 Bruk `for _ in range(antall):` for å kaste `antall` ganger.
 Inni løkken øker du `kron` med 1 hvis `random.random() < 0.5`.
-Andelen er antall kron delt på antall kast: `kron / antall`.
-Returner `round(kron / antall, 3)`.
+Andelen er antall kron delt på antall kast.
+Husk å runde av til tre desimaler før du returnerer.
         """
 
         parsons_solution = True
@@ -608,7 +608,7 @@ Lag en teller `inne = 0` før løkken.
 For hvert punkt trekker du `x = random.random()` og deretter `y = random.random()`.
 Hvis `x ** 2 + y ** 2 <= 1`, øker du `inne` med 1.
 Andelen inne er `inne / antall`.
-Returner `round(4 * inne / antall, 3)`.
+Andelen er et anslag for `π/4`. Hva må du gjøre for å få et anslag for π?
         """
 
         parsons_solution = True

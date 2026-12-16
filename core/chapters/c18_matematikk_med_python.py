@@ -1214,11 +1214,11 @@ gi:
 
 Du kan sjekke svaret med derivasjonsregelen `f'(x) = 1 / (2√x)`.
 
-Programmet skal starte med `a`. Skriv `import math` på linjen rett under, og bruk `math.sqrt` i funksjonen `f`.
+Skriv `import math` øverst i programmet, over `a`, og bruk `math.sqrt` i funksjonen `f`.
         """
 
         hints = """
-Skriv `import math` rett under `a = ...`.
+Skriv `import math` øverst, over `a = ...`.
 Definer `f(x)` som returnerer `math.sqrt(x)`.
 Sett `h = 0.001`.
 Regn ut `(f(a + h) - f(a - h)) / (2 * h)`.

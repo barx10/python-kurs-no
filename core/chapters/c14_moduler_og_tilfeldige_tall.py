@@ -176,7 +176,7 @@ gi:
 
     5.0
 
-Programmet skal starte med `a` og `b`. Skriv `import math` på linjen rett under dem.
+Skriv `import math` øverst i programmet, over `a` og `b`.
         """
 
         hints = """
@@ -220,7 +220,7 @@ Husk å runde av resultatet til to desimaler med `round(..., 2)`.
     final_text = """
 Bra! Nå kan du hente verktøy fra en modul og runde av svar. Neste side handler om tilfeldige tall.
 
-I vanlige programmer står importene helt øverst. I oppgaver der koden skal starte med gitte variabler, som `a` og `b` her, setter du importen rett under variablene.
+Importene står alltid helt øverst i programmet, også over variablene du får oppgitt i en oppgave.
     """
 
 

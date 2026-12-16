@@ -8333,9 +8333,10 @@
     {
         "page": "\u00c5 importere en modul",
         "program": [
+            "import math",
+            "",
             "a = 3",
             "b = 4",
-            "import math",
             "print(round(math.sqrt(a + b) ** 2, 2))"
         ],
         "response": {
@@ -8353,9 +8354,10 @@
     {
         "page": "\u00c5 importere en modul",
         "program": [
+            "import math",
+            "",
             "a = 3",
             "b = 4",
-            "import math",
             "print(math.sqrt(a ** 2 + b ** 2))"
         ],
         "response": {
@@ -8377,9 +8379,10 @@
         ],
         "page": "\u00c5 importere en modul",
         "program": [
+            "import math",
+            "",
             "a = 3",
             "b = 4",
-            "import math",
             "print(round(math.sqrt(a ** 2 + b ** 2), 2))"
         ],
         "response": {
@@ -12926,9 +12929,9 @@
     {
         "page": "Numerisk derivasjon",
         "program": [
-            "a = 4",
             "import math",
             "",
+            "a = 4",
             "def f(x):",
             "    return math.sqrt(x)",
             "",
@@ -12959,9 +12962,9 @@
         ],
         "page": "Numerisk derivasjon",
         "program": [
-            "a = 4",
             "import math",
             "",
+            "a = 4",
             "def f(x):",
             "    return math.sqrt(x)",
             "",

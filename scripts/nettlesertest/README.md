@@ -6,7 +6,7 @@ Med `HELP=1` åpner testen også «Hint og løsning» på hver øving. Den viser
 
 ## Slik kjører du testen
 
-1. Bygg nettstedet: `FUTURECODER_LANGUAGE=no ./scripts/build.sh`
+1. Bygg nettstedet: `./scripts/build.sh`
 2. Start en webserver i `dist`: `cd dist && python3 -m http.server 8765`
 3. Lag planen fra roten av repoet: `poetry run python scripts/nettlesertest/lag_plan.py nettlesertest-resultat/plan.json`
 4. Kjør testen: `HELP=1 node scripts/nettlesertest/kjor.js`

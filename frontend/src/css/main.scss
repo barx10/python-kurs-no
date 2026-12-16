@@ -722,6 +722,22 @@ a:hover {
       min-width: 0 !important;
     }
   }
+
+  .editor, .terminal {
+    transition: flex-grow 0.3s var(--ease, ease), flex-basis 0.3s var(--ease, ease);
+  }
+}
+
+// Mens eleven gjetter resultatet, er editoren låst. Skallet får da mer plass,
+// slik at flere svaralternativer synes samtidig på lave skjermer.
+.ide-half .editor-and-terminal.with-editor.predicting {
+  .editor {
+    flex: 0 1 20%;
+  }
+
+  .terminal {
+    flex: 1 1 80%;
+  }
 }
 
 .pane-label {

@@ -44,13 +44,21 @@ Du trenger Python 3.12.1, [Poetry](https://python-poetry.org/docs/#installation)
 4. Kopier `service-worker.js` fra `frontend/course` til `frontend/public`. Den trengs for `input()` og `time.sleep` i kurset.
 5. Start utviklingsserveren med `npm start` og åpne http://localhost:3000/course/
 
-## Bygge for publisering
+## Publisering
+
+Nettstedet publiseres på Vercel. Oppsettet står i `vercel.json`: Vercel installerer verktøyene med `scripts/vercel-install.sh` og bygger med `scripts/vercel-build.sh`. Du trenger ikke å bygge selv for å publisere.
+
+For å bygge hele nettstedet lokalt, kjør:
 
 ```bash
-FUTURECODER_LANGUAGE=no ./scripts/build.sh
+./scripts/build.sh
 ```
 
-Resultatet havner i `dist/`: forsiden ligger i roten og kurset under `/course/`. Hele mappen kan legges ut på en vanlig statisk webserver.
+Resultatet havner i `dist/`: forsiden ligger i roten og kurset under `/course/`. Kurset er bare på norsk, så du trenger ikke å oppgi språk.
+
+## Teste i nettleseren
+
+`scripts/nettlesertest/` går gjennom alle steg i kapittel 13 til 20 i nettleseren. Se [README-filen](scripts/nettlesertest/README.md) der.
 
 ## Lisens og opphav
 

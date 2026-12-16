@@ -71,7 +71,7 @@ Kort tekst som vises når siste steg er løst.
 * **Kode i Øving:** fasiten. Gi den som et helt program, eller som en funksjon hvis eleven skal skrive en funksjon. Skriv da `Funksjon: navn` på egen linje over koden.
 * **Tester:** for programmer er inndata det brukeren skriver i `input()`, én linje per kall, skilt med `/`. For funksjoner er inndata argumentene, og utskriften er returverdien.
 * **Tester med `random`:** skriv `Frø: 42` over tabellen og oppgi bare inndata. Sjekken setter samme frø før fasiten og elevens kode kjøres og sammenligner svarene, så forventet utskrift regnes ut automatisk. Oppgaveteksten må si hvilken funksjon eleven skal bruke, for eksempel `random.randint(1, 6)`, ellers trekker eleven andre tall enn fasiten.
-* **Import i programoppgaver:** når eleven får gitte variabler, må koden starte med dem. `import` står da rett under variablene.
+* **Import i programoppgaver:** når eleven får gitte variabler, må koden starte med dem. Importlinjer kan likevel stå øverst, over variablene, og det er der de skal stå.
 * **Uendelige løkker:** lag ikke typiske feil som gir en løkke som aldri stopper. De kan ikke testes.
 * **Typiske feil:** konkrete gale programmer som mange elever vil skrive, med en kort melding som peker i riktig retning.
 
