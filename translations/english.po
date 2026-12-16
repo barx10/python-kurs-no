@@ -26,6 +26,9 @@ msgstr "Functions"
 msgid "chapters.if_statements.title"
 msgstr "If Statements"
 
+msgid "chapters.klasser_og_prosjekt.title"
+msgstr "Klasser og prosjekt"
+
 msgid "chapters.lists.title"
 msgstr "Lists"
 
@@ -249,6 +252,19 @@ msgstr "\".jpg\""
 msgid "code_bits.\".png\""
 msgstr "\".png\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.forste_klasse
+#. 
+#. class Elev:
+#.     def __init__(self, navn, klasse):
+#.         self.navn = navn
+#.         self.klasse = klasse
+#. 
+#. elev = Elev("Nora", "1STA")
+#. print(elev.navn)
+#. print(elev.klasse)
+msgid "code_bits.\"1STA\""
+msgstr "\"1STA\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.surround_exercise.text
 #. 
 #.     assert_equal(surround("more", "++"), "++more++")
@@ -302,6 +318,23 @@ msgstr "\"Alderen kan ikke være negativ.\""
 #. 
 #. navn = ["Ali", "Bo", "Cia"]
 #. print(navn[3])
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.metode_endrer
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#.     def gi_poeng(self, antall):
+#.         self.poeng = self.poeng + antall
+#. 
+#. elev = Elev("Ali")
+#. elev.gi_poeng(3)
+#. elev.gi_poeng(4)
+#. print(elev.poeng)
 msgid "code_bits.\"Ali\""
 msgstr "\"Ali\""
 
@@ -1040,6 +1073,64 @@ msgstr "\"Du svarte ja.\""
 msgid "code_bits.\"Du svarte nei.\""
 msgstr "\"Du svarte nei.\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.to_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#. nora = Elev("Nora")
+#. emil = Elev("Emil")
+#. nora.poeng = 5
+#. print(nora.navn, nora.poeng)
+#. print(emil.navn, emil.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev.text
+#. 
+#.     navn = ["Nora", "Emil", "Sara"]
+#.     poeng = [18, 25, 12]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.liste_med_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. for elev in elever:
+#.     print(elev.navn, elev.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste.text
+#. 
+#.     navn = ["Nora", "Emil", "Sara"]
+#.     poeng = [18, 25, 12]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.sortere_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0].navn)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.add_og_remove
 #. 
 #. gjester = {"Nora", "Emil"}
@@ -1112,6 +1203,18 @@ msgstr "\"Emil\""
 #.         print("---")
 msgid "code_bits.\"English: \""
 msgstr "\"English: \""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.ett_sporsmal
+#. 
+#. sporsmal = {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"}
+#. print(sporsmal["tekst"])
+#. svar = input()
+#. if svar.strip().lower() == sporsmal["svar"]:
+#.     print("Riktig!")
+#. else:
+#.     print("Feil.")
+msgid "code_bits.\"Feil.\""
+msgstr "\"Feil.\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.english_to_french
 #. 
@@ -1287,12 +1390,93 @@ msgstr "\"Hello\""
 msgid "code_bits.\"How are you?\""
 msgstr "\"How are you?\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz.text
+#. 
+#.     oppgaver = [
+#.         {"tekst": "Hva er 7 * 8?", "svar": 56},
+#.         {"tekst": "Hva er 9 * 6?", "svar": 54},
+#.     ]
+msgid "code_bits.\"Hva er 7 * 8?\""
+msgstr "\"Hva er 7 * 8?\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz.text
+#. 
+#.     oppgaver = [
+#.         {"tekst": "Hva er 7 * 8?", "svar": 56},
+#.         {"tekst": "Hva er 9 * 6?", "svar": 54},
+#.     ]
+msgid "code_bits.\"Hva er 9 * 6?\""
+msgstr "\"Hva er 9 * 6?\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.ett_sporsmal
+#. 
+#. sporsmal = {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"}
+#. print(sporsmal["tekst"])
+#. svar = input()
+#. if svar.strip().lower() == sporsmal["svar"]:
+#.     print("Riktig!")
+#. else:
+#.     print("Feil.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz.text
+#. 
+#.     sporsmal = [
+#.         {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"},
+#.         {"tekst": "Hvilket dyr er Norges nasjonaldyr?", "svar": "elg"},
+#.     ]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.sporsmal_i_liste
+#. 
+#. sporsmal = [
+#.     {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"},
+#.     {"tekst": "Hvilken planet er nærmest sola?", "svar": "merkur"},
+#. ]
+#. for s in sporsmal:
+#.     print(s["tekst"])
+msgid "code_bits.\"Hva heter hovedstaden i Norge?\""
+msgstr "\"Hva heter hovedstaden i Norge?\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.sporsmal_i_liste
+#. 
+#. sporsmal = [
+#.     {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"},
+#.     {"tekst": "Hvilken planet er nærmest sola?", "svar": "merkur"},
+#. ]
+#. for s in sporsmal:
+#.     print(s["tekst"])
+msgid "code_bits.\"Hvilken planet er nærmest sola?\""
+msgstr "\"Hvilken planet er nærmest sola?\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz.text
+#. 
+#.     sporsmal = [
+#.         {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"},
+#.         {"tekst": "Hvilket dyr er Norges nasjonaldyr?", "svar": "elg"},
+#.     ]
+msgid "code_bits.\"Hvilket dyr er Norges nasjonaldyr?\""
+msgstr "\"Hvilket dyr er Norges nasjonaldyr?\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority.text
 #. 
 #.     if invalid_image(filename):
 #.         print("I can't process " + filename)
 msgid "code_bits.\"I can't process \""
 msgstr "\"I can't process \""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.glemt_self
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         navn = navn
+#. 
+#. elev = Elev("Ida")
+#. print(elev.navn)
+msgid "code_bits.\"Ida\""
+msgstr "\"Ida\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.flere_except
 #. 
@@ -1306,6 +1490,30 @@ msgstr "\"I can't process \""
 #.         print("Kan ikke dele på null")
 msgid "code_bits.\"Ikke et tall\""
 msgstr "\"Ikke et tall\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+#. 
+#. innskudd = 500
+#. uttak = 200
+#. class Konto:
+#.     def __init__(self):
+#.         self.saldo = 0
+#. 
+#.     def sett_inn(self, belop):
+#.         self.saldo = self.saldo + belop
+#. 
+#.     def ta_ut(self, belop):
+#.         if belop > self.saldo:
+#.             print("Ikke nok penger.")
+#.         else:
+#.             self.saldo = self.saldo - belop
+#. 
+#. konto = Konto()
+#. konto.sett_inn(innskudd)
+#. konto.ta_ut(uttak)
+#. print(konto.saldo)
+msgid "code_bits.\"Ikke nok penger.\""
+msgstr "\"Ikke nok penger.\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
 #. 
@@ -1445,6 +1653,14 @@ msgstr "\"Ingen tall.\""
 msgid "code_bits.\"It's a draw!\""
 msgstr "\"It's a draw!\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok.text
+#. 
+#.     tittel = "Sofies verden"
+#.     forfatter = "Jostein Gaarder"
+#.     sider = 520
+msgid "code_bits.\"Jostein Gaarder\""
+msgstr "\"Jostein Gaarder\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.flere_except
 #. 
 #. tekster = ["10", "0", "tre"]
@@ -1491,6 +1707,21 @@ msgstr "\"Kan ikke dele på null.\""
 msgid "code_bits.\"Lukas\""
 msgstr "\"Lukas\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.str_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#.     def __str__(self):
+#.         return f"{self.navn} ({self.poeng} poeng)"
+#. 
+#. elev = Elev("Maja", 14)
+#. print(elev)
+msgid "code_bits.\"Maja\""
+msgstr "\"Maja\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.fange_egen_feil
 #. 
 #. def sjekk_alder(alder):
@@ -1530,6 +1761,77 @@ msgstr "\"Noe gikk galt:\""
 msgid "code_bits.\"Nope!\""
 msgstr "\"Nope!\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.forste_klasse
+#. 
+#. class Elev:
+#.     def __init__(self, navn, klasse):
+#.         self.navn = navn
+#.         self.klasse = klasse
+#. 
+#. elev = Elev("Nora", "1STA")
+#. print(elev.navn)
+#. print(elev.klasse)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.to_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#. nora = Elev("Nora")
+#. emil = Elev("Emil")
+#. nora.poeng = 5
+#. print(nora.navn, nora.poeng)
+#. print(emil.navn, emil.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev.text
+#. 
+#.     navn = ["Nora", "Emil", "Sara"]
+#.     poeng = [18, 25, 12]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.liste_med_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. for elev in elever:
+#.     print(elev.navn, elev.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste.text
+#. 
+#.     navn = ["Nora", "Emil", "Sara"]
+#.     poeng = [18, 25, 12]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.sortere_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0].navn)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.add_og_remove
 #. 
 #. gjester = {"Nora", "Emil"}
@@ -1687,6 +1989,99 @@ msgstr "\"Python\""
 msgid "code_bits.\"Rabatten må være fra 0 til 100.\""
 msgstr "\"Rabatten må være fra 0 til 100.\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.ett_sporsmal
+#. 
+#. sporsmal = {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"}
+#. print(sporsmal["tekst"])
+#. svar = input()
+#. if svar.strip().lower() == sporsmal["svar"]:
+#.     print("Riktig!")
+#. else:
+#.     print("Feil.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+#. 
+#. oppgaver = [{'tekst': 'Hva er 7 * 8?', 'svar': 56}, {'tekst': 'Hva er 9 * 6?', 'svar': 54}]
+#. poeng = 0
+#. for o in oppgaver:
+#.     print(o["tekst"])
+#.     while True:
+#.         try:
+#.             svar = int(input())
+#.             break
+#.         except ValueError:
+#.             print("Skriv et helt tall.")
+#.     if svar == o["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {o['svar']}.")
+#. print(f"Du fikk {poeng} av {len(oppgaver)} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+#. 
+#. sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges
+#. nasjonaldyr?', 'svar': 'elg'}]
+#. poeng = 0
+#. for s in sporsmal:
+#.     print(s["tekst"])
+#.     svar = input()
+#.     if svar.strip().lower() == s["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {s['svar']}.")
+#. print(f"Du fikk {poeng} av {len(sporsmal)} poeng.")
+msgid "code_bits.\"Riktig!\""
+msgstr "\"Riktig!\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev.text
+#. 
+#.     navn = ["Nora", "Emil", "Sara"]
+#.     poeng = [18, 25, 12]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.liste_med_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. for elev in elever:
+#.     print(elev.navn, elev.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste.text
+#. 
+#.     navn = ["Nora", "Emil", "Sara"]
+#.     poeng = [18, 25, 12]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.sortere_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0].navn)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.add_og_remove
 #. 
 #. gjester = {"Nora", "Emil"}
@@ -1702,6 +2097,20 @@ msgstr "\"Rabatten må være fra 0 til 100.\""
 #. gruppe2 = {"Emil", "Lukas", "Sara"}
 #. print(sorted(gruppe1 & gruppe2))
 #. print(sorted(gruppe1 - gruppe2))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.forste_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#. 
+#.     def hils(self):
+#.         return f"Hei, jeg heter {self.navn}."
+#. 
+#. elev = Elev("Sara")
+#. print(elev.hils())
 #. 
 #. ------
 #. 
@@ -1730,6 +2139,27 @@ msgstr "\"Rabatten må være fra 0 til 100.\""
 msgid "code_bits.\"Sara\""
 msgstr "\"Sara\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+#. 
+#. oppgaver = [{'tekst': 'Hva er 7 * 8?', 'svar': 56}, {'tekst': 'Hva er 9 * 6?', 'svar': 54}]
+#. poeng = 0
+#. for o in oppgaver:
+#.     print(o["tekst"])
+#.     while True:
+#.         try:
+#.             svar = int(input())
+#.             break
+#.         except ValueError:
+#.             print("Skriv et helt tall.")
+#.     if svar == o["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {o['svar']}.")
+#. print(f"Du fikk {poeng} av {len(oppgaver)} poeng.")
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.gyldig_alder
 #. 
 #. while True:
@@ -1742,6 +2172,14 @@ msgstr "\"Sara\""
 #. print(f"Du er {alder} år.")
 msgid "code_bits.\"Skriv et helt tall.\""
 msgstr "\"Skriv et helt tall.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok.text
+#. 
+#.     tittel = "Sofies verden"
+#.     forfatter = "Jostein Gaarder"
+#.     sider = 520
+msgid "code_bits.\"Sofies verden\""
+msgstr "\"Sofies verden\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise
 #. 
@@ -1969,6 +2407,15 @@ msgstr "\"def\""
 #.     assert_equal(invalid_image("invoice.pdf"), True)
 msgid "code_bits.\"dog.png\""
 msgstr "\"dog.png\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz.text
+#. 
+#.     sporsmal = [
+#.         {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"},
+#.         {"tekst": "Hvilket dyr er Norges nasjonaldyr?", "svar": "elg"},
+#.     ]
+msgid "code_bits.\"elg\""
+msgstr "\"elg\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.listeforstaaelse_tekst
 #. 
@@ -2350,6 +2797,17 @@ msgstr "\"ki\""
 msgid "code_bits.\"lunch\""
 msgstr "\"lunch\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.sporsmal_i_liste
+#. 
+#. sporsmal = [
+#.     {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"},
+#.     {"tekst": "Hvilken planet er nærmest sola?", "svar": "merkur"},
+#. ]
+#. for s in sporsmal:
+#.     print(s["tekst"])
+msgid "code_bits.\"merkur\""
+msgstr "\"merkur\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.surround_exercise.text
 #. 
 #.     assert_equal(surround("more", "++"), "++more++")
@@ -2393,6 +2851,38 @@ msgstr "\"nei\""
 msgid "code_bits.\"nora\""
 msgstr "\"nora\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.ett_sporsmal
+#. 
+#. sporsmal = {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"}
+#. print(sporsmal["tekst"])
+#. svar = input()
+#. if svar.strip().lower() == sporsmal["svar"]:
+#.     print("Riktig!")
+#. else:
+#.     print("Feil.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz.text
+#. 
+#.     sporsmal = [
+#.         {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"},
+#.         {"tekst": "Hvilket dyr er Norges nasjonaldyr?", "svar": "elg"},
+#.     ]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.sporsmal_i_liste
+#. 
+#. sporsmal = [
+#.     {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"},
+#.     {"tekst": "Hvilken planet er nærmest sola?", "svar": "merkur"},
+#. ]
+#. for s in sporsmal:
+#.     print(s["tekst"])
+msgid "code_bits.\"oslo\""
+msgstr "\"oslo\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
 #. 
 #. def hent_poeng(elev):
@@ -2424,6 +2914,164 @@ msgstr "\"rød\""
 #. print(lengder)
 msgid "code_bits.\"sara\""
 msgstr "\"sara\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.ett_sporsmal
+#. 
+#. sporsmal = {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"}
+#. print(sporsmal["tekst"])
+#. svar = input()
+#. if svar.strip().lower() == sporsmal["svar"]:
+#.     print("Riktig!")
+#. else:
+#.     print("Feil.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+#. 
+#. oppgaver = [{'tekst': 'Hva er 7 * 8?', 'svar': 56}, {'tekst': 'Hva er 9 * 6?', 'svar': 54}]
+#. poeng = 0
+#. for o in oppgaver:
+#.     print(o["tekst"])
+#.     while True:
+#.         try:
+#.             svar = int(input())
+#.             break
+#.         except ValueError:
+#.             print("Skriv et helt tall.")
+#.     if svar == o["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {o['svar']}.")
+#. print(f"Du fikk {poeng} av {len(oppgaver)} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz.text
+#. 
+#.     oppgaver = [
+#.         {"tekst": "Hva er 7 * 8?", "svar": 56},
+#.         {"tekst": "Hva er 9 * 6?", "svar": 54},
+#.     ]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+#. 
+#. sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges
+#. nasjonaldyr?', 'svar': 'elg'}]
+#. poeng = 0
+#. for s in sporsmal:
+#.     print(s["tekst"])
+#.     svar = input()
+#.     if svar.strip().lower() == s["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {s['svar']}.")
+#. print(f"Du fikk {poeng} av {len(sporsmal)} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz.text
+#. 
+#.     sporsmal = [
+#.         {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"},
+#.         {"tekst": "Hvilket dyr er Norges nasjonaldyr?", "svar": "elg"},
+#.     ]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.sporsmal_i_liste
+#. 
+#. sporsmal = [
+#.     {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"},
+#.     {"tekst": "Hvilken planet er nærmest sola?", "svar": "merkur"},
+#. ]
+#. for s in sporsmal:
+#.     print(s["tekst"])
+msgid "code_bits.\"svar\""
+msgstr "\"svar\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.ett_sporsmal
+#. 
+#. sporsmal = {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"}
+#. print(sporsmal["tekst"])
+#. svar = input()
+#. if svar.strip().lower() == sporsmal["svar"]:
+#.     print("Riktig!")
+#. else:
+#.     print("Feil.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+#. 
+#. oppgaver = [{'tekst': 'Hva er 7 * 8?', 'svar': 56}, {'tekst': 'Hva er 9 * 6?', 'svar': 54}]
+#. poeng = 0
+#. for o in oppgaver:
+#.     print(o["tekst"])
+#.     while True:
+#.         try:
+#.             svar = int(input())
+#.             break
+#.         except ValueError:
+#.             print("Skriv et helt tall.")
+#.     if svar == o["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {o['svar']}.")
+#. print(f"Du fikk {poeng} av {len(oppgaver)} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz.text
+#. 
+#.     oppgaver = [
+#.         {"tekst": "Hva er 7 * 8?", "svar": 56},
+#.         {"tekst": "Hva er 9 * 6?", "svar": 54},
+#.     ]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+#. 
+#. sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges
+#. nasjonaldyr?', 'svar': 'elg'}]
+#. poeng = 0
+#. for s in sporsmal:
+#.     print(s["tekst"])
+#.     svar = input()
+#.     if svar.strip().lower() == s["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {s['svar']}.")
+#. print(f"Du fikk {poeng} av {len(sporsmal)} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz.text
+#. 
+#.     sporsmal = [
+#.         {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"},
+#.         {"tekst": "Hvilket dyr er Norges nasjonaldyr?", "svar": "elg"},
+#.     ]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.sporsmal_i_liste
+#. 
+#. sporsmal = [
+#.     {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"},
+#.     {"tekst": "Hvilken planet er nærmest sola?", "svar": "merkur"},
+#. ]
+#. for s in sporsmal:
+#.     print(s["tekst"])
+msgid "code_bits.\"tekst\""
+msgstr "\"tekst\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.surround_exercise.text
 #. 
@@ -2865,6 +3513,49 @@ msgstr "'Du skrev: '"
 #.     players = ['Charlie', 'Alice', 'Dylan', 'Bob']
 msgid "code_bits.'Dylan'"
 msgstr "'Dylan'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. beste = elever[0]
+#. for elev in elever:
+#.     if elev.poeng > beste.poeng:
+#.         beste = elev
+#. print(f"Best: {beste.navn} med {beste.poeng} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. for i, elev in enumerate(rangert):
+#.     print(f"{i + 1}. {elev.navn} {elev.poeng}")
+msgid "code_bits.'Emil'"
+msgstr "'Emil'"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.passord
 #. 
@@ -3370,6 +4061,98 @@ msgstr "'Hello'"
 msgid "code_bits.'How many?'"
 msgstr "'How many?'"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+#. 
+#. oppgaver = [{'tekst': 'Hva er 7 * 8?', 'svar': 56}, {'tekst': 'Hva er 9 * 6?', 'svar': 54}]
+#. poeng = 0
+#. for o in oppgaver:
+#.     print(o["tekst"])
+#.     while True:
+#.         try:
+#.             svar = int(input())
+#.             break
+#.         except ValueError:
+#.             print("Skriv et helt tall.")
+#.     if svar == o["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {o['svar']}.")
+#. print(f"Du fikk {poeng} av {len(oppgaver)} poeng.")
+msgid "code_bits.'Hva er 7 * 8?'"
+msgstr "'Hva er 7 * 8?'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+#. 
+#. oppgaver = [{'tekst': 'Hva er 7 * 8?', 'svar': 56}, {'tekst': 'Hva er 9 * 6?', 'svar': 54}]
+#. poeng = 0
+#. for o in oppgaver:
+#.     print(o["tekst"])
+#.     while True:
+#.         try:
+#.             svar = int(input())
+#.             break
+#.         except ValueError:
+#.             print("Skriv et helt tall.")
+#.     if svar == o["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {o['svar']}.")
+#. print(f"Du fikk {poeng} av {len(oppgaver)} poeng.")
+msgid "code_bits.'Hva er 9 * 6?'"
+msgstr "'Hva er 9 * 6?'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+#. 
+#. sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges
+#. nasjonaldyr?', 'svar': 'elg'}]
+#. poeng = 0
+#. for s in sporsmal:
+#.     print(s["tekst"])
+#.     svar = input()
+#.     if svar.strip().lower() == s["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {s['svar']}.")
+#. print(f"Du fikk {poeng} av {len(sporsmal)} poeng.")
+msgid "code_bits.'Hva heter hovedstaden i Norge?'"
+msgstr "'Hva heter hovedstaden i Norge?'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+#. 
+#. sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges
+#. nasjonaldyr?', 'svar': 'elg'}]
+#. poeng = 0
+#. for s in sporsmal:
+#.     print(s["tekst"])
+#.     svar = input()
+#.     if svar.strip().lower() == s["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {s['svar']}.")
+#. print(f"Du fikk {poeng} av {len(sporsmal)} poeng.")
+msgid "code_bits.'Hvilket dyr er Norges nasjonaldyr?'"
+msgstr "'Hvilket dyr er Norges nasjonaldyr?'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+#. 
+#. tittel = 'Sofies verden'
+#. forfatter = 'Jostein Gaarder'
+#. sider = 520
+#. class Bok:
+#.     def __init__(self, tittel, forfatter, sider):
+#.         self.tittel = tittel
+#.         self.forfatter = forfatter
+#.         self.sider = sider
+#. 
+#. bok = Bok(tittel, forfatter, sider)
+#. print(f"{bok.tittel} av {bok.forfatter}, {bok.sider} sider")
+msgid "code_bits.'Jostein Gaarder'"
+msgstr "'Jostein Gaarder'"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
 #. 
 #. navn = ['Ola', 'Kari', 'Ahmed']
@@ -3412,6 +4195,49 @@ msgstr "'Kari'"
 #.     print('No')
 msgid "code_bits.'No'"
 msgstr "'No'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. beste = elever[0]
+#. for elev in elever:
+#.     if elev.poeng > beste.poeng:
+#.         beste = elev
+#. print(f"Best: {beste.navn} med {beste.poeng} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. for i, elev in enumerate(rangert):
+#.     print(f"{i + 1}. {elev.navn} {elev.poeng}")
+msgid "code_bits.'Nora'"
+msgstr "'Nora'"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
 #. 
@@ -3476,6 +4302,49 @@ msgstr "'One more exercise, and then you can relax.'"
 msgid "code_bits.'Python'"
 msgstr "'Python'"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. beste = elever[0]
+#. for elev in elever:
+#.     if elev.poeng > beste.poeng:
+#.         beste = elev
+#. print(f"Best: {beste.navn} med {beste.poeng} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. for i, elev in enumerate(rangert):
+#.     print(f"{i + 1}. {elev.navn} {elev.poeng}")
+msgid "code_bits.'Sara'"
+msgstr "'Sara'"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.passord
 #. 
 #. print('Skriv passordet:')
@@ -3486,6 +4355,22 @@ msgstr "'Python'"
 #. print('Velkommen inn!')
 msgid "code_bits.'Skriv passordet:'"
 msgstr "'Skriv passordet:'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+#. 
+#. tittel = 'Sofies verden'
+#. forfatter = 'Jostein Gaarder'
+#. sider = 520
+#. class Bok:
+#.     def __init__(self, tittel, forfatter, sider):
+#.         self.tittel = tittel
+#.         self.forfatter = forfatter
+#.         self.sider = sider
+#. 
+#. bok = Bok(tittel, forfatter, sider)
+#. print(f"{bok.tittel} av {bok.forfatter}, {bok.sider} sider")
+msgid "code_bits.'Sofies verden'"
+msgstr "'Sofies verden'"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Types.steps.fixing_type_errors_with_conversion
 #. 
@@ -5067,6 +5952,23 @@ msgstr "'def'"
 msgid "code_bits.'dog'"
 msgstr "'dog'"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+#. 
+#. sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges
+#. nasjonaldyr?', 'svar': 'elg'}]
+#. poeng = 0
+#. for s in sporsmal:
+#.     print(s["tekst"])
+#.     svar = input()
+#.     if svar.strip().lower() == s["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {s['svar']}.")
+#. print(f"Du fikk {poeng} av {len(sporsmal)} poeng.")
+msgid "code_bits.'elg'"
+msgstr "'elg'"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.enumerate_fra_en
 #. 
 #. frukter = ['eple', 'banan', 'kiwi']
@@ -5574,6 +6476,23 @@ msgstr "'list'"
 msgid "code_bits.'on'"
 msgstr "'on'"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+#. 
+#. sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges
+#. nasjonaldyr?', 'svar': 'elg'}]
+#. poeng = 0
+#. for s in sporsmal:
+#.     print(s["tekst"])
+#.     svar = input()
+#.     if svar.strip().lower() == s["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {s['svar']}.")
+#. print(f"Du fikk {poeng} av {len(sporsmal)} poeng.")
+msgid "code_bits.'oslo'"
+msgstr "'oslo'"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.avocado_or_lawyer
 #. 
 #. def swap_keys_values(d):
@@ -5704,6 +6623,82 @@ msgstr "'slutt'"
 msgid "code_bits.'store'"
 msgstr "'store'"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+#. 
+#. oppgaver = [{'tekst': 'Hva er 7 * 8?', 'svar': 56}, {'tekst': 'Hva er 9 * 6?', 'svar': 54}]
+#. poeng = 0
+#. for o in oppgaver:
+#.     print(o["tekst"])
+#.     while True:
+#.         try:
+#.             svar = int(input())
+#.             break
+#.         except ValueError:
+#.             print("Skriv et helt tall.")
+#.     if svar == o["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {o['svar']}.")
+#. print(f"Du fikk {poeng} av {len(oppgaver)} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+#. 
+#. sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges
+#. nasjonaldyr?', 'svar': 'elg'}]
+#. poeng = 0
+#. for s in sporsmal:
+#.     print(s["tekst"])
+#.     svar = input()
+#.     if svar.strip().lower() == s["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {s['svar']}.")
+#. print(f"Du fikk {poeng} av {len(sporsmal)} poeng.")
+msgid "code_bits.'svar'"
+msgstr "'svar'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+#. 
+#. oppgaver = [{'tekst': 'Hva er 7 * 8?', 'svar': 56}, {'tekst': 'Hva er 9 * 6?', 'svar': 54}]
+#. poeng = 0
+#. for o in oppgaver:
+#.     print(o["tekst"])
+#.     while True:
+#.         try:
+#.             svar = int(input())
+#.             break
+#.         except ValueError:
+#.             print("Skriv et helt tall.")
+#.     if svar == o["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {o['svar']}.")
+#. print(f"Du fikk {poeng} av {len(oppgaver)} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+#. 
+#. sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges
+#. nasjonaldyr?', 'svar': 'elg'}]
+#. poeng = 0
+#. for s in sporsmal:
+#.     print(s["tekst"])
+#.     svar = input()
+#.     if svar.strip().lower() == s["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {s['svar']}.")
+#. print(f"Du fikk {poeng} av {len(sporsmal)} poeng.")
+msgid "code_bits.'tekst'"
+msgstr "'tekst'"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.index_exercise
 #. 
 #. things = ['on', 'the', 'way', 'to', 'the', 'store']
@@ -5783,12 +6778,209 @@ msgstr "'yes'"
 msgid "code_bits.'you'"
 msgstr "'you'"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+#. 
+#. tittel = 'Sofies verden'
+#. forfatter = 'Jostein Gaarder'
+#. sider = 520
+#. class Bok:
+#.     def __init__(self, tittel, forfatter, sider):
+#.         self.tittel = tittel
+#.         self.forfatter = forfatter
+#.         self.sider = sider
+#. 
+#. bok = Bok(tittel, forfatter, sider)
+#. print(f"{bok.tittel} av {bok.forfatter}, {bok.sider} sider")
+msgid "code_bits.Bok"
+msgstr "Bok"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.forste_klasse
+#. 
+#. class Elev:
+#.     def __init__(self, navn, klasse):
+#.         self.navn = navn
+#.         self.klasse = klasse
+#. 
+#. elev = Elev("Nora", "1STA")
+#. print(elev.navn)
+#. print(elev.klasse)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.glemt_self
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         navn = navn
+#. 
+#. elev = Elev("Ida")
+#. print(elev.navn)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.to_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#. nora = Elev("Nora")
+#. emil = Elev("Emil")
+#. nora.poeng = 5
+#. print(nora.navn, nora.poeng)
+#. print(emil.navn, emil.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. beste = elever[0]
+#. for elev in elever:
+#.     if elev.poeng > beste.poeng:
+#.         beste = elev
+#. print(f"Best: {beste.navn} med {beste.poeng} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.liste_med_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. for elev in elever:
+#.     print(elev.navn, elev.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. for i, elev in enumerate(rangert):
+#.     print(f"{i + 1}. {elev.navn} {elev.poeng}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.sortere_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0].navn)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.forste_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#. 
+#.     def hils(self):
+#.         return f"Hei, jeg heter {self.navn}."
+#. 
+#. elev = Elev("Sara")
+#. print(elev.hils())
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.metode_endrer
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#.     def gi_poeng(self, antall):
+#.         self.poeng = self.poeng + antall
+#. 
+#. elev = Elev("Ali")
+#. elev.gi_poeng(3)
+#. elev.gi_poeng(4)
+#. print(elev.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.str_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#.     def __str__(self):
+#.         return f"{self.navn} ({self.poeng} poeng)"
+#. 
+#. elev = Elev("Maja", 14)
+#. print(elev)
+msgid "code_bits.Elev"
+msgstr "Elev"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.print_twice_exercise.text
 #. 
 #.     Hello
 #.     Hello
 msgid "code_bits.Hello"
 msgstr "Hello"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+#. 
+#. innskudd = 500
+#. uttak = 200
+#. class Konto:
+#.     def __init__(self):
+#.         self.saldo = 0
+#. 
+#.     def sett_inn(self, belop):
+#.         self.saldo = self.saldo + belop
+#. 
+#.     def ta_ut(self, belop):
+#.         if belop > self.saldo:
+#.             print("Ikke nok penger.")
+#.         else:
+#.             self.saldo = self.saldo - belop
+#. 
+#. konto = Konto()
+#. konto.sett_inn(innskudd)
+#. konto.ta_ut(uttak)
+#. print(konto.saldo)
+msgid "code_bits.Konto"
+msgstr "Konto"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.storst_og_minst.text
 #. 
@@ -5837,6 +7029,203 @@ msgstr "Ugyldig"
 #.     )
 msgid "code_bits.___"
 msgstr "___"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+#. 
+#. tittel = 'Sofies verden'
+#. forfatter = 'Jostein Gaarder'
+#. sider = 520
+#. class Bok:
+#.     def __init__(self, tittel, forfatter, sider):
+#.         self.tittel = tittel
+#.         self.forfatter = forfatter
+#.         self.sider = sider
+#. 
+#. bok = Bok(tittel, forfatter, sider)
+#. print(f"{bok.tittel} av {bok.forfatter}, {bok.sider} sider")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.forste_klasse
+#. 
+#. class Elev:
+#.     def __init__(self, navn, klasse):
+#.         self.navn = navn
+#.         self.klasse = klasse
+#. 
+#. elev = Elev("Nora", "1STA")
+#. print(elev.navn)
+#. print(elev.klasse)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.glemt_self
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         navn = navn
+#. 
+#. elev = Elev("Ida")
+#. print(elev.navn)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.to_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#. nora = Elev("Nora")
+#. emil = Elev("Emil")
+#. nora.poeng = 5
+#. print(nora.navn, nora.poeng)
+#. print(emil.navn, emil.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. beste = elever[0]
+#. for elev in elever:
+#.     if elev.poeng > beste.poeng:
+#.         beste = elev
+#. print(f"Best: {beste.navn} med {beste.poeng} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.liste_med_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. for elev in elever:
+#.     print(elev.navn, elev.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. for i, elev in enumerate(rangert):
+#.     print(f"{i + 1}. {elev.navn} {elev.poeng}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.sortere_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0].navn)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.forste_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#. 
+#.     def hils(self):
+#.         return f"Hei, jeg heter {self.navn}."
+#. 
+#. elev = Elev("Sara")
+#. print(elev.hils())
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+#. 
+#. innskudd = 500
+#. uttak = 200
+#. class Konto:
+#.     def __init__(self):
+#.         self.saldo = 0
+#. 
+#.     def sett_inn(self, belop):
+#.         self.saldo = self.saldo + belop
+#. 
+#.     def ta_ut(self, belop):
+#.         if belop > self.saldo:
+#.             print("Ikke nok penger.")
+#.         else:
+#.             self.saldo = self.saldo - belop
+#. 
+#. konto = Konto()
+#. konto.sett_inn(innskudd)
+#. konto.ta_ut(uttak)
+#. print(konto.saldo)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.metode_endrer
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#.     def gi_poeng(self, antall):
+#.         self.poeng = self.poeng + antall
+#. 
+#. elev = Elev("Ali")
+#. elev.gi_poeng(3)
+#. elev.gi_poeng(4)
+#. print(elev.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.str_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#.     def __str__(self):
+#.         return f"{self.navn} ({self.poeng} poeng)"
+#. 
+#. elev = Elev("Maja", 14)
+#. print(elev)
+msgid "code_bits.__init__"
+msgstr "__init__"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.while_true.text
 #. 
@@ -6161,6 +7550,21 @@ msgstr "___"
 #.     __program_indented__
 msgid "code_bits.__program_indented__"
 msgstr "__program_indented__"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.str_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#.     def __str__(self):
+#.         return f"{self.navn} ({self.poeng} poeng)"
+#. 
+#. elev = Elev("Maja", 14)
+#. print(elev)
+msgid "code_bits.__str__"
+msgstr "__str__"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SummerOgFolger.steps.aritmetisk_folge
 #. 
@@ -6515,6 +7919,23 @@ msgstr "anslag_pi"
 #. poeng = [4, 7, 1]
 #. antall = 0
 #. print(sum(poeng) / antall)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.metode_endrer
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#.     def gi_poeng(self, antall):
+#.         self.poeng = self.poeng + antall
+#. 
+#. elev = Elev("Ali")
+#. elev.gi_poeng(3)
+#. elev.gi_poeng(4)
+#. print(elev.poeng)
 #. 
 #. ------
 #. 
@@ -7420,6 +8841,30 @@ msgstr "bare_partall"
 msgid "code_bits.begrens"
 msgstr "begrens"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+#. 
+#. innskudd = 500
+#. uttak = 200
+#. class Konto:
+#.     def __init__(self):
+#.         self.saldo = 0
+#. 
+#.     def sett_inn(self, belop):
+#.         self.saldo = self.saldo + belop
+#. 
+#.     def ta_ut(self, belop):
+#.         if belop > self.saldo:
+#.             print("Ikke nok penger.")
+#.         else:
+#.             self.saldo = self.saldo - belop
+#. 
+#. konto = Konto()
+#. konto.sett_inn(innskudd)
+#. konto.ta_ut(uttak)
+#. print(konto.saldo)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Vekstmodeller.steps.doblingstid
 #. 
 #. rente = 5
@@ -7469,6 +8914,27 @@ msgstr "belop"
 #.         if abs(gjetning - maal) < abs(beste - maal):
 #.             beste = gjetning
 #.     return beste
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. beste = elever[0]
+#. for elev in elever:
+#.     if elev.poeng > beste.poeng:
+#.         beste = elev
+#. print(f"Best: {beste.navn} med {beste.poeng} poeng.")
 #. 
 #. ------
 #. 
@@ -8543,6 +10009,22 @@ msgstr "board"
 #.     play_game(3, 'X', 'O')
 msgid "code_bits.board_size"
 msgstr "board_size"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+#. 
+#. tittel = 'Sofies verden'
+#. forfatter = 'Jostein Gaarder'
+#. sider = 520
+#. class Bok:
+#.     def __init__(self, tittel, forfatter, sider):
+#.         self.tittel = tittel
+#.         self.forfatter = forfatter
+#.         self.sider = sider
+#. 
+#. bok = Bok(tittel, forfatter, sider)
+#. print(f"{bok.tittel} av {bok.forfatter}, {bok.sider} sider")
+msgid "code_bits.bok"
+msgstr "bok"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_exercise
 #. 
@@ -10933,6 +12415,148 @@ msgstr "doubles"
 msgid "code_bits.element"
 msgstr "element"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.forste_klasse
+#. 
+#. class Elev:
+#.     def __init__(self, navn, klasse):
+#.         self.navn = navn
+#.         self.klasse = klasse
+#. 
+#. elev = Elev("Nora", "1STA")
+#. print(elev.navn)
+#. print(elev.klasse)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.glemt_self
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         navn = navn
+#. 
+#. elev = Elev("Ida")
+#. print(elev.navn)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. beste = elever[0]
+#. for elev in elever:
+#.     if elev.poeng > beste.poeng:
+#.         beste = elev
+#. print(f"Best: {beste.navn} med {beste.poeng} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.liste_med_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. for elev in elever:
+#.     print(elev.navn, elev.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. for i, elev in enumerate(rangert):
+#.     print(f"{i + 1}. {elev.navn} {elev.poeng}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.sortere_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0].navn)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.forste_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#. 
+#.     def hils(self):
+#.         return f"Hei, jeg heter {self.navn}."
+#. 
+#. elev = Elev("Sara")
+#. print(elev.hils())
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.metode_endrer
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#.     def gi_poeng(self, antall):
+#.         self.poeng = self.poeng + antall
+#. 
+#. elev = Elev("Ali")
+#. elev.gi_poeng(3)
+#. elev.gi_poeng(4)
+#. print(elev.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.str_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#.     def __str__(self):
+#.         return f"{self.navn} ({self.poeng} poeng)"
+#. 
+#. elev = Elev("Maja", 14)
+#. print(elev)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
 #. 
 #. def hent_poeng(elev):
@@ -10991,6 +12615,78 @@ msgstr "element"
 msgid "code_bits.elev"
 msgstr "elev"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. beste = elever[0]
+#. for elev in elever:
+#.     if elev.poeng > beste.poeng:
+#.         beste = elev
+#. print(f"Best: {beste.navn} med {beste.poeng} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.liste_med_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. for elev in elever:
+#.     print(elev.navn, elev.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. for i, elev in enumerate(rangert):
+#.     print(f"{i + 1}. {elev.navn} {elev.poeng}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.sortere_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0].navn)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
 #. 
 #. def hent_poeng(elev):
@@ -11092,6 +12788,21 @@ msgstr "elev"
 #. print(smittet)
 msgid "code_bits.elever"
 msgstr "elever"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.to_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#. nora = Elev("Nora")
+#. emil = Elev("Emil")
+#. nora.poeng = 5
+#. print(nora.navn, nora.poeng)
+#. print(emil.navn, emil.poeng)
+msgid "code_bits.emil"
+msgstr "emil"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.make_english_to_german_exercise
 #. 
@@ -11724,6 +13435,27 @@ msgstr "f\"---\""
 msgid "code_bits.f\"2 * 3 + 4 is equal to {2 * 3 + 4}\""
 msgstr "f\"2 * 3 + 4 is equal to {2 * 3 + 4}\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. beste = elever[0]
+#. for elev in elever:
+#.     if elev.poeng > beste.poeng:
+#.         beste = elev
+#. print(f"Best: {beste.navn} med {beste.poeng} poeng.")
+msgid "code_bits.f\"Best: {beste.navn} med {beste.poeng} poeng.\""
+msgstr "f\"Best: {beste.navn} med {beste.poeng} poeng.\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.dobbelt_tall
 #. 
 #. tekst = input()
@@ -11747,6 +13479,44 @@ msgstr "f\"Dobbelt så mye er {tall * 2}.\""
 #. print(f"Du er {alder} år.")
 msgid "code_bits.f\"Du er {alder} år.\""
 msgstr "f\"Du er {alder} år.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+#. 
+#. oppgaver = [{'tekst': 'Hva er 7 * 8?', 'svar': 56}, {'tekst': 'Hva er 9 * 6?', 'svar': 54}]
+#. poeng = 0
+#. for o in oppgaver:
+#.     print(o["tekst"])
+#.     while True:
+#.         try:
+#.             svar = int(input())
+#.             break
+#.         except ValueError:
+#.             print("Skriv et helt tall.")
+#.     if svar == o["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {o['svar']}.")
+#. print(f"Du fikk {poeng} av {len(oppgaver)} poeng.")
+msgid "code_bits.f\"Du fikk {poeng} av {len(oppgaver)} poeng.\""
+msgstr "f\"Du fikk {poeng} av {len(oppgaver)} poeng.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+#. 
+#. sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges
+#. nasjonaldyr?', 'svar': 'elg'}]
+#. poeng = 0
+#. for s in sporsmal:
+#.     print(s["tekst"])
+#.     svar = input()
+#.     if svar.strip().lower() == s["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {s['svar']}.")
+#. print(f"Du fikk {poeng} av {len(sporsmal)} poeng.")
+msgid "code_bits.f\"Du fikk {poeng} av {len(sporsmal)} poeng.\""
+msgstr "f\"Du fikk {poeng} av {len(sporsmal)} poeng.\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.terningvalg
 #. 
@@ -11796,6 +13566,58 @@ msgstr "f\"English: {word}\""
 #.             print(f"Error! {repr(actual)} != {repr(expected)}")
 msgid "code_bits.f\"Error! {repr(actual)} != {repr(expected)}\""
 msgstr "f\"Error! {repr(actual)} != {repr(expected)}\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+#. 
+#. oppgaver = [{'tekst': 'Hva er 7 * 8?', 'svar': 56}, {'tekst': 'Hva er 9 * 6?', 'svar': 54}]
+#. poeng = 0
+#. for o in oppgaver:
+#.     print(o["tekst"])
+#.     while True:
+#.         try:
+#.             svar = int(input())
+#.             break
+#.         except ValueError:
+#.             print("Skriv et helt tall.")
+#.     if svar == o["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {o['svar']}.")
+#. print(f"Du fikk {poeng} av {len(oppgaver)} poeng.")
+msgid "code_bits.f\"Feil. Svaret er {o['svar']}.\""
+msgstr "f\"Feil. Svaret er {o['svar']}.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+#. 
+#. sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges
+#. nasjonaldyr?', 'svar': 'elg'}]
+#. poeng = 0
+#. for s in sporsmal:
+#.     print(s["tekst"])
+#.     svar = input()
+#.     if svar.strip().lower() == s["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {s['svar']}.")
+#. print(f"Du fikk {poeng} av {len(sporsmal)} poeng.")
+msgid "code_bits.f\"Feil. Svaret er {s['svar']}.\""
+msgstr "f\"Feil. Svaret er {s['svar']}.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.forste_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#. 
+#.     def hils(self):
+#.         return f"Hei, jeg heter {self.navn}."
+#. 
+#. elev = Elev("Sara")
+#. print(elev.hils())
+msgid "code_bits.f\"Hei, jeg heter {self.navn}.\""
+msgstr "f\"Hei, jeg heter {self.navn}.\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
 #. 
@@ -11942,6 +13764,44 @@ msgstr "f\"There are {len(people)} people waiting, the first one's name is {peop
 msgid "code_bits.f\"Ugyldig: {tekst}\""
 msgstr "f\"Ugyldig: {tekst}\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+#. 
+#. tittel = 'Sofies verden'
+#. forfatter = 'Jostein Gaarder'
+#. sider = 520
+#. class Bok:
+#.     def __init__(self, tittel, forfatter, sider):
+#.         self.tittel = tittel
+#.         self.forfatter = forfatter
+#.         self.sider = sider
+#. 
+#. bok = Bok(tittel, forfatter, sider)
+#. print(f"{bok.tittel} av {bok.forfatter}, {bok.sider} sider")
+msgid "code_bits.f\"{bok.tittel} av {bok.forfatter}, {bok.sider} sider\""
+msgstr "f\"{bok.tittel} av {bok.forfatter}, {bok.sider} sider\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. for i, elev in enumerate(rangert):
+#.     print(f"{i + 1}. {elev.navn} {elev.poeng}")
+msgid "code_bits.f\"{i + 1}. {elev.navn} {elev.poeng}\""
+msgstr "f\"{i + 1}. {elev.navn} {elev.poeng}\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.nested_dictionaries
 #. 
 #. def print_words(words):
@@ -12024,6 +13884,21 @@ msgstr "f\"{name} went to {meal} with {friend}.\""
 #.         print(f"{nummer}. {elev}")
 msgid "code_bits.f\"{nummer}. {elev}\""
 msgstr "f\"{nummer}. {elev}\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.str_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#.     def __str__(self):
+#.         return f"{self.navn} ({self.poeng} poeng)"
+#. 
+#. elev = Elev("Maja", 14)
+#. print(elev)
+msgid "code_bits.f\"{self.navn} ({self.poeng} poeng)\""
+msgstr "f\"{self.navn} ({self.poeng} poeng)\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TheFullTicTacToeGame.steps.the_full_game
 #. 
@@ -13072,6 +14947,30 @@ msgstr "folge"
 msgid "code_bits.foo"
 msgstr "foo"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+#. 
+#. tittel = 'Sofies verden'
+#. forfatter = 'Jostein Gaarder'
+#. sider = 520
+#. class Bok:
+#.     def __init__(self, tittel, forfatter, sider):
+#.         self.tittel = tittel
+#.         self.forfatter = forfatter
+#.         self.sider = sider
+#. 
+#. bok = Bok(tittel, forfatter, sider)
+#. print(f"{bok.tittel} av {bok.forfatter}, {bok.sider} sider")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok.text
+#. 
+#.     tittel = "Sofies verden"
+#.     forfatter = "Jostein Gaarder"
+#.     sider = 520
+msgid "code_bits.forfatter"
+msgstr "forfatter"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.NestedListAssignment.steps.nested_assignment_input.text
 #. 
 #.     def format_board(board):
@@ -13633,6 +15532,23 @@ msgstr "game_board"
 msgid "code_bits.german"
 msgstr "german"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.metode_endrer
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#.     def gi_poeng(self, antall):
+#.         self.poeng = self.poeng + antall
+#. 
+#. elev = Elev("Ali")
+#. elev.gi_poeng(3)
+#. elev.gi_poeng(4)
+#. print(elev.poeng)
+msgid "code_bits.gi_poeng"
+msgstr "gi_poeng"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.gjennomsnitt
 #. 
 #. def gjennomsnitt(tall):
@@ -13894,6 +15810,44 @@ msgstr "hello"
 msgid "code_bits.hemmelig"
 msgstr "hemmelig"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. for i, elev in enumerate(rangert):
+#.     print(f"{i + 1}. {elev.navn} {elev.poeng}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.sortere_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0].navn)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
 #. 
 #. def hent_poeng(elev):
@@ -13922,6 +15876,20 @@ msgstr "hemmelig"
 #.     return navn_liste
 msgid "code_bits.hent_poeng"
 msgstr "hent_poeng"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.forste_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#. 
+#.     def hils(self):
+#.         return f"Hei, jeg heter {self.navn}."
+#. 
+#. elev = Elev("Sara")
+#. print(elev.hils())
+msgid "code_bits.hils"
+msgstr "hils"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UnderstandingProgramsWithSnoop.steps.print_first_character
 #. 
@@ -14035,6 +16003,37 @@ msgstr "indices"
 #.     print(antall, round(4 * inne / antall, 4))
 msgid "code_bits.inne"
 msgstr "inne"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+#. 
+#. innskudd = 500
+#. uttak = 200
+#. class Konto:
+#.     def __init__(self):
+#.         self.saldo = 0
+#. 
+#.     def sett_inn(self, belop):
+#.         self.saldo = self.saldo + belop
+#. 
+#.     def ta_ut(self, belop):
+#.         if belop > self.saldo:
+#.             print("Ikke nok penger.")
+#.         else:
+#.             self.saldo = self.saldo - belop
+#. 
+#. konto = Konto()
+#. konto.sett_inn(innskudd)
+#. konto.ta_ut(uttak)
+#. print(konto.saldo)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto.text
+#. 
+#.     innskudd = 100
+#.     uttak = 300
+msgid "code_bits.innskudd"
+msgstr "innskudd"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.FunctionsAndMethodsForLists.steps.negative_index_concatenation_exercise.text
 #. 
@@ -14649,6 +16648,43 @@ msgstr "kast_til_sekser"
 #.     print(key)
 msgid "code_bits.key"
 msgstr "key"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.forste_klasse
+#. 
+#. class Elev:
+#.     def __init__(self, navn, klasse):
+#.         self.navn = navn
+#.         self.klasse = klasse
+#. 
+#. elev = Elev("Nora", "1STA")
+#. print(elev.navn)
+#. print(elev.klasse)
+msgid "code_bits.klasse"
+msgstr "klasse"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+#. 
+#. innskudd = 500
+#. uttak = 200
+#. class Konto:
+#.     def __init__(self):
+#.         self.saldo = 0
+#. 
+#.     def sett_inn(self, belop):
+#.         self.saldo = self.saldo + belop
+#. 
+#.     def ta_ut(self, belop):
+#.         if belop > self.saldo:
+#.             print("Ikke nok penger.")
+#.         else:
+#.             self.saldo = self.saldo - belop
+#. 
+#. konto = Konto()
+#. konto.sett_inn(innskudd)
+#. konto.ta_ut(uttak)
+#. print(konto.saldo)
+msgid "code_bits.konto"
+msgstr "konto"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
 #. 
@@ -16622,6 +18658,45 @@ msgstr "naermest_maal"
 msgid "code_bits.name"
 msgstr "name"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.forste_klasse
+#. 
+#. class Elev:
+#.     def __init__(self, navn, klasse):
+#.         self.navn = navn
+#.         self.klasse = klasse
+#. 
+#. elev = Elev("Nora", "1STA")
+#. print(elev.navn)
+#. print(elev.klasse)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.glemt_self
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         navn = navn
+#. 
+#. elev = Elev("Ida")
+#. print(elev.navn)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.to_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#. nora = Elev("Nora")
+#. emil = Elev("Emil")
+#. nora.poeng = 5
+#. print(nora.navn, nora.poeng)
+#. print(emil.navn, emil.poeng)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.indeks_utenfor
 #. 
 #. navn = ["Ali", "Bo", "Cia"]
@@ -16634,6 +18709,138 @@ msgstr "name"
 #. navn = ["nora", "emil", "sara"]
 #. lengder = [len(n) for n in navn]
 #. print(lengder)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. beste = elever[0]
+#. for elev in elever:
+#.     if elev.poeng > beste.poeng:
+#.         beste = elev
+#. print(f"Best: {beste.navn} med {beste.poeng} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev.text
+#. 
+#.     navn = ["Nora", "Emil", "Sara"]
+#.     poeng = [18, 25, 12]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.liste_med_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. for elev in elever:
+#.     print(elev.navn, elev.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. for i, elev in enumerate(rangert):
+#.     print(f"{i + 1}. {elev.navn} {elev.poeng}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste.text
+#. 
+#.     navn = ["Nora", "Emil", "Sara"]
+#.     poeng = [18, 25, 12]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.sortere_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0].navn)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.forste_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#. 
+#.     def hils(self):
+#.         return f"Hei, jeg heter {self.navn}."
+#. 
+#. elev = Elev("Sara")
+#. print(elev.hils())
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.metode_endrer
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#.     def gi_poeng(self, antall):
+#.         self.poeng = self.poeng + antall
+#. 
+#. elev = Elev("Ali")
+#. elev.gi_poeng(3)
+#. elev.gi_poeng(4)
+#. print(elev.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.str_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#.     def __str__(self):
+#.         return f"{self.navn} ({self.poeng} poeng)"
+#. 
+#. elev = Elev("Maja", 14)
+#. print(elev)
 #. 
 #. ------
 #. 
@@ -16911,6 +19118,21 @@ msgstr "new_sentence"
 #.     some_list[index] = new_value
 msgid "code_bits.new_value"
 msgstr "new_value"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.to_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#. nora = Elev("Nora")
+#. emil = Elev("Emil")
+#. nora.poeng = 5
+#. print(nora.navn, nora.poeng)
+#. print(emil.navn, emil.poeng)
+msgid "code_bits.nora"
+msgstr "nora"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingLists.steps.strings_sum_bonus
 #. 
@@ -17415,6 +19637,36 @@ msgstr "nummer"
 #. print(2 in nums)
 msgid "code_bits.nums"
 msgstr "nums"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+#. 
+#. oppgaver = [{'tekst': 'Hva er 7 * 8?', 'svar': 56}, {'tekst': 'Hva er 9 * 6?', 'svar': 54}]
+#. poeng = 0
+#. for o in oppgaver:
+#.     print(o["tekst"])
+#.     while True:
+#.         try:
+#.             svar = int(input())
+#.             break
+#.         except ValueError:
+#.             print("Skriv et helt tall.")
+#.     if svar == o["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {o['svar']}.")
+#. print(f"Du fikk {poeng} av {len(oppgaver)} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz.text
+#. 
+#.     oppgaver = [
+#.         {"tekst": "Hva er 7 * 8?", "svar": 56},
+#.         {"tekst": "Hva er 9 * 6?", "svar": 54},
+#.     ]
+msgid "code_bits.oppgaver"
+msgstr "oppgaver"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingElif.steps.dna_example
 #. 
@@ -18668,6 +20920,145 @@ msgstr "players"
 #. poeng = [4, 7, 1]
 #. antall = 0
 #. print(sum(poeng) / antall)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. beste = elever[0]
+#. for elev in elever:
+#.     if elev.poeng > beste.poeng:
+#.         beste = elev
+#. print(f"Best: {beste.navn} med {beste.poeng} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev.text
+#. 
+#.     navn = ["Nora", "Emil", "Sara"]
+#.     poeng = [18, 25, 12]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.liste_med_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. for elev in elever:
+#.     print(elev.navn, elev.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. for i, elev in enumerate(rangert):
+#.     print(f"{i + 1}. {elev.navn} {elev.poeng}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste.text
+#. 
+#.     navn = ["Nora", "Emil", "Sara"]
+#.     poeng = [18, 25, 12]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.sortere_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0].navn)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.str_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#.     def __str__(self):
+#.         return f"{self.navn} ({self.poeng} poeng)"
+#. 
+#. elev = Elev("Maja", 14)
+#. print(elev)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+#. 
+#. oppgaver = [{'tekst': 'Hva er 7 * 8?', 'svar': 56}, {'tekst': 'Hva er 9 * 6?', 'svar': 54}]
+#. poeng = 0
+#. for o in oppgaver:
+#.     print(o["tekst"])
+#.     while True:
+#.         try:
+#.             svar = int(input())
+#.             break
+#.         except ValueError:
+#.             print("Skriv et helt tall.")
+#.     if svar == o["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {o['svar']}.")
+#. print(f"Du fikk {poeng} av {len(oppgaver)} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+#. 
+#. sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges
+#. nasjonaldyr?', 'svar': 'elg'}]
+#. poeng = 0
+#. for s in sporsmal:
+#.     print(s["tekst"])
+#.     svar = input()
+#.     if svar.strip().lower() == s["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {s['svar']}.")
+#. print(f"Du fikk {poeng} av {len(sporsmal)} poeng.")
 #. 
 #. ------
 #. 
@@ -20077,6 +22468,44 @@ msgstr "randint"
 msgid "code_bits.random"
 msgstr "random"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. for i, elev in enumerate(rangert):
+#.     print(f"{i + 1}. {elev.navn} {elev.poeng}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.sortere_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0].navn)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
 #. 
 #. def hent_poeng(elev):
@@ -21280,6 +23709,203 @@ msgstr "say_hello"
 msgid "code_bits.seksere"
 msgstr "seksere"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+#. 
+#. tittel = 'Sofies verden'
+#. forfatter = 'Jostein Gaarder'
+#. sider = 520
+#. class Bok:
+#.     def __init__(self, tittel, forfatter, sider):
+#.         self.tittel = tittel
+#.         self.forfatter = forfatter
+#.         self.sider = sider
+#. 
+#. bok = Bok(tittel, forfatter, sider)
+#. print(f"{bok.tittel} av {bok.forfatter}, {bok.sider} sider")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.forste_klasse
+#. 
+#. class Elev:
+#.     def __init__(self, navn, klasse):
+#.         self.navn = navn
+#.         self.klasse = klasse
+#. 
+#. elev = Elev("Nora", "1STA")
+#. print(elev.navn)
+#. print(elev.klasse)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.glemt_self
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         navn = navn
+#. 
+#. elev = Elev("Ida")
+#. print(elev.navn)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.to_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#. nora = Elev("Nora")
+#. emil = Elev("Emil")
+#. nora.poeng = 5
+#. print(nora.navn, nora.poeng)
+#. print(emil.navn, emil.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. beste = elever[0]
+#. for elev in elever:
+#.     if elev.poeng > beste.poeng:
+#.         beste = elev
+#. print(f"Best: {beste.navn} med {beste.poeng} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.liste_med_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. for elev in elever:
+#.     print(elev.navn, elev.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+#. 
+#. navn = ['Nora', 'Emil', 'Sara']
+#. poeng = [18, 25, 12]
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = []
+#. for n, p in zip(navn, poeng):
+#.     elever.append(Elev(n, p))
+#. 
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. for i, elev in enumerate(rangert):
+#.     print(f"{i + 1}. {elev.navn} {elev.poeng}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.sortere_objekter
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#. def hent_poeng(elev):
+#.     return elev.poeng
+#. 
+#. elever = [Elev("Nora", 18), Elev("Emil", 25), Elev("Sara", 12)]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0].navn)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.forste_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#. 
+#.     def hils(self):
+#.         return f"Hei, jeg heter {self.navn}."
+#. 
+#. elev = Elev("Sara")
+#. print(elev.hils())
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+#. 
+#. innskudd = 500
+#. uttak = 200
+#. class Konto:
+#.     def __init__(self):
+#.         self.saldo = 0
+#. 
+#.     def sett_inn(self, belop):
+#.         self.saldo = self.saldo + belop
+#. 
+#.     def ta_ut(self, belop):
+#.         if belop > self.saldo:
+#.             print("Ikke nok penger.")
+#.         else:
+#.             self.saldo = self.saldo - belop
+#. 
+#. konto = Konto()
+#. konto.sett_inn(innskudd)
+#. konto.ta_ut(uttak)
+#. print(konto.saldo)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.metode_endrer
+#. 
+#. class Elev:
+#.     def __init__(self, navn):
+#.         self.navn = navn
+#.         self.poeng = 0
+#. 
+#.     def gi_poeng(self, antall):
+#.         self.poeng = self.poeng + antall
+#. 
+#. elev = Elev("Ali")
+#. elev.gi_poeng(3)
+#. elev.gi_poeng(4)
+#. print(elev.poeng)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.str_metode
+#. 
+#. class Elev:
+#.     def __init__(self, navn, poeng):
+#.         self.navn = navn
+#.         self.poeng = poeng
+#. 
+#.     def __str__(self):
+#.         return f"{self.navn} ({self.poeng} poeng)"
+#. 
+#. elev = Elev("Maja", 14)
+#. print(elev)
+msgid "code_bits.self"
+msgstr "self"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningCompoundStatements.steps.final_text.text
 #. 
 #.     sentence = 'Hello World'
@@ -21568,6 +24194,30 @@ msgstr "separator"
 msgid "code_bits.setning"
 msgstr "setning"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+#. 
+#. innskudd = 500
+#. uttak = 200
+#. class Konto:
+#.     def __init__(self):
+#.         self.saldo = 0
+#. 
+#.     def sett_inn(self, belop):
+#.         self.saldo = self.saldo + belop
+#. 
+#.     def ta_ut(self, belop):
+#.         if belop > self.saldo:
+#.             print("Ikke nok penger.")
+#.         else:
+#.             self.saldo = self.saldo - belop
+#. 
+#. konto = Konto()
+#. konto.sett_inn(innskudd)
+#. konto.ta_ut(uttak)
+#. print(konto.saldo)
+msgid "code_bits.sett_inn"
+msgstr "sett_inn"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.sidelengde_i_kvadrat
 #. 
 #. import math
@@ -21576,6 +24226,30 @@ msgstr "setning"
 #.     return round(math.sqrt(areal), 2)
 msgid "code_bits.sidelengde"
 msgstr "sidelengde"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+#. 
+#. tittel = 'Sofies verden'
+#. forfatter = 'Jostein Gaarder'
+#. sider = 520
+#. class Bok:
+#.     def __init__(self, tittel, forfatter, sider):
+#.         self.tittel = tittel
+#.         self.forfatter = forfatter
+#.         self.sider = sider
+#. 
+#. bok = Bok(tittel, forfatter, sider)
+#. print(f"{bok.tittel} av {bok.forfatter}, {bok.sider} sider")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok.text
+#. 
+#.     tittel = "Sofies verden"
+#.     forfatter = "Jostein Gaarder"
+#.     sider = 520
+msgid "code_bits.sider"
+msgstr "sider"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
 #. 
@@ -22116,6 +24790,55 @@ msgstr "sortert"
 #. print(line)
 msgid "code_bits.spaces"
 msgstr "spaces"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.ett_sporsmal
+#. 
+#. sporsmal = {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"}
+#. print(sporsmal["tekst"])
+#. svar = input()
+#. if svar.strip().lower() == sporsmal["svar"]:
+#.     print("Riktig!")
+#. else:
+#.     print("Feil.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+#. 
+#. sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges
+#. nasjonaldyr?', 'svar': 'elg'}]
+#. poeng = 0
+#. for s in sporsmal:
+#.     print(s["tekst"])
+#.     svar = input()
+#.     if svar.strip().lower() == s["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {s['svar']}.")
+#. print(f"Du fikk {poeng} av {len(sporsmal)} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz.text
+#. 
+#.     sporsmal = [
+#.         {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"},
+#.         {"tekst": "Hvilket dyr er Norges nasjonaldyr?", "svar": "elg"},
+#.     ]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.sporsmal_i_liste
+#. 
+#. sporsmal = [
+#.     {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"},
+#.     {"tekst": "Hvilken planet er nærmest sola?", "svar": "merkur"},
+#. ]
+#. for s in sporsmal:
+#.     print(s["tekst"])
+msgid "code_bits.sporsmal"
+msgstr "sporsmal"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.AImportereEnModul.steps.fra_modul_import
 #. 
@@ -23178,6 +25901,56 @@ msgstr "surround"
 #. 
 #. ------
 #. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.ett_sporsmal
+#. 
+#. sporsmal = {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"}
+#. print(sporsmal["tekst"])
+#. svar = input()
+#. if svar.strip().lower() == sporsmal["svar"]:
+#.     print("Riktig!")
+#. else:
+#.     print("Feil.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+#. 
+#. oppgaver = [{'tekst': 'Hva er 7 * 8?', 'svar': 56}, {'tekst': 'Hva er 9 * 6?', 'svar': 54}]
+#. poeng = 0
+#. for o in oppgaver:
+#.     print(o["tekst"])
+#.     while True:
+#.         try:
+#.             svar = int(input())
+#.             break
+#.         except ValueError:
+#.             print("Skriv et helt tall.")
+#.     if svar == o["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {o['svar']}.")
+#. print(f"Du fikk {poeng} av {len(oppgaver)} poeng.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+#. 
+#. sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges
+#. nasjonaldyr?', 'svar': 'elg'}]
+#. poeng = 0
+#. for s in sporsmal:
+#.     print(s["tekst"])
+#.     svar = input()
+#.     if svar.strip().lower() == s["svar"]:
+#.         print("Riktig!")
+#.         poeng = poeng + 1
+#.     else:
+#.         print(f"Feil. Svaret er {s['svar']}.")
+#. print(f"Du fikk {poeng} av {len(sporsmal)} poeng.")
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.ja_eller_nei
 #. 
 #. svar = input().strip().lower()
@@ -23272,6 +26045,30 @@ msgstr "svar"
 #.     )
 msgid "code_bits.swap_keys_values"
 msgstr "swap_keys_values"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+#. 
+#. innskudd = 500
+#. uttak = 200
+#. class Konto:
+#.     def __init__(self):
+#.         self.saldo = 0
+#. 
+#.     def sett_inn(self, belop):
+#.         self.saldo = self.saldo + belop
+#. 
+#.     def ta_ut(self, belop):
+#.         if belop > self.saldo:
+#.             print("Ikke nok penger.")
+#.         else:
+#.             self.saldo = self.saldo - belop
+#. 
+#. konto = Konto()
+#. konto.sett_inn(innskudd)
+#. konto.ta_ut(uttak)
+#. print(konto.saldo)
+msgid "code_bits.ta_ut"
+msgstr "ta_ut"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.continue_eksempel
 #. 
@@ -24242,6 +27039,30 @@ msgstr "thing_to_find"
 msgid "code_bits.things"
 msgstr "things"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+#. 
+#. tittel = 'Sofies verden'
+#. forfatter = 'Jostein Gaarder'
+#. sider = 520
+#. class Bok:
+#.     def __init__(self, tittel, forfatter, sider):
+#.         self.tittel = tittel
+#.         self.forfatter = forfatter
+#.         self.sider = sider
+#. 
+#. bok = Bok(tittel, forfatter, sider)
+#. print(f"{bok.tittel} av {bok.forfatter}, {bok.sider} sider")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok.text
+#. 
+#.     tittel = "Sofies verden"
+#.     forfatter = "Jostein Gaarder"
+#.     sider = 520
+msgid "code_bits.tittel"
+msgstr "tittel"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.index_exercise
 #. 
 #. things = ['on', 'the', 'way', 'to', 'the', 'store']
@@ -24641,6 +27462,37 @@ msgstr "unike_ord"
 #. print(new_sentence)
 msgid "code_bits.upper"
 msgstr "upper"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+#. 
+#. innskudd = 500
+#. uttak = 200
+#. class Konto:
+#.     def __init__(self):
+#.         self.saldo = 0
+#. 
+#.     def sett_inn(self, belop):
+#.         self.saldo = self.saldo + belop
+#. 
+#.     def ta_ut(self, belop):
+#.         if belop > self.saldo:
+#.             print("Ikke nok penger.")
+#.         else:
+#.             self.saldo = self.saldo - belop
+#. 
+#. konto = Konto()
+#. konto.sett_inn(innskudd)
+#. konto.ta_ut(uttak)
+#. print(konto.saldo)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto.text
+#. 
+#.     innskudd = 100
+#.     uttak = 300
+msgid "code_bits.uttak"
+msgstr "uttak"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.forste_listeforstaaelse.text
 #. 
@@ -35669,6 +38521,179 @@ msgstr ""
 msgid "pages.IntroduksjonTilWhileLokker.title"
 msgstr "Introduksjon til `while`-løkker"
 
+#. https://futurecoder.io/course/#KlasserOgObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+msgid "pages.KlasserOgObjekter.steps.bok.hints.0.text"
+msgstr "Start klassen med `class Bok:`."
+
+#. https://futurecoder.io/course/#KlasserOgObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+msgid "pages.KlasserOgObjekter.steps.bok.hints.1.text"
+msgstr "Inni klassen skriver du `def __init__(self, tittel, forfatter, sider):`."
+
+#. https://futurecoder.io/course/#KlasserOgObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+msgid "pages.KlasserOgObjekter.steps.bok.hints.2.text"
+msgstr "Lagre hver verdi i objektet, for eksempel `self.tittel = tittel`."
+
+#. https://futurecoder.io/course/#KlasserOgObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+msgid "pages.KlasserOgObjekter.steps.bok.hints.3.text"
+msgstr "Etter klassen lager du objektet med `bok = Bok(tittel, forfatter, sider)`."
+
+#. https://futurecoder.io/course/#KlasserOgObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+msgid "pages.KlasserOgObjekter.steps.bok.hints.4.text"
+msgstr "Skriv ut med en f-streng som bruker `bok.tittel`, `bok.forfatter` og `bok.sider`."
+
+#. https://futurecoder.io/course/#KlasserOgObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.bok
+msgid "pages.KlasserOgObjekter.steps.bok.messages.uten_klasse.text"
+msgstr ""
+"Utskriften er riktig, men målet er å øve på klasser. Lag en klasse `Bok`, lag et objekt fra den, og skriv ut "
+"attributtene til objektet."
+
+#. https://futurecoder.io/course/#KlasserOgObjekter
+#. 
+#.     # __code0__:
+#.     tittel = "Sofies verden"
+#.     forfatter = "Jostein Gaarder"
+#.     sider = 520
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Jostein+Gaarder%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Sofies+verden%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.forfatter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.sider
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.tittel
+msgid "pages.KlasserOgObjekter.steps.bok.text"
+msgstr ""
+"`AttributeError` betyr at objektet ikke har attributtet du ber om. Uten `self.` blir `navn = navn` bare en vanlig variabel inne i `__init__`, og den forsvinner når funksjonen er ferdig.\n"
+"\n"
+"Nå skal du lage en klasse selv. Skriv en klasse `Bok` der `__init__` tar imot `tittel`, `forfatter` og `sider` og lagrer dem som attributter med de samme navnene.\n"
+"\n"
+"Lag deretter et objekt `bok` fra klassen, og skriv ut en linje med verdiene fra attributtene til objektet. For eksempel skal\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"gi:\n"
+"\n"
+"    Sofies verden av Jostein Gaarder, 520 sider\n"
+"\n"
+"Programmet skal starte med `tittel`, `forfatter` og `sider`. Definer klassen på linjene under."
+
+#. https://futurecoder.io/course/#KlasserOgObjekter
+msgid "pages.KlasserOgObjekter.steps.final_text.text"
+msgstr ""
+"Bra! Du har laget din første klasse og ditt første objekt.\n"
+"\n"
+"En klasse samler verdier som hører sammen, omtrent som en ordbok. Forskjellen er at en klasse også kan ha egne *funksjoner*. Det ser vi på neste side."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.forste_klasse
+msgid "pages.KlasserOgObjekter.steps.forste_klasse.output_prediction_choices.0"
+msgstr ""
+"Nora\n"
+"1STA"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.forste_klasse
+msgid "pages.KlasserOgObjekter.steps.forste_klasse.output_prediction_choices.1"
+msgstr ""
+"navn\n"
+"klasse"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.forste_klasse
+msgid "pages.KlasserOgObjekter.steps.forste_klasse.output_prediction_choices.2"
+msgstr ""
+"Elev\n"
+"Nora"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.forste_klasse
+msgid "pages.KlasserOgObjekter.steps.forste_klasse.output_prediction_choices.3"
+msgstr ""
+"self.navn\n"
+"self.klasse"
+
+#. https://futurecoder.io/course/#KlasserOgObjekter
+msgid "pages.KlasserOgObjekter.steps.forste_klasse.text"
+msgstr ""
+"Til nå har du brukt typer som Python har fra før: tall, tekst, lister og ordbøker. Med en *klasse* kan du lage din egen type.\n"
+"\n"
+"En klasse er en oppskrift. Fra oppskriften kan du lage så mange *objekter* du vil. Her er en klasse `Elev`, og et objekt laget fra den:\n"
+"\n"
+"__program_indented__\n"
+"\n"
+"Når du skriver `Elev(\"Nora\", \"1STA\")`, kjører Python funksjonen `__init__` i klassen. Den setter opp det nye objektet. `self` er selve objektet, og `self.navn = navn` lagrer navnet *i* objektet. Verdier som er lagret slik, kalles *attributter*.\n"
+"\n"
+"Hva skriver programmet ut?"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.glemt_self
+msgid "pages.KlasserOgObjekter.steps.glemt_self.output_prediction_choices.0"
+msgstr "Ida"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.glemt_self
+msgid "pages.KlasserOgObjekter.steps.glemt_self.output_prediction_choices.1"
+msgstr "navn"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.glemt_self
+msgid "pages.KlasserOgObjekter.steps.glemt_self.output_prediction_choices.2"
+msgstr "None"
+
+#. https://futurecoder.io/course/#KlasserOgObjekter
+msgid "pages.KlasserOgObjekter.steps.glemt_self.text"
+msgstr ""
+"Legg merke til at `__init__` kan lage attributter som ikke kommer fra argumentene, slik som `self.poeng = 0`.\n"
+"\n"
+"Den vanligste feilen med klasser er å glemme `self.` foran attributtet. Hva skjer da?\n"
+"\n"
+"__program_indented__"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.to_objekter
+msgid "pages.KlasserOgObjekter.steps.to_objekter.output_prediction_choices.0"
+msgstr ""
+"Nora 5\n"
+"Emil 0"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.to_objekter
+msgid "pages.KlasserOgObjekter.steps.to_objekter.output_prediction_choices.1"
+msgstr ""
+"Nora 5\n"
+"Emil 5"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.to_objekter
+msgid "pages.KlasserOgObjekter.steps.to_objekter.output_prediction_choices.2"
+msgstr ""
+"Nora 0\n"
+"Emil 0"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.KlasserOgObjekter.steps.to_objekter
+msgid "pages.KlasserOgObjekter.steps.to_objekter.output_prediction_choices.3"
+msgstr ""
+"Nora 0\n"
+"Emil 5"
+
+#. https://futurecoder.io/course/#KlasserOgObjekter
+msgid "pages.KlasserOgObjekter.steps.to_objekter.text"
+msgstr ""
+"Du henter ut et attributt med punktum: `elev.navn`. Du kan også endre et attributt på samme måte.\n"
+"\n"
+"Hvert objekt har sine egne attributter. Her lager vi to elever fra samme klasse og endrer poengene til den ene. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#KlasserOgObjekter
+msgid "pages.KlasserOgObjekter.title"
+msgstr "Klasser og objekter"
+
 #. https://futurecoder.io/course/#LeseFeilmeldinger
 msgid "pages.LeseFeilmeldinger.steps.del_paa_null.text"
 msgstr ""
@@ -36872,6 +39897,232 @@ msgstr ""
 msgid "pages.MakingTheBoard.title"
 msgstr "Making the Board"
 
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+msgid "pages.MangeObjekter.steps.beste_elev.hints.0.text"
+msgstr "Lag klassen `Elev` med `__init__(self, navn, poeng)`, som på forrige steg."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+msgid "pages.MangeObjekter.steps.beste_elev.hints.1.text"
+msgstr "Lag en tom liste `elever = []`."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+msgid "pages.MangeObjekter.steps.beste_elev.hints.2.text"
+msgstr "Gå gjennom begge listene samtidig med `for n, p in zip(navn, poeng):`, og legg til `Elev(n, p)` i listen."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+msgid "pages.MangeObjekter.steps.beste_elev.hints.3.text"
+msgstr "Sett `beste = elever[0]` før en ny løkke over `elever`."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+msgid "pages.MangeObjekter.steps.beste_elev.hints.4.text"
+msgstr "Hvis en elev har flere poeng enn `beste`, setter du `beste` til den eleven."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+msgid "pages.MangeObjekter.steps.beste_elev.hints.5.text"
+msgstr "Skriv til slutt ut `Best: ... med ... poeng.` med attributtene til `beste`."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+msgid "pages.MangeObjekter.steps.beste_elev.messages.finner_svakeste.text"
+msgstr ""
+"Programmet finner eleven med *færrest* poeng. Sjekk sammenligningen: `beste` skal byttes ut når eleven har *flere* "
+"poeng."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.beste_elev
+msgid "pages.MangeObjekter.steps.beste_elev.messages.uten_klasse.text"
+msgstr ""
+"Utskriften er riktig, men målet er å øve på klasser. Lag en klasse `Elev`, lag ett objekt for hver elev, og finn den "
+"beste blant objektene."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#.     # __code0__:
+#.     navn = ["Nora", "Emil", "Sara"]
+#.     poeng = [18, 25, 12]
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Emil%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Nora%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Sara%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.navn
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.poeng
+msgid "pages.MangeObjekter.steps.beste_elev.text"
+msgstr ""
+"Skriv et program som lager ett `Elev`-objekt for hver elev og finner eleven med flest poeng. Du får to lister like lange, `navn` og `poeng`. Elev nummer `i` har navnet `navn[i]` og poengsummen `poeng[i]`. Ingen elever har like mange poeng.\n"
+"\n"
+"Klassen `Elev` skal ha attributtene `navn` og `poeng`. For eksempel skal\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"gi:\n"
+"\n"
+"    Best: Emil med 25 poeng.\n"
+"\n"
+"Programmet skal starte med `navn` og `poeng`. Definer klassen på linjene under."
+
+#. https://futurecoder.io/course/#MangeObjekter
+msgid "pages.MangeObjekter.steps.final_text.text"
+msgstr ""
+"Bra jobbet! Når hver ting i programmet er et objekt, holder du sammen på det som hører sammen. Navn og poeng kan aldri havne i utakt, slik de kan i to separate lister.\n"
+"\n"
+"På den siste siden setter du sammen det du har lært i hele den viderekommende delen til et quizspill."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.liste_med_objekter
+msgid "pages.MangeObjekter.steps.liste_med_objekter.output_prediction_choices.0"
+msgstr ""
+"Nora 18\n"
+"Emil 25\n"
+"Sara 12"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.liste_med_objekter
+msgid "pages.MangeObjekter.steps.liste_med_objekter.output_prediction_choices.1"
+msgstr ""
+"Nora\n"
+"Emil\n"
+"Sara"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.liste_med_objekter
+msgid "pages.MangeObjekter.steps.liste_med_objekter.output_prediction_choices.3"
+msgstr ""
+"Emil 25\n"
+"Nora 18\n"
+"Sara 12"
+
+#. https://futurecoder.io/course/#MangeObjekter
+msgid "pages.MangeObjekter.steps.liste_med_objekter.text"
+msgstr ""
+"Objekter kan ligge i lister, akkurat som tall og tekst. Med en `for`-løkke går du gjennom dem én etter én. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+msgid "pages.MangeObjekter.steps.resultatliste.hints.0.text"
+msgstr "Lag klassen og listen med objekter slik som i forrige oppgave."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+msgid "pages.MangeObjekter.steps.resultatliste.hints.1.text"
+msgstr "Lag en hjelpefunksjon `hent_poeng(elev)` som returnerer `elev.poeng`."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+msgid "pages.MangeObjekter.steps.resultatliste.hints.2.text"
+msgstr "Sorter med `rangert = sorted(elever, key=hent_poeng, reverse=True)`."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+msgid "pages.MangeObjekter.steps.resultatliste.hints.3.text"
+msgstr "Gå gjennom `rangert` med `for i, elev in enumerate(rangert):`."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+msgid "pages.MangeObjekter.steps.resultatliste.hints.4.text"
+msgstr "Plassen er `i + 1`, fordi `enumerate` begynner å telle på `0`."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+msgid "pages.MangeObjekter.steps.resultatliste.hints.5.text"
+msgstr "Skriv ut `f\"{i + 1}. {elev.navn} {elev.poeng}\"`."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+msgid "pages.MangeObjekter.steps.resultatliste.messages.plass_fra_null.text"
+msgstr "Plassene starter på `0`. `enumerate` begynner å telle på `0`, så du må skrive ut `i + 1`."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+msgid "pages.MangeObjekter.steps.resultatliste.messages.stigende.text"
+msgstr "Listen starter med den som har færrest poeng. Legg til `reverse=True` i `sorted(...)`."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.resultatliste
+msgid "pages.MangeObjekter.steps.resultatliste.messages.uten_klasse.text"
+msgstr ""
+"Utskriften er riktig, men målet er å øve på klasser. Lag en klasse `Elev`, lag ett objekt for hver elev, og sorter "
+"objektene."
+
+#. https://futurecoder.io/course/#MangeObjekter
+#. 
+#.     # __code0__:
+#.     navn = ["Nora", "Emil", "Sara"]
+#.     poeng = [18, 25, 12]
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Emil%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Nora%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Sara%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.navn
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.poeng
+msgid "pages.MangeObjekter.steps.resultatliste.text"
+msgstr ""
+"Skriv et program som lager `Elev`-objekter fra `navn` og `poeng` slik som i forrige oppgave, og skriver ut en resultatliste sortert fra flest til færrest poeng. Hver linje skal ha plassen, navnet og poengene. Ingen elever har like mange poeng. For eksempel skal\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"gi:\n"
+"\n"
+"    1. Emil 25\n"
+"    2. Nora 18\n"
+"    3. Sara 12\n"
+"\n"
+"Programmet skal starte med `navn` og `poeng`. Definer klassen på linjene under."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.sortere_objekter
+msgid "pages.MangeObjekter.steps.sortere_objekter.output_prediction_choices.0"
+msgstr "Emil"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.sortere_objekter
+msgid "pages.MangeObjekter.steps.sortere_objekter.output_prediction_choices.1"
+msgstr "Nora"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MangeObjekter.steps.sortere_objekter
+msgid "pages.MangeObjekter.steps.sortere_objekter.output_prediction_choices.2"
+msgstr "Sara"
+
+#. https://futurecoder.io/course/#MangeObjekter
+msgid "pages.MangeObjekter.steps.sortere_objekter.text"
+msgstr ""
+"I kapittel 17 sorterte du med `sorted(..., key=...)`. Det virker like godt med objekter. Hjelpefunksjonen returnerer attributtet du vil sortere etter. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#MangeObjekter
+msgid "pages.MangeObjekter.title"
+msgstr "Mange objekter i en liste"
+
 #. https://futurecoder.io/course/#MatematikkMedMath
 msgid "pages.MatematikkMedMath.steps.final_text.text"
 msgstr ""
@@ -37320,6 +40571,169 @@ msgstr ""
 #. https://futurecoder.io/course/#MengderOgDuplikater
 msgid "pages.MengderOgDuplikater.title"
 msgstr "Mengder og duplikater"
+
+#. https://futurecoder.io/course/#Metoder
+msgid "pages.Metoder.steps.final_text.text"
+msgstr ""
+"Flott! Nå kan du lage klasser med både attributter og metoder.\n"
+"\n"
+"Navn med to understreker foran og bak, som `__init__` og `__str__`, har en spesiell betydning i Python. Du skriver dem selv, men det er Python som kaller dem.\n"
+"\n"
+"På neste side lager vi mange objekter og samler dem i en liste."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.forste_metode
+msgid "pages.Metoder.steps.forste_metode.output_prediction_choices.0"
+msgstr "Hei, jeg heter Sara."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.forste_metode
+msgid "pages.Metoder.steps.forste_metode.output_prediction_choices.1"
+msgstr "Hei, jeg heter navn."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.forste_metode
+msgid "pages.Metoder.steps.forste_metode.output_prediction_choices.2"
+msgstr "Hei, jeg heter self.navn."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.forste_metode
+msgid "pages.Metoder.steps.forste_metode.output_prediction_choices.3"
+msgstr "Hei, jeg heter Elev."
+
+#. https://futurecoder.io/course/#Metoder
+msgid "pages.Metoder.steps.forste_metode.text"
+msgstr ""
+"En funksjon som står inni en klasse, kalles en *metode*. Du har brukt mange metoder før, for eksempel `tekst.upper()` og `liste.append(...)`. Nå skal du lage dine egne.\n"
+"\n"
+"En metode har alltid `self` som første parameter. Gjennom `self` kommer metoden til attributtene til objektet. Du kaller metoden med punktum, og da gir Python objektet til `self` av seg selv.\n"
+"\n"
+"Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#Metoder
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+msgid "pages.Metoder.steps.konto.hints.0.text"
+msgstr "Start med `class Konto:` og `def __init__(self):`, der du setter `self.saldo = 0`."
+
+#. https://futurecoder.io/course/#Metoder
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+msgid "pages.Metoder.steps.konto.hints.1.text"
+msgstr "I `sett_inn` skriver du `self.saldo = self.saldo + belop`."
+
+#. https://futurecoder.io/course/#Metoder
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+msgid "pages.Metoder.steps.konto.hints.2.text"
+msgstr "I `ta_ut` sjekker du først `if belop > self.saldo:`."
+
+#. https://futurecoder.io/course/#Metoder
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+msgid "pages.Metoder.steps.konto.hints.3.text"
+msgstr "Hvis det er sant, skriver du ut `Ikke nok penger.`. Ellers trekker du fra beløpet."
+
+#. https://futurecoder.io/course/#Metoder
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+msgid "pages.Metoder.steps.konto.hints.4.text"
+msgstr "Etter klassen lager du kontoen med `konto = Konto()`."
+
+#. https://futurecoder.io/course/#Metoder
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+msgid "pages.Metoder.steps.konto.hints.5.text"
+msgstr "Kall `konto.sett_inn(innskudd)` og `konto.ta_ut(uttak)`, og skriv ut `konto.saldo`."
+
+#. https://futurecoder.io/course/#Metoder
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+msgid "pages.Metoder.steps.konto.messages.ingen_sjekk.text"
+msgstr "Saldoen kan bli negativ. Sjekk om `belop` er større enn `self.saldo` før du trekker fra."
+
+#. https://futurecoder.io/course/#Metoder
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+msgid "pages.Metoder.steps.konto.messages.storre_eller_lik.text"
+msgstr ""
+"Det skal gå an å ta ut hele saldoen. Bare når `belop` er *større enn* saldoen, er det ikke nok penger. Bruk `>` i "
+"stedet for `>=`."
+
+#. https://futurecoder.io/course/#Metoder
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.konto
+msgid "pages.Metoder.steps.konto.messages.uten_klasse.text"
+msgstr ""
+"Utskriften er riktig, men målet er å øve på klasser. Lag en klasse `Konto` med metodene `sett_inn` og `ta_ut`, og bruk"
+" dem."
+
+#. https://futurecoder.io/course/#Metoder
+#. 
+#.     # __code0__:
+#.     innskudd = 100
+#.     uttak = 300
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.innskudd
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.uttak
+msgid "pages.Metoder.steps.konto.text"
+msgstr ""
+"Objektet husker poengene mellom hvert kall. Det er nettopp det som gjør klasser nyttige.\n"
+"\n"
+"Skriv en klasse `Konto` for en bankkonto:\n"
+"\n"
+"- `__init__` tar bare imot `self` og setter `self.saldo = 0`.\n"
+"- Metoden `sett_inn(self, belop)` legger `belop` til saldoen.\n"
+"- Metoden `ta_ut(self, belop)` trekker `belop` fra saldoen. Men hvis `belop` er større enn saldoen, skal metoden i stedet skrive ut `Ikke nok penger.` og la saldoen være som den er.\n"
+"\n"
+"Lag så en konto, sett inn `innskudd`, ta ut `uttak`, og skriv til slutt ut saldoen. For eksempel skal\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"gi:\n"
+"\n"
+"    Ikke nok penger.\n"
+"    100\n"
+"\n"
+"Programmet skal starte med `innskudd` og `uttak`. Definer klassen på linjene under."
+
+#. https://futurecoder.io/course/#Metoder
+msgid "pages.Metoder.steps.metode_endrer.text"
+msgstr ""
+"En metode kan også endre attributtene til objektet. Metoden `gi_poeng` under tar imot et tall i tillegg til `self`. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.str_metode
+msgid "pages.Metoder.steps.str_metode.output_prediction_choices.0"
+msgstr "Maja (14 poeng)"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.str_metode
+msgid "pages.Metoder.steps.str_metode.output_prediction_choices.1"
+msgstr "Maja 14"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.str_metode
+msgid "pages.Metoder.steps.str_metode.output_prediction_choices.2"
+msgstr "Elev"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Metoder.steps.str_metode
+msgid "pages.Metoder.steps.str_metode.output_prediction_choices.3"
+msgstr "{self.navn} ({self.poeng} poeng)"
+
+#. https://futurecoder.io/course/#Metoder
+msgid "pages.Metoder.steps.str_metode.text"
+msgstr ""
+"Hva skjer hvis du skriver ut et objekt direkte, med `print(elev)`? Da skriver Python ut noe som `<__main__.Elev object at 0x7f3a2c>`. Det sier hvilken klasse objektet kommer fra og hvor i minnet det ligger, men ikke så mye mer.\n"
+"\n"
+"Du kan bestemme selv hvordan objektet skal se ut som tekst. Lag en metode med det spesielle navnet `__str__` som returnerer en streng. Den bruker `print` automatisk.\n"
+"\n"
+"Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#Metoder
+msgid "pages.Metoder.title"
+msgstr "Metoder"
 
 #. https://futurecoder.io/course/#ModifyingWhileIterating
 msgid "pages.ModifyingWhileIterating.steps.final_text.text"
@@ -39283,6 +42697,259 @@ msgstr ""
 #. https://futurecoder.io/course/#OtherComparisonOperators
 msgid "pages.OtherComparisonOperators.title"
 msgstr "Other Comparison Operators"
+
+#. https://futurecoder.io/course/#QuizProsjekt
+msgid "pages.QuizProsjekt.steps.ett_sporsmal.text"
+msgstr ""
+"Brukere skriver svar på mange måter: `Oslo`, `OSLO` eller ` oslo ` med mellomrom. I kapittel 15 lærte du å rydde i svaret med `strip` og `lower` før du sammenligner.\n"
+"\n"
+"Kjør programmet og svar ` Oslo` med et mellomrom foran:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#QuizProsjekt
+msgid "pages.QuizProsjekt.steps.final_text.text"
+msgstr ""
+"Gratulerer! Du har fullført kapittel 20 og hele kurset.\n"
+"\n"
+"I den viderekommende delen har du lært å\n"
+"\n"
+"- bruke `while`, `break`, `enumerate` og `zip`,\n"
+"- hente moduler som `random`, `math` og `statistics`,\n"
+"- lese inn og rydde i tekst og tall fra brukeren,\n"
+"- fange feil med `try` og `except`,\n"
+"- bruke tupler, mengder, sortering med `key` og listeforståelse,\n"
+"- løse matematikk og simulere tilfeldige forsøk,\n"
+"- lage egne klasser med attributter og metoder.\n"
+"\n"
+"Prøv å bygge videre på quizen. Du kan lage en klasse `Sporsmal` med en metode `sjekk(svar)`, blande rekkefølgen med `random.shuffle`, eller gi poeng etter hvor fort brukeren svarer. Det beste du kan gjøre nå, er å finne på et eget prosjekt og bygge det."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+msgid "pages.QuizProsjekt.steps.mattequiz.hints.0.text"
+msgstr "Bygg videre på quizen fra forrige oppgave."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+msgid "pages.QuizProsjekt.steps.mattequiz.hints.1.text"
+msgstr "Etter at du har skrevet ut oppgaveteksten, trenger du en `while True:`-løkke."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+msgid "pages.QuizProsjekt.steps.mattequiz.hints.2.text"
+msgstr "Inni løkken prøver du `svar = int(input())` i en `try`-blokk, og avslutter med `break` når det gikk bra."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+msgid "pages.QuizProsjekt.steps.mattequiz.hints.3.text"
+msgstr "Under `except ValueError:` skriver du ut `Skriv et helt tall.`."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+msgid "pages.QuizProsjekt.steps.mattequiz.hints.4.text"
+msgstr "Etter `while`-løkken sammenligner du `svar` med `o[\"svar\"]`. Begge er nå tall."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+msgid "pages.QuizProsjekt.steps.mattequiz.hints.5.text"
+msgstr "Husk poengtelleren og den siste utskriften etter `for`-løkken."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
+msgid "pages.QuizProsjekt.steps.mattequiz.messages.tekst_mot_tall.text"
+msgstr ""
+"Svaret fra `input()` er tekst, mens det riktige svaret er et tall. `\"56\" == 56` er `False`. Gjør svaret om til et "
+"tall med `int(...)` inne i en `try`-blokk."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#.     # __code0__:
+#.     oppgaver = [
+#.         {"tekst": "Hva er 7 * 8?", "svar": 56},
+#.         {"tekst": "Hva er 9 * 6?", "svar": 54},
+#.     ]
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Hva+er+7+%2A+8%3F%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Hva+er+9+%2A+6%3F%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22svar%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22tekst%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.oppgaver
+msgid "pages.QuizProsjekt.steps.mattequiz.text"
+msgstr ""
+"I en mattequiz er svarene tall. Da må programmet gjøre om svaret til et tall med `int`, og det må tåle at brukeren skriver noe som ikke er et tall. Du lærte hvordan i kapittel 16.\n"
+"\n"
+"Du får en liste `oppgaver`, der hvert `svar` er et heltall. For hver oppgave skal programmet\n"
+"\n"
+"- skrive ut teksten i oppgaven,\n"
+"- lese inn svar til brukeren skriver et helt tall, og skrive ut `Skriv et helt tall.` for hvert ugyldig svar,\n"
+"- skrive ut `Riktig!` eller `Feil. Svaret er <svar>.`\n"
+"\n"
+"Til slutt skal programmet skrive ut `Du fikk <poeng> av <antall> poeng.` For eksempel skal\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"med svarene `56`, `femtifire` og `45` gi:\n"
+"\n"
+"    Hva er 7 * 8?\n"
+"    Riktig!\n"
+"    Hva er 9 * 6?\n"
+"    Skriv et helt tall.\n"
+"    Feil. Svaret er 54.\n"
+"    Du fikk 1 av 2 poeng.\n"
+"\n"
+"Programmet skal starte med `oppgaver`."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+msgid "pages.QuizProsjekt.steps.quiz.hints.0.text"
+msgstr "Lag en teller `poeng = 0` før løkken."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+msgid "pages.QuizProsjekt.steps.quiz.hints.1.text"
+msgstr "Gå gjennom spørsmålene med `for s in sporsmal:`."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+msgid "pages.QuizProsjekt.steps.quiz.hints.2.text"
+msgstr "Skriv ut `s[\"tekst\"]` og les inn et svar med `input()`."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+msgid "pages.QuizProsjekt.steps.quiz.hints.3.text"
+msgstr "Sammenlign `svar.strip().lower()` med `s[\"svar\"]`."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+msgid "pages.QuizProsjekt.steps.quiz.hints.4.text"
+msgstr "Hvis svaret er riktig, skriver du ut `Riktig!` og øker `poeng` med 1."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+msgid "pages.QuizProsjekt.steps.quiz.hints.5.text"
+msgstr "Ellers skriver du ut `f\"Feil. Svaret er {s['svar']}.\"`."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+msgid "pages.QuizProsjekt.steps.quiz.hints.6.text"
+msgstr "Etter løkken skriver du ut `f\"Du fikk {poeng} av {len(sporsmal)} poeng.\"`."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+msgid "pages.QuizProsjekt.steps.quiz.messages.poeng_i_lokken.text"
+msgstr ""
+"Poengsummen skrives ut etter hvert spørsmål. Flytt den siste `print` ut av løkken, så den kommer bare én gang til "
+"slutt."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.quiz
+msgid "pages.QuizProsjekt.steps.quiz.messages.uten_rydding.text"
+msgstr ""
+"Et svar som ` Oslo` eller `PYTHON` blir regnet som feil. Bruk `.strip()` og `.lower()` på svaret før du sammenligner."
+
+#. https://futurecoder.io/course/#QuizProsjekt
+#. 
+#.     # __code0__:
+#.     sporsmal = [
+#.         {"tekst": "Hva heter hovedstaden i Norge?", "svar": "oslo"},
+#.         {"tekst": "Hvilket dyr er Norges nasjonaldyr?", "svar": "elg"},
+#.     ]
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Hva+heter+hovedstaden+i+Norge%3F%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Hvilket+dyr+er+Norges+nasjonaldyr%3F%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22elg%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22oslo%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22svar%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22tekst%22
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.sporsmal
+msgid "pages.QuizProsjekt.steps.quiz.text"
+msgstr ""
+"Nå skal du lage hele quizen. Du får en liste `sporsmal` med ordbøker. Hvert riktige svar er skrevet med små bokstaver.\n"
+"\n"
+"For hvert spørsmål skal programmet\n"
+"\n"
+"- skrive ut teksten i spørsmålet,\n"
+"- lese inn et svar med `input()`,\n"
+"- skrive ut `Riktig!` hvis svaret er riktig etter `strip` og `lower`, og ellers `Feil. Svaret er <svar>.`\n"
+"\n"
+"Til slutt skal programmet skrive ut `Du fikk <poeng> av <antall> poeng.` For eksempel skal\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"med svarene ` Oslo` og `rein` gi:\n"
+"\n"
+"    Hva heter hovedstaden i Norge?\n"
+"    Riktig!\n"
+"    Hvilket dyr er Norges nasjonaldyr?\n"
+"    Feil. Svaret er elg.\n"
+"    Du fikk 1 av 2 poeng.\n"
+"\n"
+"Programmet skal starte med `sporsmal`."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.sporsmal_i_liste
+msgid "pages.QuizProsjekt.steps.sporsmal_i_liste.output_prediction_choices.0"
+msgstr ""
+"Hva heter hovedstaden i Norge?\n"
+"Hvilken planet er nærmest sola?"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.sporsmal_i_liste
+msgid "pages.QuizProsjekt.steps.sporsmal_i_liste.output_prediction_choices.1"
+msgstr ""
+"oslo\n"
+"merkur"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.sporsmal_i_liste
+msgid "pages.QuizProsjekt.steps.sporsmal_i_liste.output_prediction_choices.2"
+msgstr ""
+"tekst\n"
+"tekst"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.sporsmal_i_liste
+msgid "pages.QuizProsjekt.steps.sporsmal_i_liste.output_prediction_choices.3"
+msgstr ""
+"Hva heter hovedstaden i Norge? oslo\n"
+"Hvilken planet er nærmest sola? merkur"
+
+#. https://futurecoder.io/course/#QuizProsjekt
+msgid "pages.QuizProsjekt.steps.sporsmal_i_liste.text"
+msgstr ""
+"Nå skal du lage et quizspill. Hvert spørsmål har en tekst og et riktig svar. Vi lagrer spørsmålene som ordbøker i en liste, så er det lett å legge til flere.\n"
+"\n"
+"Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#QuizProsjekt
+msgid "pages.QuizProsjekt.title"
+msgstr "Prosjekt: quizspill"
 
 #. https://futurecoder.io/course/#ReturningValuesFromFunctions
 #. 

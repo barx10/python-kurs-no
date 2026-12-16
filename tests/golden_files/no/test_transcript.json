@@ -13764,5 +13764,1128 @@
             ]
         },
         "step": "logistisk_vekst"
+    },
+    {
+        "get_solution": "program",
+        "page": "Klasser og objekter",
+        "program": [
+            "class Elev:",
+            "    def __init__(self, navn, klasse):",
+            "        self.navn = navn",
+            "        self.klasse = klasse",
+            "",
+            "elev = Elev(\"Nora\", \"1STA\")",
+            "print(elev.navn)",
+            "print(elev.klasse)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Nora\n1STA",
+                "choices": [
+                    "Nora\n1STA",
+                    "navn\nklasse",
+                    "Elev\nNora",
+                    "self.navn\nself.klasse",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "Nora\n1STA\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "forste_klasse"
+    },
+    {
+        "get_solution": "program",
+        "page": "Klasser og objekter",
+        "program": [
+            "class Elev:",
+            "    def __init__(self, navn):",
+            "        self.navn = navn",
+            "        self.poeng = 0",
+            "",
+            "nora = Elev(\"Nora\")",
+            "emil = Elev(\"Emil\")",
+            "nora.poeng = 5",
+            "print(nora.navn, nora.poeng)",
+            "print(emil.navn, emil.poeng)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Nora 5\nEmil 0",
+                "choices": [
+                    "Nora 5\nEmil 0",
+                    "Nora 5\nEmil 5",
+                    "Nora 0\nEmil 0",
+                    "Nora 0\nEmil 5",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "Nora 5\nEmil 0\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "to_objekter"
+    },
+    {
+        "get_solution": "program",
+        "page": "Klasser og objekter",
+        "program": [
+            "class Elev:",
+            "    def __init__(self, navn):",
+            "        navn = navn",
+            "",
+            "elev = Elev(\"Ida\")",
+            "print(elev.navn)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Feil",
+                "choices": [
+                    "Ida",
+                    "navn",
+                    "None",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "data": [
+                        {
+                            "didyoumean": [],
+                            "exception": {
+                                "message": "'Elev' object has no attribute 'navn'",
+                                "type": "AttributeError"
+                            },
+                            "frames": [
+                                {
+                                    "filename": "/my_program.py",
+                                    "lineno": 6,
+                                    "lines": [
+                                        {
+                                            "is_current": true,
+                                            "lineno": 6,
+                                            "text": "<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n n-ExecutingNode\">elev</span><span class=\"o o-ExecutingNode\">.</span><span class=\"n n-ExecutingNode\">navn</span><span class=\"p\">)</span>",
+                                            "type": "line"
+                                        }
+                                    ],
+                                    "name": "<module>",
+                                    "type": "frame",
+                                    "variables": [
+                                        {
+                                            "name": "<span class=\"n\">elev</span>\n",
+                                            "value": "&lt;__main__.Elev object at 0x7f26c8300410&gt;"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "friendly": "<p>An <code>AttributeError</code> occurs when the code contains something like\n    <code>object.x</code>\nand <code>x</code> is not a method or attribute (variable) belonging to <code>object</code>.</p>\n<p>The object <code>elev</code> has no attribute named <code>navn</code>.</p>",
+                            "tail": ""
+                        }
+                    ],
+                    "text": [
+                        "Traceback (most recent call last):",
+                        " File \"/my_program.py\", line 6, in <module>",
+                        "       5 | elev = Elev(\"Ida\")",
+                        "-->    6 | print(elev.navn)",
+                        "                 ^^^^^^^^^",
+                        "elev = <__main__.Elev object at 0xABC>",
+                        "",
+                        "AttributeError: 'Elev' object has no attribute 'navn'"
+                    ],
+                    "type": "traceback"
+                }
+            ]
+        },
+        "step": "glemt_self"
+    },
+    {
+        "page": "Klasser og objekter",
+        "program": [
+            "tittel = 'Sofies verden'",
+            "forfatter = 'Jostein Gaarder'",
+            "sider = 520",
+            "print(f\"{tittel} av {forfatter}, {sider} sider\")"
+        ],
+        "response": {
+            "message": "<p>Utskriften er riktig, men m\u00e5let er \u00e5 \u00f8ve p\u00e5 klasser. Lag en klasse <code>Bok</code>, lag et objekt fra den, og skriv ut attributtene til objektet.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "Sofies verden av Jostein Gaarder, 520 sider\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "bok"
+    },
+    {
+        "get_solution": [
+            "class Bok:",
+            "    def __init__(self, tittel, forfatter, sider):",
+            "        self.tittel = tittel",
+            "        self.forfatter = forfatter",
+            "        self.sider = sider",
+            "",
+            "bok = Bok(tittel, forfatter, sider)",
+            "print(f\"{bok.tittel} av {bok.forfatter}, {bok.sider} sider\")"
+        ],
+        "page": "Klasser og objekter",
+        "program": [
+            "tittel = 'Sofies verden'",
+            "forfatter = 'Jostein Gaarder'",
+            "sider = 520",
+            "class Bok:",
+            "    def __init__(self, tittel, forfatter, sider):",
+            "        self.tittel = tittel",
+            "        self.forfatter = forfatter",
+            "        self.sider = sider",
+            "",
+            "bok = Bok(tittel, forfatter, sider)",
+            "print(f\"{bok.tittel} av {bok.forfatter}, {bok.sider} sider\")"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "Sofies verden av Jostein Gaarder, 520 sider\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "bok"
+    },
+    {
+        "get_solution": "program",
+        "page": "Metoder",
+        "program": [
+            "class Elev:",
+            "    def __init__(self, navn):",
+            "        self.navn = navn",
+            "",
+            "    def hils(self):",
+            "        return f\"Hei, jeg heter {self.navn}.\"",
+            "",
+            "elev = Elev(\"Sara\")",
+            "print(elev.hils())"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Hei, jeg heter Sara.",
+                "choices": [
+                    "Hei, jeg heter Sara.",
+                    "Hei, jeg heter navn.",
+                    "Hei, jeg heter self.navn.",
+                    "Hei, jeg heter Elev.",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "Hei, jeg heter Sara.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "forste_metode"
+    },
+    {
+        "get_solution": "program",
+        "page": "Metoder",
+        "program": [
+            "class Elev:",
+            "    def __init__(self, navn):",
+            "        self.navn = navn",
+            "        self.poeng = 0",
+            "",
+            "    def gi_poeng(self, antall):",
+            "        self.poeng = self.poeng + antall",
+            "",
+            "elev = Elev(\"Ali\")",
+            "elev.gi_poeng(3)",
+            "elev.gi_poeng(4)",
+            "print(elev.poeng)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "7",
+                "choices": [
+                    "7",
+                    "4",
+                    "3",
+                    "0",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "7\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "metode_endrer"
+    },
+    {
+        "page": "Metoder",
+        "program": [
+            "innskudd = 500",
+            "uttak = 200",
+            "class Konto:",
+            "    def __init__(self):",
+            "        self.saldo = 0",
+            "",
+            "    def sett_inn(self, belop):",
+            "        self.saldo = self.saldo + belop",
+            "",
+            "    def ta_ut(self, belop):",
+            "        self.saldo = self.saldo - belop",
+            "",
+            "konto = Konto()",
+            "konto.sett_inn(innskudd)",
+            "konto.ta_ut(uttak)",
+            "print(konto.saldo)"
+        ],
+        "response": {
+            "message": "<p>Saldoen kan bli negativ. Sjekk om <code>belop</code> er st\u00f8rre enn <code>self.saldo</code> f\u00f8r du trekker fra.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "300\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "konto"
+    },
+    {
+        "page": "Metoder",
+        "program": [
+            "innskudd = 500",
+            "uttak = 200",
+            "class Konto:",
+            "    def __init__(self):",
+            "        self.saldo = 0",
+            "",
+            "    def sett_inn(self, belop):",
+            "        self.saldo = self.saldo + belop",
+            "",
+            "    def ta_ut(self, belop):",
+            "        if belop >= self.saldo:",
+            "            print(\"Ikke nok penger.\")",
+            "        else:",
+            "            self.saldo = self.saldo - belop",
+            "",
+            "konto = Konto()",
+            "konto.sett_inn(innskudd)",
+            "konto.ta_ut(uttak)",
+            "print(konto.saldo)"
+        ],
+        "response": {
+            "message": "<p>Det skal g\u00e5 an \u00e5 ta ut hele saldoen. Bare n\u00e5r <code>belop</code> er <em>st\u00f8rre enn</em> saldoen, er det ikke nok penger. Bruk <code>&gt;</code> i stedet for <code>&gt;=</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "300\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "konto"
+    },
+    {
+        "page": "Metoder",
+        "program": [
+            "innskudd = 500",
+            "uttak = 200",
+            "if uttak > innskudd:",
+            "    print(\"Ikke nok penger.\")",
+            "    print(innskudd)",
+            "else:",
+            "    print(innskudd - uttak)"
+        ],
+        "response": {
+            "message": "<p>Utskriften er riktig, men m\u00e5let er \u00e5 \u00f8ve p\u00e5 klasser. Lag en klasse <code>Konto</code> med metodene <code>sett_inn</code> og <code>ta_ut</code>, og bruk dem.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "300\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "konto"
+    },
+    {
+        "get_solution": [
+            "class Konto:",
+            "    def __init__(self):",
+            "        self.saldo = 0",
+            "",
+            "    def sett_inn(self, belop):",
+            "        self.saldo = self.saldo + belop",
+            "",
+            "    def ta_ut(self, belop):",
+            "        if belop > self.saldo:",
+            "            print(\"Ikke nok penger.\")",
+            "        else:",
+            "            self.saldo = self.saldo - belop",
+            "",
+            "konto = Konto()",
+            "konto.sett_inn(innskudd)",
+            "konto.ta_ut(uttak)",
+            "print(konto.saldo)"
+        ],
+        "page": "Metoder",
+        "program": [
+            "innskudd = 500",
+            "uttak = 200",
+            "class Konto:",
+            "    def __init__(self):",
+            "        self.saldo = 0",
+            "",
+            "    def sett_inn(self, belop):",
+            "        self.saldo = self.saldo + belop",
+            "",
+            "    def ta_ut(self, belop):",
+            "        if belop > self.saldo:",
+            "            print(\"Ikke nok penger.\")",
+            "        else:",
+            "            self.saldo = self.saldo - belop",
+            "",
+            "konto = Konto()",
+            "konto.sett_inn(innskudd)",
+            "konto.ta_ut(uttak)",
+            "print(konto.saldo)"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "300\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "konto"
+    },
+    {
+        "get_solution": "program",
+        "page": "Metoder",
+        "program": [
+            "class Elev:",
+            "    def __init__(self, navn, poeng):",
+            "        self.navn = navn",
+            "        self.poeng = poeng",
+            "",
+            "    def __str__(self):",
+            "        return f\"{self.navn} ({self.poeng} poeng)\"",
+            "",
+            "elev = Elev(\"Maja\", 14)",
+            "print(elev)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Maja (14 poeng)",
+                "choices": [
+                    "Maja (14 poeng)",
+                    "Maja 14",
+                    "Elev",
+                    "{self.navn} ({self.poeng} poeng)",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "Maja (14 poeng)\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "str_metode"
+    },
+    {
+        "get_solution": "program",
+        "page": "Mange objekter i en liste",
+        "program": [
+            "class Elev:",
+            "    def __init__(self, navn, poeng):",
+            "        self.navn = navn",
+            "        self.poeng = poeng",
+            "",
+            "elever = [Elev(\"Nora\", 18), Elev(\"Emil\", 25), Elev(\"Sara\", 12)]",
+            "for elev in elever:",
+            "    print(elev.navn, elev.poeng)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Nora 18\nEmil 25\nSara 12",
+                "choices": [
+                    "Nora 18\nEmil 25\nSara 12",
+                    "Nora\nEmil\nSara",
+                    "18\n25\n12",
+                    "Emil 25\nNora 18\nSara 12",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "Nora 18\nEmil 25\nSara 12\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "liste_med_objekter"
+    },
+    {
+        "page": "Mange objekter i en liste",
+        "program": [
+            "navn = ['Nora', 'Emil', 'Sara']",
+            "poeng = [18, 25, 12]",
+            "class Elev:",
+            "    def __init__(self, navn, poeng):",
+            "        self.navn = navn",
+            "        self.poeng = poeng",
+            "",
+            "elever = []",
+            "for n, p in zip(navn, poeng):",
+            "    elever.append(Elev(n, p))",
+            "",
+            "beste = elever[0]",
+            "for elev in elever:",
+            "    if elev.poeng < beste.poeng:",
+            "        beste = elev",
+            "print(f\"Best: {beste.navn} med {beste.poeng} poeng.\")"
+        ],
+        "response": {
+            "message": "<p>Programmet finner eleven med <em>f\u00e6rrest</em> poeng. Sjekk sammenligningen: <code>beste</code> skal byttes ut n\u00e5r eleven har <em>flere</em> poeng.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "Best: Sara med 12 poeng.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "beste_elev"
+    },
+    {
+        "page": "Mange objekter i en liste",
+        "program": [
+            "navn = ['Nora', 'Emil', 'Sara']",
+            "poeng = [18, 25, 12]",
+            "i = poeng.index(max(poeng))",
+            "print(f\"Best: {navn[i]} med {poeng[i]} poeng.\")"
+        ],
+        "response": {
+            "message": "<p>Utskriften er riktig, men m\u00e5let er \u00e5 \u00f8ve p\u00e5 klasser. Lag en klasse <code>Elev</code>, lag ett objekt for hver elev, og finn den beste blant objektene.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "Best: Emil med 25 poeng.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "beste_elev"
+    },
+    {
+        "get_solution": [
+            "class Elev:",
+            "    def __init__(self, navn, poeng):",
+            "        self.navn = navn",
+            "        self.poeng = poeng",
+            "",
+            "elever = []",
+            "for n, p in zip(navn, poeng):",
+            "    elever.append(Elev(n, p))",
+            "",
+            "beste = elever[0]",
+            "for elev in elever:",
+            "    if elev.poeng > beste.poeng:",
+            "        beste = elev",
+            "print(f\"Best: {beste.navn} med {beste.poeng} poeng.\")"
+        ],
+        "page": "Mange objekter i en liste",
+        "program": [
+            "navn = ['Nora', 'Emil', 'Sara']",
+            "poeng = [18, 25, 12]",
+            "class Elev:",
+            "    def __init__(self, navn, poeng):",
+            "        self.navn = navn",
+            "        self.poeng = poeng",
+            "",
+            "elever = []",
+            "for n, p in zip(navn, poeng):",
+            "    elever.append(Elev(n, p))",
+            "",
+            "beste = elever[0]",
+            "for elev in elever:",
+            "    if elev.poeng > beste.poeng:",
+            "        beste = elev",
+            "print(f\"Best: {beste.navn} med {beste.poeng} poeng.\")"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "Best: Emil med 25 poeng.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "beste_elev"
+    },
+    {
+        "get_solution": "program",
+        "page": "Mange objekter i en liste",
+        "program": [
+            "class Elev:",
+            "    def __init__(self, navn, poeng):",
+            "        self.navn = navn",
+            "        self.poeng = poeng",
+            "",
+            "def hent_poeng(elev):",
+            "    return elev.poeng",
+            "",
+            "elever = [Elev(\"Nora\", 18), Elev(\"Emil\", 25), Elev(\"Sara\", 12)]",
+            "rangert = sorted(elever, key=hent_poeng, reverse=True)",
+            "print(rangert[0].navn)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Emil",
+                "choices": [
+                    "Emil",
+                    "Nora",
+                    "Sara",
+                    "25",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "Emil\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "sortere_objekter"
+    },
+    {
+        "page": "Mange objekter i en liste",
+        "program": [
+            "navn = ['Nora', 'Emil', 'Sara']",
+            "poeng = [18, 25, 12]",
+            "class Elev:",
+            "    def __init__(self, navn, poeng):",
+            "        self.navn = navn",
+            "        self.poeng = poeng",
+            "",
+            "def hent_poeng(elev):",
+            "    return elev.poeng",
+            "",
+            "elever = []",
+            "for n, p in zip(navn, poeng):",
+            "    elever.append(Elev(n, p))",
+            "",
+            "rangert = sorted(elever, key=hent_poeng, reverse=True)",
+            "for i, elev in enumerate(rangert):",
+            "    print(f\"{i}. {elev.navn} {elev.poeng}\")"
+        ],
+        "response": {
+            "message": "<p>Plassene starter p\u00e5 <code>0</code>. <code>enumerate</code> begynner \u00e5 telle p\u00e5 <code>0</code>, s\u00e5 du m\u00e5 skrive ut <code>i + 1</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "0. Emil 25\n1. Nora 18\n2. Sara 12\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "resultatliste"
+    },
+    {
+        "page": "Mange objekter i en liste",
+        "program": [
+            "navn = ['Nora', 'Emil', 'Sara']",
+            "poeng = [18, 25, 12]",
+            "class Elev:",
+            "    def __init__(self, navn, poeng):",
+            "        self.navn = navn",
+            "        self.poeng = poeng",
+            "",
+            "def hent_poeng(elev):",
+            "    return elev.poeng",
+            "",
+            "elever = []",
+            "for n, p in zip(navn, poeng):",
+            "    elever.append(Elev(n, p))",
+            "",
+            "rangert = sorted(elever, key=hent_poeng)",
+            "for i, elev in enumerate(rangert):",
+            "    print(f\"{i + 1}. {elev.navn} {elev.poeng}\")"
+        ],
+        "response": {
+            "message": "<p>Listen starter med den som har f\u00e6rrest poeng. Legg til <code>reverse=True</code> i <code>sorted(...)</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "1. Sara 12\n2. Nora 18\n3. Emil 25\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "resultatliste"
+    },
+    {
+        "page": "Mange objekter i en liste",
+        "program": [
+            "navn = ['Nora', 'Emil', 'Sara']",
+            "poeng = [18, 25, 12]",
+            "par = sorted(zip(poeng, navn), reverse=True)",
+            "for i in range(len(par)):",
+            "    print(f\"{i + 1}. {par[i][1]} {par[i][0]}\")"
+        ],
+        "response": {
+            "message": "<p>Utskriften er riktig, men m\u00e5let er \u00e5 \u00f8ve p\u00e5 klasser. Lag en klasse <code>Elev</code>, lag ett objekt for hver elev, og sorter objektene.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "1. Emil 25\n2. Nora 18\n3. Sara 12\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "resultatliste"
+    },
+    {
+        "get_solution": [
+            "class Elev:",
+            "    def __init__(self, navn, poeng):",
+            "        self.navn = navn",
+            "        self.poeng = poeng",
+            "",
+            "def hent_poeng(elev):",
+            "    return elev.poeng",
+            "",
+            "elever = []",
+            "for n, p in zip(navn, poeng):",
+            "    elever.append(Elev(n, p))",
+            "",
+            "rangert = sorted(elever, key=hent_poeng, reverse=True)",
+            "for i, elev in enumerate(rangert):",
+            "    print(f\"{i + 1}. {elev.navn} {elev.poeng}\")"
+        ],
+        "page": "Mange objekter i en liste",
+        "program": [
+            "navn = ['Nora', 'Emil', 'Sara']",
+            "poeng = [18, 25, 12]",
+            "class Elev:",
+            "    def __init__(self, navn, poeng):",
+            "        self.navn = navn",
+            "        self.poeng = poeng",
+            "",
+            "def hent_poeng(elev):",
+            "    return elev.poeng",
+            "",
+            "elever = []",
+            "for n, p in zip(navn, poeng):",
+            "    elever.append(Elev(n, p))",
+            "",
+            "rangert = sorted(elever, key=hent_poeng, reverse=True)",
+            "for i, elev in enumerate(rangert):",
+            "    print(f\"{i + 1}. {elev.navn} {elev.poeng}\")"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "1. Emil 25\n2. Nora 18\n3. Sara 12\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "resultatliste"
+    },
+    {
+        "get_solution": "program",
+        "page": "Prosjekt: quizspill",
+        "program": [
+            "sporsmal = [",
+            "    {\"tekst\": \"Hva heter hovedstaden i Norge?\", \"svar\": \"oslo\"},",
+            "    {\"tekst\": \"Hvilken planet er n\u00e6rmest sola?\", \"svar\": \"merkur\"},",
+            "]",
+            "for s in sporsmal:",
+            "    print(s[\"tekst\"])"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Hva heter hovedstaden i Norge?\nHvilken planet er n\u00e6rmest sola?",
+                "choices": [
+                    "Hva heter hovedstaden i Norge?\nHvilken planet er n\u00e6rmest sola?",
+                    "oslo\nmerkur",
+                    "tekst\ntekst",
+                    "Hva heter hovedstaden i Norge? oslo\nHvilken planet er n\u00e6rmest sola? merkur",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "Hva heter hovedstaden i Norge?\nHvilken planet er n\u00e6rmest sola?\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "sporsmal_i_liste"
+    },
+    {
+        "get_solution": "program",
+        "page": "Prosjekt: quizspill",
+        "program": [
+            "sporsmal = {\"tekst\": \"Hva heter hovedstaden i Norge?\", \"svar\": \"oslo\"}",
+            "print(sporsmal[\"tekst\"])",
+            "svar = input()",
+            "if svar.strip().lower() == sporsmal[\"svar\"]:",
+            "    print(\"Riktig!\")",
+            "else:",
+            "    print(\"Feil.\")"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "Hva heter hovedstaden i Norge?\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input:  Oslo>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Riktig!\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "ett_sporsmal"
+    },
+    {
+        "page": "Prosjekt: quizspill",
+        "program": [
+            "sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges nasjonaldyr?', 'svar': 'elg'}]",
+            "poeng = 0",
+            "for s in sporsmal:",
+            "    print(s[\"tekst\"])",
+            "    svar = input()",
+            "    if svar.strip().lower() == s[\"svar\"]:",
+            "        print(\"Riktig!\")",
+            "        poeng = poeng + 1",
+            "    else:",
+            "        print(f\"Feil. Svaret er {s['svar']}.\")",
+            "    print(f\"Du fikk {poeng} av {len(sporsmal)} poeng.\")"
+        ],
+        "response": {
+            "message": "<p>Poengsummen skrives ut etter hvert sp\u00f8rsm\u00e5l. Flytt den siste <code>print</code> ut av l\u00f8kken, s\u00e5 den kommer bare \u00e9n gang til slutt.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "Hva heter hovedstaden i Norge?\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input:  Oslo>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Riktig!\nDu fikk 1 av 2 poeng.\nHvilket dyr er Norges nasjonaldyr?\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: rein>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Feil. Svaret er elg.\nDu fikk 1 av 2 poeng.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "quiz"
+    },
+    {
+        "page": "Prosjekt: quizspill",
+        "program": [
+            "sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges nasjonaldyr?', 'svar': 'elg'}]",
+            "poeng = 0",
+            "for s in sporsmal:",
+            "    print(s[\"tekst\"])",
+            "    svar = input()",
+            "    if svar == s[\"svar\"]:",
+            "        print(\"Riktig!\")",
+            "        poeng = poeng + 1",
+            "    else:",
+            "        print(f\"Feil. Svaret er {s['svar']}.\")",
+            "print(f\"Du fikk {poeng} av {len(sporsmal)} poeng.\")"
+        ],
+        "response": {
+            "message": "<p>Et svar som <code>Oslo</code> eller <code>PYTHON</code> blir regnet som feil. Bruk <code>.strip()</code> og <code>.lower()</code> p\u00e5 svaret f\u00f8r du sammenligner.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "Hva heter hovedstaden i Norge?\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input:  Oslo>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Feil. Svaret er oslo.\nHvilket dyr er Norges nasjonaldyr?\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: rein>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Feil. Svaret er elg.\nDu fikk 0 av 2 poeng.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "quiz"
+    },
+    {
+        "get_solution": [
+            "poeng = 0",
+            "for s in sporsmal:",
+            "    print(s[\"tekst\"])",
+            "    svar = input()",
+            "    if svar.strip().lower() == s[\"svar\"]:",
+            "        print(\"Riktig!\")",
+            "        poeng = poeng + 1",
+            "    else:",
+            "        print(f\"Feil. Svaret er {s['svar']}.\")",
+            "print(f\"Du fikk {poeng} av {len(sporsmal)} poeng.\")"
+        ],
+        "page": "Prosjekt: quizspill",
+        "program": [
+            "sporsmal = [{'tekst': 'Hva heter hovedstaden i Norge?', 'svar': 'oslo'}, {'tekst': 'Hvilket dyr er Norges nasjonaldyr?', 'svar': 'elg'}]",
+            "poeng = 0",
+            "for s in sporsmal:",
+            "    print(s[\"tekst\"])",
+            "    svar = input()",
+            "    if svar.strip().lower() == s[\"svar\"]:",
+            "        print(\"Riktig!\")",
+            "        poeng = poeng + 1",
+            "    else:",
+            "        print(f\"Feil. Svaret er {s['svar']}.\")",
+            "print(f\"Du fikk {poeng} av {len(sporsmal)} poeng.\")"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "Hva heter hovedstaden i Norge?\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input:  Oslo>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Riktig!\nHvilket dyr er Norges nasjonaldyr?\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: rein>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Feil. Svaret er elg.\nDu fikk 1 av 2 poeng.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "quiz"
+    },
+    {
+        "page": "Prosjekt: quizspill",
+        "program": [
+            "oppgaver = [{'tekst': 'Hva er 7 * 8?', 'svar': 56}, {'tekst': 'Hva er 9 * 6?', 'svar': 54}]",
+            "poeng = 0",
+            "for o in oppgaver:",
+            "    print(o[\"tekst\"])",
+            "    svar = input()",
+            "    if svar == o[\"svar\"]:",
+            "        print(\"Riktig!\")",
+            "        poeng = poeng + 1",
+            "    else:",
+            "        print(f\"Feil. Svaret er {o['svar']}.\")",
+            "print(f\"Du fikk {poeng} av {len(oppgaver)} poeng.\")"
+        ],
+        "response": {
+            "message": "<p>Svaret fra <code>input()</code> er tekst, mens det riktige svaret er et tall. <code>\"56\" == 56</code> er <code>False</code>. Gj\u00f8r svaret om til et tall med <code>int(...)</code> inne i en <code>try</code>-blokk.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "Hva er 7 * 8?\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 56>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Feil. Svaret er 56.\nHva er 9 * 6?\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: femtifire>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Feil. Svaret er 54.\nDu fikk 0 av 2 poeng.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "mattequiz"
+    },
+    {
+        "get_solution": [
+            "poeng = 0",
+            "for o in oppgaver:",
+            "    print(o[\"tekst\"])",
+            "    while True:",
+            "        try:",
+            "            svar = int(input())",
+            "            break",
+            "        except ValueError:",
+            "            print(\"Skriv et helt tall.\")",
+            "    if svar == o[\"svar\"]:",
+            "        print(\"Riktig!\")",
+            "        poeng = poeng + 1",
+            "    else:",
+            "        print(f\"Feil. Svaret er {o['svar']}.\")",
+            "print(f\"Du fikk {poeng} av {len(oppgaver)} poeng.\")"
+        ],
+        "page": "Prosjekt: quizspill",
+        "program": [
+            "oppgaver = [{'tekst': 'Hva er 7 * 8?', 'svar': 56}, {'tekst': 'Hva er 9 * 6?', 'svar': 54}]",
+            "poeng = 0",
+            "for o in oppgaver:",
+            "    print(o[\"tekst\"])",
+            "    while True:",
+            "        try:",
+            "            svar = int(input())",
+            "            break",
+            "        except ValueError:",
+            "            print(\"Skriv et helt tall.\")",
+            "    if svar == o[\"svar\"]:",
+            "        print(\"Riktig!\")",
+            "        poeng = poeng + 1",
+            "    else:",
+            "        print(f\"Feil. Svaret er {o['svar']}.\")",
+            "print(f\"Du fikk {poeng} av {len(oppgaver)} poeng.\")"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "Hva er 7 * 8?\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 56>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Riktig!\nHva er 9 * 6?\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: femtifire>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Skriv et helt tall.\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 45>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Feil. Svaret er 54.\nDu fikk 1 av 2 poeng.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "mattequiz"
     }
 ]
