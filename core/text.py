@@ -837,16 +837,19 @@ def load_chapters():
     for path in sorted(chapters_dir.glob("c*.py")):
         module_name = path.stem
         full_module_name = "core.chapters." + module_name
-        import_module(full_module_name)
+        module = import_module(full_module_name)
         slug = module_name[4:]
-        title = slug.replace("_", " ").title()
+        # Kapitler skrevet på norsk har tittelen i modulen (TITTEL),
+        # de oversatte får den fra filnavnet og .po-filen.
+        title = getattr(module, "TITTEL", None) or slug.replace("_", " ").title()
         title = t.get(t.chapter_title(slug), title)
+        level = getattr(module, "NIVAA", "Nybegynner")
         chapter_pages = [
             select_attrs(page, "title slug")
             for page in pages.values()
             if page.__module__ == full_module_name
         ]
-        yield dict(slug=slug, title=title, pages=chapter_pages)
+        yield dict(slug=slug, title=title, level=level, pages=chapter_pages)
 
 
 @cache
