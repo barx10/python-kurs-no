@@ -102,7 +102,17 @@ def clean_program(program, cls):
             cls.stdin_input = inputs.pop("stdin_input", [])
             if inputs:
                 inputs = inputs_string(inputs)
-                program = inputs + "\n" + program
+                # Importlinjer i fasiten flyttes over de gitte variablene, der de hører hjemme.
+                linjer = program.splitlines()
+                antall_import = 0
+                while antall_import < len(linjer) and linjer[antall_import].startswith(("import ", "from ")):
+                    antall_import += 1
+                if antall_import:
+                    importer = "\n".join(linjer[:antall_import])
+                    resten = "\n".join(linjer[antall_import:]).lstrip("\n")
+                    program = importer + "\n\n" + inputs + "\n" + resten
+                else:
+                    program = inputs + "\n" + program
 
     compile(program, "<program>", "exec")  # check validity
     return program

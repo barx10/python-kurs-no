@@ -558,7 +558,7 @@ function AppMain(
           <FontAwesomeIcon icon={fullIde ? faCompress : faExpand}/>
         </a>
       </div>
-      <div className={"editor-and-terminal" + (showEditor ? " with-editor" : "")}>
+      <div className={"editor-and-terminal" + (showEditor ? " with-editor" : "") + (cantUseEditor ? " predicting" : "")}>
         {showEditor &&
           <Editor value={editorContent} readOnly={cantUseEditor}/>
         }

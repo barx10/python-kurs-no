@@ -20,6 +20,10 @@ class InvalidInitialCode(Exception):
 
 def make_function(program, arg_names):
     tree = ast.parse(program)
+    # Importlinjer kan stå øverst, over de gitte variablene. De kjøres sammen med resten av koden.
+    imports = []
+    while tree.body and isinstance(tree.body[0], (ast.Import, ast.ImportFrom)):
+        imports.append(tree.body.pop(0))
     try:
         assert len(tree.body) >= len(arg_names)
         for node, arg_name in zip(tree.body, arg_names):
@@ -34,7 +38,7 @@ def make_function(program, arg_names):
         )
 
     assignments = tree.body[:len(arg_names)]
-    exercise = tree.body[len(arg_names):]
+    exercise = imports + tree.body[len(arg_names):]
     tree.body = assignments
     code = compile(tree, "<string>", "exec", dont_inherit=True)
     initial_names = {}

@@ -129,54 +129,20 @@ Numeriske metoder gir lange desimaltall. Oppgavene ber om `round(x, 4)` eller sa
 
 Alt bruker standardbiblioteket (`math`, `random`, `statistics`). Vi tar ikke inn `numpy` eller `matplotlib`. De gjør første lasting tregere og er ikke nødvendige for målene over.
 
-## Arbeidsdeling med Gemini
+## Arbeidsdeling
 
-Når innholdet ikke skal oversettes, faller Geminis gamle oppgave bort. Den tyngste delen av arbeidet er likevel ikke koden, men det faglige innholdet: forklaringer, øvinger, løsninger, testtilfeller, hint og typiske feil. Det kan Gemini skrive i et fast format, uten å røre kursmotoren.
+* **Claude** skriver kapitlene som kapittelfiler i `core/chapters/`, eier kursmotoren, nettsidene og testene, og retter funn fra gjennomgangene.
+* **Lærerveiledningene** for kapittel 13 til 20 skrives i VS Code etter oppdraget i [laerer/OPPDRAG.md](laerer/OPPDRAG.md). Det arbeidet rører bare `plan/laerer/`, så det kan gå samtidig med annet arbeid uten konflikter. Feil som oppdages i kapitlene, noteres i `plan/laerer/funn.md`, og Claude retter dem.
 
-Regler og filer for Gemini står i [ARBEIDSDELING.md](ARBEIDSDELING.md). Malen for manus står i [manus/MAL.md](manus/MAL.md).
-
-### Claude
-
-* Tekniske justeringer i kursmotoren (milepæl 1).
-* Kapittel 13 skrives helt av Claude. Det blir fasit for nivå, tone og omfang, og Gemini bruker det som eksempel.
-* Gjør manus om til kapittelfiler i `core/chapters/`.
-* Kjører stegtestene og prøver kapitlet i nettleseren.
-* Gir tilbakemelding på manus som konkrete punkter i `plan/tilbakemelding/`.
-* Forsiden, lærersiden og bygg.
-
-### Gemini
-
-* **Manus** for kapittel 14 til 20 i `plan/manus/`, etter malen.
-* **Lærerveiledning** per kapittel i `plan/laerer/`: mål, kompetansemål i LK20, tidsbruk, vanlige feil og forslag til oppgaver uten maskin.
-* **Gjennomgang** av ferdige kapitler fra testtranskriptet: uklar tekst, for store sprang mellom steg, hint som avslører for mye. Skrives i `plan/gjennomgang/`.
-
-Gemini rører aldri filer utenfor `plan/manus/`, `plan/laerer/` og `plan/gjennomgang/`. Dermed kan begge jobbe samtidig uten konflikter.
-
-### Samlebånd
-
-Arbeidet går i to spor som forskyves med ett kapittel:
-
-| Runde | Claude | Gemini |
-| --- | --- | --- |
-| 1 | Tekniske justeringer og kapittel 13 | Manus 14 |
-| 2 | Kapittel 14 fra manus | Manus 18, gjennomgang av 13 |
-| 3 | Kapittel 18, forside og lærerside | Manus 19, lærerveiledning 13 og 14 |
-| 4 | Kapittel 19 | Manus 15, lærerveiledning 18 og 19 |
-| 5 | Kapittel 15 | Manus 16 |
-| 6 | Kapittel 16 | Manus 17 |
-| 7 | Kapittel 17 | Manus 20 |
-| 8 | Kapittel 20 | Lærerveiledning for resten |
-
-Gemini kan starte på manus 14 med en gang, siden malen har et eget eksempel. Manus 14 justeres når kapittel 13 er ferdig, hvis tonen eller nivået avviker.
+Gemini var med på kapittel 14 og skrev manus etter malen i [manus/MAL.md](manus/MAL.md). Det sporet er avsluttet. Malen og tilbakemeldingen i `plan/tilbakemelding/` er beholdt fordi reglene der fortsatt gjelder.
 
 ## Arbeidsflyt per kapittel
 
-1. Gemini skriver manus etter malen og kjører alle løsninger og tester med `python` før levering.
-2. Claude leser manus og skriver tilbakemelding hvis noe må endres før koding.
-3. Claude gjør manus om til en kapittelfil i `core/chapters/`.
-4. Claude kjører `./scripts/generate.sh`. Stegtestene oppdaterer `tests/golden_files/no/test_transcript.json`.
-5. Claude tester kapitlet i nettleseren med `scripts/nettlesertest/`: alle steg, hint, Parsons og forutsigelse av utskrift. Nye øvinger med minst fire linjer i fasiten (fem for funksjoner) får `parsons_solution = True`.
-6. Gemini går gjennom det ferdige kapitlet og skriver lærerveiledningen.
+1. Claude skriver kapittelfilen i `core/chapters/`. Bruk kapittel 14 og klassen `Oving` i `core/text.py` som mønster, og følg reglene i `plan/manus/MAL.md`: frø for tilfeldige tall, ingen uendelige løkker i typiske feil.
+2. Claude kjører `./scripts/generate.sh`. Stegtestene oppdaterer `tests/golden_files/no/test_transcript.json`.
+3. Claude tester kapitlet i nettleseren med `scripts/nettlesertest/`: alle steg, hint, Parsons og forutsigelse av utskrift. Nye øvinger med minst fire linjer i fasiten (fem for funksjoner) får `parsons_solution = True`.
+4. Kapitlet gjennomgås, og funnene skrives i `plan/gjennomgang/`.
+5. Lærerveiledningen skrives etter `plan/laerer/OPPDRAG.md`.
 
 ## Endringer på nettsidene
 
@@ -186,9 +152,7 @@ Gemini kan starte på manus 14 med en gang, siden malen har et eget eksempel. Ma
 
 ## Rekkefølge og milepæler
 
-Status: milepæl 1, 2 og 3 er ferdige og publisert. Kapittel 13 til 20 ligger i `core/chapters/`, og alle kapitlene i planen er skrevet. Milepæl 5 er ferdig. Forsiden er delt i nivåene Nybegynner og Viderekommende, etter mønster fra eksamenstreningen (hjelpehefte-norsk-eksamen). Milepæl 4 er ferdig: lærersiden har del 4 og 5 i progresjonen og en tabell over kapitler etter fag, med lenker rett til sidene i kurset.
-
-**Endring i arbeidsdelingen:** Gemini er ikke lenger med. Claude skriver resten av kapitlene alene, direkte som kapittelfiler, uten manus. Bruk kapittel 14 og klassen `Oving` i `core/text.py` som mønster, og følg reglene i `plan/manus/MAL.md` (frø for tilfeldige tall, import under gitte variabler, ingen uendelige løkker i typiske feil).
+Status: alle milepælene er ferdige og publisert. Kapittel 13 til 20 ligger i `core/chapters/`, forsiden er delt i nivåene Nybegynner og Viderekommende, og lærersiden har del 4 og 5 i progresjonen og en tabell over kapitler etter fag. Kapitlene er testet i nettleseren og gjennomgått, se [gjennomgang/c13-c20.md](gjennomgang/c13-c20.md). Lærerveiledningene gjenstår.
 
 Erfaringer fra kapittel 18:
 
@@ -237,6 +201,6 @@ Kapittel 18 og 19 bygger på 13 og 14, men ikke på 15 til 17. De kan derfor kom
 
 ## Åpne spørsmål
 
-1. Skal viderekommende være en egen inngang på forsiden, eller bare en fortsettelse i samme liste?
+1. Skal viderekommende være en egen inngang på forsiden, eller bare en fortsettelse i samme liste? Valgt: egen inngang. Forsiden har nivåvalg med en egen knapp for kapittel 13, og innholdsfortegnelsen i kurset har en overskrift for hvert nivå.
 2. Skal kapittel 18 og 19 merkes med fag og trinn, slik at lærere kan lenke rett dit? Valgt: ja. Forsiden merker kapitlene med fag, og lærersiden lenker til hver side.
 3. Er klasser (kapittel 20) nødvendig for målgruppen, eller er et større prosjekt bedre bruk av tiden? Valgt: begge. Kapittel 20 har tre sider om klasser og en side med quizprosjektet.

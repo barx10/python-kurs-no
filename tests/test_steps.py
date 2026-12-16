@@ -53,7 +53,7 @@ def test_steps():
             get_solution = "".join(step.get_solution["tokens"])
             assert "def solution(" not in get_solution
             assert "returns_stdout" not in get_solution
-            assert get_solution.strip() in program
+            assert solution_in_program(get_solution.strip(), program)
             if get_solution == program:
                 transcript_item["get_solution"] = "program"
             else:
@@ -74,6 +74,17 @@ def test_steps():
         path.write_text(dump)
     else:
         assert transcript == json.loads(path.read_text())
+
+
+def solution_in_program(solution, program):
+    if solution in program:
+        return True
+    # Importlinjer i fasiten står øverst i programmet, over de gitte variablene.
+    lines = solution.splitlines()
+    imports = []
+    while lines and lines[0].startswith(("import ", "from ")):
+        imports.append(lines.pop(0))
+    return bool(imports) and program.startswith("\n".join(imports)) and "\n".join(lines) in program
 
 
 def normalise_output(s):

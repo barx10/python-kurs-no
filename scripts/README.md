@@ -8,7 +8,7 @@ The most important scripts for most people to know about are:
 
 Environment variables used by futurecoder:
 
-- `FUTURECODER_LANGUAGE` is required for `build.sh` and specifies which translation to use. It should be the name of a folder in `translations/locales`, e.g. `en` or `fr`. Related variables:
+- `FUTURECODER_LANGUAGE` specifies which translation to use. It should be the name of a folder in `translations/locales`, e.g. `en` or `fr`. In this repository it defaults to `no` everywhere, so you do not need to set it. Related variables:
   - `FUTURECODER_LANGUAGES` (with an `S` at the end) is used by `generate.sh` to update files for multiple languages at once, with space-separated language codes.
   - `REACT_APP_LANGUAGE` has the same meaning but is used when building the frontend JS code with `npm run build`, since create-react-app only accepts environment variables starting with `REACT_APP_`.
 - `FIX_TESTS=1` when running `tests/test_steps.py` updates the files `tests/golden_files/$FUTURECODER_LANGUAGE/test_transcript.json`. So if the test there fails, you probably need to run it again with this environment variable first.
