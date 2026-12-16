@@ -129,14 +129,54 @@ Numeriske metoder gir lange desimaltall. Oppgavene ber om `round(x, 4)` eller sa
 
 Alt bruker standardbiblioteket (`math`, `random`, `statistics`). Vi tar ikke inn `numpy` eller `matplotlib`. De gjør første lasting tregere og er ikke nødvendige for målene over.
 
+## Arbeidsdeling med Gemini
+
+Når innholdet ikke skal oversettes, faller Geminis gamle oppgave bort. Den tyngste delen av arbeidet er likevel ikke koden, men det faglige innholdet: forklaringer, øvinger, løsninger, testtilfeller, hint og typiske feil. Det kan Gemini skrive i et fast format, uten å røre kursmotoren.
+
+Regler og filer for Gemini står i [ARBEIDSDELING.md](ARBEIDSDELING.md). Malen for manus står i [manus/MAL.md](manus/MAL.md).
+
+### Claude
+
+* Tekniske justeringer i kursmotoren (milepæl 1).
+* Kapittel 13 skrives helt av Claude. Det blir fasit for nivå, tone og omfang, og Gemini bruker det som eksempel.
+* Gjør manus om til kapittelfiler i `core/chapters/`.
+* Kjører stegtestene og prøver kapitlet i nettleseren.
+* Gir tilbakemelding på manus som konkrete punkter i `plan/tilbakemelding/`.
+* Forsiden, lærersiden og bygg.
+
+### Gemini
+
+* **Manus** for kapittel 14 til 20 i `plan/manus/`, etter malen.
+* **Lærerveiledning** per kapittel i `plan/laerer/`: mål, kompetansemål i LK20, tidsbruk, vanlige feil og forslag til oppgaver uten maskin.
+* **Gjennomgang** av ferdige kapitler fra testtranskriptet: uklar tekst, for store sprang mellom steg, hint som avslører for mye. Skrives i `plan/gjennomgang/`.
+
+Gemini rører aldri filer utenfor `plan/manus/`, `plan/laerer/` og `plan/gjennomgang/`. Dermed kan begge jobbe samtidig uten konflikter.
+
+### Samlebånd
+
+Arbeidet går i to spor som forskyves med ett kapittel:
+
+| Runde | Claude | Gemini |
+| --- | --- | --- |
+| 1 | Tekniske justeringer og kapittel 13 | Manus 14 |
+| 2 | Kapittel 14 fra manus | Manus 18, gjennomgang av 13 |
+| 3 | Kapittel 18, forside og lærerside | Manus 19, lærerveiledning 13 og 14 |
+| 4 | Kapittel 19 | Manus 15, lærerveiledning 18 og 19 |
+| 5 | Kapittel 15 | Manus 16 |
+| 6 | Kapittel 16 | Manus 17 |
+| 7 | Kapittel 17 | Manus 20 |
+| 8 | Kapittel 20 | Lærerveiledning for resten |
+
+Gemini kan starte på manus 14 med en gang, siden malen har et eget eksempel. Manus 14 justeres når kapittel 13 er ferdig, hvis tonen eller nivået avviker.
+
 ## Arbeidsflyt per kapittel
 
-1. Skisse: sider, steg og øvinger i en kort liste. Godkjennes før koding.
-2. Skriv kapittelfilen i `core/chapters/`.
-3. Kjør `./scripts/generate.sh`. Stegtestene oppdaterer `tests/golden_files/no/test_transcript.json`.
-4. Gå gjennom transkriptet og sjekk at hver løsning gir riktig svar og at vanlige feil gir gode meldinger.
-5. Test kapitlet i nettleseren: hint, Parsons, forutsigelse av utskrift.
-6. Oppdater forsiden og lærersiden.
+1. Gemini skriver manus etter malen og kjører alle løsninger og tester med `python` før levering.
+2. Claude leser manus og skriver tilbakemelding hvis noe må endres før koding.
+3. Claude gjør manus om til en kapittelfil i `core/chapters/`.
+4. Claude kjører `./scripts/generate.sh`. Stegtestene oppdaterer `tests/golden_files/no/test_transcript.json`.
+5. Claude tester kapitlet i nettleseren: hint, Parsons, forutsigelse av utskrift.
+6. Gemini går gjennom det ferdige kapitlet og skriver lærerveiledningen.
 
 ## Endringer på nettsidene
 
@@ -149,8 +189,8 @@ Alt bruker standardbiblioteket (`math`, `random`, `statistics`). Vi tar ikke inn
 | Milepæl | Innhold | Hvorfor i denne rekkefølgen |
 | --- | --- | --- |
 | 1 | Tekniske justeringer (tittel, `.po`, tester) | Må på plass før noe innhold skrives |
-| 2 | Kapittel 13 som pilot | Lite risiko, tetter det største hullet, prøver arbeidsflyten |
-| 3 | Kapittel 14 | Prøver ut sjekker med tilfeldige tall |
+| 2 | Kapittel 13 som pilot | Lite risiko, tetter det største hullet, setter standarden |
+| 3 | Kapittel 14 | Første kapittel fra Geminis manus, prøver ut tilfeldige tall i sjekkene |
 | 4 | Forside og lærerside | Viderekommende del blir synlig |
 | 5 | Kapittel 18 og 19 | Størst verdi for norske mattelærere |
 | 6 | Kapittel 15, 16 og 17 | Fyller ut grunnlaget |
