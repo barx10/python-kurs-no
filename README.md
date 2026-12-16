@@ -8,7 +8,14 @@ Et gratis og interaktivt Python-kurs på bokmål for elever i ungdomsskolen og v
 
 ## Innhold
 
-Kurset består av 12 kapitler, fra de første linjene i skallet til et eget tre på rad-spill og arbeid med ordbøker. Hvert steg sjekkes automatisk, og eleven kan få hint, avdekke løsningen bit for bit eller løse oppgaven som et Parsons-problem.
+Kurset har 20 kapitler på to nivåer:
+
+* **Nybegynner (kapittel 1 til 12):** fra de første linjene i skallet til et eget tre på rad-spill og arbeid med ordbøker.
+* **Viderekommende (kapittel 13 til 20):** while-løkker, moduler og tilfeldige tall, inndata, feilhåndtering, flere datastrukturer, matematikk og statistikk med Python, klasser og et avsluttende quizprosjekt.
+
+Kapittel 18 og 19 er laget for programmering i matematikk 1T, R1 og S1 og i naturfag. Se siden *For lærere* for en oversikt over kapitler etter fag.
+
+Hvert steg sjekkes automatisk, og eleven kan få hint, avdekke løsningen bit for bit eller løse oppgaven som et Parsons-problem.
 
 Eleven kan feilsøke med feilmeldinger tilpasset nybegynnere og med de visuelle verktøyene [snoop](https://github.com/alexmojaki/snoop), [birdseye](https://github.com/alexmojaki/birdseye) og [Python Tutor](https://pythontutor.com/).
 
