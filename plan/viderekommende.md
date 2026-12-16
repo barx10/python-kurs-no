@@ -186,7 +186,7 @@ Gemini kan starte på manus 14 med en gang, siden malen har et eget eksempel. Ma
 
 ## Rekkefølge og milepæler
 
-Status: milepæl 1, 2 og 3 er ferdige og publisert. Kapittel 13 til 20 ligger i `core/chapters/`, og alle kapitlene i planen er skrevet. Milepæl 5 er ferdig. Forsiden er delt i nivåene Nybegynner og Viderekommende, etter mønster fra eksamenstreningen (hjelpehefte-norsk-eksamen). Lærersiden i milepæl 4 gjenstår.
+Status: milepæl 1, 2 og 3 er ferdige og publisert. Kapittel 13 til 20 ligger i `core/chapters/`, og alle kapitlene i planen er skrevet. Milepæl 5 er ferdig. Forsiden er delt i nivåene Nybegynner og Viderekommende, etter mønster fra eksamenstreningen (hjelpehefte-norsk-eksamen). Milepæl 4 er ferdig: lærersiden har del 4 og 5 i progresjonen og en tabell over kapitler etter fag, med lenker rett til sidene i kurset.
 
 **Endring i arbeidsdelingen:** Gemini er ikke lenger med. Claude skriver resten av kapitlene alene, direkte som kapittelfiler, uten manus. Bruk kapittel 14 og klassen `Oving` i `core/text.py` som mønster, og følg reglene i `plan/manus/MAL.md` (frø for tilfeldige tall, import under gitte variabler, ingen uendelige løkker i typiske feil).
 
@@ -238,5 +238,5 @@ Kapittel 18 og 19 bygger på 13 og 14, men ikke på 15 til 17. De kan derfor kom
 ## Åpne spørsmål
 
 1. Skal viderekommende være en egen inngang på forsiden, eller bare en fortsettelse i samme liste?
-2. Skal kapittel 18 og 19 merkes med fag og trinn, slik at lærere kan lenke rett dit?
+2. Skal kapittel 18 og 19 merkes med fag og trinn, slik at lærere kan lenke rett dit? Valgt: ja. Forsiden merker kapitlene med fag, og lærersiden lenker til hver side.
 3. Er klasser (kapittel 20) nødvendig for målgruppen, eller er et større prosjekt bedre bruk av tiden? Valgt: begge. Kapittel 20 har tre sider om klasser og en side med quizprosjektet.
