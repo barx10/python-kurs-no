@@ -35,6 +35,9 @@ msgstr "Mer om løkker"
 msgid "chapters.moduler_og_tilfeldige_tall.title"
 msgstr "Moduler og tilfeldige tall"
 
+msgid "chapters.nar_noe_gar_galt.title"
+msgstr "Når noe går galt"
+
 msgid "chapters.nested_loops.title"
 msgstr "Nested Loops"
 
@@ -265,6 +268,39 @@ msgstr "\"ABC\""
 #.     letters = "ABCD"
 msgid "code_bits.\"ABCD\""
 msgstr "\"ABCD\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.fange_egen_feil
+#. 
+#. def sjekk_alder(alder):
+#.     if alder < 0:
+#.         raise ValueError("Alderen kan ikke være negativ.")
+#.     return alder
+#. 
+#. try:
+#.     print(sjekk_alder(-3))
+#. except ValueError as feil:
+#.     print("Noe gikk galt:", feil)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.forste_raise
+#. 
+#. def sjekk_alder(alder):
+#.     if alder < 0:
+#.         raise ValueError("Alderen kan ikke være negativ.")
+#.     return alder
+#. 
+#. print(sjekk_alder(15))
+#. print(sjekk_alder(-3))
+msgid "code_bits.\"Alderen kan ikke være negativ.\""
+msgstr "\"Alderen kan ikke være negativ.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.indeks_utenfor
+#. 
+#. navn = ["Ali", "Bo", "Cia"]
+#. print(navn[3])
+msgid "code_bits.\"Ali\""
+msgstr "\"Ali\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
 #. 
@@ -566,6 +602,13 @@ msgstr "\"Alice's Diner\""
 #.         print("Nope!")
 msgid "code_bits.\"Amazing! Are you psychic?\""
 msgstr "\"Amazing! Are you psychic?\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.indeks_utenfor
+#. 
+#. navn = ["Ali", "Bo", "Cia"]
+#. print(navn[3])
+msgid "code_bits.\"Bo\""
+msgstr "\"Bo\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
 #. 
@@ -872,12 +915,107 @@ msgstr "\"Bob\""
 msgid "code_bits.\"Charlie\""
 msgstr "\"Charlie\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.indeks_utenfor
+#. 
+#. navn = ["Ali", "Bo", "Cia"]
+#. print(navn[3])
+msgid "code_bits.\"Cia\""
+msgstr "\"Cia\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise.text
 #. 
 #.     assert_equal(alert("Warning", 2), "!! Warning !!")
 #.     assert_equal(alert("DANGER", 4), "!!!! DANGER !!!!")
 msgid "code_bits.\"DANGER\""
 msgstr "\"DANGER\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.terningvalg
+#. 
+#. while True:
+#.     tekst = input()
+#.     try:
+#.         tall = int(tekst)
+#.         if tall >= 1 and tall <= 6:
+#.             break
+#.         print("Tallet må være fra 1 til 6.")
+#.     except ValueError:
+#.         print("Det er ikke et helt tall.")
+#. print(f"Du valgte {tall}.")
+msgid "code_bits.\"Det er ikke et helt tall.\""
+msgstr "\"Det er ikke et helt tall.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.dobbelt_tall
+#. 
+#. tekst = input()
+#. try:
+#.     tall = int(tekst)
+#.     print(f"Dobbelt så mye er {tall * 2}.")
+#. except ValueError:
+#.     print("Det var ikke et helt tall.")
+msgid "code_bits.\"Det var ikke et helt tall.\""
+msgstr "\"Det var ikke et helt tall.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.deling
+#. 
+#. tekst1 = input()
+#. tekst2 = input()
+#. try:
+#.     svar = float(tekst1) / float(tekst2)
+#.     print(round(svar, 2))
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. except ZeroDivisionError:
+#.     print("Kan ikke dele på null.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.forste_try
+#. 
+#. tekst = "tre"
+#. try:
+#.     tall = int(tekst)
+#.     print("Dobbelt så mye:", tall * 2)
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. print("Programmet fortsetter.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.try_uten_feil
+#. 
+#. tekst = "3"
+#. try:
+#.     tall = int(tekst)
+#.     print("Dobbelt så mye:", tall * 2)
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. print("Programmet fortsetter.")
+msgid "code_bits.\"Det var ikke et tall.\""
+msgstr "\"Det var ikke et tall.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.forste_try
+#. 
+#. tekst = "tre"
+#. try:
+#.     tall = int(tekst)
+#.     print("Dobbelt så mye:", tall * 2)
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. print("Programmet fortsetter.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.try_uten_feil
+#. 
+#. tekst = "3"
+#. try:
+#.     tall = int(tekst)
+#.     print("Dobbelt så mye:", tall * 2)
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. print("Programmet fortsetter.")
+msgid "code_bits.\"Dobbelt så mye:\""
+msgstr "\"Dobbelt så mye:\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.ja_eller_nei
 #. 
@@ -1111,6 +1249,37 @@ msgstr "\"How are you?\""
 msgid "code_bits.\"I can't process \""
 msgstr "\"I can't process \""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.flere_except
+#. 
+#. tekster = ["10", "0", "tre"]
+#. for tekst in tekster:
+#.     try:
+#.         print(100 / int(tekst))
+#.     except ValueError:
+#.         print("Ikke et tall")
+#.     except ZeroDivisionError:
+#.         print("Kan ikke dele på null")
+msgid "code_bits.\"Ikke et tall\""
+msgstr "\"Ikke et tall\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
+#. 
+#. tall = []
+#. while True:
+#.     tekst = input()
+#.     if tekst == "ferdig":
+#.         break
+#.     try:
+#.         tall.append(float(tekst))
+#.     except ValueError:
+#.         print(f"Ugyldig: {tekst}")
+#. if len(tall) == 0:
+#.     print("Ingen tall.")
+#. else:
+#.     print(f"Snitt: {round(sum(tall) / len(tall), 2)}")
+msgid "code_bits.\"Ingen tall.\""
+msgstr "\"Ingen tall.\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TheFullTicTacToeGame.steps.the_full_game
 #. 
 #. def winning_line(strings):
@@ -1231,6 +1400,33 @@ msgstr "\"I can't process \""
 msgid "code_bits.\"It's a draw!\""
 msgstr "\"It's a draw!\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.flere_except
+#. 
+#. tekster = ["10", "0", "tre"]
+#. for tekst in tekster:
+#.     try:
+#.         print(100 / int(tekst))
+#.     except ValueError:
+#.         print("Ikke et tall")
+#.     except ZeroDivisionError:
+#.         print("Kan ikke dele på null")
+msgid "code_bits.\"Kan ikke dele på null\""
+msgstr "\"Kan ikke dele på null\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.deling
+#. 
+#. tekst1 = input()
+#. tekst2 = input()
+#. try:
+#.     svar = float(tekst1) / float(tekst2)
+#.     print(round(svar, 2))
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. except ZeroDivisionError:
+#.     print("Kan ikke dele på null.")
+msgid "code_bits.\"Kan ikke dele på null.\""
+msgstr "\"Kan ikke dele på null.\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element
 #. 
 #. import random
@@ -1240,6 +1436,20 @@ msgstr "\"It's a draw!\""
 #. print(valgt)
 msgid "code_bits.\"Lukas\""
 msgstr "\"Lukas\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.fange_egen_feil
+#. 
+#. def sjekk_alder(alder):
+#.     if alder < 0:
+#.         raise ValueError("Alderen kan ikke være negativ.")
+#.     return alder
+#. 
+#. try:
+#.     print(sjekk_alder(-3))
+#. except ValueError as feil:
+#.     print("Noe gikk galt:", feil)
+msgid "code_bits.\"Noe gikk galt:\""
+msgstr "\"Noe gikk galt:\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.InteractiveProgramsWithInput.steps.convert_input_to_int
 #. 
@@ -1309,6 +1519,30 @@ msgstr "\"OK\""
 msgid "code_bits.\"OK, here's your cart so far:\""
 msgstr "\"OK, here's your cart so far:\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.forste_try
+#. 
+#. tekst = "tre"
+#. try:
+#.     tall = int(tekst)
+#.     print("Dobbelt så mye:", tall * 2)
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. print("Programmet fortsetter.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.try_uten_feil
+#. 
+#. tekst = "3"
+#. try:
+#.     tall = int(tekst)
+#.     print("Dobbelt så mye:", tall * 2)
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. print("Programmet fortsetter.")
+msgid "code_bits.\"Programmet fortsetter.\""
+msgstr "\"Programmet fortsetter.\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.forste_split
 #. 
 #. setning = "Python er gøy"
@@ -1343,6 +1577,21 @@ msgstr "\"Python rocks!\""
 msgid "code_bits.\"Python\""
 msgstr "\"Python\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.rabatt
+#. 
+#. def pris_med_rabatt(pris, rabatt):
+#.     if rabatt < 0 or rabatt > 100:
+#.         raise ValueError("Rabatten må være fra 0 til 100.")
+#.     return round(pris * (100 - rabatt) / 100, 2)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.rabatt.text
+#. 
+#.     raise ValueError("Rabatten må være fra 0 til 100.")
+msgid "code_bits.\"Rabatten må være fra 0 til 100.\""
+msgstr "\"Rabatten må være fra 0 til 100.\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element
 #. 
 #. import random
@@ -1353,11 +1602,39 @@ msgstr "\"Python\""
 msgid "code_bits.\"Sara\""
 msgstr "\"Sara\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.gyldig_alder
+#. 
+#. while True:
+#.     tekst = input()
+#.     try:
+#.         alder = int(tekst)
+#.         break
+#.     except ValueError:
+#.         print("Skriv et helt tall.")
+#. print(f"Du er {alder} år.")
+msgid "code_bits.\"Skriv et helt tall.\""
+msgstr "\"Skriv et helt tall.\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SingleAndDoubleQuotesInStrings.steps.double_quote_exercise
 #. 
 #. print("Special cases aren't special enough to break the rules.")
 msgid "code_bits.\"Special cases aren't special enough to break the rules.\""
 msgstr "\"Special cases aren't special enough to break the rules.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.terningvalg
+#. 
+#. while True:
+#.     tekst = input()
+#.     try:
+#.         tall = int(tekst)
+#.         if tall >= 1 and tall <= 6:
+#.             break
+#.         print("Tallet må være fra 1 til 6.")
+#.     except ValueError:
+#.         print("Det er ikke et helt tall.")
+#. print(f"Du valgte {tall}.")
+msgid "code_bits.\"Tallet må være fra 1 til 6.\""
+msgstr "\"Tallet må være fra 1 til 6.\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise.text
 #. 
@@ -1541,6 +1818,35 @@ msgstr "\"def\""
 #.     assert_equal(invalid_image("invoice.pdf"), True)
 msgid "code_bits.\"dog.png\""
 msgstr "\"dog.png\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
+#. 
+#. tall = []
+#. while True:
+#.     tekst = input()
+#.     if tekst == "ferdig":
+#.         break
+#.     try:
+#.         tall.append(float(tekst))
+#.     except ValueError:
+#.         print(f"Ugyldig: {tekst}")
+#. if len(tall) == 0:
+#.     print("Ingen tall.")
+#. else:
+#.     print(f"Snitt: {round(sum(tall) / len(tall), 2)}")
+msgid "code_bits.\"ferdig\""
+msgstr "\"ferdig\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.forste_feilmelding
+#. 
+#. def dobbel(tekst):
+#.     tall = int(tekst)
+#.     return tall * 2
+#. 
+#. print(dobbel("4"))
+#. print(dobbel("fire"))
+msgid "code_bits.\"fire\""
+msgstr "\"fire\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.double_subscripting
 #. 
@@ -1894,6 +2200,31 @@ msgstr "\"the same\""
 #.     strings[1].append("today?")
 msgid "code_bits.\"today?\""
 msgstr "\"today?\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.flere_except
+#. 
+#. tekster = ["10", "0", "tre"]
+#. for tekst in tekster:
+#.     try:
+#.         print(100 / int(tekst))
+#.     except ValueError:
+#.         print("Ikke et tall")
+#.     except ZeroDivisionError:
+#.         print("Kan ikke dele på null")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.forste_try
+#. 
+#. tekst = "tre"
+#. try:
+#.     tall = int(tekst)
+#.     print("Dobbelt så mye:", tall * 2)
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. print("Programmet fortsetter.")
+msgid "code_bits.\"tre\""
+msgstr "\"tre\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Types.steps.format_board_with_numbers.text
 #. 
@@ -5229,12 +5560,26 @@ msgstr "Hello"
 msgid "code_bits.Minste"
 msgstr "Minste"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig.text
+#. 
+#.     Ugyldig: tre
+#.     Snitt: 2.75
+msgid "code_bits.Snitt"
+msgstr "Snitt"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.storst_og_minst.text
 #. 
 #.     Største: 10
 #.     Minste: 2
 msgid "code_bits.Største"
 msgstr "Største"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig.text
+#. 
+#.     Ugyldig: tre
+#.     Snitt: 2.75
+msgid "code_bits.Ugyldig"
+msgstr "Ugyldig"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.total_cost_per_item_exercise.text
 #. 
@@ -5659,6 +6004,45 @@ msgstr "actual"
 msgid "code_bits.age"
 msgstr "age"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.fange_egen_feil
+#. 
+#. def sjekk_alder(alder):
+#.     if alder < 0:
+#.         raise ValueError("Alderen kan ikke være negativ.")
+#.     return alder
+#. 
+#. try:
+#.     print(sjekk_alder(-3))
+#. except ValueError as feil:
+#.     print("Noe gikk galt:", feil)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.forste_raise
+#. 
+#. def sjekk_alder(alder):
+#.     if alder < 0:
+#.         raise ValueError("Alderen kan ikke være negativ.")
+#.     return alder
+#. 
+#. print(sjekk_alder(15))
+#. print(sjekk_alder(-3))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.gyldig_alder
+#. 
+#. while True:
+#.     tekst = input()
+#.     try:
+#.         alder = int(tekst)
+#.         break
+#.     except ValueError:
+#.         print("Skriv et helt tall.")
+#. print(f"Du er {alder} år.")
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.input_er_tekst
 #. 
 #. alder = input()
@@ -5877,6 +6261,14 @@ msgstr "anslag_pi"
 #.         if del_ord == ordet.lower():
 #.             antall = antall + 1
 #.     return antall
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.del_paa_null
+#. 
+#. poeng = [4, 7, 1]
+#. antall = 0
+#. print(sum(poeng) / antall)
 #. 
 #. ------
 #. 
@@ -6928,6 +7320,19 @@ msgstr "big_numbers"
 #.     tall.append(int(bit))
 #. print(f"Største: {max(tall)}")
 #. print(f"Minste: {min(tall)}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.summer_tall
+#. 
+#. def summer_tall(linje):
+#.     summen = 0
+#.     for bit in linje.split():
+#.         try:
+#.             summen = summen + int(bit)
+#.         except ValueError:
+#.             continue
+#.     return summen
 msgid "code_bits.bit"
 msgstr "bit"
 
@@ -10072,6 +10477,17 @@ msgstr "diagonal_winner"
 msgid "code_bits.dna"
 msgstr "dna"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.forste_feilmelding
+#. 
+#. def dobbel(tekst):
+#.     tall = int(tekst)
+#.     return tall * 2
+#. 
+#. print(dobbel("4"))
+#. print(dobbel("fire"))
+msgid "code_bits.dobbel"
+msgstr "dobbel"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.doblinger
 #. 
 #. grense = 20
@@ -10947,6 +11363,45 @@ msgstr "f\"---\""
 msgid "code_bits.f\"2 * 3 + 4 is equal to {2 * 3 + 4}\""
 msgstr "f\"2 * 3 + 4 is equal to {2 * 3 + 4}\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.dobbelt_tall
+#. 
+#. tekst = input()
+#. try:
+#.     tall = int(tekst)
+#.     print(f"Dobbelt så mye er {tall * 2}.")
+#. except ValueError:
+#.     print("Det var ikke et helt tall.")
+msgid "code_bits.f\"Dobbelt så mye er {tall * 2}.\""
+msgstr "f\"Dobbelt så mye er {tall * 2}.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.gyldig_alder
+#. 
+#. while True:
+#.     tekst = input()
+#.     try:
+#.         alder = int(tekst)
+#.         break
+#.     except ValueError:
+#.         print("Skriv et helt tall.")
+#. print(f"Du er {alder} år.")
+msgid "code_bits.f\"Du er {alder} år.\""
+msgstr "f\"Du er {alder} år.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.terningvalg
+#. 
+#. while True:
+#.     tekst = input()
+#.     try:
+#.         tall = int(tekst)
+#.         if tall >= 1 and tall <= 6:
+#.             break
+#.         print("Tallet må være fra 1 til 6.")
+#.     except ValueError:
+#.         print("Det er ikke et helt tall.")
+#. print(f"Du valgte {tall}.")
+msgid "code_bits.f\"Du valgte {tall}.\""
+msgstr "f\"Du valgte {tall}.\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.nested_dictionaries
 #. 
 #. def print_words(words):
@@ -11072,6 +11527,24 @@ msgstr "f\"Neste ut er {navn}!\""
 msgid "code_bits.f\"Neste år er du {alder + 1} år.\""
 msgstr "f\"Neste år er du {alder + 1} år.\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
+#. 
+#. tall = []
+#. while True:
+#.     tekst = input()
+#.     if tekst == "ferdig":
+#.         break
+#.     try:
+#.         tall.append(float(tekst))
+#.     except ValueError:
+#.         print(f"Ugyldig: {tekst}")
+#. if len(tall) == 0:
+#.     print("Ingen tall.")
+#. else:
+#.     print(f"Snitt: {round(sum(tall) / len(tall), 2)}")
+msgid "code_bits.f\"Snitt: {round(sum(tall) / len(tall), 2)}\""
+msgstr "f\"Snitt: {round(sum(tall) / len(tall), 2)}\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.EnLinjeMedTall.steps.storst_og_minst
 #. 
 #. linje = input()
@@ -11089,6 +11562,24 @@ msgstr "f\"Største: {max(tall)}\""
 #. print(f"There are {len(people)} people waiting, the first one's name is {people[0]}.")
 msgid "code_bits.f\"There are {len(people)} people waiting, the first one's name is {people[0]}.\""
 msgstr "f\"There are {len(people)} people waiting, the first one's name is {people[0]}.\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
+#. 
+#. tall = []
+#. while True:
+#.     tekst = input()
+#.     if tekst == "ferdig":
+#.         break
+#.     try:
+#.         tall.append(float(tekst))
+#.     except ValueError:
+#.         print(f"Ugyldig: {tekst}")
+#. if len(tall) == 0:
+#.     print("Ingen tall.")
+#. else:
+#.     print(f"Snitt: {round(sum(tall) / len(tall), 2)}")
+msgid "code_bits.f\"Ugyldig: {tekst}\""
+msgstr "f\"Ugyldig: {tekst}\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.nested_dictionaries
 #. 
@@ -11966,6 +12457,20 @@ msgstr "fart"
 #.     print(x)
 msgid "code_bits.fder"
 msgstr "fder"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.fange_egen_feil
+#. 
+#. def sjekk_alder(alder):
+#.     if alder < 0:
+#.         raise ValueError("Alderen kan ikke være negativ.")
+#.     return alder
+#. 
+#. try:
+#.     print(sjekk_alder(-3))
+#. except ValueError as feil:
+#.     print("Noe gikk galt:", feil)
+msgid "code_bits.feil"
+msgstr "feil"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
 #. 
@@ -14407,6 +14912,19 @@ msgstr "lines"
 #. deler = linje.split()
 #. print(deler)
 #. print(deler[0] + deler[1])
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.summer_tall
+#. 
+#. def summer_tall(linje):
+#.     summen = 0
+#.     for bit in linje.split():
+#.         try:
+#.             summen = summen + int(bit)
+#.         except ValueError:
+#.             continue
+#.     return summen
 msgid "code_bits.linje"
 msgstr "linje"
 
@@ -15612,6 +16130,13 @@ msgstr "naermest_maal"
 msgid "code_bits.name"
 msgstr "name"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.indeks_utenfor
+#. 
+#. navn = ["Ali", "Bo", "Cia"]
+#. print(navn[3])
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
 #. 
 #. navn = ['Ola', 'Kari', 'Ahmed']
@@ -17587,6 +18112,14 @@ msgstr "players"
 #. 
 #. ------
 #. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.del_paa_null
+#. 
+#. poeng = [4, 7, 1]
+#. antall = 0
+#. print(sum(poeng) / antall)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.forste_zip
 #. 
 #. navn = ['Ola', 'Kari', 'Ahmed']
@@ -18327,6 +18860,15 @@ msgstr "print_words"
 msgid "code_bits.printed"
 msgstr "printed"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.rabatt
+#. 
+#. def pris_med_rabatt(pris, rabatt):
+#.     if rabatt < 0 or rabatt > 100:
+#.         raise ValueError("Rabatten må være fra 0 til 100.")
+#.     return round(pris * (100 - rabatt) / 100, 2)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.norsk_desimaltall
 #. 
 #. tekst = input()
@@ -18345,6 +18887,15 @@ msgstr "printed"
 #. print(total)
 msgid "code_bits.pris"
 msgstr "pris"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.rabatt
+#. 
+#. def pris_med_rabatt(pris, rabatt):
+#.     if rabatt < 0 or rabatt > 100:
+#.         raise ValueError("Rabatten må være fra 0 til 100.")
+#.     return round(pris * (100 - rabatt) / 100, 2)
+msgid "code_bits.pris_med_rabatt"
+msgstr "pris_med_rabatt"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv
 #. 
@@ -18702,6 +19253,15 @@ msgstr "quantities"
 #.     )
 msgid "code_bits.quantity"
 msgstr "quantity"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.rabatt
+#. 
+#. def pris_med_rabatt(pris, rabatt):
+#.     if rabatt < 0 or rabatt > 100:
+#.         raise ValueError("Rabatten må være fra 0 til 100.")
+#.     return round(pris * (100 - rabatt) / 100, 2)
+msgid "code_bits.rabatt"
+msgstr "rabatt"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.sirkel_areal
 #. 
@@ -20676,6 +21236,32 @@ msgstr "sirkel_omkrets"
 msgid "code_bits.size"
 msgstr "size"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.fange_egen_feil
+#. 
+#. def sjekk_alder(alder):
+#.     if alder < 0:
+#.         raise ValueError("Alderen kan ikke være negativ.")
+#.     return alder
+#. 
+#. try:
+#.     print(sjekk_alder(-3))
+#. except ValueError as feil:
+#.     print("Noe gikk galt:", feil)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.forste_raise
+#. 
+#. def sjekk_alder(alder):
+#.     if alder < 0:
+#.         raise ValueError("Alderen kan ikke være negativ.")
+#.     return alder
+#. 
+#. print(sjekk_alder(15))
+#. print(sjekk_alder(-3))
+msgid "code_bits.sjekk_alder"
+msgstr "sjekk_alder"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Simulering.steps.sum_sju
 #. 
 #. import random
@@ -20780,6 +21366,22 @@ msgstr "small_numbers"
 msgid "code_bits.smittet"
 msgstr "smittet"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.snitt_tom_liste
+#. 
+#. def snitt(tall):
+#.     if len(tall) == 0:
+#.         return 0
+#.     return sum(tall) / len(tall)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.snitt_tom_liste.text
+#. 
+#.     def snitt(tall):
+#.         return sum(tall) / len(tall)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
 #. 
 #. import math
@@ -21826,6 +22428,19 @@ msgstr "sum_kvadrater"
 #. 
 #. ------
 #. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.summer_tall
+#. 
+#. def summer_tall(linje):
+#.     summen = 0
+#.     for bit in linje.split():
+#.         try:
+#.             summen = summen + int(bit)
+#.         except ValueError:
+#.             continue
+#.     return summen
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
 #. 
 #. import math
@@ -21838,6 +22453,19 @@ msgstr "sum_kvadrater"
 #.     return round(math.sqrt(summen / len(tall)), 2)
 msgid "code_bits.summen"
 msgstr "summen"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.summer_tall
+#. 
+#. def summer_tall(linje):
+#.     summen = 0
+#.     for bit in linje.split():
+#.         try:
+#.             summen = summen + int(bit)
+#.         except ValueError:
+#.             continue
+#.     return summen
+msgid "code_bits.summer_tall"
+msgstr "summer_tall"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingVariables.steps.sunshine_undefined_check
 #. 
@@ -21949,6 +22577,20 @@ msgstr "surround"
 #. svar = "  JA "
 #. svar = svar.strip().lower()
 #. print("[" + svar + "]")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.deling
+#. 
+#. tekst1 = input()
+#. tekst2 = input()
+#. try:
+#.     svar = float(tekst1) / float(tekst2)
+#.     print(round(svar, 2))
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. except ZeroDivisionError:
+#.     print("Kan ikke dele på null.")
 #. 
 #. ------
 #. 
@@ -22077,6 +22719,33 @@ msgstr "swap_keys_values"
 #. 
 #. ------
 #. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.forste_feilmelding
+#. 
+#. def dobbel(tekst):
+#.     tall = int(tekst)
+#.     return tall * 2
+#. 
+#. print(dobbel("4"))
+#. print(dobbel("fire"))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.snitt_tom_liste
+#. 
+#. def snitt(tall):
+#.     if len(tall) == 0:
+#.         return 0
+#.     return sum(tall) / len(tall)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.snitt_tom_liste.text
+#. 
+#.     def snitt(tall):
+#.         return sum(tall) / len(tall)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.summer_til_null
 #. 
 #. summen = 0
@@ -22116,6 +22785,39 @@ msgstr "swap_keys_values"
 #. 
 #. ------
 #. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
+#. 
+#. tall = []
+#. while True:
+#.     tekst = input()
+#.     if tekst == "ferdig":
+#.         break
+#.     try:
+#.         tall.append(float(tekst))
+#.     except ValueError:
+#.         print(f"Ugyldig: {tekst}")
+#. if len(tall) == 0:
+#.     print("Ingen tall.")
+#. else:
+#.     print(f"Snitt: {round(sum(tall) / len(tall), 2)}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.terningvalg
+#. 
+#. while True:
+#.     tekst = input()
+#.     try:
+#.         tall = int(tekst)
+#.         if tall >= 1 and tall <= 6:
+#.             break
+#.         print("Tallet må være fra 1 til 6.")
+#.     except ValueError:
+#.         print("Det er ikke et helt tall.")
+#. print(f"Du valgte {tall}.")
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SummerOgFolger.steps.innebygd_sum
 #. 
 #. tall = range(1, 101)
@@ -22130,6 +22832,41 @@ msgstr "swap_keys_values"
 #. tall = [1, 2, 3, 4]
 #. resultat = random.shuffle(tall)
 #. print(resultat)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.dobbelt_tall
+#. 
+#. tekst = input()
+#. try:
+#.     tall = int(tekst)
+#.     print(f"Dobbelt så mye er {tall * 2}.")
+#. except ValueError:
+#.     print("Det var ikke et helt tall.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.forste_try
+#. 
+#. tekst = "tre"
+#. try:
+#.     tall = int(tekst)
+#.     print("Dobbelt så mye:", tall * 2)
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. print("Programmet fortsetter.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.try_uten_feil
+#. 
+#. tekst = "3"
+#. try:
+#.     tall = int(tekst)
+#.     print("Dobbelt så mye:", tall * 2)
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. print("Programmet fortsetter.")
 #. 
 #. ------
 #. 
@@ -22226,6 +22963,17 @@ msgstr "tall2"
 #. 
 #. ------
 #. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.forste_feilmelding
+#. 
+#. def dobbel(tekst):
+#.     tall = int(tekst)
+#.     return tall * 2
+#. 
+#. print(dobbel("4"))
+#. print(dobbel("fire"))
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.RyddeITekst.steps.desimalkomma
 #. 
 #. tekst = "3,5"
@@ -22240,8 +22988,143 @@ msgstr "tall2"
 #. tekst = input()
 #. pris = float(tekst.replace(",", "."))
 #. print(round(pris * 3, 2))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.gyldig_alder
+#. 
+#. while True:
+#.     tekst = input()
+#.     try:
+#.         alder = int(tekst)
+#.         break
+#.     except ValueError:
+#.         print("Skriv et helt tall.")
+#. print(f"Du er {alder} år.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
+#. 
+#. tall = []
+#. while True:
+#.     tekst = input()
+#.     if tekst == "ferdig":
+#.         break
+#.     try:
+#.         tall.append(float(tekst))
+#.     except ValueError:
+#.         print(f"Ugyldig: {tekst}")
+#. if len(tall) == 0:
+#.     print("Ingen tall.")
+#. else:
+#.     print(f"Snitt: {round(sum(tall) / len(tall), 2)}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.terningvalg
+#. 
+#. while True:
+#.     tekst = input()
+#.     try:
+#.         tall = int(tekst)
+#.         if tall >= 1 and tall <= 6:
+#.             break
+#.         print("Tallet må være fra 1 til 6.")
+#.     except ValueError:
+#.         print("Det er ikke et helt tall.")
+#. print(f"Du valgte {tall}.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.dobbelt_tall
+#. 
+#. tekst = input()
+#. try:
+#.     tall = int(tekst)
+#.     print(f"Dobbelt så mye er {tall * 2}.")
+#. except ValueError:
+#.     print("Det var ikke et helt tall.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.flere_except
+#. 
+#. tekster = ["10", "0", "tre"]
+#. for tekst in tekster:
+#.     try:
+#.         print(100 / int(tekst))
+#.     except ValueError:
+#.         print("Ikke et tall")
+#.     except ZeroDivisionError:
+#.         print("Kan ikke dele på null")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.forste_try
+#. 
+#. tekst = "tre"
+#. try:
+#.     tall = int(tekst)
+#.     print("Dobbelt så mye:", tall * 2)
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. print("Programmet fortsetter.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.try_uten_feil
+#. 
+#. tekst = "3"
+#. try:
+#.     tall = int(tekst)
+#.     print("Dobbelt så mye:", tall * 2)
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. print("Programmet fortsetter.")
 msgid "code_bits.tekst"
 msgstr "tekst"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.deling
+#. 
+#. tekst1 = input()
+#. tekst2 = input()
+#. try:
+#.     svar = float(tekst1) / float(tekst2)
+#.     print(round(svar, 2))
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. except ZeroDivisionError:
+#.     print("Kan ikke dele på null.")
+msgid "code_bits.tekst1"
+msgstr "tekst1"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.deling
+#. 
+#. tekst1 = input()
+#. tekst2 = input()
+#. try:
+#.     svar = float(tekst1) / float(tekst2)
+#.     print(round(svar, 2))
+#. except ValueError:
+#.     print("Det var ikke et tall.")
+#. except ZeroDivisionError:
+#.     print("Kan ikke dele på null.")
+msgid "code_bits.tekst2"
+msgstr "tekst2"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.flere_except
+#. 
+#. tekster = ["10", "0", "tre"]
+#. for tekst in tekster:
+#.     try:
+#.         print(100 / int(tekst))
+#.     except ValueError:
+#.         print("Ikke et tall")
+#.     except ZeroDivisionError:
+#.         print("Kan ikke dele på null")
+msgid "code_bits.tekster"
+msgstr "tekster"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DeleOppTekst.steps.tell_ord
 #. 
@@ -22955,6 +23838,13 @@ msgstr "totals"
 #. })
 msgid "code_bits.translations"
 msgstr "translations"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig.text
+#. 
+#.     Ugyldig: tre
+#.     Snitt: 2.75
+msgid "code_bits.tre"
+msgstr "tre"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.trekk_elev
 #. 
@@ -27989,6 +28879,142 @@ msgstr ""
 #. https://futurecoder.io/course/#DictionaryKeysAndValues
 msgid "pages.DictionaryKeysAndValues.title"
 msgstr "Iterating over Dictionary Keys"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.fange_egen_feil
+msgid "pages.EgneFeil.steps.fange_egen_feil.output_prediction_choices.0"
+msgstr "Noe gikk galt: Alderen kan ikke være negativ."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.fange_egen_feil
+msgid "pages.EgneFeil.steps.fange_egen_feil.output_prediction_choices.1"
+msgstr "Noe gikk galt: ValueError"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.fange_egen_feil
+msgid "pages.EgneFeil.steps.fange_egen_feil.output_prediction_choices.2"
+msgstr "Noe gikk galt: -3"
+
+#. https://futurecoder.io/course/#EgneFeil
+msgid "pages.EgneFeil.steps.fange_egen_feil.text"
+msgstr ""
+"Programmet stoppet med en `ValueError`, og meldingen din står nederst i feilmeldingen. Den som bruker funksjonen, får vite nøyaktig hva som er galt.\n"
+"\n"
+"En feil du lager med `raise`, kan fanges med `try` og `except` som alle andre feil. Skriver du `except ValueError as feil:`, får du selve feilen i variabelen `feil`. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#EgneFeil
+msgid "pages.EgneFeil.steps.final_text.text"
+msgstr ""
+"Gratulerer! Du har fullført kapittel 16. Nå kan du\n"
+"\n"
+"- lese en feilmelding nedenfra og opp,\n"
+"- fange feil med `try` og `except`,\n"
+"- spørre brukeren igjen til svaret er gyldig,\n"
+"- lage dine egne feil med `raise`.\n"
+"\n"
+"I kapittel 17 ser vi på flere måter å lagre data på: tupler, mengder og listeforståelse."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.forste_raise
+msgid "pages.EgneFeil.steps.forste_raise.output_prediction_choices.1"
+msgstr ""
+"15\n"
+"Alderen kan ikke være negativ."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.forste_raise
+msgid "pages.EgneFeil.steps.forste_raise.output_prediction_choices.2"
+msgstr ""
+"15\n"
+"None"
+
+#. https://futurecoder.io/course/#EgneFeil
+msgid "pages.EgneFeil.steps.forste_raise.text"
+msgstr ""
+"Noen ganger er det koden *din* som bør si fra om at noe er galt. En alder kan for eksempel ikke være negativ, selv om `-3` er et gyldig heltall.\n"
+"\n"
+"Med `raise` kan du lage en feil selv. Du skriver feiltypen og en melding i parentes. Hva skjer?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#EgneFeil
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.rabatt
+msgid "pages.EgneFeil.steps.rabatt.hints.0.text"
+msgstr "Start med å sjekke rabatten øverst i funksjonen."
+
+#. https://futurecoder.io/course/#EgneFeil
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.rabatt
+msgid "pages.EgneFeil.steps.rabatt.hints.1.text"
+msgstr "Rabatten er ugyldig hvis `rabatt < 0` eller `rabatt > 100`."
+
+#. https://futurecoder.io/course/#EgneFeil
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.rabatt
+msgid "pages.EgneFeil.steps.rabatt.hints.2.text"
+msgstr "Bruk `or` for å sette sammen de to betingelsene."
+
+#. https://futurecoder.io/course/#EgneFeil
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.rabatt
+msgid "pages.EgneFeil.steps.rabatt.hints.3.text"
+msgstr "Inne i `if`-blokken skriver du `raise`-linjen fra oppgaveteksten."
+
+#. https://futurecoder.io/course/#EgneFeil
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.rabatt
+msgid "pages.EgneFeil.steps.rabatt.hints.4.text"
+msgstr "Etter `if`-blokken regner du ut prisen. Med 25 % rabatt betaler du 75 % av prisen."
+
+#. https://futurecoder.io/course/#EgneFeil
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.rabatt
+msgid "pages.EgneFeil.steps.rabatt.hints.5.text"
+msgstr "Prisen etter rabatt er `pris * (100 - rabatt) / 100`."
+
+#. https://futurecoder.io/course/#EgneFeil
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.rabatt
+msgid "pages.EgneFeil.steps.rabatt.hints.6.text"
+msgstr "Returner svaret med `round(..., 2)`."
+
+#. https://futurecoder.io/course/#EgneFeil
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.rabatt
+msgid "pages.EgneFeil.steps.rabatt.messages.glemt_negativ.text"
+msgstr "Hva med en negativ rabatt, som `-5`? Den skal også gi en feil."
+
+#. https://futurecoder.io/course/#EgneFeil
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.EgneFeil.steps.rabatt
+msgid "pages.EgneFeil.steps.rabatt.messages.returnerer_melding.text"
+msgstr ""
+"Du returnerer meldingen som tekst. Da kan den som bruker funksjonen, tro at alt gikk bra. Bruk `raise ValueError(...)`"
+" i stedet for `return`."
+
+#. https://futurecoder.io/course/#EgneFeil
+msgid "pages.EgneFeil.steps.rabatt.requirements"
+msgstr ""
+"Funksjonen `pris_med_rabatt(pris, rabatt)` skal *returnere* prisen etter rabatt, rundet av til to desimaler, og lage "
+"en `ValueError` hvis rabatten ikke er fra 0 til 100."
+
+#. https://futurecoder.io/course/#EgneFeil
+#. 
+#.     # __code0__:
+#.     raise ValueError("Rabatten må være fra 0 til 100.")
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%22Rabatten+m%C3%A5+v%C3%A6re+fra+0+til+100.%22
+msgid "pages.EgneFeil.steps.rabatt.text"
+msgstr ""
+"`print(sjekk_alder(-3))` ble aldri ferdig. Feilen skjedde inni funksjonen, og Python hoppet rett til `except`. Når du skriver ut `feil`, får du meldingen du ga til `raise`.\n"
+"\n"
+"Skriv en funksjon `pris_med_rabatt(pris, rabatt)`. `rabatt` er i prosent. Funksjonen skal returnere prisen etter rabatt, rundet av til to desimaler. Hvis rabatten er mindre enn 0 eller større enn 100, skal funksjonen lage en feil med\n"
+"\n"
+"__code0__\n"
+"\n"
+"For eksempel skal `pris_med_rabatt(200, 25)` returnere `150.0`."
+
+#. https://futurecoder.io/course/#EgneFeil
+msgid "pages.EgneFeil.title"
+msgstr "Lage egne feil med `raise`"
 
 #. https://futurecoder.io/course/#EnLinjeMedTall
 msgid "pages.EnLinjeMedTall.steps.final_text.text"
@@ -33925,6 +34951,147 @@ msgstr ""
 msgid "pages.IntroduksjonTilWhileLokker.title"
 msgstr "Introduksjon til `while`-løkker"
 
+#. https://futurecoder.io/course/#LeseFeilmeldinger
+msgid "pages.LeseFeilmeldinger.steps.del_paa_null.text"
+msgstr ""
+"Programmet skrev ut `8` og stoppet så med en feilmelding. Les feilmeldingen *nedenfra og opp*:\n"
+"\n"
+"1. Den nederste linjen sier hvilken type feil det er, her `ValueError`, og gir en kort forklaring: `int()` fikk tekst som ikke kan gjøres om til et heltall, nemlig `'fire'`.\n"
+"2. Linjene over viser hvor feilen skjedde. Den nederste av dem er linjen der det gikk galt, `tall = int(tekst)` inni `dobbel`.\n"
+"3. Lenger opp står linjen som kalte funksjonen, `print(dobbel(\"fire\"))`.\n"
+"\n"
+"Start alltid med den nederste linjen. Den sier oftest mest.\n"
+"\n"
+"Her er en annen feil. Hva skjer?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#LeseFeilmeldinger
+msgid "pages.LeseFeilmeldinger.steps.final_text.text"
+msgstr ""
+"Bra! Her er noen feiltyper du kommer til å møte ofte:\n"
+"\n"
+"| Feiltype | Betyr |\n"
+"| --- | --- |\n"
+"| `NameError` | Du bruker et navn som ikke finnes, ofte en skrivefeil. |\n"
+"| `TypeError` | Du blander typer som ikke passer sammen, som `\"3\" + 1`. |\n"
+"| `ValueError` | Typen er riktig, men verdien passer ikke, som `int(\"fire\")`. |\n"
+"| `IndexError` | Plassen i listen finnes ikke. |\n"
+"| `KeyError` | Nøkkelen finnes ikke i ordboken. |\n"
+"| `ZeroDivisionError` | Du deler på null. |\n"
+"\n"
+"Ikke alle feil kan du sjekke for på forhånd. Du kan ikke vite hva brukeren skriver. På neste side lærer du å fange feilen når den skjer."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.forste_feilmelding
+msgid "pages.LeseFeilmeldinger.steps.forste_feilmelding.output_prediction_choices.1"
+msgstr ""
+"8\n"
+"firefire"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.forste_feilmelding
+msgid "pages.LeseFeilmeldinger.steps.forste_feilmelding.output_prediction_choices.2"
+msgstr ""
+"44\n"
+"firefire"
+
+#. https://futurecoder.io/course/#LeseFeilmeldinger
+msgid "pages.LeseFeilmeldinger.steps.forste_feilmelding.text"
+msgstr ""
+"Alle som programmerer, får feilmeldinger hele tiden. En feilmelding er ikke et tegn på at du har gjort noe dumt. Den er Pythons måte å fortelle deg *hva* som gikk galt og *hvor*.\n"
+"\n"
+"Hva tror du skjer når du kjører dette programmet?\n"
+"\n"
+"__program_indented__"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.indeks_utenfor
+msgid "pages.LeseFeilmeldinger.steps.indeks_utenfor.output_prediction_choices.0"
+msgstr "Cia"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.indeks_utenfor
+msgid "pages.LeseFeilmeldinger.steps.indeks_utenfor.output_prediction_choices.1"
+msgstr "Bo"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.indeks_utenfor
+msgid "pages.LeseFeilmeldinger.steps.indeks_utenfor.output_prediction_choices.2"
+msgstr "None"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.indeks_utenfor
+msgid "pages.LeseFeilmeldinger.steps.indeks_utenfor.output_prediction_choices.3"
+msgstr "['Ali', 'Bo', 'Cia']"
+
+#. https://futurecoder.io/course/#LeseFeilmeldinger
+msgid "pages.LeseFeilmeldinger.steps.indeks_utenfor.text"
+msgstr ""
+"Denne gangen er det en `ZeroDivisionError`: programmet prøvde å dele på null.\n"
+"\n"
+"Typen feil gir et godt hint om hva du skal se etter. Hva skjer her?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#LeseFeilmeldinger
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.snitt_tom_liste
+msgid "pages.LeseFeilmeldinger.steps.snitt_tom_liste.hints.0.text"
+msgstr "Feilen skjer bare når listen er tom."
+
+#. https://futurecoder.io/course/#LeseFeilmeldinger
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.snitt_tom_liste
+msgid "pages.LeseFeilmeldinger.steps.snitt_tom_liste.hints.1.text"
+msgstr "Sjekk om listen er tom før du deler."
+
+#. https://futurecoder.io/course/#LeseFeilmeldinger
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.snitt_tom_liste
+msgid "pages.LeseFeilmeldinger.steps.snitt_tom_liste.hints.2.text"
+msgstr "En liste er tom når lengden er `0`."
+
+#. https://futurecoder.io/course/#LeseFeilmeldinger
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.snitt_tom_liste
+msgid "pages.LeseFeilmeldinger.steps.snitt_tom_liste.hints.3.text"
+msgstr "Bruk `if len(tall) == 0:` øverst i funksjonen."
+
+#. https://futurecoder.io/course/#LeseFeilmeldinger
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.snitt_tom_liste
+msgid "pages.LeseFeilmeldinger.steps.snitt_tom_liste.hints.4.text"
+msgstr "Inne i `if`-blokken returnerer du `0`."
+
+#. https://futurecoder.io/course/#LeseFeilmeldinger
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LeseFeilmeldinger.steps.snitt_tom_liste
+msgid "pages.LeseFeilmeldinger.steps.snitt_tom_liste.hints.5.text"
+msgstr "Etter `if`-blokken lar du den gamle `return`-linjen stå."
+
+#. https://futurecoder.io/course/#LeseFeilmeldinger
+msgid "pages.LeseFeilmeldinger.steps.snitt_tom_liste.requirements"
+msgstr "Funksjonen `snitt(tall)` skal *returnere* gjennomsnittet av tallene i listen, eller `0` hvis listen er tom."
+
+#. https://futurecoder.io/course/#LeseFeilmeldinger
+#. 
+#.     # __code0__:
+#.     def snitt(tall):
+#.         return sum(tall) / len(tall)
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.snitt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.tall
+msgid "pages.LeseFeilmeldinger.steps.snitt_tom_liste.text"
+msgstr ""
+"`IndexError` betyr at du har bedt om en plass i listen som ikke finnes. Listen har tre elementer, med indeks `0`, `1` og `2`, så `navn[3]` finnes ikke.\n"
+"\n"
+"Noen feil kan du unngå ved å sjekke først. Denne funksjonen regner ut gjennomsnittet av en liste med tall:\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"Den krasjer med en `ZeroDivisionError` hvis listen er tom, fordi `len([])` er `0`. Endre funksjonen slik at den returnerer `0` når listen er tom. Ellers skal den returnere gjennomsnittet som før."
+
+#. https://futurecoder.io/course/#LeseFeilmeldinger
+msgid "pages.LeseFeilmeldinger.title"
+msgstr "Lese en feilmelding"
+
 #. https://futurecoder.io/course/#LokkerSomVenterPaBrukeren
 msgid "pages.LokkerSomVenterPaBrukeren.steps.final_text.text"
 msgstr ""
@@ -37654,6 +38821,183 @@ msgstr ""
 msgid "pages.SingleAndDoubleQuotesInStrings.title"
 msgstr "Single and Double Quotes in Strings"
 
+#. https://futurecoder.io/course/#SporIgjen
+msgid "pages.SporIgjen.steps.final_text.text"
+msgstr ""
+"Bra jobbet! Mønsteret med `while True`, `try`, `except` og `break` er nyttig hver gang du leser inn noe fra brukeren. Nå krasjer ikke programmene dine lenger når noen skriver tull.\n"
+"\n"
+"På den siste siden snur vi det rundt: Du lærer å lage dine egne feilmeldinger."
+
+#. https://futurecoder.io/course/#SporIgjen
+msgid "pages.SporIgjen.steps.gyldig_alder.text"
+msgstr ""
+"I kapittel 13 brukte du `while True` og `break` til å vente på riktig svar. Sammen med `try` og `except` gir det et program som spør igjen helt til brukeren skriver noe gyldig.\n"
+"\n"
+"Kjør programmet. Skriv først noe som ikke er et helt tall, for eksempel `femten`, og deretter et helt tall:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
+msgid "pages.SporIgjen.steps.snitt_til_ferdig.hints.0.text"
+msgstr "Lag en tom liste for tallene før løkken."
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
+msgid "pages.SporIgjen.steps.snitt_til_ferdig.hints.1.text"
+msgstr "Bruk `while True:` og les inn en linje øverst i løkken."
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
+msgid "pages.SporIgjen.steps.snitt_til_ferdig.hints.2.text"
+msgstr "Sjekk først om linjen er `ferdig`. I så fall avslutter du løkken med `break`."
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
+msgid "pages.SporIgjen.steps.snitt_til_ferdig.hints.3.text"
+msgstr ""
+"Ellers prøver du å gjøre linjen om til et tall med `float(...)` inne i en `try`-blokk, og legger tallet til i listen."
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
+msgid "pages.SporIgjen.steps.snitt_til_ferdig.hints.4.text"
+msgstr "Under `except ValueError:` skriver du ut `Ugyldig:` og linjen med en f-streng."
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
+msgid "pages.SporIgjen.steps.snitt_til_ferdig.hints.5.text"
+msgstr "Etter løkken sjekker du om listen er tom med `len(...)`."
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
+msgid "pages.SporIgjen.steps.snitt_til_ferdig.hints.6.text"
+msgstr "Hvis den ikke er tom, regner du ut `sum(...) / len(...)` og runder av med `round(..., 2)`."
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
+msgid "pages.SporIgjen.steps.snitt_til_ferdig.messages.glemt_tom_liste.text"
+msgstr ""
+"Hva skjer hvis brukeren skriver `ferdig` med en gang? Da er listen tom, og du deler på null. Sjekk om listen er tom "
+"før du regner ut gjennomsnittet, og skriv i så fall ut `Ingen tall.`"
+
+#. https://futurecoder.io/course/#SporIgjen
+msgid "pages.SporIgjen.steps.snitt_til_ferdig.requirements"
+msgstr ""
+"Programmet skal lese inn tall til brukeren skriver `ferdig`, skrive ut `Ugyldig: <linjen>` for linjer som ikke er "
+"tall, og til slutt skrive ut `Snitt: <gjennomsnitt>` eller `Ingen tall.`"
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#.     # __code0__:
+#.     Ugyldig: tre
+#.     Snitt: 2.75
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.Snitt
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.Ugyldig
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.tre
+msgid "pages.SporIgjen.steps.snitt_til_ferdig.text"
+msgstr ""
+"Nå skal du lage et program som regner ut gjennomsnittet av tall brukeren skriver inn, ett tall per linje. Til slutt skriver brukeren `ferdig`.\n"
+"\n"
+"- Hvis en linje ikke er et tall, skriver programmet ut `Ugyldig: <linjen>` og fortsetter.\n"
+"- Når brukeren skriver `ferdig`, skriver programmet ut `Snitt: <gjennomsnitt>`, rundet av til to desimaler.\n"
+"- Hvis brukeren ikke har skrevet noen gyldige tall, skriver programmet ut `Ingen tall.` i stedet.\n"
+"\n"
+"Bruk `float(...)`, slik at brukeren også kan skrive desimaltall. For eksempel skal inndataene `3`, `tre`, `2.5` og `ferdig` gi:\n"
+"\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.terningvalg
+msgid "pages.SporIgjen.steps.terningvalg.hints.0.text"
+msgstr "Bruk `while True:` og les inn et svar øverst i løkken."
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.terningvalg
+msgid "pages.SporIgjen.steps.terningvalg.hints.1.text"
+msgstr "Gjør svaret om til et heltall inne i en `try`-blokk."
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.terningvalg
+msgid "pages.SporIgjen.steps.terningvalg.hints.2.text"
+msgstr "Under `except ValueError:` skriver du ut `Det er ikke et helt tall.`."
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.terningvalg
+msgid "pages.SporIgjen.steps.terningvalg.hints.3.text"
+msgstr "Inne i `try`-blokken, etter `int(...)`, sjekker du om tallet er fra 1 til 6."
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.terningvalg
+msgid "pages.SporIgjen.steps.terningvalg.hints.4.text"
+msgstr "Betingelsen kan være `tall >= 1 and tall <= 6`."
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.terningvalg
+msgid "pages.SporIgjen.steps.terningvalg.hints.5.text"
+msgstr "Hvis tallet er gyldig, avslutter du løkken med `break`."
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.terningvalg
+msgid "pages.SporIgjen.steps.terningvalg.hints.6.text"
+msgstr "Ellers skriver du ut `Tallet må være fra 1 til 6.`."
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.terningvalg
+msgid "pages.SporIgjen.steps.terningvalg.hints.7.text"
+msgstr "Etter løkken skriver du ut hvilket tall brukeren valgte."
+
+#. https://futurecoder.io/course/#SporIgjen
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.terningvalg
+msgid "pages.SporIgjen.steps.terningvalg.messages.glemt_grense.text"
+msgstr "Programmet ditt godtar tall som `7` og `0`. Sjekk at tallet er fra 1 til 6 før du avslutter løkken med `break`."
+
+#. https://futurecoder.io/course/#SporIgjen
+msgid "pages.SporIgjen.steps.terningvalg.requirements"
+msgstr ""
+"Programmet skal spørre til brukeren skriver et helt tall fra 1 til 6, med egne meldinger for ugyldige svar, og til "
+"slutt skrive ut `Du valgte <tall>.`"
+
+#. https://futurecoder.io/course/#SporIgjen
+msgid "pages.SporIgjen.steps.terningvalg.text"
+msgstr ""
+"Legg merke til hvor `break` står: rett etter `int(tekst)`, inne i `try`-blokken. Python kommer bare dit når gjøringen om til tall gikk bra. Gikk den galt, hopper Python til `except`, og løkken går en runde til.\n"
+"\n"
+"Skriv et program som ber brukeren velge et tall på en terning. Programmet skal spørre igjen helt til brukeren skriver et helt tall fra 1 til 6.\n"
+"\n"
+"- Hvis svaret ikke er et helt tall, skriver programmet ut `Det er ikke et helt tall.`\n"
+"- Hvis tallet er mindre enn 1 eller større enn 6, skriver programmet ut `Tallet må være fra 1 til 6.`\n"
+"- Når svaret er gyldig, skriver programmet ut `Du valgte <tall>.` og stopper.\n"
+"\n"
+"For eksempel skal inndataene `sju`, `7` og `4` gi:\n"
+"\n"
+"    Det er ikke et helt tall.\n"
+"    Tallet må være fra 1 til 6.\n"
+"    Du valgte 4."
+
+#. https://futurecoder.io/course/#SporIgjen
+msgid "pages.SporIgjen.title"
+msgstr "Spør igjen til svaret er gyldig"
+
 #. https://futurecoder.io/course/#StoringCalculationsInVariables
 msgid "pages.StoringCalculationsInVariables.steps.final_text.text"
 msgstr ""
@@ -39696,6 +41040,301 @@ msgstr ""
 #. https://futurecoder.io/course/#ToListerMedZip
 msgid "pages.ToListerMedZip.title"
 msgstr "Gå gjennom to lister med `zip`"
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.deling
+msgid "pages.TryOgExcept.steps.deling.hints.0.text"
+msgstr "Les inn de to svarene som tekst med `input()` før `try`."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.deling
+msgid "pages.TryOgExcept.steps.deling.hints.1.text"
+msgstr "Inne i `try`-blokken gjør du dem om til tall med `float(...)` og deler."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.deling
+msgid "pages.TryOgExcept.steps.deling.hints.2.text"
+msgstr "Skriv ut svaret med `round(..., 2)`."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.deling
+msgid "pages.TryOgExcept.steps.deling.hints.3.text"
+msgstr "Etter `try`-blokken trenger du to `except`-blokker."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.deling
+msgid "pages.TryOgExcept.steps.deling.hints.4.text"
+msgstr "Den ene er `except ValueError:` og skriver ut `Det var ikke et tall.`."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.deling
+msgid "pages.TryOgExcept.steps.deling.hints.5.text"
+msgstr "Den andre er `except ZeroDivisionError:` og skriver ut `Kan ikke dele på null.`."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.deling
+msgid "pages.TryOgExcept.steps.deling.messages.ikke_avrundet.text"
+msgstr "Rund av svaret til to desimaler med `round(..., 2)`."
+
+#. https://futurecoder.io/course/#TryOgExcept
+msgid "pages.TryOgExcept.steps.deling.requirements"
+msgstr ""
+"Programmet skal lese inn to tall og skrive ut det første delt på det andre, rundet av til to desimaler, med egne "
+"meldinger for ugyldige tall og deling på null."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#.     # __code0__:
+#.     3.5
+msgid "pages.TryOgExcept.steps.deling.text"
+msgstr ""
+"Skriv et program som leser inn to tall og skriver ut det første delt på det andre, rundet av til to desimaler. Tallene kan være desimaltall, så bruk `float(...)`.\n"
+"\n"
+"Les inn begge linjene først, med `tekst1 = input()` og `tekst2 = input()`, før `try`.\n"
+"\n"
+"- Hvis et av svarene ikke er et tall, skal programmet skrive ut `Det var ikke et tall.`\n"
+"- Hvis det andre tallet er `0`, skal programmet skrive ut `Kan ikke dele på null.`\n"
+"\n"
+"For eksempel skal inndataene `7` og `2` gi:\n"
+"\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.dobbelt_tall
+msgid "pages.TryOgExcept.steps.dobbelt_tall.hints.0.text"
+msgstr "Les inn svaret med `tekst = input()`."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.dobbelt_tall
+msgid "pages.TryOgExcept.steps.dobbelt_tall.hints.1.text"
+msgstr "Selve gjøringen om til tall, `int(tekst)`, er det som kan gå galt."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.dobbelt_tall
+msgid "pages.TryOgExcept.steps.dobbelt_tall.hints.2.text"
+msgstr "Legg den inn i en `try`-blokk."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.dobbelt_tall
+msgid "pages.TryOgExcept.steps.dobbelt_tall.hints.3.text"
+msgstr "Utskriften av det dobbelte kan stå i samme `try`-blokk, rett under."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.dobbelt_tall
+msgid "pages.TryOgExcept.steps.dobbelt_tall.hints.4.text"
+msgstr "Etter `try`-blokken skriver du `except ValueError:`."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.dobbelt_tall
+msgid "pages.TryOgExcept.steps.dobbelt_tall.hints.5.text"
+msgstr "Under `except` skriver du ut `Det var ikke et helt tall.`."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.dobbelt_tall
+msgid "pages.TryOgExcept.steps.dobbelt_tall.messages.brukte_float.text"
+msgstr "Oppgaven ber om et *helt* tall. Bruk `int(...)`, ikke `float(...)`. Da blir `2.5` regnet som ugyldig."
+
+#. https://futurecoder.io/course/#TryOgExcept
+msgid "pages.TryOgExcept.steps.dobbelt_tall.requirements"
+msgstr ""
+"Programmet skal lese inn et helt tall og skrive ut `Dobbelt så mye er <tall * 2>.`, eller `Det var ikke et helt tall.`"
+" hvis svaret ikke er et helt tall."
+
+#. https://futurecoder.io/course/#TryOgExcept
+msgid "pages.TryOgExcept.steps.dobbelt_tall.text"
+msgstr ""
+"Når det ikke blir noen feil, kjøres hele `try`-blokken, og koden under `except` hoppes over.\n"
+"\n"
+"Skriv et program som leser inn et helt tall fra brukeren og skriver ut det dobbelte. Hvis brukeren skriver noe som ikke er et helt tall, skal programmet skrive ut `Det var ikke et helt tall.` i stedet for å krasje.\n"
+"\n"
+"For eksempel skal inndataene `4` gi:\n"
+"\n"
+"    Dobbelt så mye er 8.\n"
+"\n"
+"og inndataene `fire` skal gi:\n"
+"\n"
+"    Det var ikke et helt tall."
+
+#. https://futurecoder.io/course/#TryOgExcept
+msgid "pages.TryOgExcept.steps.final_text.text"
+msgstr ""
+"Flott! Du kan også skrive `except:` uten noen feiltype. Da fanges *alle* feil, også skrivefeil i din egen kode, som en `NameError`. Det gjør feilene vanskelige å finne. Skriv derfor alltid hvilken feiltype du venter.\n"
+"\n"
+"Hold også `try`-blokken kort. Legg bare inn den koden som kan gå galt, og det som skal skje hvis den går bra."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.flere_except
+msgid "pages.TryOgExcept.steps.flere_except.output_prediction_choices.0"
+msgstr ""
+"10.0\n"
+"Kan ikke dele på null\n"
+"Ikke et tall"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.flere_except
+msgid "pages.TryOgExcept.steps.flere_except.output_prediction_choices.1"
+msgstr ""
+"10.0\n"
+"Ikke et tall\n"
+"Ikke et tall"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.flere_except
+msgid "pages.TryOgExcept.steps.flere_except.output_prediction_choices.2"
+msgstr ""
+"10\n"
+"Kan ikke dele på null\n"
+"Ikke et tall"
+
+#. https://futurecoder.io/course/#TryOgExcept
+msgid "pages.TryOgExcept.steps.flere_except.text"
+msgstr ""
+"Det kan gå galt på flere måter. Du kan ha flere `except`-blokker under samme `try`, én for hver type feil. Python bruker den første som passer.\n"
+"\n"
+"Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.forste_try
+msgid "pages.TryOgExcept.steps.forste_try.output_prediction_choices.0"
+msgstr ""
+"Det var ikke et tall.\n"
+"Programmet fortsetter."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.forste_try
+msgid "pages.TryOgExcept.steps.forste_try.output_prediction_choices.1"
+msgstr ""
+"Dobbelt så mye: tretre\n"
+"Programmet fortsetter."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.forste_try
+msgid "pages.TryOgExcept.steps.forste_try.output_prediction_choices.2"
+msgstr "Det var ikke et tall."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.forste_try
+msgid "pages.TryOgExcept.steps.forste_try.output_prediction_choices.3"
+msgstr ""
+"Dobbelt så mye: 6\n"
+"Det var ikke et tall.\n"
+"Programmet fortsetter."
+
+#. https://futurecoder.io/course/#TryOgExcept
+msgid "pages.TryOgExcept.steps.forste_try.text"
+msgstr ""
+"Med `try` og `except` kan programmet ditt fange en feil i stedet for å krasje:\n"
+"\n"
+"- Koden under `try:` kjøres som vanlig.\n"
+"- Hvis det skjer en feil av typen som står etter `except`, hopper Python rett ned til koden under `except`.\n"
+"- Etterpå fortsetter programmet som før.\n"
+"\n"
+"Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.summer_tall
+msgid "pages.TryOgExcept.steps.summer_tall.hints.0.text"
+msgstr "Lag en variabel for summen som starter på `0`."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.summer_tall
+msgid "pages.TryOgExcept.steps.summer_tall.hints.1.text"
+msgstr "Del opp linjen med `linje.split()` og gå gjennom bitene med en `for`-løkke."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.summer_tall
+msgid "pages.TryOgExcept.steps.summer_tall.hints.2.text"
+msgstr "For hver bit prøver du å gjøre den om til et tall med `int(...)`."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.summer_tall
+msgid "pages.TryOgExcept.steps.summer_tall.hints.3.text"
+msgstr "Legg `int(...)` inn i en `try`-blokk."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.summer_tall
+msgid "pages.TryOgExcept.steps.summer_tall.hints.4.text"
+msgstr "Hvis det går bra, legger du tallet til summen i samme `try`-blokk."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.summer_tall
+msgid "pages.TryOgExcept.steps.summer_tall.hints.5.text"
+msgstr ""
+"Under `except ValueError:` vil du bare gå videre til neste bit. Det kan du gjøre med `continue`, som du lærte i "
+"kapittel 13."
+
+#. https://futurecoder.io/course/#TryOgExcept
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.summer_tall
+msgid "pages.TryOgExcept.steps.summer_tall.hints.6.text"
+msgstr "Returner summen etter løkken, uten innrykk under `for`."
+
+#. https://futurecoder.io/course/#TryOgExcept
+msgid "pages.TryOgExcept.steps.summer_tall.requirements"
+msgstr ""
+"Funksjonen `summer_tall(linje)` skal *returnere* summen av bitene i `linje` som er hele tall, og hoppe over resten."
+
+#. https://futurecoder.io/course/#TryOgExcept
+msgid "pages.TryOgExcept.steps.summer_tall.text"
+msgstr ""
+"Skriv en funksjon `summer_tall(linje)` som får en linje med tekst og returnerer summen av alle bitene som er hele tall. Bitene er skilt med mellomrom. Biter som ikke er hele tall, skal hoppes over.\n"
+"\n"
+"For eksempel skal `summer_tall(\"3 x 7 tre 2\")` returnere `12`, og `summer_tall(\"hei på deg\")` skal returnere `0`."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.try_uten_feil
+msgid "pages.TryOgExcept.steps.try_uten_feil.output_prediction_choices.0"
+msgstr ""
+"Dobbelt så mye: 6\n"
+"Programmet fortsetter."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.try_uten_feil
+msgid "pages.TryOgExcept.steps.try_uten_feil.output_prediction_choices.1"
+msgstr ""
+"Dobbelt så mye: 6\n"
+"Det var ikke et tall.\n"
+"Programmet fortsetter."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.try_uten_feil
+msgid "pages.TryOgExcept.steps.try_uten_feil.output_prediction_choices.2"
+msgstr ""
+"Dobbelt så mye: 33\n"
+"Programmet fortsetter."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.try_uten_feil
+msgid "pages.TryOgExcept.steps.try_uten_feil.output_prediction_choices.3"
+msgstr ""
+"Det var ikke et tall.\n"
+"Programmet fortsetter."
+
+#. https://futurecoder.io/course/#TryOgExcept
+msgid "pages.TryOgExcept.steps.try_uten_feil.text"
+msgstr ""
+"`int(\"tre\")` ga en `ValueError`, så Python hoppet over resten av `try`-blokken. Linjen med `Dobbelt så mye` ble aldri kjørt.\n"
+"\n"
+"Hva skjer når det ikke blir noen feil? Her er det samme programmet med `tekst = \"3\"`:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TryOgExcept
+msgid "pages.TryOgExcept.title"
+msgstr "Fange feil med `try` og `except`"
 
 #. https://futurecoder.io/course/#Types
 msgid "pages.Types.steps.check_type_manually.text"
