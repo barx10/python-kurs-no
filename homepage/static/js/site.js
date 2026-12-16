@@ -75,15 +75,7 @@
       levelSwitch.querySelectorAll("[data-level-select]").forEach((button) => {
         button.setAttribute("aria-pressed", String(button.dataset.levelSelect === level));
       });
-      document.querySelectorAll("[data-level-card]").forEach((card) => {
-        card.classList.toggle("is-selected", card.dataset.levelCard === level);
-      });
     };
-
-    if (stored) {
-      const meta = document.querySelector(`[data-level-card="${stored}"] [data-level-meta]`);
-      if (meta) meta.textContent = `Sist valgt. ${meta.textContent}`;
-    }
 
     levelSwitch.hidden = false;
     show(stored === "viderekommende" ? "viderekommende" : "nybegynner");
