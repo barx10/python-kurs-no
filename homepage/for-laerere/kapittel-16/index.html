@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <!-- Laget av scripts/lag_veiledninger.py. Rediger plan/laerer/ i stedet. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lærerveiledning for kapittel 16: Python-kurset</title>
+  <meta name="description" content="Lærerveiledning for kapittel 16, Når noe går galt, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:title" content="Lærerveiledning for kapittel 16: Python-kurset">
+  <meta property="og:description" content="Lærerveiledning for kapittel 16, Når noe går galt, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/static/logo/favicon_32px.png">
+  <link rel="stylesheet" href="/static/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold-hoved">Hopp til hovedinnholdet</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+          <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+        </svg>
+        <span>Python-kurset</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="/#innhold">Innhold</a>
+        <a class="nav-link" href="/for-laerere/" aria-current="page">For lærere</a>
+        <a class="nav-link" href="/personvern/">Personvern</a>
+        <a class="nav-link" href="/om/">Om</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-header" href="/course/">Start kurset</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobil-meny"
+          aria-label="Åpne meny"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobil-meny" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="/#innhold">Innhold</a></li>
+        <li><a class="mobile-nav-link" href="/for-laerere/" aria-current="page">For lærere</a></li>
+        <li><a class="mobile-nav-link" href="/personvern/">Personvern</a></li>
+        <li><a class="mobile-nav-link" href="/om/">Om</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innhold-hoved">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker"><a href="/for-laerere/#veiledninger">Lærerveiledning</a></p>
+        <h1 class="page-title">Kapittel 16: Når noe går galt</h1>
+        <p class="page-lead">
+          Veiledning for læreren. <a href="/course/#LeseFeilmeldinger">Åpne kapitlet i kurset</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <div class="container">
+        <article class="prose veiledning">
+<h2>Kort om kapitlet</h2>
+<p>Kapitlet lærer eleven å lese feilmeldinger, fange bestemte feil med <code>try</code> og <code>except</code>, spørre på nytt etter gyldig inndata og lage egne feil med <code>raise</code>. Det bygger særlig på funksjoner fra kapittel 9, <code>while True</code> og <code>break</code> fra kapittel 13, og <code>int</code>, <code>float</code> og <code>split</code> fra kapittel 15.</p>
+<h2>Sider i kapitlet</h2>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Innhold</th>
+<th>Antall steg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/course/#LeseFeilmeldinger">Lese en feilmelding</a></td>
+<td>Feilmeldingen nedenfra og opp, vanlige feiltyper og tom liste</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="/course/#TryOgExcept">Fange feil med <code>try</code> og <code>except</code></a></td>
+<td>Fange <code>ValueError</code> og <code>ZeroDivisionError</code> med egne meldinger</td>
+<td>6</td>
+</tr>
+<tr>
+<td><a href="/course/#SporIgjen">Spør igjen til svaret er gyldig</a></td>
+<td><code>while True</code>, <code>try</code>, <code>except</code>, <code>break</code> og kontroll av grenser</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="/course/#EgneFeil">Lage egne feil med <code>raise</code></a></td>
+<td>Egen <code>ValueError</code>, fanging av feilen og gyldig rabatt</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Mål</h2>
+<ul>
+<li>Eleven kan bruke den nederste linjen i en feilmelding til å identifisere feiltype og årsak.</li>
+<li>Eleven kan skille mellom vanlige feil som <code>ValueError</code>, <code>TypeError</code>, <code>IndexError</code> og <code>ZeroDivisionError</code>.</li>
+<li>Eleven kan fange en bestemt feil med <code>try</code> og <code>except</code> uten å skjule andre feil.</li>
+<li>Eleven kan kombinere <code>while True</code>, <code>try</code>, <code>except</code> og <code>break</code> for å be om ny inndata.</li>
+<li>Eleven kan kontrollere både datatype og gyldig verdiområde.</li>
+<li>Eleven kan bruke <code>raise ValueError(...)</code> når en funksjon får en ugyldig verdi.</li>
+</ul>
+<h2>Kompetansemål i LK20</h2>
+<h3>Valgfaget programmering, <code>PRG01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prg01-02/kompetansemaal-og-vurdering/kv304?lang=nob">Læreplan i valgfaget programmering</a></p>
+<ul>
+<li>
+<p>«utvikle og feilsøke dataprogram som løser definerte problemer, inkludert kontrollering eller simulering av fysiske objekter»</p>
+<p>Eleven feilsøker ved hjelp av feilmeldinger og utvikler programmer som tåler ugyldig inndata i <code>terningvalg</code> og <code>snitt_til_ferdig</code>.</p>
+</li>
+</ul>
+<h3>Informasjonsteknologi 2, <code>INF01-03</code></h3>
+<p><a href="https://www.udir.no/lk20/inf01-03/kompetansemaal-og-vurdering/kv978?lang=nob">Læreplan i informasjonsteknologi</a></p>
+<ul>
+<li>
+<p>«vurdere og bruke strategier for feilsøking og testing av programkode»</p>
+<p>Eleven tester både gyldige og ugyldige verdier og velger bestemte <code>except</code>-blokker for ulike feil.</p>
+</li>
+<li>
+<p>«vurdere brukervennligheten i egne og andres programmer og foreslå forbedringer»</p>
+<p>Øvingen <code>terningvalg</code> forbedrer programmet med tydelige tilbakemeldinger og nytt forsøk i stedet for krasj.</p>
+</li>
+</ul>
+<h3>Programmering og modellering X, <code>PRM01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prm01-02/kompetansemaal-og-vurdering/kv535">Læreplan i programmering og modellering X</a></p>
+<p>Læreplanen er bare tilgjengelig på nynorsk, og sitatet under er gjengitt ordrett.</p>
+<ul>
+<li>
+<p>«vurdere og bruke strategiar for testing, feilsøking og feilhandtering»</p>
+<p>Hele kapitlet øver på å teste feiltilfeller, tolke feilmeldinger og håndtere feil uten at programmet stopper.</p>
+</li>
+</ul>
+<h2>Tidsbruk</h2>
+<p>Bruk <strong>2 til 3 skoletimer</strong> à 45 minutter. Raske elever kan bli ferdig på omtrent 1,5 skoletimer. Elever som trenger ekstra trening på innrykk og programflyt, kan bruke lengre tid.</p>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Anslag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lese en feilmelding</td>
+<td>15 til 20 minutter</td>
+</tr>
+<tr>
+<td>Fange feil med <code>try</code> og <code>except</code></td>
+<td>25 til 35 minutter</td>
+</tr>
+<tr>
+<td>Spør igjen til svaret er gyldig</td>
+<td>20 til 30 minutter</td>
+</tr>
+<tr>
+<td>Lage egne feil med <code>raise</code></td>
+<td>15 til 20 minutter</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sett av omtrent 10 minutter til å lese én feilmelding og én <code>while True</code>-løkke i fellesskap.</p>
+<h2>Vanlige feil</h2>
+<ol>
+<li><strong>Hva eleven gjør:</strong> Leser bare den øverste linjen i feilmeldingen.<br />
+<strong>Hvorfor det skjer:</strong> Eleven starter automatisk øverst og blir stående ved funksjonskallet som utløste feilen.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken linje nederst nevner feiltypen, og hvilken kodelinje rett over den viser hvor feilen skjedde?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver bare <code>except:</code> fordi programmet da fortsetter uansett feil.<br />
+<strong>Hvorfor det skjer:</strong> Eleven opplever alle feil som like og vil først og fremst fjerne feilmeldingen.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilke feil vil du fange, og hvilke feil i din egen kode kan bli skjult hvis du fanger alle?»</li>
+<li><strong>Hva eleven gjør:</strong> Fanger <code>TypeError</code> når <code>int('tre')</code> gir <code>ValueError</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven blander datatype med en verdi som ikke kan tolkes.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva står etter den siste kolonnen i feilmeldingen, og hvilken <code>except</code> svarer til akkurat den typen?»</li>
+<li><strong>Hva eleven gjør:</strong> Legger inndata og mye annen kode i samme store <code>try</code>-blokk.<br />
+<strong>Hvorfor det skjer:</strong> Eleven har ikke avgrenset hvilken setning som faktisk kan feile.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken enkelt beregning kan utløse feilen, og hvilke linjer skal bare kjøres når den lykkes?»</li>
+<li><strong>Hva eleven gjør:</strong> Plasserer <code>break</code> under <code>except ValueError</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser at <code>break</code> avslutter spørreløkken, men overser at den da avslutter etter et ugyldig svar.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Skal løkken stoppe når omformingen mislykkes, og hvilken blokk kjøres bare når den lykkes?»</li>
+<li><strong>Hva eleven gjør:</strong> Kontrollerer at svaret er et heltall, men ikke at det er fra <code>1</code> til <code>6</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tenker bare på datatype og ikke på faglige grenser for verdien.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Er <code>7</code> et heltall, og er det likevel et gyldig terningvalg?»</li>
+<li><strong>Hva eleven gjør:</strong> Regner ut <code>sum(tall) / len(tall)</code> uten å håndtere en tom liste.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tester bare vanlige inndata og glemmer tilfellet uten verdier.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva er nevneren hvis brukeren skriver <code>ferdig</code> med en gang?»</li>
+<li><strong>Hva eleven gjør:</strong> Returnerer teksten <code>'Rabatten må være fra 0 til 100.'</code> i stedet for å bruke <code>raise</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser på feilmeldingen som et vanlig resultat, ikke som en avbrutt funksjon.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvordan kan den som kaller funksjonen skille en gyldig returverdi fra en feil hvis begge bare returneres?»</li>
+</ol>
+<h2>Uten maskin</h2>
+<h3>Oppgave 1: Les koden</h3>
+<p>Hva skrives ut?</p>
+<pre><code class="language-python">tekster = ['4', 'tre', '0']
+for tekst in tekster:
+    try:
+        print(20 / int(tekst))
+    except ValueError:
+        print('Ikke et tall')
+    except ZeroDivisionError:
+        print('Kan ikke dele på null')
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-text">5.0
+Ikke et tall
+Kan ikke dele på null
+</code></pre>
+<h3>Oppgave 2: Ordne kodelinjene</h3>
+<p>Ordne linjene slik at funksjonen returnerer det dobbelte av et heltall og <code>-1</code> hvis teksten ikke er et heltall. Til slutt skal <code>print(dobbel('4'))</code> skrive ut <code>8</code>.</p>
+<pre><code class="language-python">except ValueError:
+def dobbel(tekst):
+    return tall * 2
+print(dobbel('4'))
+    try:
+        return -1
+        tall = int(tekst)
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-python">def dobbel(tekst):
+    try:
+        tall = int(tekst)
+        return tall * 2
+    except ValueError:
+        return -1
+
+print(dobbel('4'))
+</code></pre>
+<h2>Utvidelser</h2>
+<ol>
+<li>
+<p><strong>Hopp over ugyldige biter.</strong> Skriv en funksjon <code>summer_gyldige(linje)</code> som summerer bare heltallene i en streng og bruker <code>continue</code> ved <code>ValueError</code>.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def summer_gyldige(linje):
+    summen = 0
+    for bit in linje.split():
+        try:
+            summen = summen + int(bit)
+        except ValueError:
+            continue
+    return summen
+
+print(summer_gyldige('3 x 7 tre 2'))
+</code></pre>
+<p>Utskriften blir <code>12</code>.</p>
+</li>
+<li>
+<p><strong>Godta bare tall fra <code>1</code> til <code>6</code>.</strong> Skriv en funksjon som går gjennom svarene <code>['sju', '7', '4']</code> og returnerer det første gyldige terningtallet. Bruk <code>while</code>, <code>try</code>, <code>except</code> og en indeks i stedet for <code>input</code>, slik at testen kan kjøres uten bruker.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def forste_terning(svarliste):
+    i = 0
+    while i &lt; len(svarliste):
+        tekst = svarliste[i]
+        i = i + 1
+        try:
+            tall = int(tekst)
+        except ValueError:
+            continue
+        if tall &gt;= 1 and tall &lt;= 6:
+            return tall
+    return 0
+
+print(forste_terning(['sju', '7', '4']))
+</code></pre>
+<p>Utskriften blir <code>4</code>.</p>
+</li>
+<li>
+<p><strong>Lag og fang en egen feil.</strong> Skriv <code>pris_med_rabatt(pris, rabatt)</code> med kontroll av rabatt fra <code>0</code> til <code>100</code>. Kall funksjonen med gyldig og ugyldig rabatt, og skriv ut feilmeldingen i <code>except</code>.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def pris_med_rabatt(pris, rabatt):
+    if rabatt &lt; 0 or rabatt &gt; 100:
+        raise ValueError('Rabatten må være fra 0 til 100.')
+    return round(pris * (100 - rabatt) / 100, 2)
+
+print(pris_med_rabatt(200, 25))
+try:
+    print(pris_med_rabatt(200, 120))
+except ValueError as feil:
+    print(feil)
+</code></pre>
+<p>Utskriften blir <code>150.0</code> og deretter <code>Rabatten må være fra 0 til 100.</code> på neste linje.</p>
+</li>
+</ol>
+<h2>Til læreren</h2>
+<ul>
+<li>Be elevene alltid lese feiltypen og den siste kodelinjen høyt før de begynner å endre kode.</li>
+<li>Test hver øving med tre typer inndata: en gyldig verdi, en verdi med feil datatype og en verdi utenfor gyldig område.</li>
+<li>Marker den korteste mulige <code>try</code>-blokken i et eksempel på tavla. Diskuter hvilke linjer som skal kjøres bare når ingen feil oppstår.</li>
+<li>Bruk <code>snitt_til_ferdig</code> til å vise at feilhåndtering ikke fjerner behovet for logiske kontroller, som sjekk av tom liste.</li>
+</ul>
+
+          <nav class="veiledning-nav" aria-label="Andre veiledninger">
+            <a class="veiledning-forrige" href="/for-laerere/kapittel-15/">Forrige: kapittel 15, Tekst og tall fra brukeren</a>
+            <a class="veiledning-neste" href="/for-laerere/kapittel-17/">Neste: kapittel 17, Flere datastrukturer</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+              <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+            </svg>
+            <span>Python-kurset</span>
+          </a>
+          <p>Gratis og interaktivt Python-kurs på bokmål for elever på ungdomsskole og videregående.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Bunnmeny">
+          <a class="footer-link" href="/course/">Start kurset</a>
+          <a class="footer-link" href="/for-laerere/" aria-current="page">For lærere</a>
+          <a class="footer-link" href="/personvern/">Personvern</a>
+          <a class="footer-link" href="/om/">Om</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a class="footer-link" href="https://www.laererliv.no/">Lærerliv</a> · Python-kurset er en gratis læringsressurs på norsk</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal-bar">
+    <span>© 2026 <a href="https://www.laererliv.no/">Lærerliv</a></span>
+  </div>
+
+  <script src="/static/js/site.js" defer></script>
+</body>
+</html>

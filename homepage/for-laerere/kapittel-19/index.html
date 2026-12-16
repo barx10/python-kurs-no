@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <!-- Laget av scripts/lag_veiledninger.py. Rediger plan/laerer/ i stedet. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lærerveiledning for kapittel 19: Python-kurset</title>
+  <meta name="description" content="Lærerveiledning for kapittel 19, Statistikk og simulering, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:title" content="Lærerveiledning for kapittel 19: Python-kurset">
+  <meta property="og:description" content="Lærerveiledning for kapittel 19, Statistikk og simulering, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/static/logo/favicon_32px.png">
+  <link rel="stylesheet" href="/static/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold-hoved">Hopp til hovedinnholdet</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+          <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+        </svg>
+        <span>Python-kurset</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="/#innhold">Innhold</a>
+        <a class="nav-link" href="/for-laerere/" aria-current="page">For lærere</a>
+        <a class="nav-link" href="/personvern/">Personvern</a>
+        <a class="nav-link" href="/om/">Om</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-header" href="/course/">Start kurset</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobil-meny"
+          aria-label="Åpne meny"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobil-meny" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="/#innhold">Innhold</a></li>
+        <li><a class="mobile-nav-link" href="/for-laerere/" aria-current="page">For lærere</a></li>
+        <li><a class="mobile-nav-link" href="/personvern/">Personvern</a></li>
+        <li><a class="mobile-nav-link" href="/om/">Om</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innhold-hoved">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker"><a href="/for-laerere/#veiledninger">Lærerveiledning</a></p>
+        <h1 class="page-title">Kapittel 19: Statistikk og simulering</h1>
+        <p class="page-lead">
+          Veiledning for læreren. <a href="/course/#Sentralmaal">Åpne kapitlet i kurset</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <div class="container">
+        <article class="prose veiledning">
+<h2>Kort om kapitlet</h2>
+<p>Kapitlet arbeider med gjennomsnitt, median, typetall og standardavvik, både med egne algoritmer og modulen <code>statistics</code>. Deretter bruker eleven tilfeldige tall til myntkast, terningkast, Monte Carlo-estimat av π og modeller for økonomisk og logistisk vekst. Kapitlet bygger på lister, løkker, ordbøker og funksjoner fra kapittel 4 til 12, og <code>random</code>, <code>math</code>, <code>min</code>, <code>max</code> og fast frø fra kapittel 14.</p>
+<h2>Sider i kapitlet</h2>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Innhold</th>
+<th>Antall steg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/course/#Sentralmaal">Gjennomsnitt og median</a></td>
+<td>Sentralmål, heltallsdivisjon og midterste verdier</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="/course/#TypetallOgSpredning">Typetall og spredning</a></td>
+<td>Telling med ordbok, standardavvik og <code>statistics</code></td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="/course/#Simulering">Simulering med tilfeldige tall</a></td>
+<td><code>random.random</code>, andeler og store talls lov</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="/course/#MonteCarloPi">Et anslag for π</a></td>
+<td>Tilfeldige punkter, kvartsirkel og konvergens</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="/course/#Vekstmodeller">Vekstmodeller</a></td>
+<td>Renters rente, doblingstid og logistisk vekst</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Mål</h2>
+<ul>
+<li>Eleven kan beregne gjennomsnitt, median, typetall og standardavvik for en liste med tall.</li>
+<li>Eleven kan forklare forskjellen på standardavvik for en populasjon og et utvalg.</li>
+<li>Eleven kan bruke passende funksjoner i modulen <code>statistics</code> til å kontrollere egne beregninger.</li>
+<li>Eleven kan simulere tilfeldige forsøk og regne ut andeler med bestemte utfall.</li>
+<li>Eleven kan forklare hvordan Monte Carlo-metoden gir et tilnærmet anslag for π.</li>
+<li>Eleven kan programmere eksponentiell og logistisk vekst og tolke resultatene.</li>
+</ul>
+<h2>Kompetansemål i LK20</h2>
+<h3>Matematikk 9. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1028?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«regne på sentralmål og spredningsmål i egne og reelle datasett og bruke resultatene til å beskrive dataene»</p>
+<p>Eleven beregner gjennomsnitt, median, typetall og standardavvik og sammenligner dem med <code>statistics</code>.</p>
+</li>
+<li>
+<p>«simulere utfall i tilfeldige forsøk og beregne sannsynligheten for at noe skal inntreffe, ved å bruke programmering»</p>
+<p>Øvingene <code>andel_kron</code> og <code>andel_sju</code> simulerer forsøk og beregner andelen med bestemte utfall.</p>
+</li>
+</ul>
+<h3>Matematikk 1T, <code>MAT09-02</code></h3>
+<p><a href="https://www.udir.no/lk20/mat09-02/kompetansemaal-og-vurdering/kv979?lang=nob">Læreplan i matematikk T</a></p>
+<ul>
+<li>
+<p>«formulere og løse problemer ved hjelp av algoritmisk tenkning, ulike problemløsingsstrategier, digitale verktøy og programmering»</p>
+<p>Eleven lager algoritmer for statistiske beregninger, simuleringer og vekstmodeller.</p>
+</li>
+<li>
+<p>«modellere situasjoner knyttet til ulike temaer, drøfte, presentere og forklare resultatene og argumentere for om modellene er gyldige»</p>
+<p>Siden «Vekstmodeller» presenterer utviklingen i bankinnskudd og smitte og gir grunnlag for å drøfte modellenes gyldighet.</p>
+</li>
+</ul>
+<h3>Matematikk R1, <code>MAT03-02</code></h3>
+<p><a href="https://www.udir.no/lk20/mat03-02/kompetansemaal-og-vurdering/kv293?lang=nob">Læreplan i matematikk R</a></p>
+<ul>
+<li>
+<p>«modellere og analysere eksponentiell og logistisk vekst i reelle datasett»</p>
+<p>Øvingene <code>rentetabell</code>, <code>doblingstid</code> og <code>logistisk_vekst</code> introduserer de to vekstformene før eleven analyserer reelle datasett.</p>
+</li>
+</ul>
+<h3>Matematikk S1, <code>MAT04-02</code></h3>
+<p><a href="https://www.udir.no/lk20/mat04-02/kompetansemaal-og-vurdering/kv295?lang=nob">Læreplan i matematikk S</a></p>
+<ul>
+<li>
+<p>«bruke digitale verktøy til å simulere og utforske utfall i stokastiske forsøk, og forstå begrepet stokastiske variabler»</p>
+<p>Eleven simulerer mynt- og terningkast og undersøker hvordan andelene varierer med antall forsøk.</p>
+</li>
+</ul>
+<h3>Naturfag vg1 studieforberedende, <code>NAT01-05</code></h3>
+<p><a href="https://www.udir.no/lk20/nat01-05/kompetansemaal-og-vurdering/kv1079?lang=nob">Læreplan i naturfag</a></p>
+<ul>
+<li>
+<p>«vurdere og lage programmer som modellerer naturfaglige fenomener»</p>
+<p>Eleven lager en logistisk smittemodell og kan vurdere hvorfor den begrenser veksten i motsetning til en ren eksponentiell modell.</p>
+</li>
+</ul>
+<h3>Programmering og modellering X, <code>PRM01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prm01-02/kompetansemaal-og-vurdering/kv535">Læreplan i programmering og modellering X</a></p>
+<p>Læreplanen er bare tilgjengelig på nynorsk, og sitatet under er gjengitt ordrett.</p>
+<ul>
+<li>
+<p>«bruke matematiske modellar for å simulere verkelege system og vurdere om modellane er gyldige»</p>
+<p>Monte Carlo-estimatet og vekstmodellene simulerer ulike systemer og legger til rette for vurdering av nøyaktighet og modellforutsetninger.</p>
+</li>
+</ul>
+<h2>Tidsbruk</h2>
+<p>Bruk <strong>3 til 4 skoletimer</strong> à 45 minutter. Raske elever kan bli ferdig på omtrent 2,5 skoletimer. Elever som trenger ekstra tid til median og standardavvik eller til å følge tilfeldige kall, kan bruke lengre tid.</p>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Anslag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gjennomsnitt og median</td>
+<td>20 til 30 minutter</td>
+</tr>
+<tr>
+<td>Typetall og spredning</td>
+<td>20 til 30 minutter</td>
+</tr>
+<tr>
+<td>Simulering med tilfeldige tall</td>
+<td>20 til 30 minutter</td>
+</tr>
+<tr>
+<td>Et anslag for π</td>
+<td>15 til 25 minutter</td>
+</tr>
+<tr>
+<td>Vekstmodeller</td>
+<td>25 til 35 minutter</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sett av omtrent 15 minutter til samtale om de to standardavvikene, fast frø og forskjellen på modell og virkelighet.</p>
+<h2>Vanlige feil</h2>
+<ol>
+<li><strong>Hva eleven gjør:</strong> Finner det midterste elementet i den opprinnelige listen uten å sortere først.<br />
+<strong>Hvorfor det skjer:</strong> Eleven overser at medianen handler om plass i stigende rekkefølge, ikke opprinnelig plass.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken liste må du bruke før du kan si hva som ligger i midten?»</li>
+<li><strong>Hva eleven gjør:</strong> Bruker bare <code>sortert[n // 2]</code> når listen har et partall antall elementer.<br />
+<strong>Hvorfor det skjer:</strong> Eleven overfører regelen for oddetall og ser ikke at det finnes to midterste elementer.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilke to indekser er i midten når <code>n</code> er <code>6</code>, og hva skal du regne ut av dem?»</li>
+<li><strong>Hva eleven gjør:</strong> Returnerer antallet forekomster i stedet for selve typetallet.<br />
+<strong>Hvorfor det skjer:</strong> Eleven blander nøkkelen i ordboken med verdien som brukes til sammenligning.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Skal svaret være hvor mange ganger <code>3</code> forekommer, eller skal det være tallet <code>3</code>?»</li>
+<li><strong>Hva eleven gjør:</strong> Glemmer kvadratroten eller deler på <code>len(tall) - 1</code> i <code>standardavvik</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven stopper ved variansen eller blander standardavvik for populasjon og utvalg.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken av <code>pstdev</code> og <code>stdev</code> svarer til formelen i denne oppgaven, og hvilket siste regnesteg gjenstår?»</li>
+<li><strong>Hva eleven gjør:</strong> Returnerer antall kron eller antall kast med sum <code>7</code> i stedet for andelen.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser telleren som sluttresultat og glemmer at ulike antall forsøk skal kunne sammenlignes.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva må du dele på for å skille <code>5 av 10</code> fra <code>50 av 100</code>?»</li>
+<li><strong>Hva eleven gjør:</strong> Kaster én terning og dobler den når summen av to terninger skal simuleres.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser to terninger som to like verdier i stedet for to uavhengige tilfeldige kall.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Kan to virkelige terninger vise forskjellig antall øyne, og hvor mange kall til <code>randint</code> trenger du?»</li>
+<li><strong>Hva eleven gjør:</strong> Returnerer bare <code>inne / antall</code> som anslag for π, eller trekker <code>y</code> før <code>x</code> i en test med fast frø.<br />
+<strong>Hvorfor det skjer:</strong> Eleven glemmer at andelen representerer π/4, og at rekkefølgen på tilfeldige kall påvirker testresultatet.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken størrelse er andelen et anslag for, og hvilken rekkefølge krever oppgaven på de to punkttallene?»</li>
+<li><strong>Hva eleven gjør:</strong> Bruker <code>rente</code> eller <code>rente / 100</code> som vekstfaktor, eller fjerner <code>(1 - smittet / elever)</code> fra smittemodellen.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tar ikke med det opprinnelige beløpet eller effekten av at det blir færre som kan smittes.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva skal beholdes fra forrige periode, og hvilken faktor gjør at veksten avtar mot øvre grense?»</li>
+</ol>
+<h2>Uten maskin</h2>
+<h3>Oppgave 1: Les koden</h3>
+<p>Hva skrives ut?</p>
+<pre><code class="language-python">import statistics
+
+data = [4, 8, 6, 5, 3, 7]
+print(statistics.mean(data))
+print(statistics.median(data))
+print(round(statistics.pstdev(data), 2))
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-text">5.5
+5.5
+1.71
+</code></pre>
+<h3>Oppgave 2: Skriv koden</h3>
+<p>Skriv en funksjon <code>anslag_pi(antall)</code> som bruker <code>random.random()</code> til å trekke <code>x</code> før <code>y</code> for hvert punkt. Returner fire ganger andelen med <code>x ** 2 + y ** 2 &lt;= 1</code>, rundet av til tre desimaler. Test med frø <code>314</code> og <code>100</code> punkter.</p>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-python">import random
+
+def anslag_pi(antall):
+    inne = 0
+    for _ in range(antall):
+        x = random.random()
+        y = random.random()
+        if x ** 2 + y ** 2 &lt;= 1:
+            inne = inne + 1
+    return round(4 * inne / antall, 3)
+
+random.seed(314)
+print(anslag_pi(100))
+</code></pre>
+<p>Programmet skriver ut <code>3.32</code>.</p>
+<h2>Utvidelser</h2>
+<ol>
+<li>
+<p><strong>Sammenlign gjennomsnitt og median.</strong> Bruk egne løkker og <code>sorted</code> til å finne begge sentralmålene for <code>[1, 2, 3, 4, 100]</code>, uten <code>statistics</code>.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">data = [1, 2, 3, 4, 100]
+snitt = sum(data) / len(data)
+sortert = sorted(data)
+n = len(sortert)
+midt = n // 2
+if n % 2 == 0:
+    median = (sortert[midt - 1] + sortert[midt]) / 2
+else:
+    median = sortert[midt]
+print(snitt)
+print(median)
+</code></pre>
+<p>Utskriften blir <code>22.0</code> og deretter <code>3</code>.</p>
+</li>
+<li>
+<p><strong>Simuler sum <code>7</code> med to terninger.</strong> Bruk to separate kall til <code>random.randint(1, 6)</code> i hver runde, frø <code>77</code> og <code>1000</code> runder. Skriv ut andelen med tre desimaler.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">import random
+
+random.seed(77)
+sju = 0
+for _ in range(1000):
+    terning1 = random.randint(1, 6)
+    terning2 = random.randint(1, 6)
+    if terning1 + terning2 == 7:
+        sju = sju + 1
+print(round(sju / 1000, 3))
+</code></pre>
+<p>Utskriften blir <code>0.17</code>.</p>
+</li>
+<li>
+<p><strong>Sammenlign ubegrenset og logistisk vekst.</strong> Start med én smittet og <code>500</code> elever. Regn ut ti dager både med vekstfaktoren <code>1.5</code> og med den logistiske modellen fra kapitlet.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">elever = 500
+logistisk = 1
+ubegrenset = 1
+for _ in range(10):
+    logistisk = logistisk + 0.5 * logistisk * (1 - logistisk / elever)
+    ubegrenset = ubegrenset * 1.5
+print(round(logistisk))
+print(round(ubegrenset))
+</code></pre>
+<p>Utskriften blir <code>54</code> og deretter <code>58</code>.</p>
+</li>
+</ol>
+<h2>Til læreren</h2>
+<ul>
+<li>Bruk samme datasett med <code>statistics.pstdev</code> og <code>statistics.stdev</code> for å vise forskjellen mellom populasjon og utvalg. Be elevene kontrollere hvilken variant regnearket deres bruker.</li>
+<li>Sett frøet like før hvert testkall, og behold rekkefølgen på alle tilfeldige kall. En funksjon som setter eget frø, kan ikke testes sammen med andre simuleringer på en fleksibel måte.</li>
+<li>Understreke at et bestemt simuleringsresultat ikke må ligge nøyaktig på den teoretiske sannsynligheten. Sammenlign flere antall forsøk i stedet for å tolke én kjøring.</li>
+<li>La elevene skrive ut den logistiske veksten dag for dag på tavla eller i skallet. Pek på overgangen fra rask vekst til en flat topp.</li>
+<li>Kapittelfilen mangler <code>TITTEL</code> og <code>NIVAA</code> på toppnivå. Dette er registrert i <code>funn.md</code> og påvirker ikke innholdet i selve sidene.</li>
+</ul>
+
+          <nav class="veiledning-nav" aria-label="Andre veiledninger">
+            <a class="veiledning-forrige" href="/for-laerere/kapittel-18/">Forrige: kapittel 18, Matematikk med Python</a>
+            <a class="veiledning-neste" href="/for-laerere/kapittel-20/">Neste: kapittel 20, Klasser og prosjekt</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+              <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+            </svg>
+            <span>Python-kurset</span>
+          </a>
+          <p>Gratis og interaktivt Python-kurs på bokmål for elever på ungdomsskole og videregående.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Bunnmeny">
+          <a class="footer-link" href="/course/">Start kurset</a>
+          <a class="footer-link" href="/for-laerere/" aria-current="page">For lærere</a>
+          <a class="footer-link" href="/personvern/">Personvern</a>
+          <a class="footer-link" href="/om/">Om</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a class="footer-link" href="https://www.laererliv.no/">Lærerliv</a> · Python-kurset er en gratis læringsressurs på norsk</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal-bar">
+    <span>© 2026 <a href="https://www.laererliv.no/">Lærerliv</a></span>
+  </div>
+
+  <script src="/static/js/site.js" defer></script>
+</body>
+</html>

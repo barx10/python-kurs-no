@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <!-- Laget av scripts/lag_veiledninger.py. Rediger plan/laerer/ i stedet. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lærerveiledning for kapittel 13: Python-kurset</title>
+  <meta name="description" content="Lærerveiledning for kapittel 13, Mer om løkker, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:title" content="Lærerveiledning for kapittel 13: Python-kurset">
+  <meta property="og:description" content="Lærerveiledning for kapittel 13, Mer om løkker, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/static/logo/favicon_32px.png">
+  <link rel="stylesheet" href="/static/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold-hoved">Hopp til hovedinnholdet</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+          <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+        </svg>
+        <span>Python-kurset</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="/#innhold">Innhold</a>
+        <a class="nav-link" href="/for-laerere/" aria-current="page">For lærere</a>
+        <a class="nav-link" href="/personvern/">Personvern</a>
+        <a class="nav-link" href="/om/">Om</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-header" href="/course/">Start kurset</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobil-meny"
+          aria-label="Åpne meny"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobil-meny" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="/#innhold">Innhold</a></li>
+        <li><a class="mobile-nav-link" href="/for-laerere/" aria-current="page">For lærere</a></li>
+        <li><a class="mobile-nav-link" href="/personvern/">Personvern</a></li>
+        <li><a class="mobile-nav-link" href="/om/">Om</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innhold-hoved">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker"><a href="/for-laerere/#veiledninger">Lærerveiledning</a></p>
+        <h1 class="page-title">Kapittel 13: Mer om løkker</h1>
+        <p class="page-lead">
+          Veiledning for læreren. <a href="/course/#IntroduksjonTilWhileLokker">Åpne kapitlet i kurset</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <div class="container">
+        <article class="prose veiledning">
+<h2>Kort om kapitlet</h2>
+<p>Kapitlet innfører <code>while</code>, <code>break</code>, <code>continue</code>, <code>enumerate</code> og <code>zip</code>, og bruker dem i små programmer med inndata og lister. Eleven bør ha fullført kapittel 1 til 12, særlig kapittel 4 om <code>for</code>-løkker, kapittel 6 om lister, kapittel 9 om funksjoner og kapittel 10 om boolske verdier.</p>
+<h2>Sider i kapitlet</h2>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Innhold</th>
+<th>Antall steg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/course/#IntroduksjonTilWhileLokker">Introduksjon til <code>while</code>-løkker</a></td>
+<td>Betingelser, nedtelling og antall doblinger</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="/course/#LokkerSomVenterPaBrukeren">Løkker som venter på brukeren</a></td>
+<td>Gjenta inndata til svaret er riktig og summer til <code>0</code></td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="/course/#BreakOgContinue">Avbryte og hoppe over: <code>break</code> og <code>continue</code></a></td>
+<td><code>while True</code>, gjettespill og hopping over negative tall</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="/course/#TelleMedEnumerate">Telle med <code>enumerate</code></a></td>
+<td>Element og nummer i samme løkke, med start på <code>0</code> eller <code>1</code></td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="/course/#ToListerMedZip">Gå gjennom to lister med <code>zip</code></a></td>
+<td>Par fra to lister og beregning av en totalsum</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Mål</h2>
+<ul>
+<li>Eleven kan forklare at en <code>while</code>-løkke gjentar kode så lenge betingelsen er sann.</li>
+<li>Eleven kan velge mellom <code>for</code> og <code>while</code> når antall runder er kjent eller ukjent.</li>
+<li>Eleven kan bruke <code>break</code> til å avslutte en løkke og <code>continue</code> til å hoppe over resten av en runde.</li>
+<li>Eleven kan lese inn nye verdier i en løkke og oppdatere variabler som styrer betingelsen.</li>
+<li>Eleven kan bruke <code>enumerate</code> til å nummerere elementer og <code>zip</code> til å gå gjennom to lister samtidig.</li>
+</ul>
+<h2>Kompetansemål i LK20</h2>
+<h3>Matematikk 8. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1027?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«utforske hvordan algoritmer kan skapes, testes og forbedres ved hjelp av programmering»</p>
+<p>Eleven lager og tester algoritmer med ukjent antall runder i øvingene <code>doblinger</code> og <code>gjettespill</code>.</p>
+</li>
+</ul>
+<h3>Valgfaget programmering, <code>PRG01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prg01-02/kompetansemaal-og-vurdering/kv304?lang=nob">Læreplan i valgfaget programmering</a></p>
+<ul>
+<li>
+<p>«bruke grunnleggende prinsipper i programmering, slik som variabler, løkker, vilkår og funksjoner, og reflektere over bruken av disse»</p>
+<p>Eleven sammenligner <code>for</code> og <code>while</code> og bruker betingelser, tellere og løkker sammen på alle fem sidene.</p>
+</li>
+<li>
+<p>«analysere problemer, gjøre dem om til delproblemer og gjøre rede for hvordan noen av delproblemene kan løses med programmering»</p>
+<p>Øvingen <code>gjettespill</code> bryter problemet ned i inndata, telling, sammenligning, tilbakemelding og avslutning.</p>
+</li>
+</ul>
+<h3>Informasjonsteknologi 1, <code>INF01-03</code></h3>
+<p><a href="https://www.udir.no/lk20/inf01-03/kompetansemaal-og-vurdering/kv977?lang=nob">Læreplan i informasjonsteknologi</a></p>
+<ul>
+<li>
+<p>«bruke algoritmisk tenkning og programmering for å utforske en problemstilling og presentere resultatet»</p>
+<p>Eleven utforsker hvordan en løkke kan finne antall doblinger eller forsøk og presenterer resultatet med tydelig utskrift.</p>
+</li>
+</ul>
+<h2>Tidsbruk</h2>
+<p>Bruk omtrent <strong>2 skoletimer</strong> à 45 minutter. Raske elever kan bli ferdig på omtrent 1 time, mens elever som trenger ekstra hjelp med betingelser og innrykk, kan trenge mer tid.</p>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Anslag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Introduksjon til <code>while</code>-løkker</td>
+<td>15 til 25 minutter</td>
+</tr>
+<tr>
+<td>Løkker som venter på brukeren</td>
+<td>10 til 15 minutter</td>
+</tr>
+<tr>
+<td>Avbryte og hoppe over: <code>break</code> og <code>continue</code></td>
+<td>15 til 20 minutter</td>
+</tr>
+<tr>
+<td>Telle med <code>enumerate</code></td>
+<td>10 til 15 minutter</td>
+</tr>
+<tr>
+<td>Gå gjennom to lister med <code>zip</code></td>
+<td>10 til 15 minutter</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sett av omtrent 10 minutter til felles samtale om <code>for</code> og <code>while</code> og til å følge én løkke på tavla.</p>
+<h2>Vanlige feil</h2>
+<ol>
+<li><strong>Hva eleven gjør:</strong> Glemmer å endre variabelen i betingelsen, for eksempel <code>while tall &lt;= 5:</code> uten <code>tall = tall + 1</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tror løkken teller automatisk, slik en <code>for</code>-løkke går videre til neste element.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken verdi har <code>tall</code> i andre runde, og hva må endres før betingelsen kan bli usann?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>print('Avgang!')</code> med innrykk under <code>while</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven skiller ikke mellom kode som skal gjentas og kode som skal kjøres én gang etter løkken.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvor mange ganger vil denne linjen kjøre nå, og hvor mange ganger sier oppgaven at den skal kjøre?»</li>
+<li><strong>Hva eleven gjør:</strong> Sammenligner <code>input()</code> direkte med et tall, for eksempel <code>while svar != 0:</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at inndata er en streng, selv når brukeren skriver siffer.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva er forskjellen på <code>'0'</code> og <code>0</code>, og hvor bør <code>int()</code> brukes?»</li>
+<li><strong>Hva eleven gjør:</strong> Leser bare inn første verdi før løkken, eller leser inn først etter at summen er oppdatert.<br />
+<strong>Hvorfor det skjer:</strong> Mønsteret med én inndata før løkken og én til slutt i hver runde er nytt.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilket tall bruker du i denne runden, og hvor henter du tallet som skal brukes i neste runde?»</li>
+<li><strong>Hva eleven gjør:</strong> Bruker <code>continue</code> når hele programmet skal stoppe, eller <code>break</code> når bare et element skal hoppes over.<br />
+<strong>Hvorfor det skjer:</strong> Eleven oppfatter begge som en generell måte å hoppe ut av kode på.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Skal neste runde kjøres etter denne linjen, eller skal løkken være helt ferdig?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>for plass, person in enumerate(navn):</code> og forventer første plass <code>1</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven blander plasseringer med indekser, som starter på <code>0</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilket ekstra argument ga <code>enumerate</code> startverdien <code>1</code> i eksempelet?»</li>
+<li><strong>Hva eleven gjør:</strong> Bytter om variablene i <code>for pris, mengde in zip(priser, antall):</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at rekkefølgen på variablene må samsvare med rekkefølgen på listene.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken liste gir den første verdien i hvert par, og hvilket navn har du gitt den verdien?»</li>
+</ol>
+<h2>Uten maskin</h2>
+<h3>Oppgave 1: Les koden</h3>
+<p>Hva skrives ut?</p>
+<pre><code class="language-python">tall = 2
+while tall &lt; 20:
+    print(tall)
+    tall = tall * 2
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-text">2
+4
+8
+16
+</code></pre>
+<h3>Oppgave 2: Ordne kodelinjene</h3>
+<p>Ordne linjene slik at programmet skriver ut <code>1. Ola</code>, <code>2. Kari</code> og <code>3. Ahmed</code>.</p>
+<pre><code class="language-python">print(f'{plass}. {person}')
+for plass, person in enumerate(navn, 1):
+navn = ['Ola', 'Kari', 'Ahmed']
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-python">navn = ['Ola', 'Kari', 'Ahmed']
+for plass, person in enumerate(navn, 1):
+    print(f'{plass}. {person}')
+</code></pre>
+<h2>Utvidelser</h2>
+<ol>
+<li>
+<p><strong>Summer bare positive tall fram til <code>0</code>.</strong> Start med listen <code>tall = [4, -1, 3, 0, 8]</code>. Bruk <code>while</code>, <code>break</code> og <code>continue</code>, og skriv ut summen av tallene før <code>0</code>, men uten negative tall.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">tall = [4, -1, 3, 0, 8]
+i = 0
+summen = 0
+while True:
+    verdi = tall[i]
+    i = i + 1
+    if verdi == 0:
+        break
+    if verdi &lt; 0:
+        continue
+    summen = summen + verdi
+print(summen)
+</code></pre>
+<p>Utskriften blir <code>7</code>.</p>
+</li>
+<li>
+<p><strong>Finn første indeks over en grense.</strong> Skriv et program som bruker <code>enumerate</code> til å finne indeksen til det første tallet som er større enn <code>10</code> i <code>[3, 8, 12, 15]</code>.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">tall = [3, 8, 12, 15]
+for i, verdi in enumerate(tall):
+    if verdi &gt; 10:
+        print(i)
+        break
+</code></pre>
+<p>Utskriften blir <code>2</code>.</p>
+</li>
+<li>
+<p><strong>Finn vinneren med <code>zip</code>.</strong> Bruk listene <code>navn = ['Ola', 'Kari', 'Ahmed']</code> og <code>poeng = [12, 17, 9]</code>. Skriv ut navnet og poengsummen til den som har flest poeng, uten å bruke <code>max</code>.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">navn = ['Ola', 'Kari', 'Ahmed']
+poeng = [12, 17, 9]
+beste_navn = ''
+beste_poeng = -1
+for person, resultat in zip(navn, poeng):
+    if resultat &gt; beste_poeng:
+        beste_navn = person
+        beste_poeng = resultat
+print(beste_navn, beste_poeng)
+</code></pre>
+<p>Utskriften blir <code>Kari 17</code>.</p>
+</li>
+</ol>
+<h2>Til læreren</h2>
+<ul>
+<li>Bruk <code>doblinger</code> til å sammenligne antall runder med en tilsvarende <code>for</code>-løkke. Poenget er at grensen bestemmer når <code>while</code> stopper.</li>
+<li>La elevene følge <code>gjettespill</code> med en tabell over <code>gjett</code>, <code>forsok</code> og betingelsen før de ser hintene.</li>
+<li>Spør alltid hva som gjør at en <code>while</code>-løkke skal stoppe før eleven kjører programmet.</li>
+<li>Bruk konkrete par av kort eller lapper for å vise hva <code>enumerate</code> og <code>zip</code> gir i hver runde.</li>
+</ul>
+
+          <nav class="veiledning-nav" aria-label="Andre veiledninger">
+            <a class="veiledning-neste" href="/for-laerere/kapittel-14/">Neste: kapittel 14, Moduler og tilfeldige tall</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+              <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+            </svg>
+            <span>Python-kurset</span>
+          </a>
+          <p>Gratis og interaktivt Python-kurs på bokmål for elever på ungdomsskole og videregående.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Bunnmeny">
+          <a class="footer-link" href="/course/">Start kurset</a>
+          <a class="footer-link" href="/for-laerere/" aria-current="page">For lærere</a>
+          <a class="footer-link" href="/personvern/">Personvern</a>
+          <a class="footer-link" href="/om/">Om</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a class="footer-link" href="https://www.laererliv.no/">Lærerliv</a> · Python-kurset er en gratis læringsressurs på norsk</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal-bar">
+    <span>© 2026 <a href="https://www.laererliv.no/">Lærerliv</a></span>
+  </div>
+
+  <script src="/static/js/site.js" defer></script>
+</body>
+</html>
