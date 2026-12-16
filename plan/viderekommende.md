@@ -108,8 +108,8 @@ Kursmotoren forventer engelsk tekst i kildefilene og norsk i `.po`-filer. For de
 
 Det krever disse justeringene:
 
-1. **Kapitteltittel.** `load_chapters()` lager tittelen fra filnavnet (`c13_mer_om_lokker` blir «Mer Om Lokker»). Vi legger til en måte å sette tittelen i selve kapittelfilen, for eksempel en variabel `KAPITTELTITTEL` i modulen.
-2. **`generate_po_file`.** Skriptet tar med alle kapitler. De nye oppføringene havner i `.po`-filen med norsk som «original». Vi må sjekke at det ikke ødelegger bygget, og at `sjekk_oversettelse.py` ikke melder dem som uoversatt.
+1. **Kapitteltittel og nivå.** Gjort. Et kapittel skrevet på norsk setter `TITTEL = "..."` og `NIVAA = "Viderekommende"` øverst i filen. Innholdsfortegnelsen viser en overskrift for hvert nivå.
+2. **`generate_po_file`.** Sjekket. De nye oppføringene havner i `english.po` med norsk som original, uten at bygget eller `sjekk_oversettelse.py` påvirkes.
 3. **Kodebiter.** Kapittel 1 til 12 bruker engelske variabelnavn i koden. De nye kapitlene bruker norske navn uten æ, ø og å (`poeng`, `navn`, `terning`, `svar`). Det er tydeligere for elevene, og ingen oversettelse av kode trengs.
 
 ### Tilfeldige tall i sjekkene
@@ -185,6 +185,8 @@ Gemini kan starte på manus 14 med en gang, siden malen har et eget eksempel. Ma
 * **Kurset:** innholdsoversikten får en overskrift før kapittel 13. Fremgangen lagres som før, siden nye sider bare legges til.
 
 ## Rekkefølge og milepæler
+
+Status: milepæl 1 og 2 er ferdige.
 
 | Milepæl | Innhold | Hvorfor i denne rekkefølgen |
 | --- | --- | --- |

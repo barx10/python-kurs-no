@@ -26,6 +26,9 @@ msgstr "If Statements"
 msgid "chapters.lists.title"
 msgstr "Lists"
 
+msgid "chapters.mer_om_lokker.title"
+msgstr "Mer om løkker"
+
 msgid "chapters.nested_loops.title"
 msgstr "Nested Loops"
 
@@ -1890,6 +1893,29 @@ msgstr "'AGTAGCGTC'"
 msgid "code_bits.'AGTAGCGTCCTTAGTTACAGGATGGCTTAT'"
 msgstr "'AGTAGCGTCCTTAGTTACAGGATGGCTTAT'"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
+#. 
+#. navn = ['Ola', 'Kari', 'Ahmed']
+#. for plass, person in enumerate(navn, 1):
+#.     print(f'{plass}. {person}')
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste.text
+#. 
+#.     navn = ['Ola', 'Kari', 'Ahmed']
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.forste_zip
+#. 
+#. navn = ['Ola', 'Kari', 'Ahmed']
+#. poeng = [12, 17, 9]
+#. for person, p in zip(navn, poeng):
+#.     print(f'{person}: {p}')
+msgid "code_bits.'Ahmed'"
+msgstr "'Ahmed'"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingVariables.steps.name_assign
 #. 
 #. your_name = 'Alex'
@@ -1973,6 +1999,16 @@ msgstr "'Alice'"
 #. print(consonants)
 msgid "code_bits.'Amazing'"
 msgstr "'Amazing'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.nedtelling
+#. 
+#. start = 3
+#. while start > 0:
+#.     print(start)
+#.     start = start - 1
+#. print('Avgang!')
+msgid "code_bits.'Avgang!'"
+msgstr "'Avgang!'"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.fix_broken_program
 #. 
@@ -2094,6 +2130,17 @@ msgstr "'Bob'"
 msgid "code_bits.'Charlie'"
 msgstr "'Charlie'"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.while_true
+#. 
+#. while True:
+#.     tekst = input()
+#.     if tekst == 'slutt':
+#.         break
+#.     print('Du skrev: ' + tekst)
+#. print('Ferdig!')
+msgid "code_bits.'Du skrev: '"
+msgstr "'Du skrev: '"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.final_text.text
 #. 
 #.     players = ['Charlie', 'Alice', 'Dylan', 'Bob']
@@ -2109,6 +2156,62 @@ msgstr "'Charlie'"
 #.     players = ['Charlie', 'Alice', 'Dylan', 'Bob']
 msgid "code_bits.'Dylan'"
 msgstr "'Dylan'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.passord
+#. 
+#. print('Skriv passordet:')
+#. svar = input()
+#. while svar != 'python':
+#.     print('Feil, prøv igjen:')
+#.     svar = input()
+#. print('Velkommen inn!')
+msgid "code_bits.'Feil, prøv igjen:'"
+msgstr "'Feil, prøv igjen:'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.while_true
+#. 
+#. while True:
+#.     tekst = input()
+#.     if tekst == 'slutt':
+#.         break
+#.     print('Du skrev: ' + tekst)
+#. print('Ferdig!')
+msgid "code_bits.'Ferdig!'"
+msgstr "'Ferdig!'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.gjettespill
+#. 
+#. hemmelig = 7
+#. forsok = 0
+#. while True:
+#.     gjett = int(input())
+#.     forsok = forsok + 1
+#.     if gjett == hemmelig:
+#.         print(f'Riktig! Du brukte {forsok} forsøk.')
+#.         break
+#.     if gjett < hemmelig:
+#.         print('For lavt')
+#.     else:
+#.         print('For høyt')
+msgid "code_bits.'For høyt'"
+msgstr "'For høyt'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.gjettespill
+#. 
+#. hemmelig = 7
+#. forsok = 0
+#. while True:
+#.     gjett = int(input())
+#.     forsok = forsok + 1
+#.     if gjett == hemmelig:
+#.         print(f'Riktig! Du brukte {forsok} forsøk.')
+#.         break
+#.     if gjett < hemmelig:
+#.         print('For lavt')
+#.     else:
+#.         print('For høyt')
+msgid "code_bits.'For lavt'"
+msgstr "'For lavt'"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.nested_dictionaries
 #. 
@@ -2558,6 +2661,29 @@ msgstr "'Hello'"
 msgid "code_bits.'How many?'"
 msgstr "'How many?'"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
+#. 
+#. navn = ['Ola', 'Kari', 'Ahmed']
+#. for plass, person in enumerate(navn, 1):
+#.     print(f'{plass}. {person}')
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste.text
+#. 
+#.     navn = ['Ola', 'Kari', 'Ahmed']
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.forste_zip
+#. 
+#. navn = ['Ola', 'Kari', 'Ahmed']
+#. poeng = [12, 17, 9]
+#. for person, p in zip(navn, poeng):
+#.     print(f'{person}: {p}')
+msgid "code_bits.'Kari'"
+msgstr "'Kari'"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.first_if_else
 #. 
 #. condition = True
@@ -2577,6 +2703,29 @@ msgstr "'How many?'"
 #.     print('No')
 msgid "code_bits.'No'"
 msgstr "'No'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
+#. 
+#. navn = ['Ola', 'Kari', 'Ahmed']
+#. for plass, person in enumerate(navn, 1):
+#.     print(f'{plass}. {person}')
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste.text
+#. 
+#.     navn = ['Ola', 'Kari', 'Ahmed']
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.forste_zip
+#. 
+#. navn = ['Ola', 'Kari', 'Ahmed']
+#. poeng = [12, 17, 9]
+#. for person, p in zip(navn, poeng):
+#.     print(f'{person}: {p}')
+msgid "code_bits.'Ola'"
+msgstr "'Ola'"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.spongebob
 #. 
@@ -2617,6 +2766,17 @@ msgstr "'One more exercise, and then you can relax.'"
 #. 'Python'.append(' is cool!')
 msgid "code_bits.'Python'"
 msgstr "'Python'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.passord
+#. 
+#. print('Skriv passordet:')
+#. svar = input()
+#. while svar != 'python':
+#.     print('Feil, prøv igjen:')
+#.     svar = input()
+#. print('Velkommen inn!')
+msgid "code_bits.'Skriv passordet:'"
+msgstr "'Skriv passordet:'"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Types.steps.fixing_type_errors_with_conversion
 #. 
@@ -2748,6 +2908,17 @@ msgstr "'This'"
 #. print(f'Hello {name}!')
 msgid "code_bits.'Type your name, then press Enter:'"
 msgstr "'Type your name, then press Enter:'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.passord
+#. 
+#. print('Skriv passordet:')
+#. svar = input()
+#. while svar != 'python':
+#.     print('Feil, prøv igjen:')
+#.     svar = input()
+#. print('Velkommen inn!')
+msgid "code_bits.'Velkommen inn!'"
+msgstr "'Velkommen inn!'"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.buy_quantity_input_test
 #. 
@@ -3570,6 +3741,30 @@ msgstr "'avocado'"
 msgid "code_bits.'avocat'"
 msgstr "'avocat'"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.enumerate_fra_en
+#. 
+#. frukter = ['eple', 'banan', 'kiwi']
+#. for i, frukt in enumerate(frukter, 1):
+#.     print(i, frukt)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.forste_enumerate
+#. 
+#. frukter = ['eple', 'banan', 'kiwi']
+#. for i, frukt in enumerate(frukter):
+#.     print(i, frukt)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.med_range_len
+#. 
+#. frukter = ['eple', 'banan', 'kiwi']
+#. for i in range(len(frukter)):
+#.     print(i, frukter[i])
+msgid "code_bits.'banan'"
+msgstr "'banan'"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TheEqualityOperator.steps.introducing_equality
 #. 
 #. print(1 + 2 == 3)
@@ -4163,6 +4358,30 @@ msgstr "'def'"
 msgid "code_bits.'dog'"
 msgstr "'dog'"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.enumerate_fra_en
+#. 
+#. frukter = ['eple', 'banan', 'kiwi']
+#. for i, frukt in enumerate(frukter, 1):
+#.     print(i, frukt)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.forste_enumerate
+#. 
+#. frukter = ['eple', 'banan', 'kiwi']
+#. for i, frukt in enumerate(frukter):
+#.     print(i, frukt)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.med_range_len
+#. 
+#. frukter = ['eple', 'banan', 'kiwi']
+#. for i in range(len(frukter)):
+#.     print(i, frukter[i])
+msgid "code_bits.'eple'"
+msgstr "'eple'"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.double_subscripting_exercise
 #. 
 #. strings = ['abc', 'de', 'fghi', 'jklmn', 'o']
@@ -4557,6 +4776,30 @@ msgstr "'kasten'"
 msgid "code_bits.'kesha'"
 msgstr "'kesha'"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.enumerate_fra_en
+#. 
+#. frukter = ['eple', 'banan', 'kiwi']
+#. for i, frukt in enumerate(frukter, 1):
+#.     print(i, frukt)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.forste_enumerate
+#. 
+#. frukter = ['eple', 'banan', 'kiwi']
+#. for i, frukt in enumerate(frukter):
+#.     print(i, frukt)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.med_range_len
+#. 
+#. frukter = ['eple', 'banan', 'kiwi']
+#. for i in range(len(frukter)):
+#.     print(i, frukter[i])
+msgid "code_bits.'kiwi'"
+msgstr "'kiwi'"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.avocado_or_lawyer
 #. 
 #. def swap_keys_values(d):
@@ -4719,6 +4962,28 @@ msgstr "'on'"
 msgid "code_bits.'pomme'"
 msgstr "'pomme'"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.passord
+#. 
+#. print('Skriv passordet:')
+#. svar = input()
+#. while svar != 'python':
+#.     print('Feil, prøv igjen:')
+#.     svar = input()
+#. print('Velkommen inn!')
+msgid "code_bits.'python'"
+msgstr "'python'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.while_true
+#. 
+#. while True:
+#.     tekst = input()
+#.     if tekst == 'slutt':
+#.         break
+#.     print('Du skrev: ' + tekst)
+#. print('Ferdig!')
+msgid "code_bits.'slutt'"
+msgstr "'slutt'"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.GettingElementsAtPositionExercises.steps.index_exercise
 #. 
 #. things = ['on', 'the', 'way', 'to', 'the', 'store']
@@ -4836,6 +5101,12 @@ msgstr "Hello"
 msgid "code_bits.___"
 msgstr "___"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.while_true.text
+#. 
+#.     __program_indented__
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.avocado_or_lawyer.text
 #. 
 #.     __program_indented__
@@ -4963,6 +5234,12 @@ msgstr "___"
 #. ------
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingOr.steps.InputAliceBob.text
+#. 
+#.     __program_indented__
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.passord.text
 #. 
 #.     __program_indented__
 #. 
@@ -5314,6 +5591,24 @@ msgstr "all_equal2"
 #. print(big_numbers)
 msgid "code_bits.all_numbers"
 msgstr "all_numbers"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv
+#. 
+#. priser = [20, 35, 10]
+#. antall = [2, 1, 3]
+#. total = 0
+#. for pris, mengde in zip(priser, antall):
+#.     total = total + pris * mengde
+#. print(total)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv.text
+#. 
+#.     priser = [20, 35, 10]
+#.     antall = [2, 1, 3]
+msgid "code_bits.antall"
+msgstr "antall"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority.text
 #. 
@@ -9098,6 +9393,18 @@ msgstr "diagonal_winner"
 msgid "code_bits.dna"
 msgstr "dna"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.doblinger
+#. 
+#. grense = 20
+#. tall = 1
+#. doblinger = 0
+#. while tall < grense:
+#.     tall = tall * 2
+#.     doblinger = doblinger + 1
+#. print(doblinger)
+msgid "code_bits.doblinger"
+msgstr "doblinger"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingNewLists.steps.double_numbers
 #. 
 #. numbers = [3, 1, 4, 1, 5, 9, 2, 6, 5]
@@ -9941,6 +10248,23 @@ msgstr "f'Hello {name}!'"
 msgid "code_bits.f'Hello {name}. You are {age} years old.'"
 msgstr "f'Hello {name}. You are {age} years old.'"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.gjettespill
+#. 
+#. hemmelig = 7
+#. forsok = 0
+#. while True:
+#.     gjett = int(input())
+#.     forsok = forsok + 1
+#.     if gjett == hemmelig:
+#.         print(f'Riktig! Du brukte {forsok} forsøk.')
+#.         break
+#.     if gjett < hemmelig:
+#.         print('For lavt')
+#.     else:
+#.         print('For høyt')
+msgid "code_bits.f'Riktig! Du brukte {forsok} forsøk.'"
+msgstr "f'Riktig! Du brukte {forsok} forsøk.'"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TheFullTicTacToeGame.steps.the_full_game
 #. 
 #. def winning_line(strings):
@@ -10215,6 +10539,23 @@ msgstr "f'{left} x {right} = {left * right}'"
 #.     print('---')
 msgid "code_bits.f'{letter} {number}'"
 msgstr "f'{letter} {number}'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.forste_zip
+#. 
+#. navn = ['Ola', 'Kari', 'Ahmed']
+#. poeng = [12, 17, 9]
+#. for person, p in zip(navn, poeng):
+#.     print(f'{person}: {p}')
+msgid "code_bits.f'{person}: {p}'"
+msgstr "f'{person}: {p}'"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
+#. 
+#. navn = ['Ola', 'Kari', 'Ahmed']
+#. for plass, person in enumerate(navn, 1):
+#.     print(f'{plass}. {person}')
+msgid "code_bits.f'{plass}. {person}'"
+msgstr "f'{plass}. {person}'"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.player_vs_player_exercise
 #. 
@@ -10953,6 +11294,23 @@ msgstr "foo"
 msgid "code_bits.format_board"
 msgstr "format_board"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.gjettespill
+#. 
+#. hemmelig = 7
+#. forsok = 0
+#. while True:
+#.     gjett = int(input())
+#.     forsok = forsok + 1
+#.     if gjett == hemmelig:
+#.         print(f'Riktig! Du brukte {forsok} forsøk.')
+#.         break
+#.     if gjett < hemmelig:
+#.         print('For lavt')
+#.     else:
+#.         print('For høyt')
+msgid "code_bits.forsok"
+msgstr "forsok"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UsingBreak.steps.final_text.text
 #. 
 #.     for thing in things:
@@ -11121,6 +11479,46 @@ msgstr "french_to_german"
 msgid "code_bits.friend"
 msgstr "friend"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.enumerate_fra_en
+#. 
+#. frukter = ['eple', 'banan', 'kiwi']
+#. for i, frukt in enumerate(frukter, 1):
+#.     print(i, frukt)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.forste_enumerate
+#. 
+#. frukter = ['eple', 'banan', 'kiwi']
+#. for i, frukt in enumerate(frukter):
+#.     print(i, frukt)
+msgid "code_bits.frukt"
+msgstr "frukt"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.enumerate_fra_en
+#. 
+#. frukter = ['eple', 'banan', 'kiwi']
+#. for i, frukt in enumerate(frukter, 1):
+#.     print(i, frukt)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.forste_enumerate
+#. 
+#. frukter = ['eple', 'banan', 'kiwi']
+#. for i, frukt in enumerate(frukter):
+#.     print(i, frukt)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.med_range_len
+#. 
+#. frukter = ['eple', 'banan', 'kiwi']
+#. for i in range(len(frukter)):
+#.     print(i, frukter[i])
+msgid "code_bits.frukter"
+msgstr "frukter"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.NestedListAssignment.steps.modify_list_in_function
 #. 
 #. def play_move(board, player):
@@ -11170,6 +11568,23 @@ msgstr "game_board"
 msgid "code_bits.german"
 msgstr "german"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.gjettespill
+#. 
+#. hemmelig = 7
+#. forsok = 0
+#. while True:
+#.     gjett = int(input())
+#.     forsok = forsok + 1
+#.     if gjett == hemmelig:
+#.         print(f'Riktig! Du brukte {forsok} forsøk.')
+#.         break
+#.     if gjett < hemmelig:
+#.         print('For lavt')
+#.     else:
+#.         print('For høyt')
+msgid "code_bits.gjett"
+msgstr "gjett"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.OtherComparisonOperators.steps.grades_example
 #. 
 #. percentage = 73
@@ -11215,6 +11630,24 @@ msgstr "grade"
 #.         print("How are you?")
 msgid "code_bits.greet"
 msgstr "greet"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.doblinger
+#. 
+#. grense = 20
+#. tall = 1
+#. doblinger = 0
+#. while tall < grense:
+#.     tall = tall * 2
+#.     doblinger = doblinger + 1
+#. print(doblinger)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.doblinger.text
+#. 
+#.     grense = 20
+msgid "code_bits.grense"
+msgstr "grense"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.InteractiveProgramsWithInput.steps.convert_input_to_int
 #. 
@@ -11275,6 +11708,29 @@ msgstr "guess"
 #.     hello = temp
 msgid "code_bits.hello"
 msgstr "hello"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.gjettespill
+#. 
+#. hemmelig = 7
+#. forsok = 0
+#. while True:
+#.     gjett = int(input())
+#.     forsok = forsok + 1
+#.     if gjett == hemmelig:
+#.         print(f'Riktig! Du brukte {forsok} forsøk.')
+#.         break
+#.     if gjett < hemmelig:
+#.         print('For lavt')
+#.     else:
+#.         print('For høyt')
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.gjettespill.text
+#. 
+#.     hemmelig = 7
+msgid "code_bits.hemmelig"
+msgstr "hemmelig"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UnderstandingProgramsWithSnoop.steps.print_first_character
 #. 
@@ -13005,6 +13461,17 @@ msgstr "make_english_to_german"
 msgid "code_bits.meal"
 msgstr "meal"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv
+#. 
+#. priser = [20, 35, 10]
+#. antall = [2, 1, 3]
+#. total = 0
+#. for pris, mengde in zip(priser, antall):
+#.     total = total + pris * mengde
+#. print(total)
+msgid "code_bits.mengde"
+msgstr "mengde"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CombiningAndAndOr.steps.AndHasHigherPriority
 #. 
 #. def diagonal_winner(board):
@@ -13547,6 +14014,29 @@ msgstr "middle"
 #. print(word + ' ' + name)
 msgid "code_bits.name"
 msgstr "name"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
+#. 
+#. navn = ['Ola', 'Kari', 'Ahmed']
+#. for plass, person in enumerate(navn, 1):
+#.     print(f'{plass}. {person}')
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste.text
+#. 
+#.     navn = ['Ola', 'Kari', 'Ahmed']
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.forste_zip
+#. 
+#. navn = ['Ola', 'Kari', 'Ahmed']
+#. poeng = [12, 17, 9]
+#. for person, p in zip(navn, poeng):
+#.     print(f'{person}: {p}')
+msgid "code_bits.navn"
+msgstr "navn"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.avocado_or_lawyer
 #. 
@@ -14368,6 +14858,23 @@ msgstr "people"
 msgid "code_bits.percentage"
 msgstr "percentage"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
+#. 
+#. navn = ['Ola', 'Kari', 'Ahmed']
+#. for plass, person in enumerate(navn, 1):
+#.     print(f'{plass}. {person}')
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.forste_zip
+#. 
+#. navn = ['Ola', 'Kari', 'Ahmed']
+#. poeng = [12, 17, 9]
+#. for person, p in zip(navn, poeng):
+#.     print(f'{person}: {p}')
+msgid "code_bits.person"
+msgstr "person"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_parameter_name
 #. 
 #. def say_hello(person_name):
@@ -14519,6 +15026,14 @@ msgstr "person_name"
 #.     )
 msgid "code_bits.piece"
 msgstr "piece"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
+#. 
+#. navn = ['Ola', 'Kari', 'Ahmed']
+#. for plass, person in enumerate(navn, 1):
+#.     print(f'{plass}. {person}')
+msgid "code_bits.plass"
+msgstr "plass"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.NestedListAssignment.steps.modify_list_in_function
 #. 
@@ -15411,6 +15926,15 @@ msgstr "player2"
 msgid "code_bits.players"
 msgstr "players"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.forste_zip
+#. 
+#. navn = ['Ola', 'Kari', 'Ahmed']
+#. poeng = [12, 17, 9]
+#. for person, p in zip(navn, poeng):
+#.     print(f'{person}: {p}')
+msgid "code_bits.poeng"
+msgstr "poeng"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.list_contains_word_exercise
 #. 
 #. strings = [['hello there', 'how are you'], ['goodbye world', 'hello world']]
@@ -16141,6 +16665,35 @@ msgstr "print_words"
 #. print(printed)
 msgid "code_bits.printed"
 msgstr "printed"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv
+#. 
+#. priser = [20, 35, 10]
+#. antall = [2, 1, 3]
+#. total = 0
+#. for pris, mengde in zip(priser, antall):
+#.     total = total + pris * mengde
+#. print(total)
+msgid "code_bits.pris"
+msgstr "pris"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv
+#. 
+#. priser = [20, 35, 10]
+#. antall = [2, 1, 3]
+#. total = 0
+#. for pris, mengde in zip(priser, antall):
+#.     total = total + pris * mengde
+#. print(total)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv.text
+#. 
+#.     priser = [20, 35, 10]
+#.     antall = [2, 1, 3]
+msgid "code_bits.priser"
+msgstr "priser"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.final_text.text
 #. 
@@ -18174,6 +18727,22 @@ msgstr "some_list"
 msgid "code_bits.spaces"
 msgstr "spaces"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.nedtelling
+#. 
+#. start = 3
+#. while start > 0:
+#.     print(start)
+#.     start = start - 1
+#. print('Avgang!')
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.nedtelling.text
+#. 
+#.     start = 3
+msgid "code_bits.start"
+msgstr "start"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.double_subscripting.text
 #. 
 #.     string = strings[1]
@@ -18944,6 +19513,17 @@ msgstr "sublist"
 msgid "code_bits.substitute"
 msgstr "substitute"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.summer_til_null
+#. 
+#. summen = 0
+#. tall = int(input())
+#. while tall != 0:
+#.     summen = summen + tall
+#.     tall = int(input())
+#. print(summen)
+msgid "code_bits.summen"
+msgstr "summen"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingVariables.steps.sunshine_undefined_check
 #. 
 #. sunshine
@@ -19020,6 +19600,17 @@ msgstr "super_secret_number"
 msgid "code_bits.surround"
 msgstr "surround"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.passord
+#. 
+#. print('Skriv passordet:')
+#. svar = input()
+#. while svar != 'python':
+#.     print('Feil, prøv igjen:')
+#.     svar = input()
+#. print('Velkommen inn!')
+msgid "code_bits.svar"
+msgstr "svar"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CreatingKeyValuePairs.steps.avocado_or_lawyer
 #. 
 #. def swap_keys_values(d):
@@ -19061,6 +19652,59 @@ msgstr "surround"
 #.     )
 msgid "code_bits.swap_keys_values"
 msgstr "swap_keys_values"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.continue_eksempel
+#. 
+#. tall = [8, -2, 3, -7, 5]
+#. for x in tall:
+#.     if x < 0:
+#.         continue
+#.     print(x)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.doblinger
+#. 
+#. grense = 20
+#. tall = 1
+#. doblinger = 0
+#. while tall < grense:
+#.     tall = tall * 2
+#.     doblinger = doblinger + 1
+#. print(doblinger)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.forste_while
+#. 
+#. tall = 1
+#. while tall <= 5:
+#.     print(tall)
+#.     tall = tall + 1
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.summer_til_null
+#. 
+#. summen = 0
+#. tall = int(input())
+#. while tall != 0:
+#.     summen = summen + tall
+#.     tall = int(input())
+#. print(summen)
+msgid "code_bits.tall"
+msgstr "tall"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.while_true
+#. 
+#. while True:
+#.     tekst = input()
+#.     if tekst == 'slutt':
+#.         break
+#.     print('Du skrev: ' + tekst)
+#. print('Ferdig!')
+msgid "code_bits.tekst"
+msgstr "tekst"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingUpStrings.steps.name_triangle.text
 #. 
@@ -19475,6 +20119,17 @@ msgstr "topright"
 #.     total += word
 #.     not_first = True
 #. 
+#. print(total)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv
+#. 
+#. priser = [20, 35, 10]
+#. antall = [2, 1, 3]
+#. total = 0
+#. for pris, mengde in zip(priser, antall):
+#.     total = total + pris * mengde
 #. print(total)
 msgid "code_bits.total"
 msgstr "total"
@@ -21569,6 +22224,113 @@ msgstr ""
 #. https://futurecoder.io/course/#BasicTerminology
 msgid "pages.BasicTerminology.title"
 msgstr "Basic Terminology"
+
+#. https://futurecoder.io/course/#BreakOgContinue
+msgid "pages.BreakOgContinue.steps.continue_eksempel.text"
+msgstr ""
+"Et ordentlig spill! Prøv det gjerne selv med et annet hemmelig tall.\n"
+"\n"
+"`break` avslutter hele løkken. Noen ganger vil du bare hoppe over *resten av denne runden* og gå videre til neste. Det gjør `continue`. Kjør dette:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#BreakOgContinue
+msgid "pages.BreakOgContinue.steps.final_text.text"
+msgstr ""
+"Når `x` er negativt, hopper `continue` over `print(x)` og går rett til neste tall i listen. Løkken fortsetter, i motsetning til med `break`.\n"
+"\n"
+"Du kunne fått samme resultat med `if x >= 0: print(x)`. `continue` er nyttig når løkken har mye kode, og du vil avvise uønskede verdier tidlig i stedet for å legge resten av koden i en stor `if`-blokk.\n"
+"\n"
+"`break` og `continue` virker i både `for`- og `while`-løkker."
+
+#. https://futurecoder.io/course/#BreakOgContinue
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.gjettespill
+msgid "pages.BreakOgContinue.steps.gjettespill.hints.0.text"
+msgstr "Start med en variabel som teller forsøkene, og som starter på 0."
+
+#. https://futurecoder.io/course/#BreakOgContinue
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.gjettespill
+msgid "pages.BreakOgContinue.steps.gjettespill.hints.1.text"
+msgstr "Bruk `while True:` for å gjenta."
+
+#. https://futurecoder.io/course/#BreakOgContinue
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.gjettespill
+msgid "pages.BreakOgContinue.steps.gjettespill.hints.2.text"
+msgstr "Inne i løkken leser du et tall med `int(input())` og øker telleren med 1."
+
+#. https://futurecoder.io/course/#BreakOgContinue
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.gjettespill
+msgid "pages.BreakOgContinue.steps.gjettespill.hints.3.text"
+msgstr "Sjekk først om tallet er lik `hemmelig`."
+
+#. https://futurecoder.io/course/#BreakOgContinue
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.gjettespill
+msgid "pages.BreakOgContinue.steps.gjettespill.hints.4.text"
+msgstr "Hvis det er riktig, skriver du ut meldingen med en f-streng og avslutter løkken med `break`."
+
+#. https://futurecoder.io/course/#BreakOgContinue
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.gjettespill
+msgid "pages.BreakOgContinue.steps.gjettespill.hints.5.text"
+msgstr "Hvis ikke, bruker du `if` og `else` for å skrive ut `For lavt` eller `For høyt`."
+
+#. https://futurecoder.io/course/#BreakOgContinue
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.BreakOgContinue.steps.gjettespill
+msgid "pages.BreakOgContinue.steps.gjettespill.hints.6.text"
+msgstr "Pass på at `break` står inne i den samme `if`-blokken som skriver ut `Riktig!`."
+
+#. https://futurecoder.io/course/#BreakOgContinue
+#. 
+#.     # __code0__:
+#.     hemmelig = 7
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.hemmelig
+msgid "pages.BreakOgContinue.steps.gjettespill.text"
+msgstr ""
+"Med `while True` slipper du å lese inn den første verdien før løkken. I stedet sjekker du inne i løkken om det er på tide å stoppe.\n"
+"\n"
+"Nå skal du lage et gjettespill. Variabelen `hemmelig` er tallet brukeren skal gjette. Programmet skal:\n"
+"\n"
+"1. Lese inn et tall fra brukeren.\n"
+"2. Skrive ut `For lavt` hvis tallet er mindre enn `hemmelig`, og `For høyt` hvis det er større.\n"
+"3. Gjenta til brukeren gjetter riktig.\n"
+"4. Da skal det skrive ut `Riktig! Du brukte X forsøk.`, der X er antall forsøk.\n"
+"\n"
+"For eksempel skal\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"og inndataene `5`, `9` og `7` gi:\n"
+"\n"
+"    For lavt\n"
+"    For høyt\n"
+"    Riktig! Du brukte 3 forsøk."
+
+#. https://futurecoder.io/course/#BreakOgContinue
+#. 
+#.     # __code0__:
+#.     __program_indented__
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
+msgid "pages.BreakOgContinue.steps.while_true.text"
+msgstr ""
+"Du har sett `break` før: den avslutter en løkke med en gang. Sammen med `while True` gir den en annen måte å skrive løkker som venter på brukeren.\n"
+"\n"
+"`while True` er en løkke som i utgangspunktet aldri stopper, fordi `True` alltid er sann. Det er `break` som avslutter den. Kjør programmet og skriv noen ord før du skriver `slutt`:\n"
+"\n"
+"    __copyable__\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#BreakOgContinue
+msgid "pages.BreakOgContinue.title"
+msgstr "Avbryte og hoppe over: `break` og `continue`"
 
 #. https://futurecoder.io/course/#BuildingNewLists
 #. 
@@ -29191,6 +29953,258 @@ msgstr "Good. For comparison, run `__program__` in the shell by itself, with the
 msgid "pages.IntroducingVariables.title"
 msgstr "Introducing Variables"
 
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.doblinger
+msgid "pages.IntroduksjonTilWhileLokker.steps.doblinger.hints.0.text"
+msgstr "Du trenger to variabler før løkken: én for tallet og én som teller doblingene."
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.doblinger
+msgid "pages.IntroduksjonTilWhileLokker.steps.doblinger.hints.1.text"
+msgstr "Tallet starter på 1, og telleren starter på 0."
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.doblinger
+msgid "pages.IntroduksjonTilWhileLokker.steps.doblinger.hints.2.text"
+msgstr "Løkken skal gå så lenge tallet er mindre enn `grense`."
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.doblinger
+msgid "pages.IntroduksjonTilWhileLokker.steps.doblinger.hints.3.text"
+msgstr "Inne i løkken dobler du tallet med `tall = tall * 2`."
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.doblinger
+msgid "pages.IntroduksjonTilWhileLokker.steps.doblinger.hints.4.text"
+msgstr "I samme runde øker du telleren med 1."
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.doblinger
+msgid "pages.IntroduksjonTilWhileLokker.steps.doblinger.hints.5.text"
+msgstr "Etter løkken skriver du ut telleren."
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+#. 
+#.     # __code1__:
+#.     grense = 20
+#. 
+#.     # __code0__:
+#.     5
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.grense
+msgid "pages.IntroduksjonTilWhileLokker.steps.doblinger.text"
+msgstr ""
+"Det fungerte! Nedtellingen kunne du også ha laget med `for` og `range`. `while` er mest nyttig når du *ikke* vet på forhånd hvor mange ganger løkken skal gå.\n"
+"\n"
+"Her er et eksempel: Du starter med tallet 1 og dobler det igjen og igjen. Hvor mange doblinger trenger du før tallet er minst like stort som `grense`?\n"
+"\n"
+"Med `grense = 20` blir tallet 2, 4, 8, 16 og 32. Først etter 5 doblinger er tallet minst 20, så programmet skal skrive ut:\n"
+"\n"
+"__code0__\n"
+"\n"
+"Skriv et program som skriver ut antall doblinger for en hvilken som helst `grense`.\n"
+"\n"
+"    __copyable__\n"
+"__code1__"
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+msgid "pages.IntroduksjonTilWhileLokker.steps.final_text.text"
+msgstr ""
+"Bra jobbet! Du visste ikke hvor mange ganger løkken skulle gå. Den bare fortsatte til betingelsen ble usann.\n"
+"\n"
+"En grei huskeregel:\n"
+"\n"
+"- Bruk `for` når du skal gå gjennom en samling, eller vet hvor mange ganger noe skal gjentas.\n"
+"- Bruk `while` når du skal gjenta noe *til* noe skjer.\n"
+"\n"
+"En `while`-løkke ser slik ut:\n"
+"\n"
+"    while <betingelse>:\n"
+"        <kode som skal gjentas>"
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+msgid "pages.IntroduksjonTilWhileLokker.steps.forste_while.text"
+msgstr ""
+"Velkommen til den viderekommende delen av kurset!\n"
+"\n"
+"Du har brukt `for`-løkker mye. De går gjennom en samling, for eksempel en streng eller en liste, og stopper når samlingen er tom.\n"
+"\n"
+"Python har også en annen løkke: `while`. Den gjentar koden så lenge en betingelse er sann. Kjør dette programmet:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.nedtelling
+msgid "pages.IntroduksjonTilWhileLokker.steps.nedtelling.hints.0.text"
+msgstr "Du trenger en `while`-løkke som går så lenge `start` er større enn 0."
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.nedtelling
+msgid "pages.IntroduksjonTilWhileLokker.steps.nedtelling.hints.1.text"
+msgstr "Betingelsen er `start > 0`."
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.nedtelling
+msgid "pages.IntroduksjonTilWhileLokker.steps.nedtelling.hints.2.text"
+msgstr "Inne i løkken skriver du ut `start`."
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.nedtelling
+msgid "pages.IntroduksjonTilWhileLokker.steps.nedtelling.hints.3.text"
+msgstr "Deretter må `start` bli 1 mindre, ellers stopper løkken aldri."
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.nedtelling
+msgid "pages.IntroduksjonTilWhileLokker.steps.nedtelling.hints.4.text"
+msgstr "Du kan skrive `start = start - 1`."
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.nedtelling
+msgid "pages.IntroduksjonTilWhileLokker.steps.nedtelling.hints.5.text"
+msgstr "`Avgang!` skal bare skrives ut én gang, etter at løkken er ferdig."
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.nedtelling
+msgid "pages.IntroduksjonTilWhileLokker.steps.nedtelling.hints.6.text"
+msgstr "Linjen med `print('Avgang!')` skal derfor ikke ha innrykk."
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+#. 
+#.     # __code0__:
+#.     start = 3
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.start
+msgid "pages.IntroduksjonTilWhileLokker.steps.nedtelling.text"
+msgstr ""
+"Slik leser du programmet:\n"
+"\n"
+"> Så lenge `tall` er mindre enn eller lik 5: skriv ut `tall` og øk det med 1.\n"
+"\n"
+"Før hver runde sjekker Python betingelsen etter `while`. Er den sann, kjøres koden i løkken. Er den usann, hopper Python over løkken og fortsetter med koden etter den.\n"
+"\n"
+"Linjen `tall = tall + 1` er viktig. Uten den ville `tall` alltid vært 1, betingelsen ville alltid vært sann, og løkken ville aldri stoppet. Det kalles en *uendelig løkke*. Hvis det skjer, trykker du på «Stopp».\n"
+"\n"
+"Nå er det din tur. Skriv et program som teller ned fra `start` til 1 og deretter skriver ut `Avgang!`. For eksempel skal\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"gi denne utskriften:\n"
+"\n"
+"    3\n"
+"    2\n"
+"    1\n"
+"    Avgang!\n"
+"\n"
+"Bruk en `while`-løkke, ikke `for`."
+
+#. https://futurecoder.io/course/#IntroduksjonTilWhileLokker
+msgid "pages.IntroduksjonTilWhileLokker.title"
+msgstr "Introduksjon til `while`-løkker"
+
+#. https://futurecoder.io/course/#LokkerSomVenterPaBrukeren
+msgid "pages.LokkerSomVenterPaBrukeren.steps.final_text.text"
+msgstr ""
+"Flott! Programmet ditt fungerer uansett hvor mange tall brukeren skriver inn. Det hadde ikke vært mulig med en vanlig "
+"`for`-løkke over en liste, fordi listen ikke finnes før brukeren har skrevet tallene."
+
+#. https://futurecoder.io/course/#LokkerSomVenterPaBrukeren
+#. 
+#.     # __code0__:
+#.     __program_indented__
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.__program_indented__
+msgid "pages.LokkerSomVenterPaBrukeren.steps.passord.text"
+msgstr ""
+"`while` passer perfekt når et program skal spørre brukeren om noe helt til svaret er riktig. Du vet jo ikke hvor mange forsøk brukeren trenger.\n"
+"\n"
+"Kjør dette programmet og prøv noen gale passord før du skriver det riktige:\n"
+"\n"
+"    __copyable__\n"
+"__code0__"
+
+#. https://futurecoder.io/course/#LokkerSomVenterPaBrukeren
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.summer_til_null
+msgid "pages.LokkerSomVenterPaBrukeren.steps.summer_til_null.hints.0.text"
+msgstr "Følg mønsteret fra passordprogrammet."
+
+#. https://futurecoder.io/course/#LokkerSomVenterPaBrukeren
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.summer_til_null
+msgid "pages.LokkerSomVenterPaBrukeren.steps.summer_til_null.hints.1.text"
+msgstr "Før løkken trenger du en variabel for summen, som starter på 0."
+
+#. https://futurecoder.io/course/#LokkerSomVenterPaBrukeren
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.summer_til_null
+msgid "pages.LokkerSomVenterPaBrukeren.steps.summer_til_null.hints.2.text"
+msgstr "Før løkken leser du også inn det første tallet med `int(input())`."
+
+#. https://futurecoder.io/course/#LokkerSomVenterPaBrukeren
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.summer_til_null
+msgid "pages.LokkerSomVenterPaBrukeren.steps.summer_til_null.hints.3.text"
+msgstr "Løkken skal gå så lenge tallet ikke er 0."
+
+#. https://futurecoder.io/course/#LokkerSomVenterPaBrukeren
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.summer_til_null
+msgid "pages.LokkerSomVenterPaBrukeren.steps.summer_til_null.hints.4.text"
+msgstr "Inne i løkken legger du tallet til summen."
+
+#. https://futurecoder.io/course/#LokkerSomVenterPaBrukeren
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.summer_til_null
+msgid "pages.LokkerSomVenterPaBrukeren.steps.summer_til_null.hints.5.text"
+msgstr "Til slutt inne i løkken leser du inn neste tall på samme måte som før løkken."
+
+#. https://futurecoder.io/course/#LokkerSomVenterPaBrukeren
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.summer_til_null
+msgid "pages.LokkerSomVenterPaBrukeren.steps.summer_til_null.hints.6.text"
+msgstr "Etter løkken skriver du ut summen."
+
+#. https://futurecoder.io/course/#LokkerSomVenterPaBrukeren
+#. 
+#.     # __code0__:
+#.     17
+msgid "pages.LokkerSomVenterPaBrukeren.steps.summer_til_null.text"
+msgstr ""
+"Legg merke til at `svar = input()` står to steder: én gang før løkken og én gang til slutt inne i løkken. Den første gir `svar` en verdi som betingelsen kan sjekke. Den andre henter et nytt svar før betingelsen sjekkes igjen.\n"
+"\n"
+"Dette mønsteret er vanlig:\n"
+"\n"
+"    <hent første verdi>\n"
+"    while <verdien ikke er ferdig>:\n"
+"        <bruk verdien>\n"
+"        <hent neste verdi>\n"
+"\n"
+"Skriv et program som leser inn hele tall fra brukeren, ett om gangen, helt til brukeren skriver `0`. Da skal programmet skrive ut summen av tallene.\n"
+"\n"
+"For eksempel skal inndataene `3`, `4`, `10` og `0` gi utskriften:\n"
+"\n"
+"__code0__\n"
+"\n"
+"Husk at `input()` alltid gir en streng. Bruk `int()` for å gjøre den om til et tall."
+
+#. https://futurecoder.io/course/#LokkerSomVenterPaBrukeren
+msgid "pages.LokkerSomVenterPaBrukeren.title"
+msgstr "Løkker som venter på brukeren"
+
 #. https://futurecoder.io/course/#LoopingOverNestedLists
 msgid "pages.LoopingOverNestedLists.steps.final_text.text"
 msgstr ""
@@ -31863,6 +32877,171 @@ msgstr ""
 msgid "pages.StringMethodsUnderstandingMutation.title"
 msgstr "String Methods and Immutability"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.enumerate_fra_en
+msgid "pages.TelleMedEnumerate.steps.enumerate_fra_en.output_prediction_choices.0"
+msgstr ""
+"0 eple\n"
+"1 banan\n"
+"2 kiwi"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.enumerate_fra_en
+msgid "pages.TelleMedEnumerate.steps.enumerate_fra_en.output_prediction_choices.1"
+msgstr ""
+"1 eple\n"
+"2 banan\n"
+"3 kiwi"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.enumerate_fra_en
+msgid "pages.TelleMedEnumerate.steps.enumerate_fra_en.output_prediction_choices.2"
+msgstr ""
+"1 banan\n"
+"2 kiwi"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.enumerate_fra_en
+msgid "pages.TelleMedEnumerate.steps.enumerate_fra_en.output_prediction_choices.3"
+msgstr ""
+"2 eple\n"
+"3 banan\n"
+"4 kiwi"
+
+#. https://futurecoder.io/course/#TelleMedEnumerate
+msgid "pages.TelleMedEnumerate.steps.enumerate_fra_en.text"
+msgstr ""
+"Samme utskrift! `enumerate(frukter)` gir deg ett *par* for hvert element: nummeret og elementet. Fordi det står to variabler mellom `for` og `in`, får `i` nummeret og `frukt` elementet i hver runde.\n"
+"\n"
+"Nummereringen starter på 0, slik som indeksene i en liste. Vil du starte på 1, gir du `enumerate` et ekstra argument:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TelleMedEnumerate
+msgid "pages.TelleMedEnumerate.steps.final_text.text"
+msgstr "Fint! `enumerate` gjør koden kortere og lettere å lese enn `range(len(...))`, og du slipper å skrive `navn[i]`."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.forste_enumerate
+msgid "pages.TelleMedEnumerate.steps.forste_enumerate.output_prediction_choices.0"
+msgstr ""
+"0 eple\n"
+"1 banan\n"
+"2 kiwi"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.forste_enumerate
+msgid "pages.TelleMedEnumerate.steps.forste_enumerate.output_prediction_choices.1"
+msgstr ""
+"1 eple\n"
+"2 banan\n"
+"3 kiwi"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.forste_enumerate
+msgid "pages.TelleMedEnumerate.steps.forste_enumerate.output_prediction_choices.2"
+msgstr ""
+"eple\n"
+"banan\n"
+"kiwi"
+
+#. https://futurecoder.io/course/#TelleMedEnumerate
+msgid "pages.TelleMedEnumerate.steps.forste_enumerate.text"
+msgstr ""
+"Det fungerer, men Python har en enklere måte: `enumerate`. Kjør dette:\n"
+"\n"
+"__program_indented__"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.med_range_len
+msgid "pages.TelleMedEnumerate.steps.med_range_len.output_prediction_choices.0"
+msgstr ""
+"0 eple\n"
+"1 banan\n"
+"2 kiwi"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.med_range_len
+msgid "pages.TelleMedEnumerate.steps.med_range_len.output_prediction_choices.1"
+msgstr ""
+"1 eple\n"
+"2 banan\n"
+"3 kiwi"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.med_range_len
+msgid "pages.TelleMedEnumerate.steps.med_range_len.output_prediction_choices.2"
+msgstr ""
+"eple\n"
+"banan\n"
+"kiwi"
+
+#. https://futurecoder.io/course/#TelleMedEnumerate
+msgid "pages.TelleMedEnumerate.steps.med_range_len.text"
+msgstr ""
+"Ofte vil du vite både *hvilket nummer* et element har og *hva* elementet er. Det har du gjort før med `range(len(...))`:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TelleMedEnumerate
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
+msgid "pages.TelleMedEnumerate.steps.resultatliste.hints.0.text"
+msgstr "Bruk en `for`-løkke med `enumerate(navn)`."
+
+#. https://futurecoder.io/course/#TelleMedEnumerate
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
+msgid "pages.TelleMedEnumerate.steps.resultatliste.hints.1.text"
+msgstr "Du trenger to variabler mellom `for` og `in`: én for plasseringen og én for navnet."
+
+#. https://futurecoder.io/course/#TelleMedEnumerate
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
+msgid "pages.TelleMedEnumerate.steps.resultatliste.hints.2.text"
+msgstr "Plasseringen skal starte på 1, ikke 0."
+
+#. https://futurecoder.io/course/#TelleMedEnumerate
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
+msgid "pages.TelleMedEnumerate.steps.resultatliste.hints.3.text"
+msgstr "Gi `enumerate` et ekstra argument for å starte på 1."
+
+#. https://futurecoder.io/course/#TelleMedEnumerate
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
+msgid "pages.TelleMedEnumerate.steps.resultatliste.hints.4.text"
+msgstr "Bruk en f-streng for å sette sammen plassering, punktum og navn."
+
+#. https://futurecoder.io/course/#TelleMedEnumerate
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
+msgid "pages.TelleMedEnumerate.steps.resultatliste.hints.5.text"
+msgstr "Hver linje skal se slik ut: `f'{plass}. {person}'`."
+
+#. https://futurecoder.io/course/#TelleMedEnumerate
+#. 
+#.     # __code0__:
+#.     navn = ['Ola', 'Kari', 'Ahmed']
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27Ahmed%27
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27Kari%27
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.%27Ola%27
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.navn
+msgid "pages.TelleMedEnumerate.steps.resultatliste.text"
+msgstr ""
+"Listen `navn` inneholder deltakerne i et løp, i den rekkefølgen de kom i mål. Skriv et program som skriver ut en resultatliste der hver linje starter med plasseringen, et punktum og et mellomrom.\n"
+"\n"
+"For eksempel skal\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"gi:\n"
+"\n"
+"    1. Ola\n"
+"    2. Kari\n"
+"    3. Ahmed\n"
+"\n"
+"Bruk `enumerate`."
+
+#. https://futurecoder.io/course/#TelleMedEnumerate
+msgid "pages.TelleMedEnumerate.title"
+msgstr "Telle med `enumerate`"
+
 #. https://futurecoder.io/course/#TestingFunctions
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.alert_exercise
@@ -32559,6 +33738,127 @@ msgstr ""
 #. https://futurecoder.io/course/#TheFullTicTacToeGame
 msgid "pages.TheFullTicTacToeGame.title"
 msgstr "The Full Tic-Tac-Toe Game"
+
+#. https://futurecoder.io/course/#ToListerMedZip
+msgid "pages.ToListerMedZip.steps.final_text.text"
+msgstr ""
+"Supert! Nå kjenner du fire nye verktøy for løkker:\n"
+"\n"
+"- `while` gjentar så lenge en betingelse er sann.\n"
+"- `continue` hopper til neste runde.\n"
+"- `enumerate` gir deg nummeret sammen med elementet.\n"
+"- `zip` går gjennom flere lister samtidig.\n"
+"\n"
+"Sammen med `break` og `for` har du nå alt du trenger for å skrive løkker for nesten alle slags problemer."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.forste_zip
+msgid "pages.ToListerMedZip.steps.forste_zip.output_prediction_choices.0"
+msgstr ""
+"Ola: 12\n"
+"Kari: 17\n"
+"Ahmed: 9"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.forste_zip
+msgid "pages.ToListerMedZip.steps.forste_zip.output_prediction_choices.1"
+msgstr ""
+"Ola: 12\n"
+"Ola: 17\n"
+"Ola: 9"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.forste_zip
+msgid "pages.ToListerMedZip.steps.forste_zip.output_prediction_choices.2"
+msgstr ""
+"Ola\n"
+"Kari\n"
+"Ahmed\n"
+"12\n"
+"17\n"
+"9"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.forste_zip
+msgid "pages.ToListerMedZip.steps.forste_zip.output_prediction_choices.3"
+msgstr ""
+"Ola: 9\n"
+"Kari: 17\n"
+"Ahmed: 12"
+
+#. https://futurecoder.io/course/#ToListerMedZip
+msgid "pages.ToListerMedZip.steps.forste_zip.text"
+msgstr ""
+"Noen ganger har du to lister som hører sammen, slik at element nummer 0 i den ene hører til element nummer 0 i den andre. Med `zip` kan du gå gjennom begge samtidig:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#ToListerMedZip
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv
+msgid "pages.ToListerMedZip.steps.handlekurv.hints.0.text"
+msgstr "Start med en variabel for totalen som er 0."
+
+#. https://futurecoder.io/course/#ToListerMedZip
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv
+msgid "pages.ToListerMedZip.steps.handlekurv.hints.1.text"
+msgstr "Bruk en `for`-løkke med `zip(priser, antall)`."
+
+#. https://futurecoder.io/course/#ToListerMedZip
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv
+msgid "pages.ToListerMedZip.steps.handlekurv.hints.2.text"
+msgstr "Du trenger to variabler mellom `for` og `in`: én for prisen og én for antallet."
+
+#. https://futurecoder.io/course/#ToListerMedZip
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv
+msgid "pages.ToListerMedZip.steps.handlekurv.hints.3.text"
+msgstr "I hver runde ganger du prisen med antallet."
+
+#. https://futurecoder.io/course/#ToListerMedZip
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv
+msgid "pages.ToListerMedZip.steps.handlekurv.hints.4.text"
+msgstr "Legg produktet til totalen."
+
+#. https://futurecoder.io/course/#ToListerMedZip
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.handlekurv
+msgid "pages.ToListerMedZip.steps.handlekurv.hints.5.text"
+msgstr "Skriv ut totalen etter løkken."
+
+#. https://futurecoder.io/course/#ToListerMedZip
+#. 
+#.     # __code0__:
+#.     priser = [20, 35, 10]
+#.     antall = [2, 1, 3]
+#. 
+#.     # __code1__:
+#.     105
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.antall
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.priser
+msgid "pages.ToListerMedZip.steps.handlekurv.text"
+msgstr ""
+"`zip` fungerer som en glidelås: den henter ett element fra hver liste og setter dem sammen til et par. Akkurat som med `enumerate` kan du pakke ut paret i to variabler.\n"
+"\n"
+"Listen `priser` inneholder prisen på hver vare i en handlekurv, og `antall` hvor mange du kjøper av hver vare. Skriv et program som skriver ut hva du må betale til sammen.\n"
+"\n"
+"For eksempel skal\n"
+"\n"
+"    __copyable__\n"
+"__code0__\n"
+"\n"
+"gi:\n"
+"\n"
+"__code1__\n"
+"\n"
+"fordi 2 · 20 + 1 · 35 + 3 · 10 = 105.\n"
+"\n"
+"Bruk `zip`."
+
+#. https://futurecoder.io/course/#ToListerMedZip
+msgid "pages.ToListerMedZip.title"
+msgstr "Gå gjennom to lister med `zip`"
 
 #. https://futurecoder.io/course/#Types
 msgid "pages.Types.steps.check_type_manually.text"

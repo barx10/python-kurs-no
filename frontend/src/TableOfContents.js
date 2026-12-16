@@ -33,6 +33,7 @@ export const TableOfContents = () => {
   const doneCount = allPages.filter(page => pageStatus(page.slug) === "done").length;
   const currentPage = allPages.find(page => page.slug === current);
   const percent = Math.round(100 * doneCount / allPages.length);
+  const showLevels = new Set(chapters.map(chapter => chapter.level)).size > 1;
 
   return (
     <div className="course-app toc-app">
@@ -74,7 +75,10 @@ export const TableOfContents = () => {
           {chapters.map((chapter, chapterIndex) => {
             const statuses = chapter.pages.map(page => pageStatus(page.slug));
             const chapterDone = statuses.filter(s => s === "done").length;
-            return <article className="toc-chapter" key={chapter.slug}>
+            const newLevel = showLevels && (chapterIndex === 0 || chapters[chapterIndex - 1].level !== chapter.level);
+            return <React.Fragment key={chapter.slug}>
+            {newLevel && <h2 className="toc-level" id={"niva-" + chapter.level.toLowerCase()}>{chapter.level}</h2>}
+            <article className="toc-chapter">
               <header className="toc-chapter-head">
                 <span className="toc-chapter-number">{chapterIndex + 1}</span>
                 <div>
@@ -100,7 +104,8 @@ export const TableOfContents = () => {
                   </li>;
                 })}
               </ol>
-            </article>;
+            </article>
+            </React.Fragment>;
           })}
         </section>
       </main>

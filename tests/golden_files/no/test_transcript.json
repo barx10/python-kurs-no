@@ -7594,5 +7594,540 @@
             ]
         },
         "step": "avocado_or_lawyer"
+    },
+    {
+        "get_solution": "program",
+        "page": "Introduksjon til <code>while</code>-l\u00f8kker",
+        "program": [
+            "tall = 1",
+            "while tall <= 5:",
+            "    print(tall)",
+            "    tall = tall + 1"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "1\n2\n3\n4\n5",
+                "choices": [
+                    "1\n2\n3\n4\n5",
+                    "1\n2\n3\n4",
+                    "0\n1\n2\n3\n4\n5",
+                    "1",
+                    "5",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "1\n2\n3\n4\n5\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "forste_while"
+    },
+    {
+        "get_solution": [
+            "while start > 0:",
+            "    print(start)",
+            "    start = start - 1",
+            "print('Avgang!')"
+        ],
+        "page": "Introduksjon til <code>while</code>-l\u00f8kker",
+        "program": [
+            "start = 3",
+            "while start > 0:",
+            "    print(start)",
+            "    start = start - 1",
+            "print('Avgang!')"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "3\n2\n1\nAvgang!\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "nedtelling"
+    },
+    {
+        "get_solution": [
+            "tall = 1",
+            "doblinger = 0",
+            "while tall < grense:",
+            "    tall = tall * 2",
+            "    doblinger = doblinger + 1",
+            "print(doblinger)"
+        ],
+        "page": "Introduksjon til <code>while</code>-l\u00f8kker",
+        "program": [
+            "grense = 20",
+            "tall = 1",
+            "doblinger = 0",
+            "while tall < grense:",
+            "    tall = tall * 2",
+            "    doblinger = doblinger + 1",
+            "print(doblinger)"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "5\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "doblinger"
+    },
+    {
+        "get_solution": "program",
+        "page": "L\u00f8kker som venter p\u00e5 brukeren",
+        "program": [
+            "print('Skriv passordet:')",
+            "svar = input()",
+            "while svar != 'python':",
+            "    print('Feil, pr\u00f8v igjen:')",
+            "    svar = input()",
+            "print('Velkommen inn!')"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "Skriv passordet:\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: hemmelig>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Feil, pr\u00f8v igjen:\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: Python>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Feil, pr\u00f8v igjen:\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: python>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Velkommen inn!\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "passord"
+    },
+    {
+        "get_solution": "program",
+        "page": "L\u00f8kker som venter p\u00e5 brukeren",
+        "program": [
+            "summen = 0",
+            "tall = int(input())",
+            "while tall != 0:",
+            "    summen = summen + tall",
+            "    tall = int(input())",
+            "print(summen)"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 3>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 4>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 10>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 0>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "17\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "summer_til_null"
+    },
+    {
+        "get_solution": "program",
+        "page": "Avbryte og hoppe over: <code>break</code> og <code>continue</code>",
+        "program": [
+            "while True:",
+            "    tekst = input()",
+            "    if tekst == 'slutt':",
+            "        break",
+            "    print('Du skrev: ' + tekst)",
+            "print('Ferdig!')"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: hei>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Du skrev: hei\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: p\u00e5>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Du skrev: p\u00e5\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: deg>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Du skrev: deg\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: slutt>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Ferdig!\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "while_true"
+    },
+    {
+        "get_solution": [
+            "forsok = 0",
+            "while True:",
+            "    gjett = int(input())",
+            "    forsok = forsok + 1",
+            "    if gjett == hemmelig:",
+            "        print(f'Riktig! Du brukte {forsok} fors\u00f8k.')",
+            "        break",
+            "    if gjett < hemmelig:",
+            "        print('For lavt')",
+            "    else:",
+            "        print('For h\u00f8yt')"
+        ],
+        "page": "Avbryte og hoppe over: <code>break</code> og <code>continue</code>",
+        "program": [
+            "hemmelig = 7",
+            "forsok = 0",
+            "while True:",
+            "    gjett = int(input())",
+            "    forsok = forsok + 1",
+            "    if gjett == hemmelig:",
+            "        print(f'Riktig! Du brukte {forsok} fors\u00f8k.')",
+            "        break",
+            "    if gjett < hemmelig:",
+            "        print('For lavt')",
+            "    else:",
+            "        print('For h\u00f8yt')"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 5>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "For lavt\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 9>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "For h\u00f8yt\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 7>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Riktig! Du brukte 3 fors\u00f8k.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "gjettespill"
+    },
+    {
+        "get_solution": "program",
+        "page": "Avbryte og hoppe over: <code>break</code> og <code>continue</code>",
+        "program": [
+            "tall = [8, -2, 3, -7, 5]",
+            "for x in tall:",
+            "    if x < 0:",
+            "        continue",
+            "    print(x)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "8\n3\n5",
+                "choices": [
+                    "8\n3\n5",
+                    "8\n-2\n3\n-7\n5",
+                    "-2\n-7",
+                    "8",
+                    "8\n3\n5\n-2\n-7",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "8\n3\n5\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "continue_eksempel"
+    },
+    {
+        "get_solution": "program",
+        "page": "Telle med <code>enumerate</code>",
+        "program": [
+            "frukter = ['eple', 'banan', 'kiwi']",
+            "for i in range(len(frukter)):",
+            "    print(i, frukter[i])"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "0 eple\n1 banan\n2 kiwi",
+                "choices": [
+                    "0 eple\n1 banan\n2 kiwi",
+                    "1 eple\n2 banan\n3 kiwi",
+                    "eple\nbanan\nkiwi",
+                    "0\n1\n2",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "0 eple\n1 banan\n2 kiwi\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "med_range_len"
+    },
+    {
+        "get_solution": "program",
+        "page": "Telle med <code>enumerate</code>",
+        "program": [
+            "frukter = ['eple', 'banan', 'kiwi']",
+            "for i, frukt in enumerate(frukter):",
+            "    print(i, frukt)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "0 eple\n1 banan\n2 kiwi",
+                "choices": [
+                    "0 eple\n1 banan\n2 kiwi",
+                    "1 eple\n2 banan\n3 kiwi",
+                    "eple\nbanan\nkiwi",
+                    "0\n1\n2",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "0 eple\n1 banan\n2 kiwi\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "forste_enumerate"
+    },
+    {
+        "get_solution": "program",
+        "page": "Telle med <code>enumerate</code>",
+        "program": [
+            "frukter = ['eple', 'banan', 'kiwi']",
+            "for i, frukt in enumerate(frukter, 1):",
+            "    print(i, frukt)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "1 eple\n2 banan\n3 kiwi",
+                "choices": [
+                    "0 eple\n1 banan\n2 kiwi",
+                    "1 eple\n2 banan\n3 kiwi",
+                    "1 banan\n2 kiwi",
+                    "2 eple\n3 banan\n4 kiwi",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "1 eple\n2 banan\n3 kiwi\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "enumerate_fra_en"
+    },
+    {
+        "get_solution": [
+            "for plass, person in enumerate(navn, 1):",
+            "    print(f'{plass}. {person}')"
+        ],
+        "page": "Telle med <code>enumerate</code>",
+        "program": [
+            "navn = ['Ola', 'Kari', 'Ahmed']",
+            "for plass, person in enumerate(navn, 1):",
+            "    print(f'{plass}. {person}')"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "1. Ola\n2. Kari\n3. Ahmed\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "resultatliste"
+    },
+    {
+        "get_solution": "program",
+        "page": "G\u00e5 gjennom to lister med <code>zip</code>",
+        "program": [
+            "navn = ['Ola', 'Kari', 'Ahmed']",
+            "poeng = [12, 17, 9]",
+            "for person, p in zip(navn, poeng):",
+            "    print(f'{person}: {p}')"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Ola: 12\nKari: 17\nAhmed: 9",
+                "choices": [
+                    "Ola: 12\nKari: 17\nAhmed: 9",
+                    "Ola: 12\nOla: 17\nOla: 9",
+                    "Ola\nKari\nAhmed\n12\n17\n9",
+                    "Ola: 9\nKari: 17\nAhmed: 12",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "Ola: 12\nKari: 17\nAhmed: 9\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "forste_zip"
+    },
+    {
+        "get_solution": [
+            "total = 0",
+            "for pris, mengde in zip(priser, antall):",
+            "    total = total + pris * mengde",
+            "print(total)"
+        ],
+        "page": "G\u00e5 gjennom to lister med <code>zip</code>",
+        "program": [
+            "priser = [20, 35, 10]",
+            "antall = [2, 1, 3]",
+            "total = 0",
+            "for pris, mengde in zip(priser, antall):",
+            "    total = total + pris * mengde",
+            "print(total)"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "105\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "handlekurv"
     }
 ]
