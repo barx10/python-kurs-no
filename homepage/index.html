@@ -76,10 +76,10 @@
             </p>
             <div class="hero-actions">
               <a class="btn btn-primary btn-lg" href="/course/">Start kurset</a>
-              <a class="hero-secondary-link" href="#innhold">Se alle 12 kapitlene</a>
+              <a class="hero-secondary-link" href="#innhold">Se alle kapitlene</a>
             </div>
             <p class="hero-meta">
-              <span>12 kapitler</span>
+              <span>To nivåer</span>
               <span aria-hidden="true">·</span>
               <span>Ingen konto</span>
               <span aria-hidden="true">·</span>
@@ -152,11 +152,38 @@
           <div class="section-header">
             <h2 class="section-title">Innhold i kurset</h2>
             <p class="section-lead">
-              Kurset består av 12 kapitler som bygger på hverandre, fra dine aller første linjer i skallet til ditt eget tre på rad-spill og arbeid med ordbøker. Du kan begynne på kapittel 1 eller hoppe rett inn i et tema.
+              Kurset har to nivåer. Velg nivå for å se kapitlene. Du kan bytte nivå når du vil, og fremgangen din følger med.
             </p>
           </div>
 
-          <ol class="chapters-grid">
+          <ul class="level-grid" id="nivaavalg">
+            <li class="level-card" data-level-card="nybegynner">
+              <h3>Nybegynner</h3>
+              <p>For deg som aldri har programmert. Fra de første linjene i skallet til ditt eget tre på rad-spill og arbeid med ordbøker.</p>
+              <p class="level-meta" data-level-meta>12 kapitler</p>
+              <div class="level-actions">
+                <button type="button" class="btn btn-secondary" data-level-select="nybegynner">Vis kapitlene</button>
+                <a class="btn btn-primary" href="/course/">Start på kapittel 1</a>
+              </div>
+            </li>
+            <li class="level-card" data-level-card="viderekommende">
+              <h3>Viderekommende</h3>
+              <p>For deg som kan løkker, lister og funksjoner. Skriv egne programmer uten stillas, og bruk Python i matematikk og statistikk.</p>
+              <p class="level-meta" data-level-meta>5 kapitler ferdige, 3 kommer</p>
+              <div class="level-actions">
+                <button type="button" class="btn btn-secondary" data-level-select="viderekommende">Vis kapitlene</button>
+                <a class="btn btn-primary" href="/course/#IntroduksjonTilWhileLokker">Start på kapittel 13</a>
+              </div>
+            </li>
+          </ul>
+
+          <div class="level-switch" role="group" aria-label="Velg nivå" hidden>
+            <button type="button" data-level-select="nybegynner" aria-pressed="true">Nybegynner</button>
+            <button type="button" data-level-select="viderekommende" aria-pressed="false">Viderekommende</button>
+          </div>
+
+          <h3 class="level-heading" data-level-heading="nybegynner">Nybegynner: kapittel 1 til 12</h3>
+          <ol class="chapters-grid" data-level-list="nybegynner">
             <li>
               <a class="chapter-card" href="/course/#IntroducingTheShell">
                 <div class="chapter-top">
@@ -279,8 +306,94 @@
             </li>
           </ol>
 
+          <h3 class="level-heading" data-level-heading="viderekommende">Viderekommende: kapittel 13 til 20</h3>
+          <ol class="chapters-grid" data-level-list="viderekommende">
+            <li>
+              <a class="chapter-card" href="/course/#IntroduksjonTilWhileLokker">
+                <div class="chapter-top">
+                  <span class="chapter-num">Kapittel 13</span>
+                  <span>5 sider</span>
+                </div>
+                <h3 class="chapter-title">Mer om løkker</h3>
+                <p class="chapter-desc">Gjenta til noe skjer med while, avbryt med break og continue, og gå gjennom lister med enumerate og zip.</p>
+              </a>
+            </li>
+            <li>
+              <a class="chapter-card" href="/course/#AImportereEnModul">
+                <div class="chapter-top">
+                  <span class="chapter-num">Kapittel 14</span>
+                  <span>5 sider</span>
+                </div>
+                <h3 class="chapter-title">Moduler og tilfeldige tall</h3>
+                <p class="chapter-desc">Hent verktøy fra standardbiblioteket, kast terninger med random og regn med math, round, abs, min og max.</p>
+              </a>
+            </li>
+            <li>
+              <a class="chapter-card" href="/course/#TekstEllerTall">
+                <div class="chapter-top">
+                  <span class="chapter-num">Kapittel 15</span>
+                  <span>4 sider</span>
+                </div>
+                <h3 class="chapter-title">Tekst og tall fra brukeren</h3>
+                <p class="chapter-desc">Gjør tekst om til tall, rydd i svar med strip, lower og replace, og les inn mange tall på én linje.</p>
+              </a>
+            </li>
+            <li>
+              <div class="chapter-card is-coming">
+                <div class="chapter-top">
+                  <span class="chapter-num">Kapittel 16</span>
+                  <span>Kommer</span>
+                </div>
+                <h3 class="chapter-title">Når noe går galt</h3>
+                <p class="chapter-desc">Les feilmeldinger, fang feil med try og except, og lag programmer som ikke krasjer når brukeren skriver tull.</p>
+              </div>
+            </li>
+            <li>
+              <div class="chapter-card is-coming">
+                <div class="chapter-top">
+                  <span class="chapter-num">Kapittel 17</span>
+                  <span>Kommer</span>
+                </div>
+                <h3 class="chapter-title">Flere datastrukturer</h3>
+                <p class="chapter-desc">Tupler, mengder, sortering med key og listeforståelse.</p>
+              </div>
+            </li>
+            <li>
+              <a class="chapter-card" href="/course/#Verditabeller">
+                <div class="chapter-top">
+                  <span class="chapter-num">Kapittel 18</span>
+                  <span>5 sider</span>
+                </div>
+                <h3 class="chapter-title">Matematikk med Python</h3>
+                <p class="chapter-desc">Verditabeller, summer og følger, halveringsmetoden, Newtons metode og numerisk derivasjon.</p>
+                <p class="chapter-tag">Passer til 1T og R1</p>
+              </a>
+            </li>
+            <li>
+              <a class="chapter-card" href="/course/#Sentralmaal">
+                <div class="chapter-top">
+                  <span class="chapter-num">Kapittel 19</span>
+                  <span>5 sider</span>
+                </div>
+                <h3 class="chapter-title">Statistikk og simulering</h3>
+                <p class="chapter-desc">Sentralmål og standardavvik, simulering av terningkast, Monte Carlo-anslag for π og vekstmodeller.</p>
+                <p class="chapter-tag">Passer til 1T, S1 og naturfag</p>
+              </a>
+            </li>
+            <li>
+              <div class="chapter-card is-coming">
+                <div class="chapter-top">
+                  <span class="chapter-num">Kapittel 20</span>
+                  <span>Kommer</span>
+                </div>
+                <h3 class="chapter-title">Klasser og prosjekt</h3>
+                <p class="chapter-desc">Lag egne klasser med metoder, og avslutt med et quizspill med poeng.</p>
+              </div>
+            </li>
+          </ol>
+
           <div class="chapters-cta">
-            <p>Usikker på hvor du skal begynne? Start fra begynnelsen, så tar kurset deg gjennom alt i riktig rekkefølge.</p>
+            <p>Usikker på nivået? Start fra begynnelsen. Kan du løkker, lister og funksjoner fra før, kan du gå rett til kapittel 13.</p>
             <a class="btn btn-primary" href="/course/">Start på kapittel 1</a>
           </div>
         </div>

@@ -817,6 +817,149 @@ a {
   color: var(--text-secondary);
 }
 
+/* Nivåvalg: to kort, en bryter og én kapittelliste per nivå */
+.level-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  list-style: none;
+  margin: 0 0 2.25rem;
+  padding: 0;
+
+  @media (min-width: 760px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.level-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.6rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+
+  h3 {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+
+  p {
+    margin: 0;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+
+  &.is-selected {
+    border-color: var(--accent);
+    box-shadow: inset 0 0 0 1px var(--accent), var(--shadow-sm);
+  }
+}
+
+.level-meta {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-muted) !important;
+}
+
+.level-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: auto;
+  padding-top: 0.6rem;
+}
+
+.level-switch {
+  scroll-margin-top: calc(var(--header-height) + 1rem);
+  display: inline-flex;
+  gap: 0;
+  margin-bottom: 1.5rem;
+  padding: 3px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-subtle);
+
+  &[hidden] {
+    display: none;
+  }
+
+  button {
+    min-height: 40px;
+    padding: 0.35rem 1.1rem;
+    border: 0;
+    border-radius: calc(var(--radius-sm) - 2px);
+    background: none;
+    color: var(--text-secondary);
+    font: inherit;
+    font-size: 0.95rem;
+    cursor: pointer;
+
+    &:hover {
+      color: var(--text);
+    }
+
+    &[aria-pressed="true"] {
+      background-color: var(--accent);
+      color: var(--accent-text);
+      font-weight: 650;
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+  }
+}
+
+.level-heading {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  font-weight: 650;
+  color: var(--text);
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.chapters-grid[hidden] {
+  display: none;
+}
+
+.chapters-grid:not([hidden]) + .level-heading {
+  margin-top: 2.25rem;
+}
+
+.chapter-card.is-coming,
+.chapter-card.is-coming:hover {
+  border-style: dashed;
+  border-color: var(--border-strong);
+  background-color: var(--bg-subtle);
+  box-shadow: none;
+  transform: none;
+
+  .chapter-title,
+  .chapter-num {
+    color: var(--text-muted);
+  }
+}
+
+.chapter-tag {
+  align-self: flex-start;
+  margin: 0.75rem 0 0;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background-color: var(--highlight-soft);
+  color: var(--highlight);
+  font-size: 0.8rem;
+  font-weight: 650;
+}
+
 .chapters-cta {
   margin-top: 2.25rem;
   display: flex;

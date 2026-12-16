@@ -53,6 +53,57 @@
     });
   }
 
+  // Nivåvalg i innholdsdelen. Uten skript vises begge kapittellistene.
+  const levelSwitch = document.querySelector(".level-switch");
+  const levelLists = document.querySelectorAll("[data-level-list]");
+  if (levelSwitch && levelLists.length) {
+    const key = "pythonkurs-niva";
+    let stored = null;
+    try {
+      stored = localStorage.getItem(key);
+    } catch (e) {
+      /* ingen lagring */
+    }
+
+    const show = (level) => {
+      levelLists.forEach((list) => {
+        list.hidden = list.dataset.levelList !== level;
+      });
+      document.querySelectorAll("[data-level-heading]").forEach((heading) => {
+        heading.hidden = heading.dataset.levelHeading !== level;
+      });
+      levelSwitch.querySelectorAll("[data-level-select]").forEach((button) => {
+        button.setAttribute("aria-pressed", String(button.dataset.levelSelect === level));
+      });
+      document.querySelectorAll("[data-level-card]").forEach((card) => {
+        card.classList.toggle("is-selected", card.dataset.levelCard === level);
+      });
+    };
+
+    if (stored) {
+      const meta = document.querySelector(`[data-level-card="${stored}"] [data-level-meta]`);
+      if (meta) meta.textContent = `Sist valgt. ${meta.textContent}`;
+    }
+
+    levelSwitch.hidden = false;
+    show(stored === "viderekommende" ? "viderekommende" : "nybegynner");
+
+    document.querySelectorAll("[data-level-select]").forEach((button) => {
+      button.addEventListener("click", () => {
+        const level = button.dataset.levelSelect;
+        show(level);
+        try {
+          localStorage.setItem(key, level);
+        } catch (e) {
+          /* ingen lagring */
+        }
+        if (!levelSwitch.contains(button)) {
+          levelSwitch.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
+  }
+
   // Bunnlinjen med «© 2026 Lærerliv» er alltid synlig, men skjules når den vanlige bunnteksten vises
   const legalBar = document.querySelector(".legal-bar");
   const siteFooter = document.querySelector(".site-footer");
