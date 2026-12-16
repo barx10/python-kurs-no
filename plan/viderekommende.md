@@ -186,7 +186,7 @@ Gemini kan starte på manus 14 med en gang, siden malen har et eget eksempel. Ma
 
 ## Rekkefølge og milepæler
 
-Status: milepæl 1, 2 og 3 er ferdige og publisert. Kapittel 13 til 19 ligger i `core/chapters/`. Milepæl 5 er ferdig. Forsiden er delt i nivåene Nybegynner og Viderekommende, etter mønster fra eksamenstreningen (hjelpehefte-norsk-eksamen). Lærersiden i milepæl 4 gjenstår. Neste kapittel er 20 (Klasser og prosjekt).
+Status: milepæl 1, 2 og 3 er ferdige og publisert. Kapittel 13 til 20 ligger i `core/chapters/`, og alle kapitlene i planen er skrevet. Milepæl 5 er ferdig. Forsiden er delt i nivåene Nybegynner og Viderekommende, etter mønster fra eksamenstreningen (hjelpehefte-norsk-eksamen). Lærersiden i milepæl 4 gjenstår.
 
 **Endring i arbeidsdelingen:** Gemini er ikke lenger med. Claude skriver resten av kapitlene alene, direkte som kapittelfiler, uten manus. Bruk kapittel 14 og klassen `Oving` i `core/text.py` som mønster, og følg reglene i `plan/manus/MAL.md` (frø for tilfeldige tall, import under gitte variabler, ingen uendelige løkker i typiske feil).
 
@@ -216,6 +216,13 @@ Erfaringer fra kapittel 16:
 * En funksjon som skal lage en feil med `raise`, testes med forventet resultat som tekst: `"ValueError: meldingen"`. `generate_inputs` må da bare gi gyldige verdier.
 * Programmer der spørsmål og svar veksler, trenger forventet utskrift der `<input: ...>`-linjene står mellom utskriftene. Hjelpefunksjonene `inn` og `samtale` i kapittelfilen lager dette.
 
+Erfaringer fra kapittel 20:
+
+* `get_code_bits` i `core/translation.py` krasjet på klasser, fordi den lette etter argumenter i `ClassDef`. Den hopper nå over klasser når den henter argumentnavn.
+* Klasser skrives inne i fasiten til en programoppgave, på samme måte som hjelpefunksjoner.
+* For å kreve at eleven faktisk bruker en klasse, brukes en typisk feil med `after_success = True`. Fasiten løser oppgaven uten klasse, og `check` sjekker om klassen finnes i koden.
+* Givne verdier og inndata kan kombineres i samme test: `{"sporsmal": [...], "stdin_input": [...]}`.
+
 | Milepæl | Innhold | Hvorfor i denne rekkefølgen |
 | --- | --- | --- |
 | 1 | Tekniske justeringer (tittel, `.po`, tester) | Må på plass før noe innhold skrives |
@@ -232,4 +239,4 @@ Kapittel 18 og 19 bygger på 13 og 14, men ikke på 15 til 17. De kan derfor kom
 
 1. Skal viderekommende være en egen inngang på forsiden, eller bare en fortsettelse i samme liste?
 2. Skal kapittel 18 og 19 merkes med fag og trinn, slik at lærere kan lenke rett dit?
-3. Er klasser (kapittel 20) nødvendig for målgruppen, eller er et større prosjekt bedre bruk av tiden?
+3. Er klasser (kapittel 20) nødvendig for målgruppen, eller er et større prosjekt bedre bruk av tiden? Valgt: begge. Kapittel 20 har tre sider om klasser og en side med quizprosjektet.

@@ -140,10 +140,12 @@ def get_code_bits(code):
             if node_text in builtins.__dict__ or len(node_text) == 1:
                 continue
         elif isinstance(node, (ast.FunctionDef, ast.ClassDef, ast.AsyncFunctionDef)):
-            for arg in node.args.args:
-                if len(arg.arg) == 1:
-                    continue
-                yield arg, arg.arg
+            # Klasser har ingen argumenter, bare navn.
+            if not isinstance(node, ast.ClassDef):
+                for arg in node.args.args:
+                    if len(arg.arg) == 1:
+                        continue
+                    yield arg, arg.arg
             node_text = node.name
         elif isinstance(node, (ast.Str, ast.JoinedStr)):
             node_text = atok.get_text(node)
