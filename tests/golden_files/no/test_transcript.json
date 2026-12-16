@@ -11004,6 +11004,808 @@
     },
     {
         "get_solution": "program",
+        "page": "Tupler og utpakking",
+        "program": [
+            "elev = (\"Nora\", 15)",
+            "print(elev[0])",
+            "print(elev[1])"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Nora\n15",
+                "choices": [
+                    "Nora\n15",
+                    "('Nora', 15)\n15",
+                    "Nora\n('Nora', 15)",
+                    "15\nNora",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "Nora\n15\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "forste_tuppel"
+    },
+    {
+        "get_solution": "program",
+        "page": "Tupler og utpakking",
+        "program": [
+            "punkt = (3, 4)",
+            "punkt[0] = 10",
+            "print(punkt)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Feil",
+                "choices": [
+                    "(10, 4)",
+                    "(3, 4)",
+                    "10",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "data": [
+                        {
+                            "didyoumean": [
+                                "convert to list to edit the list"
+                            ],
+                            "exception": {
+                                "message": "'tuple' object does not support item assignment",
+                                "type": "TypeError"
+                            },
+                            "frames": [
+                                {
+                                    "filename": "/my_program.py",
+                                    "lineno": 2,
+                                    "lines": [
+                                        {
+                                            "is_current": true,
+                                            "lineno": 2,
+                                            "text": "<span class=\"n n-ExecutingNode\">punkt</span><span class=\"p p-ExecutingNode\">[</span><span class=\"mi mi-ExecutingNode\">0</span><span class=\"p p-ExecutingNode\">]</span> <span class=\"o\">=</span> <span class=\"mi\">10</span>",
+                                            "type": "line"
+                                        }
+                                    ],
+                                    "name": "<module>",
+                                    "type": "frame",
+                                    "variables": [
+                                        {
+                                            "name": "<span class=\"n\">punkt</span>\n",
+                                            "value": "<span class=\"p\">(</span><span class=\"mi\">3</span><span class=\"p\">,</span> <span class=\"mi\">4</span><span class=\"p\">)</span>\n"
+                                        },
+                                        {
+                                            "name": "<span class=\"n\">punkt</span><span class=\"p\">[</span><span class=\"mi\">0</span><span class=\"p\">]</span>\n",
+                                            "value": "<span class=\"mi\">3</span>\n"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "friendly": "<p>A <code>TypeError</code> is usually caused by trying\nto combine two incompatible types of objects,\nby calling a function with the wrong type of object,\nor by trying to do an operation not allowed on a given type of object.</p>\n<p>In Python, some objects are known as immutable:\nonce defined, their value cannot be changed.\nYou tried change part of such an immutable object: a <code>tuple</code>,\nmost likely by using an indexing operation.\nPerhaps you meant to use a list instead.</p>",
+                            "tail": ""
+                        }
+                    ],
+                    "text": [
+                        "Traceback (most recent call last):",
+                        " File \"/my_program.py\", line 2, in <module>",
+                        "       1 | punkt = (3, 4)",
+                        "-->    2 | punkt[0] = 10",
+                        "           ^^^^^^^^",
+                        "punkt = (3, 4)",
+                        "punkt[0] = 3",
+                        "",
+                        "TypeError: 'tuple' object does not support item assignment"
+                    ],
+                    "type": "traceback"
+                }
+            ]
+        },
+        "step": "tuppel_kan_ikke_endres"
+    },
+    {
+        "get_solution": "program",
+        "page": "Tupler og utpakking",
+        "program": [
+            "elev = (\"Emil\", 16)",
+            "navn, alder = elev",
+            "print(navn)",
+            "print(alder)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Emil\n16",
+                "choices": [
+                    "Emil\n16",
+                    "('Emil', 16)\n16",
+                    "Emil\n('Emil', 16)",
+                    "16\nEmil",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "Emil\n16\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "utpakking"
+    },
+    {
+        "get_solution": "program",
+        "page": "Tupler og utpakking",
+        "program": [
+            "a = 5",
+            "b = 9",
+            "a, b = b, a",
+            "print(a, b)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "9 5",
+                "choices": [
+                    "9 5",
+                    "5 9",
+                    "9 9",
+                    "5 5",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "9 5\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "bytte_variabler"
+    },
+    {
+        "page": "Tupler og utpakking",
+        "program": [
+            "def bytt_ender(liste):",
+            "    liste[0] = liste[-1]",
+            "    liste[-1] = liste[0]",
+            "    return liste"
+        ],
+        "response": {
+            "message": "<p>Hvis du skriver <code>liste[0] = liste[-1]</code> f\u00f8rst, blir den gamle verdien av <code>liste[0]</code> borte f\u00f8r du f\u00e5r flyttet den. Bytt begge samtidig med <code>liste[0], liste[-1] = liste[-1], liste[0]</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "bytte_forste_og_siste"
+    },
+    {
+        "get_solution": "program",
+        "page": "Tupler og utpakking",
+        "program": [
+            "def bytt_ender(liste):",
+            "    liste[0], liste[-1] = liste[-1], liste[0]",
+            "    return liste"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "bytte_forste_og_siste"
+    },
+    {
+        "page": "Tupler og utpakking",
+        "program": [
+            "def min_og_maks(tall):",
+            "    return (max(tall), min(tall))"
+        ],
+        "response": {
+            "message": "<p>Pass p\u00e5 rekkef\u00f8lgen. Oppgaven ber om <code>(minste, storste)</code>, ikke <code>(storste, minste)</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "finn_min_og_maks"
+    },
+    {
+        "page": "Tupler og utpakking",
+        "program": [
+            "def min_og_maks(tall):",
+            "    return [min(tall), max(tall)]"
+        ],
+        "response": {
+            "message": "<p>Du returnerte en liste med <code>[...]</code>, men oppgaven ber om en tuppel med <code>(...)</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "finn_min_og_maks"
+    },
+    {
+        "get_solution": "program",
+        "page": "Tupler og utpakking",
+        "program": [
+            "def min_og_maks(tall):",
+            "    return (min(tall), max(tall))"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "finn_min_og_maks"
+    },
+    {
+        "get_solution": "program",
+        "page": "Mengder og duplikater",
+        "program": [
+            "tall = {3, 1, 3, 2, 1}",
+            "print(len(tall))",
+            "print(sorted(tall))"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "3\n[1, 2, 3]",
+                "choices": [
+                    "3\n[1, 2, 3]",
+                    "5\n[3, 1, 3, 2, 1]",
+                    "3\n{1, 2, 3}",
+                    "5\n[1, 1, 2, 3, 3]",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "3\n[1, 2, 3]\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "forste_mengde"
+    },
+    {
+        "get_solution": "program",
+        "page": "Mengder og duplikater",
+        "program": [
+            "farger = [\"r\u00f8d\", \"bl\u00e5\", \"r\u00f8d\", \"gr\u00f8nn\"]",
+            "unike = set(farger)",
+            "print(len(unike))",
+            "print(\"bl\u00e5\" in unike)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "3\nTrue",
+                "choices": [
+                    "3\nTrue",
+                    "4\nTrue",
+                    "3\nFalse",
+                    "4\nFalse",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "3\nTrue\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "set_fra_liste"
+    },
+    {
+        "get_solution": "program",
+        "page": "Mengder og duplikater",
+        "program": [
+            "gjester = {\"Nora\", \"Emil\"}",
+            "gjester.add(\"Sara\")",
+            "gjester.add(\"Nora\")",
+            "print(sorted(gjester))"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "['Emil', 'Nora', 'Sara']",
+                "choices": [
+                    "['Emil', 'Nora', 'Sara']",
+                    "['Emil', 'Nora', 'Nora', 'Sara']",
+                    "['Nora', 'Emil', 'Sara']",
+                    "['Nora', 'Sara']",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "['Emil', 'Nora', 'Sara']\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "add_og_remove"
+    },
+    {
+        "page": "Mengder og duplikater",
+        "program": [
+            "def unike_ord(tekst):",
+            "    return sorted(tekst.lower().split())"
+        ],
+        "response": {
+            "message": "<p>Du sorterer ordene, men fjerner ikke duplikatene. Bruk <code>set(...)</code> p\u00e5 listen f\u00f8r du sorterer med <code>sorted(...)</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "unike_ord"
+    },
+    {
+        "page": "Mengder og duplikater",
+        "program": [
+            "def unike_ord(tekst):",
+            "    return sorted(set(tekst.split()))"
+        ],
+        "response": {
+            "message": "<p><code>\"Hei\"</code> og <code>\"hei\"</code> regnes som to forskjellige ord hvis du ikke gj\u00f8r teksten om til sm\u00e5 bokstaver med <code>.lower()</code> f\u00f8rst.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "unike_ord"
+    },
+    {
+        "get_solution": "program",
+        "page": "Mengder og duplikater",
+        "program": [
+            "def unike_ord(tekst):",
+            "    return sorted(set(tekst.lower().split()))"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "unike_ord"
+    },
+    {
+        "get_solution": "program",
+        "page": "Mengder og duplikater",
+        "program": [
+            "gruppe1 = {\"Nora\", \"Emil\", \"Sara\"}",
+            "gruppe2 = {\"Emil\", \"Lukas\", \"Sara\"}",
+            "print(sorted(gruppe1 & gruppe2))",
+            "print(sorted(gruppe1 - gruppe2))"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "['Emil', 'Sara']\n['Nora']",
+                "choices": [
+                    "['Emil', 'Sara']\n['Nora']",
+                    "['Nora']\n['Emil', 'Sara']",
+                    "['Emil', 'Lukas', 'Nora', 'Sara']\n['Nora']",
+                    "['Emil', 'Sara']\n['Lukas', 'Nora']",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "['Emil', 'Sara']\n['Nora']\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "snitt_og_forskjell"
+    },
+    {
+        "page": "Mengder og duplikater",
+        "program": [
+            "def felles_elever(liste1, liste2):",
+            "    return sorted(set(liste1) | set(liste2))"
+        ],
+        "response": {
+            "message": "<p>Operatoren <code>|</code> gir alle navn som er i minst \u00e9n av mengdene. For \u00e5 finne bare navnene som er i <em>begge</em> mengdene, bruker du <code>&amp;</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "felles_elever"
+    },
+    {
+        "get_solution": "program",
+        "page": "Mengder og duplikater",
+        "program": [
+            "def felles_elever(liste1, liste2):",
+            "    return sorted(set(liste1) & set(liste2))"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "felles_elever"
+    },
+    {
+        "get_solution": "program",
+        "page": "Sortering med <code>key</code> og <code>reverse</code>",
+        "program": [
+            "poeng = [14, 8, 22, 11]",
+            "print(sorted(poeng))",
+            "print(sorted(poeng, reverse=True))",
+            "print(poeng)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "[8, 11, 14, 22]\n[22, 14, 11, 8]\n[14, 8, 22, 11]",
+                "choices": [
+                    "[8, 11, 14, 22]\n[22, 14, 11, 8]\n[14, 8, 22, 11]",
+                    "[8, 11, 14, 22]\n[22, 14, 11, 8]\n[22, 14, 11, 8]",
+                    "[22, 14, 11, 8]\n[8, 11, 14, 22]\n[14, 8, 22, 11]",
+                    "[8, 11, 14, 22]\n[8, 11, 14, 22]\n[14, 8, 22, 11]",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "[8, 11, 14, 22]\n[22, 14, 11, 8]\n[14, 8, 22, 11]\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "sorted_og_reverse"
+    },
+    {
+        "get_solution": "program",
+        "page": "Sortering med <code>key</code> og <code>reverse</code>",
+        "program": [
+            "ordliste = [\"banan\", \"ki\", \"appelsin\", \"eple\"]",
+            "print(sorted(ordliste, key=len))"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "['ki', 'eple', 'banan', 'appelsin']",
+                "choices": [
+                    "['ki', 'eple', 'banan', 'appelsin']",
+                    "['appelsin', 'banan', 'eple', 'ki']",
+                    "['appelsin', 'banan', 'ki', 'eple']",
+                    "[2, 4, 5, 8]",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "['ki', 'eple', 'banan', 'appelsin']\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "sorted_med_key_len"
+    },
+    {
+        "page": "Sortering med <code>key</code> og <code>reverse</code>",
+        "program": [
+            "def sorter_etter_lengde(ordliste):",
+            "    return sorted(ordliste, key=len)"
+        ],
+        "response": {
+            "message": "<p>Du sorterer etter lengde, men fra kortest til lengst. Legg til <code>reverse=True</code> i <code>sorted(...)</code> for \u00e5 f\u00e5 det lengste ordet f\u00f8rst.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "sortere_ord_etter_lengde"
+    },
+    {
+        "get_solution": "program",
+        "page": "Sortering med <code>key</code> og <code>reverse</code>",
+        "program": [
+            "def sorter_etter_lengde(ordliste):",
+            "    return sorted(ordliste, key=len, reverse=True)"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "sortere_ord_etter_lengde"
+    },
+    {
+        "get_solution": "program",
+        "page": "Sortering med <code>key</code> og <code>reverse</code>",
+        "program": [
+            "def hent_poeng(elev):",
+            "    return elev[\"poeng\"]",
+            "",
+            "elever = [",
+            "    {\"navn\": \"Nora\", \"poeng\": 18},",
+            "    {\"navn\": \"Emil\", \"poeng\": 25},",
+            "    {\"navn\": \"Sara\", \"poeng\": 12},",
+            "]",
+            "rangert = sorted(elever, key=hent_poeng, reverse=True)",
+            "print(rangert[0][\"navn\"])"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Emil",
+                "choices": [
+                    "Emil",
+                    "Nora",
+                    "Sara",
+                    "25",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "Emil\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "egen_key_funksjon"
+    },
+    {
+        "page": "Sortering med <code>key</code> og <code>reverse</code>",
+        "program": [
+            "def toppliste(elever):",
+            "    def hent_poeng(elev):",
+            "        return elev[1]",
+            "",
+            "    rangert = sorted(elever, key=hent_poeng)",
+            "    navn_liste = []",
+            "    for elev in rangert:",
+            "        navn_liste.append(elev[0])",
+            "    return navn_liste"
+        ],
+        "response": {
+            "message": "<p>Du sorterer fra lavest til h\u00f8yest poengsum. Legg til <code>reverse=True</code> i <code>sorted(...)</code> for \u00e5 f\u00e5 h\u00f8yest poeng f\u00f8rst.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "sortere_elever_etter_poeng"
+    },
+    {
+        "page": "Sortering med <code>key</code> og <code>reverse</code>",
+        "program": [
+            "def toppliste(elever):",
+            "    def hent_poeng(elev):",
+            "        return elev[1]",
+            "",
+            "    return sorted(elever, key=hent_poeng, reverse=True)"
+        ],
+        "response": {
+            "message": "<p>Funksjonen skal returnere en liste med bare navnene, ikke hele tuplene <code>(navn, poeng)</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "sortere_elever_etter_poeng"
+    },
+    {
+        "page": "Sortering med <code>key</code> og <code>reverse</code>",
+        "program": [
+            "def toppliste(elever):",
+            "    rangert = sorted(elever, reverse=True)",
+            "    navn_liste = []",
+            "    for elev in rangert:",
+            "        navn_liste.append(elev[0])",
+            "    return navn_liste"
+        ],
+        "response": {
+            "message": "<p>Uten <code>key=</code> sorterer Python etter det f\u00f8rste elementet i hver tuppel, alts\u00e5 navnet. Lag en hjelpefunksjon som returnerer <code>elev[1]</code> og gi den til <code>sorted(..., key=...)</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "sortere_elever_etter_poeng"
+    },
+    {
+        "get_solution": "program",
+        "page": "Sortering med <code>key</code> og <code>reverse</code>",
+        "program": [
+            "def toppliste(elever):",
+            "    def hent_poeng(elev):",
+            "        return elev[1]",
+            "",
+            "    rangert = sorted(elever, key=hent_poeng, reverse=True)",
+            "    navn_liste = []",
+            "    for elev in rangert:",
+            "        navn_liste.append(elev[0])",
+            "    return navn_liste"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "sortere_elever_etter_poeng"
+    },
+    {
+        "get_solution": "program",
+        "page": "Listeforst\u00e5else",
+        "program": [
+            "tall = [1, 2, 3, 4]",
+            "kvadrater = [x ** 2 for x in tall]",
+            "print(kvadrater)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "[1, 4, 9, 16]",
+                "choices": [
+                    "[1, 4, 9, 16]",
+                    "[2, 4, 6, 8]",
+                    "[1, 2, 3, 4]",
+                    "[1, 4, 9]",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "[1, 4, 9, 16]\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "forste_listeforstaaelse"
+    },
+    {
+        "get_solution": "program",
+        "page": "Listeforst\u00e5else",
+        "program": [
+            "navn = [\"nora\", \"emil\", \"sara\"]",
+            "lengder = [len(n) for n in navn]",
+            "print(lengder)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "[4, 4, 4]",
+                "choices": [
+                    "[4, 4, 4]",
+                    "[3]",
+                    "['nora', 'emil', 'sara']",
+                    "[4, 4]",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "[4, 4, 4]\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "listeforstaaelse_tekst"
+    },
+    {
+        "page": "Listeforst\u00e5else",
+        "program": [
+            "def doble_alle(tall):",
+            "    return [x ** 2 for x in tall]"
+        ],
+        "response": {
+            "message": "<p>Du opph\u00f8yer tallene i andre med <code>** 2</code>. Oppgaven ber om \u00e5 doble hvert tall med <code>* 2</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "doble_tall"
+    },
+    {
+        "get_solution": "program",
+        "page": "Listeforst\u00e5else",
+        "program": [
+            "def doble_alle(tall):",
+            "    return [x * 2 for x in tall]"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "doble_tall"
+    },
+    {
+        "get_solution": "program",
+        "page": "Listeforst\u00e5else",
+        "program": [
+            "tall = [3, 12, 7, 15, 4, 10]",
+            "store = [x for x in tall if x >= 10]",
+            "print(store)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "[12, 15, 10]",
+                "choices": [
+                    "[12, 15, 10]",
+                    "[12, 15]",
+                    "[False, True, False, True, False, True]",
+                    "[3, 7, 4]",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "[12, 15, 10]\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "listeforstaaelse_med_if"
+    },
+    {
+        "page": "Listeforst\u00e5else",
+        "program": [
+            "def bare_partall(tall):",
+            "    return [x for x in tall if x % 2 == 1]"
+        ],
+        "response": {
+            "message": "<p><code>x % 2 == 1</code> (eller <code>!= 0</code>) gir oddetallene. For \u00e5 f\u00e5 partallene m\u00e5 resten v\u00e6re <code>0</code>: <code>x % 2 == 0</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "filtrer_partall"
+    },
+    {
+        "page": "Listeforst\u00e5else",
+        "program": [
+            "def bare_partall(tall):",
+            "    return [x % 2 == 0 for x in tall]"
+        ],
+        "response": {
+            "message": "<p>N\u00e5r du skriver <code>x % 2 == 0</code> <em>foran</em> <code>for</code>, lager du en liste med <code>True</code> og <code>False</code>. For \u00e5 filtrere listen m\u00e5 du sette <code>if x % 2 == 0</code> <em>etter</em> <code>for x in tall</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "filtrer_partall"
+    },
+    {
+        "get_solution": "program",
+        "page": "Listeforst\u00e5else",
+        "program": [
+            "def bare_partall(tall):",
+            "    return [x for x in tall if x % 2 == 0]"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "filtrer_partall"
+    },
+    {
+        "page": "Listeforst\u00e5else",
+        "program": [
+            "def lange_ord_i_store(ordliste, min_lengde):",
+            "    return [ordet for ordet in ordliste if len(ordet) >= min_lengde]"
+        ],
+        "response": {
+            "message": "<p>Du filtrerer riktig p\u00e5 lengde, men husk at alle ordene i den nye listen skal gj\u00f8res om til store bokstaver med <code>.upper()</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "store_ord"
+    },
+    {
+        "page": "Listeforst\u00e5else",
+        "program": [
+            "def lange_ord_i_store(ordliste, min_lengde):",
+            "    return [ordet.upper() for ordet in ordliste if len(ordet) > min_lengde]"
+        ],
+        "response": {
+            "message": "<p>Oppgaven ber om ord som har <em>minst</em> <code>min_lengde</code> tegn, alts\u00e5 ogs\u00e5 ord med lengde lik <code>min_lengde</code>. Bruk <code>&gt;=</code> i stedet for <code>&gt;</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "store_ord"
+    },
+    {
+        "get_solution": "program",
+        "page": "Listeforst\u00e5else",
+        "program": [
+            "def lange_ord_i_store(ordliste, min_lengde):",
+            "    return [ordet.upper() for ordet in ordliste if len(ordet) >= min_lengde]"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "store_ord"
+    },
+    {
+        "get_solution": "program",
         "page": "Funksjoner og verditabeller",
         "program": [
             "def f(x):",
@@ -12550,7 +13352,7 @@
             "passed": true,
             "result": [
                 {
-                    "text": "0.3563175239147539\n0.3083723294293941\n",
+                    "text": "0.8674460865911353\n0.0303595700569137\n",
                     "type": "stdout"
                 }
             ]

@@ -14,6 +14,9 @@ msgstr "Boolean Operators"
 msgid "chapters.dictionaries.title"
 msgstr "Dictionaries"
 
+msgid "chapters.flere_datastrukturer.title"
+msgstr "Flere datastrukturer"
+
 msgid "chapters.for_loops.title"
 msgstr "For Loops"
 
@@ -1037,6 +1040,39 @@ msgstr "\"Du svarte ja.\""
 msgid "code_bits.\"Du svarte nei.\""
 msgstr "\"Du svarte nei.\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.add_og_remove
+#. 
+#. gjester = {"Nora", "Emil"}
+#. gjester.add("Sara")
+#. gjester.add("Nora")
+#. print(sorted(gjester))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.snitt_og_forskjell
+#. 
+#. gruppe1 = {"Nora", "Emil", "Sara"}
+#. gruppe2 = {"Emil", "Lukas", "Sara"}
+#. print(sorted(gruppe1 & gruppe2))
+#. print(sorted(gruppe1 - gruppe2))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
+#. 
+#. def hent_poeng(elev):
+#.     return elev["poeng"]
+#. 
+#. elever = [
+#.     {"navn": "Nora", "poeng": 18},
+#.     {"navn": "Emil", "poeng": 25},
+#.     {"navn": "Sara", "poeng": 12},
+#. ]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0]["navn"])
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element
 #. 
 #. import random
@@ -1044,6 +1080,15 @@ msgstr "\"Du svarte nei.\""
 #. elever = ["Nora", "Emil", "Sara", "Lukas"]
 #. valgt = random.choice(elever)
 #. print(valgt)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.utpakking
+#. 
+#. elev = ("Emil", 16)
+#. navn, alder = elev
+#. print(navn)
+#. print(alder)
 msgid "code_bits.\"Emil\""
 msgstr "\"Emil\""
 
@@ -1427,6 +1472,15 @@ msgstr "\"Kan ikke dele på null\""
 msgid "code_bits.\"Kan ikke dele på null.\""
 msgstr "\"Kan ikke dele på null.\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.snitt_og_forskjell
+#. 
+#. gruppe1 = {"Nora", "Emil", "Sara"}
+#. gruppe2 = {"Emil", "Lukas", "Sara"}
+#. print(sorted(gruppe1 & gruppe2))
+#. print(sorted(gruppe1 - gruppe2))
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element
 #. 
 #. import random
@@ -1476,6 +1530,39 @@ msgstr "\"Noe gikk galt:\""
 msgid "code_bits.\"Nope!\""
 msgstr "\"Nope!\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.add_og_remove
+#. 
+#. gjester = {"Nora", "Emil"}
+#. gjester.add("Sara")
+#. gjester.add("Nora")
+#. print(sorted(gjester))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.snitt_og_forskjell
+#. 
+#. gruppe1 = {"Nora", "Emil", "Sara"}
+#. gruppe2 = {"Emil", "Lukas", "Sara"}
+#. print(sorted(gruppe1 & gruppe2))
+#. print(sorted(gruppe1 - gruppe2))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
+#. 
+#. def hent_poeng(elev):
+#.     return elev["poeng"]
+#. 
+#. elever = [
+#.     {"navn": "Nora", "poeng": 18},
+#.     {"navn": "Emil", "poeng": 25},
+#.     {"navn": "Sara", "poeng": 12},
+#. ]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0]["navn"])
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element
 #. 
 #. import random
@@ -1483,6 +1570,14 @@ msgstr "\"Nope!\""
 #. elever = ["Nora", "Emil", "Sara", "Lukas"]
 #. valgt = random.choice(elever)
 #. print(valgt)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.forste_tuppel
+#. 
+#. elev = ("Nora", 15)
+#. print(elev[0])
+#. print(elev[1])
 msgid "code_bits.\"Nora\""
 msgstr "\"Nora\""
 
@@ -1592,6 +1687,39 @@ msgstr "\"Python\""
 msgid "code_bits.\"Rabatten må være fra 0 til 100.\""
 msgstr "\"Rabatten må være fra 0 til 100.\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.add_og_remove
+#. 
+#. gjester = {"Nora", "Emil"}
+#. gjester.add("Sara")
+#. gjester.add("Nora")
+#. print(sorted(gjester))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.snitt_og_forskjell
+#. 
+#. gruppe1 = {"Nora", "Emil", "Sara"}
+#. gruppe2 = {"Emil", "Lukas", "Sara"}
+#. print(sorted(gruppe1 & gruppe2))
+#. print(sorted(gruppe1 - gruppe2))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
+#. 
+#. def hent_poeng(elev):
+#.     return elev["poeng"]
+#. 
+#. elever = [
+#.     {"navn": "Nora", "poeng": 18},
+#.     {"navn": "Emil", "poeng": 25},
+#.     {"navn": "Sara", "poeng": 12},
+#. ]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0]["navn"])
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.velg_tilfeldig_element
 #. 
 #. import random
@@ -1744,6 +1872,29 @@ msgstr "\"\\n\""
 msgid "code_bits.\"abc\""
 msgstr "\"abc\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sorted_med_key_len
+#. 
+#. ordliste = ["banan", "ki", "appelsin", "eple"]
+#. print(sorted(ordliste, key=len))
+msgid "code_bits.\"appelsin\""
+msgstr "\"appelsin\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sorted_med_key_len
+#. 
+#. ordliste = ["banan", "ki", "appelsin", "eple"]
+#. print(sorted(ordliste, key=len))
+msgid "code_bits.\"banan\""
+msgstr "\"banan\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.set_fra_liste
+#. 
+#. farger = ["rød", "blå", "rød", "grønn"]
+#. unike = set(farger)
+#. print(len(unike))
+#. print("blå" in unike)
+msgid "code_bits.\"blå\""
+msgstr "\"blå\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority.hints.0.text
 #. 
 #.     def valid_image(filename):
@@ -1818,6 +1969,21 @@ msgstr "\"def\""
 #.     assert_equal(invalid_image("invoice.pdf"), True)
 msgid "code_bits.\"dog.png\""
 msgstr "\"dog.png\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.listeforstaaelse_tekst
+#. 
+#. navn = ["nora", "emil", "sara"]
+#. lengder = [len(n) for n in navn]
+#. print(lengder)
+msgid "code_bits.\"emil\""
+msgstr "\"emil\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sorted_med_key_len
+#. 
+#. ordliste = ["banan", "ki", "appelsin", "eple"]
+#. print(sorted(ordliste, key=len))
+msgid "code_bits.\"eple\""
+msgstr "\"eple\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SporIgjen.steps.snitt_til_ferdig
 #. 
@@ -1930,6 +2096,15 @@ msgstr "\"goodbye world\""
 #.     word = "goodbye"
 msgid "code_bits.\"goodbye\""
 msgstr "\"goodbye\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.set_fra_liste
+#. 
+#. farger = ["rød", "blå", "rød", "grønn"]
+#. unike = set(farger)
+#. print(len(unike))
+#. print("blå" in unike)
+msgid "code_bits.\"grønn\""
+msgstr "\"grønn\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.LoopingOverNestedLists.steps.list_contains_word_exercise.text
 #. 
@@ -2150,6 +2325,13 @@ msgstr "\"invoice.pdf\""
 msgid "code_bits.\"ja\""
 msgstr "\"ja\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sorted_med_key_len
+#. 
+#. ordliste = ["banan", "ki", "appelsin", "eple"]
+#. print(sorted(ordliste, key=len))
+msgid "code_bits.\"ki\""
+msgstr "\"ki\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingFstrings.steps.introduce_f_strings
 #. 
 #. name = "Alice"
@@ -2175,6 +2357,21 @@ msgstr "\"lunch\""
 msgid "code_bits.\"more\""
 msgstr "\"more\""
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
+#. 
+#. def hent_poeng(elev):
+#.     return elev["poeng"]
+#. 
+#. elever = [
+#.     {"navn": "Nora", "poeng": 18},
+#.     {"navn": "Emil", "poeng": 25},
+#.     {"navn": "Sara", "poeng": 12},
+#. ]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0]["navn"])
+msgid "code_bits.\"navn\""
+msgstr "\"navn\""
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.telle_med_ordbok
 #. 
 #. svar = ["ja", "nei", "ja", "ja"]
@@ -2187,6 +2384,46 @@ msgstr "\"more\""
 #. print(antall)
 msgid "code_bits.\"nei\""
 msgstr "\"nei\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.listeforstaaelse_tekst
+#. 
+#. navn = ["nora", "emil", "sara"]
+#. lengder = [len(n) for n in navn]
+#. print(lengder)
+msgid "code_bits.\"nora\""
+msgstr "\"nora\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
+#. 
+#. def hent_poeng(elev):
+#.     return elev["poeng"]
+#. 
+#. elever = [
+#.     {"navn": "Nora", "poeng": 18},
+#.     {"navn": "Emil", "poeng": 25},
+#.     {"navn": "Sara", "poeng": 12},
+#. ]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0]["navn"])
+msgid "code_bits.\"poeng\""
+msgstr "\"poeng\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.set_fra_liste
+#. 
+#. farger = ["rød", "blå", "rød", "grønn"]
+#. unike = set(farger)
+#. print(len(unike))
+#. print("blå" in unike)
+msgid "code_bits.\"rød\""
+msgstr "\"rød\""
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.listeforstaaelse_tekst
+#. 
+#. navn = ["nora", "emil", "sara"]
+#. lengder = [len(n) for n in navn]
+#. print(lengder)
+msgid "code_bits.\"sara\""
+msgstr "\"sara\""
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TestingFunctions.steps.surround_exercise.text
 #. 
@@ -6054,6 +6291,15 @@ msgstr "age"
 #. 
 #. alder = int(input())
 #. print(f"Neste år er du {alder + 1} år.")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.utpakking
+#. 
+#. elev = ("Emil", 16)
+#. navn, alder = elev
+#. print(navn)
+#. print(alder)
 msgid "code_bits.alder"
 msgstr "alder"
 
@@ -7160,6 +7406,13 @@ msgstr "aritmetisk_folge"
 msgid "code_bits.assert_equal"
 msgstr "assert_equal"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.filtrer_partall
+#. 
+#. def bare_partall(tall):
+#.     return [x for x in tall if x % 2 == 0]
+msgid "code_bits.bare_partall"
+msgstr "bare_partall"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.begrens_tall
 #. 
 #. def begrens(verdi, nedre, ovre):
@@ -7237,6 +7490,12 @@ msgstr "belop"
 #.     return beste
 msgid "code_bits.beste"
 msgstr "beste"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.listeforstaaelse_med_if.text
+#. 
+#.     [uttrykk for element in samling if betingelse]
+msgid "code_bits.betingelse"
+msgstr "betingelse"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingNewLists.steps.filter_numbers
 #. 
@@ -8330,6 +8589,14 @@ msgstr "board_size"
 #. test()
 msgid "code_bits.buy_quantity"
 msgstr "buy_quantity"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.bytte_forste_og_siste
+#. 
+#. def bytt_ender(liste):
+#.     liste[0], liste[-1] = liste[-1], liste[0]
+#.     return liste
+msgid "code_bits.bytt_ender"
+msgstr "bytt_ender"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLoops.steps.crack_password_exercise
 #. 
@@ -10488,6 +10755,13 @@ msgstr "dna"
 msgid "code_bits.dobbel"
 msgstr "dobbel"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.doble_tall
+#. 
+#. def doble_alle(tall):
+#.     return [x * 2 for x in tall]
+msgid "code_bits.doble_alle"
+msgstr "doble_alle"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroduksjonTilWhileLokker.steps.doblinger
 #. 
 #. grense = 20
@@ -10644,9 +10918,50 @@ msgstr "doubles"
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.BuildingNewLists.steps.filter_numbers.text
 #. 
 #.     some_list.append(element)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.forste_listeforstaaelse.text
+#. 
+#.     [uttrykk for element in samling]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.listeforstaaelse_med_if.text
+#. 
+#.     [uttrykk for element in samling if betingelse]
 msgid "code_bits.element"
 msgstr "element"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
+#. 
+#. def hent_poeng(elev):
+#.     return elev["poeng"]
+#. 
+#. elever = [
+#.     {"navn": "Nora", "poeng": 18},
+#.     {"navn": "Emil", "poeng": 25},
+#.     {"navn": "Sara", "poeng": 12},
+#. ]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0]["navn"])
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_elever_etter_poeng
+#. 
+#. def toppliste(elever):
+#.     def hent_poeng(elev):
+#.         return elev[1]
+#. 
+#.     rangert = sorted(elever, key=hent_poeng, reverse=True)
+#.     navn_liste = []
+#.     for elev in rangert:
+#.         navn_liste.append(elev[0])
+#.     return navn_liste
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
 #. 
 #. import random
@@ -10656,9 +10971,55 @@ msgstr "element"
 #.     random.shuffle(kopi)
 #.     for nummer, elev in enumerate(kopi, 1):
 #.         print(f"{nummer}. {elev}")
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.forste_tuppel
+#. 
+#. elev = ("Nora", 15)
+#. print(elev[0])
+#. print(elev[1])
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.utpakking
+#. 
+#. elev = ("Emil", 16)
+#. navn, alder = elev
+#. print(navn)
+#. print(alder)
 msgid "code_bits.elev"
 msgstr "elev"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
+#. 
+#. def hent_poeng(elev):
+#.     return elev["poeng"]
+#. 
+#. elever = [
+#.     {"navn": "Nora", "poeng": 18},
+#.     {"navn": "Emil", "poeng": 25},
+#.     {"navn": "Sara", "poeng": 12},
+#. ]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0]["navn"])
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_elever_etter_poeng
+#. 
+#. def toppliste(elever):
+#.     def hent_poeng(elev):
+#.         return elev[1]
+#. 
+#.     rangert = sorted(elever, key=hent_poeng, reverse=True)
+#.     navn_liste = []
+#.     for elev in rangert:
+#.         navn_liste.append(elev[0])
+#.     return navn_liste
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TilfeldigeValgOgStokking.steps.presentasjonsrekkefolge
 #. 
 #. import random
@@ -12391,6 +12752,15 @@ msgstr "f'{player} wins!'"
 msgid "code_bits.faktor"
 msgstr "faktor"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.set_fra_liste
+#. 
+#. farger = ["rød", "blå", "rød", "grønn"]
+#. unike = set(farger)
+#. print(len(unike))
+#. print("blå" in unike)
+msgid "code_bits.farger"
+msgstr "farger"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.NumeriskDerivasjon.steps.fart_fritt_fall
 #. 
 #. def fart(t):
@@ -12471,6 +12841,13 @@ msgstr "fder"
 #.     print("Noe gikk galt:", feil)
 msgid "code_bits.feil"
 msgstr "feil"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.felles_elever
+#. 
+#. def felles_elever(liste1, liste2):
+#.     return sorted(set(liste1) & set(liste2))
+msgid "code_bits.felles_elever"
+msgstr "felles_elever"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNotPage.steps.NotPriority
 #. 
@@ -13263,6 +13640,15 @@ msgstr "german"
 msgid "code_bits.gjennomsnitt"
 msgstr "gjennomsnitt"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.add_og_remove
+#. 
+#. gjester = {"Nora", "Emil"}
+#. gjester.add("Sara")
+#. gjester.add("Nora")
+#. print(sorted(gjester))
+msgid "code_bits.gjester"
+msgstr "gjester"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
 #. 
 #. def naermest_maal(gjetninger, maal):
@@ -13398,6 +13784,24 @@ msgstr "grense"
 msgid "code_bits.gruppe"
 msgstr "gruppe"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.snitt_og_forskjell
+#. 
+#. gruppe1 = {"Nora", "Emil", "Sara"}
+#. gruppe2 = {"Emil", "Lukas", "Sara"}
+#. print(sorted(gruppe1 & gruppe2))
+#. print(sorted(gruppe1 - gruppe2))
+msgid "code_bits.gruppe1"
+msgstr "gruppe1"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.snitt_og_forskjell
+#. 
+#. gruppe1 = {"Nora", "Emil", "Sara"}
+#. gruppe2 = {"Emil", "Lukas", "Sara"}
+#. print(sorted(gruppe1 & gruppe2))
+#. print(sorted(gruppe1 - gruppe2))
+msgid "code_bits.gruppe2"
+msgstr "gruppe2"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.hele_grupper
 #. 
 #. import math
@@ -13489,6 +13893,35 @@ msgstr "hello"
 #.     hemmelig = 7
 msgid "code_bits.hemmelig"
 msgstr "hemmelig"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
+#. 
+#. def hent_poeng(elev):
+#.     return elev["poeng"]
+#. 
+#. elever = [
+#.     {"navn": "Nora", "poeng": 18},
+#.     {"navn": "Emil", "poeng": 25},
+#.     {"navn": "Sara", "poeng": 12},
+#. ]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0]["navn"])
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_elever_etter_poeng
+#. 
+#. def toppliste(elever):
+#.     def hent_poeng(elev):
+#.         return elev[1]
+#. 
+#.     rangert = sorted(elever, key=hent_poeng, reverse=True)
+#.     navn_liste = []
+#.     for elev in rangert:
+#.         navn_liste.append(elev[0])
+#.     return navn_liste
+msgid "code_bits.hent_poeng"
+msgstr "hent_poeng"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.UnderstandingProgramsWithSnoop.steps.print_first_character
 #. 
@@ -14266,6 +14699,14 @@ msgstr "kort"
 msgid "code_bits.kron"
 msgstr "kron"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.forste_listeforstaaelse
+#. 
+#. tall = [1, 2, 3, 4]
+#. kvadrater = [x ** 2 for x in tall]
+#. print(kvadrater)
+msgid "code_bits.kvadrater"
+msgstr "kvadrater"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.NewtonsMetode.steps.kvadratrot
 #. 
 #. def kvadratrot(a):
@@ -14275,6 +14716,13 @@ msgstr "kron"
 #.     return round(x, 6)
 msgid "code_bits.kvadratrot"
 msgstr "kvadratrot"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.store_ord
+#. 
+#. def lange_ord_i_store(ordliste, min_lengde):
+#.     return [ordet.upper() for ordet in ordliste if len(ordet) >= min_lengde]
+msgid "code_bits.lange_ord_i_store"
+msgstr "lange_ord_i_store"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DictionaryKeysAndValues.steps.nested_dictionaries
 #. 
@@ -14322,6 +14770,14 @@ msgstr "ledd"
 #.     print('---')
 msgid "code_bits.left"
 msgstr "left"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.listeforstaaelse_tekst
+#. 
+#. navn = ["nora", "emil", "sara"]
+#. lengder = [len(n) for n in navn]
+#. print(lengder)
+msgid "code_bits.lengder"
+msgstr "lengder"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.CallingFunctionsTerminology.steps.len_of_none
 #. 
@@ -15012,6 +15468,28 @@ msgstr "list1"
 msgid "code_bits.list2"
 msgstr "list2"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.bytte_forste_og_siste
+#. 
+#. def bytt_ender(liste):
+#.     liste[0], liste[-1] = liste[-1], liste[0]
+#.     return liste
+msgid "code_bits.liste"
+msgstr "liste"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.felles_elever
+#. 
+#. def felles_elever(liste1, liste2):
+#.     return sorted(set(liste1) & set(liste2))
+msgid "code_bits.liste1"
+msgstr "liste1"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.felles_elever
+#. 
+#. def felles_elever(liste1, liste2):
+#.     return sorted(set(liste1) & set(liste2))
+msgid "code_bits.liste2"
+msgstr "liste2"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
 #. 
 #. def naermest_maal(gjetninger, maal):
@@ -15609,6 +16087,20 @@ msgstr "middle"
 msgid "code_bits.midt"
 msgstr "midt"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.store_ord
+#. 
+#. def lange_ord_i_store(ordliste, min_lengde):
+#.     return [ordet.upper() for ordet in ordliste if len(ordet) >= min_lengde]
+msgid "code_bits.min_lengde"
+msgstr "min_lengde"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.finn_min_og_maks
+#. 
+#. def min_og_maks(tall):
+#.     return (min(tall), max(tall))
+msgid "code_bits.min_og_maks"
+msgstr "min_og_maks"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.naermest_maal
 #. 
 #. def naermest_maal(gjetninger, maal):
@@ -16137,6 +16629,14 @@ msgstr "name"
 #. 
 #. ------
 #. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.listeforstaaelse_tekst
+#. 
+#. navn = ["nora", "emil", "sara"]
+#. lengder = [len(n) for n in navn]
+#. print(lengder)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TelleMedEnumerate.steps.resultatliste
 #. 
 #. navn = ['Ola', 'Kari', 'Ahmed']
@@ -16167,8 +16667,31 @@ msgstr "name"
 #. poeng = [12, 17, 9]
 #. for person, p in zip(navn, poeng):
 #.     print(f'{person}: {p}')
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.utpakking
+#. 
+#. elev = ("Emil", 16)
+#. navn, alder = elev
+#. print(navn)
+#. print(alder)
 msgid "code_bits.navn"
 msgstr "navn"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_elever_etter_poeng
+#. 
+#. def toppliste(elever):
+#.     def hent_poeng(elev):
+#.         return elev[1]
+#. 
+#.     rangert = sorted(elever, key=hent_poeng, reverse=True)
+#.     navn_liste = []
+#.     for elev in rangert:
+#.         navn_liste.append(elev[0])
+#.     return navn_liste
+msgid "code_bits.navn_liste"
+msgstr "navn_liste"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.InnebygdeFunksjonerForTall.steps.begrens_tall
 #. 
@@ -16960,6 +17483,13 @@ msgstr "opposite_dna"
 #.         if del_ord == ordet.lower():
 #.             antall = antall + 1
 #.     return antall
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.store_ord
+#. 
+#. def lange_ord_i_store(ordliste, min_lengde):
+#.     return [ordet.upper() for ordet in ordliste if len(ordet) >= min_lengde]
 msgid "code_bits.ordet"
 msgstr "ordet"
 
@@ -16969,6 +17499,27 @@ msgstr "ordet"
 #. ordliste = setning.split()
 #. print(ordliste)
 #. print(len(ordliste))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.store_ord
+#. 
+#. def lange_ord_i_store(ordliste, min_lengde):
+#.     return [ordet.upper() for ordet in ordliste if len(ordet) >= min_lengde]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sorted_med_key_len
+#. 
+#. ordliste = ["banan", "ki", "appelsin", "eple"]
+#. print(sorted(ordliste, key=len))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_ord_etter_lengde
+#. 
+#. def sorter_etter_lengde(ordliste):
+#.     return sorted(ordliste, key=len, reverse=True)
 msgid "code_bits.ordliste"
 msgstr "ordliste"
 
@@ -18120,6 +18671,15 @@ msgstr "players"
 #. 
 #. ------
 #. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sorted_og_reverse
+#. 
+#. poeng = [14, 8, 22, 11]
+#. print(sorted(poeng))
+#. print(sorted(poeng, reverse=True))
+#. print(poeng)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ToListerMedZip.steps.forste_zip
 #. 
 #. navn = ['Ola', 'Kari', 'Ahmed']
@@ -18915,6 +19475,14 @@ msgstr "pris_med_rabatt"
 msgid "code_bits.priser"
 msgstr "priser"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.tuppel_kan_ikke_endres
+#. 
+#. punkt = (3, 4)
+#. punkt[0] = 10
+#. print(punkt)
+msgid "code_bits.punkt"
+msgstr "punkt"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.ReturningValuesFromFunctions.steps.final_text.text
 #. 
 #.     def quadruple(x):
@@ -19508,6 +20076,35 @@ msgstr "randint"
 #. print(valgt)
 msgid "code_bits.random"
 msgstr "random"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
+#. 
+#. def hent_poeng(elev):
+#.     return elev["poeng"]
+#. 
+#. elever = [
+#.     {"navn": "Nora", "poeng": 18},
+#.     {"navn": "Emil", "poeng": 25},
+#.     {"navn": "Sara", "poeng": 12},
+#. ]
+#. rangert = sorted(elever, key=hent_poeng, reverse=True)
+#. print(rangert[0]["navn"])
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_elever_etter_poeng
+#. 
+#. def toppliste(elever):
+#.     def hent_poeng(elev):
+#.         return elev[1]
+#. 
+#.     rangert = sorted(elever, key=hent_poeng, reverse=True)
+#.     navn_liste = []
+#.     for elev in rangert:
+#.         navn_liste.append(elev[0])
+#.     return navn_liste
+msgid "code_bits.rangert"
+msgstr "rangert"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TekstEllerTall.steps.kalkulator
 #. 
@@ -20622,6 +21219,18 @@ msgstr "row_winner"
 msgid "code_bits.rows"
 msgstr "rows"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.forste_listeforstaaelse.text
+#. 
+#.     [uttrykk for element in samling]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.listeforstaaelse_med_if.text
+#. 
+#.     [uttrykk for element in samling if betingelse]
+msgid "code_bits.samling"
+msgstr "samling"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.DefiningFunctions.steps.change_function_name
 #. 
 #. def say_hello(name):
@@ -21455,6 +22064,13 @@ msgstr "snitt"
 msgid "code_bits.some_list"
 msgstr "some_list"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_ord_etter_lengde
+#. 
+#. def sorter_etter_lengde(ordliste):
+#.     return sorted(ordliste, key=len, reverse=True)
+msgid "code_bits.sorter_etter_lengde"
+msgstr "sorter_etter_lengde"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Sentralmaal.steps.median
 #. 
 #. def median(tall):
@@ -21595,6 +22211,14 @@ msgstr "start"
 #. print(round(statistics.pstdev(data), 2))
 msgid "code_bits.statistics"
 msgstr "statistics"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.listeforstaaelse_med_if
+#. 
+#. tall = [3, 12, 7, 15, 4, 10]
+#. store = [x for x in tall if x >= 10]
+#. print(store)
+msgid "code_bits.store"
+msgstr "store"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingNestedLists.steps.double_subscripting.text
 #. 
@@ -22746,6 +23370,36 @@ msgstr "swap_keys_values"
 #. 
 #. ------
 #. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.doble_tall
+#. 
+#. def doble_alle(tall):
+#.     return [x * 2 for x in tall]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.filtrer_partall
+#. 
+#. def bare_partall(tall):
+#.     return [x for x in tall if x % 2 == 0]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.forste_listeforstaaelse
+#. 
+#. tall = [1, 2, 3, 4]
+#. kvadrater = [x ** 2 for x in tall]
+#. print(kvadrater)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.listeforstaaelse_med_if
+#. 
+#. tall = [3, 12, 7, 15, 4, 10]
+#. store = [x for x in tall if x >= 10]
+#. print(store)
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.LokkerSomVenterPaBrukeren.steps.summer_til_null
 #. 
 #. summen = 0
@@ -22754,6 +23408,14 @@ msgstr "swap_keys_values"
 #.     summen = summen + tall
 #.     tall = int(input())
 #. print(summen)
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.forste_mengde
+#. 
+#. tall = {3, 1, 3, 2, 1}
+#. print(len(tall))
+#. print(sorted(tall))
 #. 
 #. ------
 #. 
@@ -22870,6 +23532,13 @@ msgstr "swap_keys_values"
 #. 
 #. ------
 #. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.finn_min_og_maks
+#. 
+#. def min_og_maks(tall):
+#.     return (min(tall), max(tall))
+#. 
+#. ------
+#. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.standardavvik
 #. 
 #. import math
@@ -22971,6 +23640,13 @@ msgstr "tall2"
 #. 
 #. print(dobbel("4"))
 #. print(dobbel("fire"))
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.unike_ord
+#. 
+#. def unike_ord(tekst):
+#.     return sorted(set(tekst.lower().split()))
 #. 
 #. ------
 #. 
@@ -23593,6 +24269,20 @@ msgstr "to_find"
 msgid "code_bits.topleft"
 msgstr "topleft"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_elever_etter_poeng
+#. 
+#. def toppliste(elever):
+#.     def hent_poeng(elev):
+#.         return elev[1]
+#. 
+#.     rangert = sorted(elever, key=hent_poeng, reverse=True)
+#.     navn_liste = []
+#.     for elev in rangert:
+#.         navn_liste.append(elev[0])
+#.     return navn_liste
+msgid "code_bits.toppliste"
+msgstr "toppliste"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IntroducingTicTacToe.steps.diagonal_winner
 #. 
 #. def diagonal_winner(board):
@@ -23901,6 +24591,22 @@ msgstr "twice"
 msgid "code_bits.typetall"
 msgstr "typetall"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.set_fra_liste
+#. 
+#. farger = ["rød", "blå", "rød", "grønn"]
+#. unike = set(farger)
+#. print(len(unike))
+#. print("blå" in unike)
+msgid "code_bits.unike"
+msgstr "unike"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.unike_ord
+#. 
+#. def unike_ord(tekst):
+#.     return sorted(set(tekst.lower().split()))
+msgid "code_bits.unike_ord"
+msgstr "unike_ord"
+
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.IfAndElse.steps.capitalise
 #. 
 #. sentence = 'HELLO THERE'
@@ -23935,6 +24641,18 @@ msgstr "typetall"
 #. print(new_sentence)
 msgid "code_bits.upper"
 msgstr "upper"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.forste_listeforstaaelse.text
+#. 
+#.     [uttrykk for element in samling]
+#. 
+#. ------
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.listeforstaaelse_med_if.text
+#. 
+#.     [uttrykk for element in samling if betingelse]
+msgid "code_bits.uttrykk"
+msgstr "uttrykk"
 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TypetallOgSpredning.steps.telle_med_ordbok
 #. 
@@ -35092,6 +35810,246 @@ msgstr ""
 msgid "pages.LeseFeilmeldinger.title"
 msgstr "Lese en feilmelding"
 
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.doble_tall
+msgid "pages.Listeforstaaelse.steps.doble_tall.hints.0.text"
+msgstr "Start funksjonen med `def doble_alle(tall):`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.doble_tall
+msgid "pages.Listeforstaaelse.steps.doble_tall.hints.1.text"
+msgstr "En listeforståelse starter og slutter med hakeparenteser `[...]`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.doble_tall
+msgid "pages.Listeforstaaelse.steps.doble_tall.hints.2.text"
+msgstr "Inni hakeparentesene skriver du hva som skal inn i den nye listen, og deretter `for x in tall`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.doble_tall
+msgid "pages.Listeforstaaelse.steps.doble_tall.hints.3.text"
+msgstr "For å doble hvert tall skriver du `x * 2` først."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.doble_tall
+msgid "pages.Listeforstaaelse.steps.doble_tall.hints.4.text"
+msgstr "Returner `[x * 2 for x in tall]`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.doble_tall
+msgid "pages.Listeforstaaelse.steps.doble_tall.messages.kvadrerer_i_stedet.text"
+msgstr "Du opphøyer tallene i andre med `** 2`. Oppgaven ber om å doble hvert tall med `* 2`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+msgid "pages.Listeforstaaelse.steps.doble_tall.requirements"
+msgstr "Funksjonen `doble_alle(tall)` skal *returnere* en ny liste der hvert tall i `tall` er ganget med `2`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+msgid "pages.Listeforstaaelse.steps.doble_tall.text"
+msgstr ""
+"Skriv en funksjon `doble_alle(tall)` som tar imot en liste med tall og returnerer en ny liste der hvert tall er ganget med `2`. Bruk listeforståelse.\n"
+"\n"
+"For eksempel skal `doble_alle([3, -1, 5])` returnere `[6, -2, 10]`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.filtrer_partall
+msgid "pages.Listeforstaaelse.steps.filtrer_partall.hints.0.text"
+msgstr "Start funksjonen med `def bare_partall(tall):`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.filtrer_partall
+msgid "pages.Listeforstaaelse.steps.filtrer_partall.hints.1.text"
+msgstr "Et heltall `x` er et partall hvis resten ved deling på `2` er `0`, altså `x % 2 == 0`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.filtrer_partall
+msgid "pages.Listeforstaaelse.steps.filtrer_partall.hints.2.text"
+msgstr "Bruk en listeforståelse med `if` på slutten."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.filtrer_partall
+msgid "pages.Listeforstaaelse.steps.filtrer_partall.hints.3.text"
+msgstr "Skriv `[x for x in tall if ...]` og sett inn betingelsen for partall."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.filtrer_partall
+msgid "pages.Listeforstaaelse.steps.filtrer_partall.hints.4.text"
+msgstr "Returner `[x for x in tall if x % 2 == 0]`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.filtrer_partall
+msgid "pages.Listeforstaaelse.steps.filtrer_partall.messages.bare_oddetall.text"
+msgstr "`x % 2 == 1` (eller `!= 0`) gir oddetallene. For å få partallene må resten være `0`: `x % 2 == 0`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.filtrer_partall
+msgid "pages.Listeforstaaelse.steps.filtrer_partall.messages.returnerer_bool.text"
+msgstr ""
+"Når du skriver `x % 2 == 0` *foran* `for`, lager du en liste med `True` og `False`. For å filtrere listen må du sette "
+"`if x % 2 == 0` *etter* `for x in tall`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+msgid "pages.Listeforstaaelse.steps.filtrer_partall.requirements"
+msgstr "Funksjonen `bare_partall(tall)` skal *returnere* en ny liste med bare partallene fra `tall`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+msgid "pages.Listeforstaaelse.steps.filtrer_partall.text"
+msgstr ""
+"Skriv en funksjon `bare_partall(tall)` som tar imot en liste med heltall og returnerer en ny liste med bare partallene, i samme rekkefølge.\n"
+"\n"
+"For eksempel skal `bare_partall([1, 4, 7, 8, 10, 3])` returnere `[4, 8, 10]`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+msgid "pages.Listeforstaaelse.steps.final_text.text"
+msgstr ""
+"Gratulerer, du er ferdig med kapittel 17!\n"
+"\n"
+"Nå kan du bruke flere av Pythons viktigste datastrukturer og verktøy:\n"
+"\n"
+"- **Tupler** og utpakking (`a, b = b, a`).\n"
+"- **Mengder** (`set`) for unike verdier og sammenligninger med `&` og `-`.\n"
+"- **Sortering** med `sorted(..., key=..., reverse=...)`.\n"
+"- **Listeforståelse** med og uten `if`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#.     # __code0__:
+#.     [uttrykk for element in samling]
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.element
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.samling
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.uttrykk
+msgid "pages.Listeforstaaelse.steps.forste_listeforstaaelse.text"
+msgstr ""
+"Når du vil lage en ny liste ved å gjøre noe med hvert element i en annen liste, kan du bruke en vanlig `for`-løkke og `.append(...)`.\n"
+"\n"
+"Python har også en kortere skrivemåte som heter *listeforståelse* (list comprehension). Den ser slik ut:\n"
+"\n"
+"__code0__\n"
+"\n"
+"Hva tror du programmet skriver ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.listeforstaaelse_med_if
+msgid "pages.Listeforstaaelse.steps.listeforstaaelse_med_if.output_prediction_choices.2"
+msgstr "[False, True, False, True, False, True]"
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#.     # __code0__:
+#.     [uttrykk for element in samling if betingelse]
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.betingelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.element
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.samling
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=code_bits.uttrykk
+msgid "pages.Listeforstaaelse.steps.listeforstaaelse_med_if.text"
+msgstr ""
+"Du kan også legge til `if` på slutten av en listeforståelse for å filtrere ut elementer:\n"
+"\n"
+"__code0__\n"
+"\n"
+"Da blir bare de elementene der betingelsen er sann med i den nye listen. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.listeforstaaelse_tekst
+msgid "pages.Listeforstaaelse.steps.listeforstaaelse_tekst.output_prediction_choices.2"
+msgstr "['nora', 'emil', 'sara']"
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+msgid "pages.Listeforstaaelse.steps.listeforstaaelse_tekst.text"
+msgstr ""
+"Du kan bruke listeforståelse med alle slags samlinger og uttrykk, for eksempel funksjoner eller strengmetoder.\n"
+"\n"
+"Her regner vi ut lengden på hvert navn i en liste. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.store_ord
+msgid "pages.Listeforstaaelse.steps.store_ord.hints.0.text"
+msgstr "Start funksjonen med `def lange_ord_i_store(ordliste, min_lengde):`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.store_ord
+msgid "pages.Listeforstaaelse.steps.store_ord.hints.1.text"
+msgstr "Bruk en listeforståelse med både `.upper()` foran `for` og `if` etter `for`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.store_ord
+msgid "pages.Listeforstaaelse.steps.store_ord.hints.2.text"
+msgstr "Betingelsen for at et ord har minst `min_lengde` tegn er `len(ordet) >= min_lengde`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.store_ord
+msgid "pages.Listeforstaaelse.steps.store_ord.hints.3.text"
+msgstr "For å gjøre et ord om til store bokstaver skriver du `ordet.upper()`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.store_ord
+msgid "pages.Listeforstaaelse.steps.store_ord.hints.4.text"
+msgstr "Returner `[ordet.upper() for ordet in ordliste if len(ordet) >= min_lengde]`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.store_ord
+msgid "pages.Listeforstaaelse.steps.store_ord.messages.glemt_upper.text"
+msgstr ""
+"Du filtrerer riktig på lengde, men husk at alle ordene i den nye listen skal gjøres om til store bokstaver med "
+"`.upper()`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.store_ord
+msgid "pages.Listeforstaaelse.steps.store_ord.messages.strengt_storre.text"
+msgstr ""
+"Oppgaven ber om ord som har *minst* `min_lengde` tegn, altså også ord med lengde lik `min_lengde`. Bruk `>=` i stedet "
+"for `>`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+msgid "pages.Listeforstaaelse.steps.store_ord.requirements"
+msgstr ""
+"Funksjonen `lange_ord_i_store(ordliste, min_lengde)` skal *returnere* en liste med ordene på minst `min_lengde` tegn, "
+"i store bokstaver."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+msgid "pages.Listeforstaaelse.steps.store_ord.text"
+msgstr ""
+"Du kan kombinere begge deler i én listeforståelse: både endre hvert element og filtrere med `if`.\n"
+"\n"
+"Skriv en funksjon `lange_ord_i_store(ordliste, min_lengde)` som tar imot en liste med ord og et heltall `min_lengde`. Funksjonen skal returnere en ny liste med alle ordene som har minst `min_lengde` tegn, gjort om til store bokstaver med `.upper()`.\n"
+"\n"
+"For eksempel skal `lange_ord_i_store([\"hei\", \"python\", \"er\", \"koding\"], 4)` returnere `[\"PYTHON\", \"KODING\"]`."
+
+#. https://futurecoder.io/course/#Listeforstaaelse
+msgid "pages.Listeforstaaelse.title"
+msgstr "Listeforståelse"
+
 #. https://futurecoder.io/course/#LokkerSomVenterPaBrukeren
 msgid "pages.LokkerSomVenterPaBrukeren.steps.final_text.text"
 msgstr ""
@@ -36132,6 +37090,236 @@ msgstr ""
 #. https://futurecoder.io/course/#MatematikkMedMath
 msgid "pages.MatematikkMedMath.title"
 msgstr "Matematikk med `math`"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.add_og_remove
+msgid "pages.MengderOgDuplikater.steps.add_og_remove.output_prediction_choices.0"
+msgstr "['Emil', 'Nora', 'Sara']"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.add_og_remove
+msgid "pages.MengderOgDuplikater.steps.add_og_remove.output_prediction_choices.1"
+msgstr "['Emil', 'Nora', 'Nora', 'Sara']"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.add_og_remove
+msgid "pages.MengderOgDuplikater.steps.add_og_remove.output_prediction_choices.2"
+msgstr "['Nora', 'Emil', 'Sara']"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.add_og_remove
+msgid "pages.MengderOgDuplikater.steps.add_og_remove.output_prediction_choices.3"
+msgstr "['Nora', 'Sara']"
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+msgid "pages.MengderOgDuplikater.steps.add_og_remove.text"
+msgstr ""
+"Mengder kan endres etter at de er laget. Du legger til et element med `.add(verdi)` og fjerner med `.remove(verdi)`.\n"
+"\n"
+"Hvis du legger til noe som allerede ligger i mengden, skjer det ingenting. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.felles_elever
+msgid "pages.MengderOgDuplikater.steps.felles_elever.hints.0.text"
+msgstr "Start funksjonen med `def felles_elever(liste1, liste2):`."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.felles_elever
+msgid "pages.MengderOgDuplikater.steps.felles_elever.hints.1.text"
+msgstr "Gjør begge listene om til mengder med `set(liste1)` og `set(liste2)`."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.felles_elever
+msgid "pages.MengderOgDuplikater.steps.felles_elever.hints.2.text"
+msgstr "Finn navnene som er i begge mengdene med `&`: `set(liste1) & set(liste2)`."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.felles_elever
+msgid "pages.MengderOgDuplikater.steps.felles_elever.hints.3.text"
+msgstr "Bruk `sorted(...)` rundt resultatet for å få en sortert liste."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.felles_elever
+msgid "pages.MengderOgDuplikater.steps.felles_elever.hints.4.text"
+msgstr "Returner `sorted(set(liste1) & set(liste2))`."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.felles_elever
+msgid "pages.MengderOgDuplikater.steps.felles_elever.messages.bruker_union.text"
+msgstr ""
+"Operatoren `|` gir alle navn som er i minst én av mengdene. For å finne bare navnene som er i *begge* mengdene, bruker"
+" du `&`."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+msgid "pages.MengderOgDuplikater.steps.felles_elever.requirements"
+msgstr ""
+"Funksjonen `felles_elever(liste1, liste2)` skal *returnere* en sortert liste med unike navn som finnes i både `liste1`"
+" og `liste2`."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+msgid "pages.MengderOgDuplikater.steps.felles_elever.text"
+msgstr ""
+"Skriv en funksjon `felles_elever(liste1, liste2)` som tar imot to lister med navn og returnerer en *sortert liste* med navnene som finnes i begge listene, uten duplikater.\n"
+"\n"
+"For eksempel skal `felles_elever([\"Nora\", \"Emil\", \"Nora\"], [\"Emil\", \"Sara\"])` returnere `[\"Emil\"]`."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+msgid "pages.MengderOgDuplikater.steps.final_text.text"
+msgstr ""
+"Bra! Med mengder (`set`) kan du raskt fjerne duplikater, sjekke om noe finnes i en samling med `in`, og finne felles elementer med `&`.\n"
+"\n"
+"Husk at du aldri kan stole på rekkefølgen i en mengde, så bruk `sorted(...)` når rekkefølgen betyr noe."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+msgid "pages.MengderOgDuplikater.steps.forste_mengde.text"
+msgstr ""
+"En *mengde* (`set`) er en samling der hver verdi bare kan finnes én gang. Duplikater blir automatisk fjernet, og elementene har ingen fast rekkefølge.\n"
+"\n"
+"En mengde skrives med krøllparenteser `{...}` uten kolon mellom nøkkel og verdi. Siden rekkefølgen i en mengde ikke er garantert, bruker vi `len(...)` og `sorted(...)` når vi vil se innholdet. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.set_fra_liste
+msgid "pages.MengderOgDuplikater.steps.set_fra_liste.output_prediction_choices.0"
+msgstr ""
+"3\n"
+"True"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.set_fra_liste
+msgid "pages.MengderOgDuplikater.steps.set_fra_liste.output_prediction_choices.1"
+msgstr ""
+"4\n"
+"True"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.set_fra_liste
+msgid "pages.MengderOgDuplikater.steps.set_fra_liste.output_prediction_choices.2"
+msgstr ""
+"3\n"
+"False"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.set_fra_liste
+msgid "pages.MengderOgDuplikater.steps.set_fra_liste.output_prediction_choices.3"
+msgstr ""
+"4\n"
+"False"
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+msgid "pages.MengderOgDuplikater.steps.set_fra_liste.text"
+msgstr ""
+"Ofte har du allerede en liste med duplikater, og vil finne de unike verdiene. Da kan du gjøre listen om til en mengde med `set(liste)`.\n"
+"\n"
+"Merk: hvis du vil lage en helt tom mengde, må du skrive `set()`. Skriver du `{}`, lager Python nemlig en tom ordbok.\n"
+"\n"
+"Hva skriver dette programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.snitt_og_forskjell
+msgid "pages.MengderOgDuplikater.steps.snitt_og_forskjell.output_prediction_choices.0"
+msgstr ""
+"['Emil', 'Sara']\n"
+"['Nora']"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.snitt_og_forskjell
+msgid "pages.MengderOgDuplikater.steps.snitt_og_forskjell.output_prediction_choices.1"
+msgstr ""
+"['Nora']\n"
+"['Emil', 'Sara']"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.snitt_og_forskjell
+msgid "pages.MengderOgDuplikater.steps.snitt_og_forskjell.output_prediction_choices.2"
+msgstr ""
+"['Emil', 'Lukas', 'Nora', 'Sara']\n"
+"['Nora']"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.snitt_og_forskjell
+msgid "pages.MengderOgDuplikater.steps.snitt_og_forskjell.output_prediction_choices.3"
+msgstr ""
+"['Emil', 'Sara']\n"
+"['Lukas', 'Nora']"
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+msgid "pages.MengderOgDuplikater.steps.snitt_og_forskjell.text"
+msgstr ""
+"Mengder er også veldig gode til å sammenligne to samlinger:\n"
+"\n"
+"- `a & b` gir elementene som er i *begge* mengdene (snittet).\n"
+"- `a - b` gir elementene som er i `a`, men *ikke* i `b`.\n"
+"\n"
+"Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.unike_ord
+msgid "pages.MengderOgDuplikater.steps.unike_ord.hints.0.text"
+msgstr "Start med `def unike_ord(tekst):`."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.unike_ord
+msgid "pages.MengderOgDuplikater.steps.unike_ord.hints.1.text"
+msgstr "Gjør hele teksten om til små bokstaver med `tekst.lower()`."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.unike_ord
+msgid "pages.MengderOgDuplikater.steps.unike_ord.hints.2.text"
+msgstr "Del teksten opp i en liste med ord ved å skrive `tekst.lower().split()`."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.unike_ord
+msgid "pages.MengderOgDuplikater.steps.unike_ord.hints.3.text"
+msgstr "Fjern duplikater ved å pakke listen inn i `set(...)`."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.unike_ord
+msgid "pages.MengderOgDuplikater.steps.unike_ord.hints.4.text"
+msgstr "Sorter de unike ordene til en liste med `sorted(...)`."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.unike_ord
+msgid "pages.MengderOgDuplikater.steps.unike_ord.hints.5.text"
+msgstr "Returner `sorted(set(tekst.lower().split()))`."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.unike_ord
+msgid "pages.MengderOgDuplikater.steps.unike_ord.messages.beholder_duplikater.text"
+msgstr "Du sorterer ordene, men fjerner ikke duplikatene. Bruk `set(...)` på listen før du sorterer med `sorted(...)`."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.unike_ord
+msgid "pages.MengderOgDuplikater.steps.unike_ord.messages.glemt_lower.text"
+msgstr ""
+"`\"Hei\"` og `\"hei\"` regnes som to forskjellige ord hvis du ikke gjør teksten om til små bokstaver med `.lower()` "
+"først."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+msgid "pages.MengderOgDuplikater.steps.unike_ord.requirements"
+msgstr "Funksjonen `unike_ord(tekst)` skal *returnere* en sortert liste med unike ord i `tekst` med små bokstaver."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+msgid "pages.MengderOgDuplikater.steps.unike_ord.text"
+msgstr ""
+"Nå skal du bruke `set` til å finne alle unike ord i en tekst.\n"
+"\n"
+"Skriv en funksjon `unike_ord(tekst)` som tar imot en streng `tekst`, gjør alle bokstavene små, deler teksten opp i ord med `.split()`, og returnerer en *sortert liste* med de unike ordene.\n"
+"\n"
+"For eksempel skal `unike_ord(\"Hei hei Python er gøy\")` returnere `[\"er\", \"gøy\", \"hei\", \"python\"]`."
+
+#. https://futurecoder.io/course/#MengderOgDuplikater
+msgid "pages.MengderOgDuplikater.title"
+msgstr "Mengder og duplikater"
 
 #. https://futurecoder.io/course/#ModifyingWhileIterating
 msgid "pages.ModifyingWhileIterating.steps.final_text.text"
@@ -38821,6 +40009,193 @@ msgstr ""
 msgid "pages.SingleAndDoubleQuotesInStrings.title"
 msgstr "Single and Double Quotes in Strings"
 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
+msgid "pages.SorteringMedKey.steps.egen_key_funksjon.output_prediction_choices.0"
+msgstr "Emil"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
+msgid "pages.SorteringMedKey.steps.egen_key_funksjon.output_prediction_choices.1"
+msgstr "Nora"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.egen_key_funksjon
+msgid "pages.SorteringMedKey.steps.egen_key_funksjon.output_prediction_choices.2"
+msgstr "Sara"
+
+#. https://futurecoder.io/course/#SorteringMedKey
+msgid "pages.SorteringMedKey.steps.egen_key_funksjon.text"
+msgstr ""
+"Hva hvis vi har en liste med ordbøker eller tupler, og vil sortere etter ett bestemt felt? Da kan vi skrive vår egen lille hjelpefunksjon og gi den som `key`.\n"
+"\n"
+"Her har hver elev en ordbok med `navn` og `poeng`. Funksjonen `hent_poeng(elev)` returnerer poengsummen. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#SorteringMedKey
+msgid "pages.SorteringMedKey.steps.final_text.text"
+msgstr ""
+"Kjempebra! Med `sorted`, `key` og `reverse` kan du sortere lister av både tall, tekst, tupler og ordbøker akkurat slik du vil.\n"
+"\n"
+"På den siste siden skal du lære en kompakt og ryddig måte å bygge lister på: listeforståelse."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sorted_med_key_len
+msgid "pages.SorteringMedKey.steps.sorted_med_key_len.output_prediction_choices.0"
+msgstr "['ki', 'eple', 'banan', 'appelsin']"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sorted_med_key_len
+msgid "pages.SorteringMedKey.steps.sorted_med_key_len.output_prediction_choices.1"
+msgstr "['appelsin', 'banan', 'eple', 'ki']"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sorted_med_key_len
+msgid "pages.SorteringMedKey.steps.sorted_med_key_len.output_prediction_choices.2"
+msgstr "['appelsin', 'banan', 'ki', 'eple']"
+
+#. https://futurecoder.io/course/#SorteringMedKey
+msgid "pages.SorteringMedKey.steps.sorted_med_key_len.text"
+msgstr ""
+"Vanligvis sorterer Python strenger alfabetisk. Men noen ganger vil vi sortere etter noe annet, for eksempel lengden på hvert ord.\n"
+"\n"
+"Da kan vi gi `sorted` argumentet `key=len`. Python kaller da `len(...)` på hvert element og sorterer etter svaret. Legg merke til at vi skriver `len` *uten* parenteser etterpå.\n"
+"\n"
+"Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#SorteringMedKey
+msgid "pages.SorteringMedKey.steps.sorted_og_reverse.text"
+msgstr ""
+"Du har brukt `sorted(...)` for å sortere lister. Legg merke til at `sorted(poeng)` lager en *ny* liste og lar den opprinnelige listen være i fred.\n"
+"\n"
+"Hvis du vil sortere i omvendt rekkefølge, fra størst til minst, legger du til `reverse=True`. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#SorteringMedKey
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_elever_etter_poeng
+msgid "pages.SorteringMedKey.steps.sortere_elever_etter_poeng.hints.0.text"
+msgstr "Start funksjonen med `def toppliste(elever):`."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_elever_etter_poeng
+msgid "pages.SorteringMedKey.steps.sortere_elever_etter_poeng.hints.1.text"
+msgstr "Inni `toppliste` kan du lage en hjelpefunksjon, for eksempel `def hent_poeng(elev):`, som returnerer `elev[1]`."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_elever_etter_poeng
+msgid "pages.SorteringMedKey.steps.sortere_elever_etter_poeng.hints.2.text"
+msgstr "Sorter listen med `rangert = sorted(elever, key=hent_poeng, reverse=True)`."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_elever_etter_poeng
+msgid "pages.SorteringMedKey.steps.sortere_elever_etter_poeng.hints.3.text"
+msgstr "Lag en tom liste `navn_liste = []`."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_elever_etter_poeng
+msgid "pages.SorteringMedKey.steps.sortere_elever_etter_poeng.hints.4.text"
+msgstr "Bruk en `for`-løkke til å gå gjennom `rangert` og legg til `elev[0]` i `navn_liste` med `.append(...)`."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_elever_etter_poeng
+msgid "pages.SorteringMedKey.steps.sortere_elever_etter_poeng.hints.5.text"
+msgstr "Returner `navn_liste`."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_elever_etter_poeng
+msgid "pages.SorteringMedKey.steps.sortere_elever_etter_poeng.messages.feil_vei.text"
+msgstr ""
+"Du sorterer fra lavest til høyest poengsum. Legg til `reverse=True` i `sorted(...)` for å få høyest poeng først."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_elever_etter_poeng
+msgid "pages.SorteringMedKey.steps.sortere_elever_etter_poeng.messages.returnerer_tupler.text"
+msgstr "Funksjonen skal returnere en liste med bare navnene, ikke hele tuplene `(navn, poeng)`."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_elever_etter_poeng
+msgid "pages.SorteringMedKey.steps.sortere_elever_etter_poeng.messages.sorterer_pa_navn.text"
+msgstr ""
+"Uten `key=` sorterer Python etter det første elementet i hver tuppel, altså navnet. Lag en hjelpefunksjon som "
+"returnerer `elev[1]` og gi den til `sorted(..., key=...)`."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+msgid "pages.SorteringMedKey.steps.sortere_elever_etter_poeng.requirements"
+msgstr "Funksjonen `toppliste(elever)` skal *returnere* en liste med navnene sortert fra høyest til lavest poengsum."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+msgid "pages.SorteringMedKey.steps.sortere_elever_etter_poeng.text"
+msgstr ""
+"Nå skal du lage en toppliste over elever. Du får inn en liste `elever` der hvert element er en tuppel `(navn, poeng)`, for eksempel `[(\"Nora\", 18), (\"Emil\", 25), (\"Sara\", 12)]`.\n"
+"\n"
+"Skriv en funksjon `toppliste(elever)` som returnerer en liste med bare *navnene* til elevene, sortert fra høyest til lavest poengsum.\n"
+"\n"
+"For eksempel skal `toppliste([(\"Nora\", 18), (\"Emil\", 25), (\"Sara\", 12)])` returnere `[\"Emil\", \"Nora\", \"Sara\"]`."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_ord_etter_lengde
+msgid "pages.SorteringMedKey.steps.sortere_ord_etter_lengde.hints.0.text"
+msgstr "Start funksjonen med `def sorter_etter_lengde(ordliste):`."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_ord_etter_lengde
+msgid "pages.SorteringMedKey.steps.sortere_ord_etter_lengde.hints.1.text"
+msgstr "Bruk `sorted(...)` for å lage en ny sortert liste uten å endre `ordliste`."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_ord_etter_lengde
+msgid "pages.SorteringMedKey.steps.sortere_ord_etter_lengde.hints.2.text"
+msgstr "For å sortere etter lengde på ordene legger du til `key=len`."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_ord_etter_lengde
+msgid "pages.SorteringMedKey.steps.sortere_ord_etter_lengde.hints.3.text"
+msgstr "For å få lengste ord først legger du også til `reverse=True`."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_ord_etter_lengde
+msgid "pages.SorteringMedKey.steps.sortere_ord_etter_lengde.hints.4.text"
+msgstr "Returner `sorted(ordliste, key=len, reverse=True)`."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_ord_etter_lengde
+msgid "pages.SorteringMedKey.steps.sortere_ord_etter_lengde.messages.glemte_reverse.text"
+msgstr ""
+"Du sorterer etter lengde, men fra kortest til lengst. Legg til `reverse=True` i `sorted(...)` for å få det lengste "
+"ordet først."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+msgid "pages.SorteringMedKey.steps.sortere_ord_etter_lengde.requirements"
+msgstr ""
+"Funksjonen `sorter_etter_lengde(ordliste)` skal *returnere* en ny liste med ordene sortert fra lengst til kortest, "
+"uten å endre `ordliste`."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+msgid "pages.SorteringMedKey.steps.sortere_ord_etter_lengde.text"
+msgstr ""
+"Skriv en funksjon `sorter_etter_lengde(ordliste)` som returnerer en ny liste der ordene er sortert fra lengst til kortest.\n"
+"\n"
+"For eksempel skal `sorter_etter_lengde([\"ki\", \"appelsin\", \"eple\"])` returnere `[\"appelsin\", \"eple\", \"ki\"]`.\n"
+"\n"
+"Ikke endre listen som sendes inn i funksjonen."
+
+#. https://futurecoder.io/course/#SorteringMedKey
+msgid "pages.SorteringMedKey.title"
+msgstr "Sortering med `key` og `reverse`"
+
 #. https://futurecoder.io/course/#SporIgjen
 msgid "pages.SporIgjen.steps.final_text.text"
 msgstr ""
@@ -41335,6 +42710,210 @@ msgstr ""
 #. https://futurecoder.io/course/#TryOgExcept
 msgid "pages.TryOgExcept.title"
 msgstr "Fange feil med `try` og `except`"
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.bytte_forste_og_siste
+msgid "pages.TuplerOgUtpakking.steps.bytte_forste_og_siste.hints.0.text"
+msgstr "Start funksjonen med `def bytt_ender(liste):`."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.bytte_forste_og_siste
+msgid "pages.TuplerOgUtpakking.steps.bytte_forste_og_siste.hints.1.text"
+msgstr "Første element i listen er `liste[0]`, og siste element er `liste[-1]`."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.bytte_forste_og_siste
+msgid "pages.TuplerOgUtpakking.steps.bytte_forste_og_siste.hints.2.text"
+msgstr "Du kan bytte plass på dem samtidig på én linje, på samme måte som `a, b = b, a`."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.bytte_forste_og_siste
+msgid "pages.TuplerOgUtpakking.steps.bytte_forste_og_siste.hints.3.text"
+msgstr "Skriv `liste[0], liste[-1] = liste[-1], liste[0]`."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.bytte_forste_og_siste
+msgid "pages.TuplerOgUtpakking.steps.bytte_forste_og_siste.hints.4.text"
+msgstr "Til slutt returnerer du `liste` med `return liste`."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.bytte_forste_og_siste
+msgid "pages.TuplerOgUtpakking.steps.bytte_forste_og_siste.messages.glemte_samtidig_bytte.text"
+msgstr ""
+"Hvis du skriver `liste[0] = liste[-1]` først, blir den gamle verdien av `liste[0]` borte før du får flyttet den. Bytt "
+"begge samtidig med `liste[0], liste[-1] = liste[-1], liste[0]`."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+msgid "pages.TuplerOgUtpakking.steps.bytte_forste_og_siste.requirements"
+msgstr "Funksjonen `bytt_ender(liste)` skal bytte plass på første og siste element i `liste` og *returnere* listen."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+msgid "pages.TuplerOgUtpakking.steps.bytte_forste_og_siste.text"
+msgstr ""
+"Samme triks fungerer også på elementer i en liste, for eksempel `liste[0], liste[-1] = liste[-1], liste[0]`.\n"
+"\n"
+"Skriv en funksjon `bytt_ender(liste)` som tar imot en liste med minst to elementer, bytter plass på det første og det siste elementet, og returnerer listen.\n"
+"\n"
+"For eksempel skal `bytt_ender([1, 2, 3, 4])` returnere `[4, 2, 3, 1]`."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+msgid "pages.TuplerOgUtpakking.steps.bytte_variabler.text"
+msgstr ""
+"Når du skriver verdier skilt med komma, lager Python faktisk en tuppel selv uten parenteser. Det gir et smart triks for å bytte verdiene til to variabler samtidig: `a, b = b, a`.\n"
+"\n"
+"Python regner ut høyre side først, og pakker deretter verdiene inn i variablene på venstre side. Hva skriver programmet ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+msgid "pages.TuplerOgUtpakking.steps.final_text.text"
+msgstr ""
+"Flott! Nå kan du bruke tupler når verdier hører sammen og ikke skal endres, pakke dem ut i egne variabler og bytte verdier med `a, b = b, a`.\n"
+"\n"
+"På neste side skal vi se på en datastruktur som automatisk fjerner duplikater."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.finn_min_og_maks
+msgid "pages.TuplerOgUtpakking.steps.finn_min_og_maks.hints.0.text"
+msgstr "Start funksjonen med `def min_og_maks(tall):`."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.finn_min_og_maks
+msgid "pages.TuplerOgUtpakking.steps.finn_min_og_maks.hints.1.text"
+msgstr "Du kan finne det minste tallet med `min(tall)`."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.finn_min_og_maks
+msgid "pages.TuplerOgUtpakking.steps.finn_min_og_maks.hints.2.text"
+msgstr "Du kan finne det største tallet med `max(tall)`."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.finn_min_og_maks
+msgid "pages.TuplerOgUtpakking.steps.finn_min_og_maks.hints.3.text"
+msgstr "Lag en tuppel av de to verdiene med parenteser og komma: `(min(tall), max(tall))`."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.finn_min_og_maks
+msgid "pages.TuplerOgUtpakking.steps.finn_min_og_maks.hints.4.text"
+msgstr "Returner tuppelen med `return (min(tall), max(tall))`."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.finn_min_og_maks
+msgid "pages.TuplerOgUtpakking.steps.finn_min_og_maks.messages.feil_rekkefolge.text"
+msgstr "Pass på rekkefølgen. Oppgaven ber om `(minste, storste)`, ikke `(storste, minste)`."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+#. 
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.finn_min_og_maks
+msgid "pages.TuplerOgUtpakking.steps.finn_min_og_maks.messages.returnerer_liste.text"
+msgstr "Du returnerte en liste med `[...]`, men oppgaven ber om en tuppel med `(...)`."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+msgid "pages.TuplerOgUtpakking.steps.finn_min_og_maks.requirements"
+msgstr ""
+"Funksjonen `min_og_maks(tall)` skal *returnere* en tuppel `(minste, storste)` med minste og største tall i `tall`."
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+msgid "pages.TuplerOgUtpakking.steps.finn_min_og_maks.text"
+msgstr ""
+"En funksjon kan bare ha én `return`-verdi, men hvis den returnerer en tuppel, kan du likevel sende tilbake flere verdier samtidig.\n"
+"\n"
+"Skriv en funksjon `min_og_maks(tall)` som tar imot en ikke-tom liste med tall og returnerer en tuppel `(minste, storste)` med det minste og det største tallet i listen.\n"
+"\n"
+"For eksempel skal `min_og_maks([4, 1, 9, 2])` returnere `(1, 9)`."
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.forste_tuppel
+msgid "pages.TuplerOgUtpakking.steps.forste_tuppel.output_prediction_choices.0"
+msgstr ""
+"Nora\n"
+"15"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.forste_tuppel
+msgid "pages.TuplerOgUtpakking.steps.forste_tuppel.output_prediction_choices.1"
+msgstr ""
+"('Nora', 15)\n"
+"15"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.forste_tuppel
+msgid "pages.TuplerOgUtpakking.steps.forste_tuppel.output_prediction_choices.2"
+msgstr ""
+"Nora\n"
+"('Nora', 15)"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.forste_tuppel
+msgid "pages.TuplerOgUtpakking.steps.forste_tuppel.output_prediction_choices.3"
+msgstr ""
+"15\n"
+"Nora"
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+msgid "pages.TuplerOgUtpakking.steps.forste_tuppel.text"
+msgstr ""
+"Du har brukt lister mye for å samle verdier. Python har også en slektning av listen som heter *tuppel* (`tuple`).\n"
+"\n"
+"En tuppel skrives med vanlige parenteser `(...)` i stedet for hakeparenteser `[...]`. Du henter ut elementer med indeks på akkurat samme måte som i en liste.\n"
+"\n"
+"Hva tror du programmet skriver ut?\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+msgid "pages.TuplerOgUtpakking.steps.tuppel_kan_ikke_endres.text"
+msgstr ""
+"Hva er forskjellen på en liste og en tuppel? En liste kan endres etter at du har laget den, men en tuppel er *uforanderlig*. Det betyr at du ikke kan bytte ut elementer i den.\n"
+"\n"
+"Kjør programmet for å se hva som skjer når du prøver å endre en tuppel:\n"
+"\n"
+"__program_indented__"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.utpakking
+msgid "pages.TuplerOgUtpakking.steps.utpakking.output_prediction_choices.0"
+msgstr ""
+"Emil\n"
+"16"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.utpakking
+msgid "pages.TuplerOgUtpakking.steps.utpakking.output_prediction_choices.1"
+msgstr ""
+"('Emil', 16)\n"
+"16"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.utpakking
+msgid "pages.TuplerOgUtpakking.steps.utpakking.output_prediction_choices.2"
+msgstr ""
+"Emil\n"
+"('Emil', 16)"
+
+#. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.utpakking
+msgid "pages.TuplerOgUtpakking.steps.utpakking.output_prediction_choices.3"
+msgstr ""
+"16\n"
+"Emil"
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+msgid "pages.TuplerOgUtpakking.steps.utpakking.text"
+msgstr ""
+"Du fikk `TypeError`, fordi tupler ikke kan endres. Det gjør dem nyttige for verdier som hører fast sammen, som koordinater `(x, y)` eller et par med `(navn, poeng)`.\n"
+"\n"
+"En veldig praktisk egenskap ved tupler er *utpakking*. Du kan pakke ut alle verdiene i en tuppel rett inn i hver sin variabel på én linje:\n"
+"\n"
+"__program_indented__"
+
+#. https://futurecoder.io/course/#TuplerOgUtpakking
+msgid "pages.TuplerOgUtpakking.title"
+msgstr "Tupler og utpakking"
 
 #. https://futurecoder.io/course/#Types
 msgid "pages.Types.steps.check_type_manually.text"
