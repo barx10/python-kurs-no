@@ -129,6 +129,8 @@ De to midterste tallene er altså `sortert[midt - 1]` og `sortert[midt]`.
 Returner `(sortert[midt - 1] + sortert[midt]) / 2` når `n % 2 == 0`.
         """
 
+        parsons_solution = True
+
         def solution(self):
             def median(tall: List[int]):
                 sortert = sorted(tall)
@@ -237,6 +239,8 @@ Hvis `antall[verdi] > flest`, oppdaterer du både `flest` og `beste`.
 Returner `beste` til slutt.
         """
 
+        parsons_solution = True
+
         def solution(self):
             def typetall(tall: List[int]):
                 antall = {}
@@ -317,6 +321,8 @@ For hver verdi `x` legger du `(x - snitt) ** 2` til `summen`.
 Etter løkken deler du `summen` på `len(tall)`.
 Ta kvadratroten med `math.sqrt(...)` og rund av med `round(..., 2)`.
         """
+
+        parsons_solution = True
 
         def solution(self):
             def standardavvik(tall: List[int]):
@@ -444,6 +450,8 @@ Andelen er antall kron delt på antall kast: `kron / antall`.
 Returner `round(kron / antall, 3)`.
         """
 
+        parsons_solution = True
+
         def solution(self):
             def andel_kron(antall: int):
                 kron = 0
@@ -514,6 +522,8 @@ Inni løkken kaster du to terninger: `terning1 = random.randint(1, 6)` og `terni
 Øk telleren hvis `terning1 + terning2 == 7`.
 Etter løkken returnerer du `round(sju / antall, 3)`.
         """
+
+        parsons_solution = True
 
         def solution(self):
             def andel_sju(antall: int):
@@ -600,6 +610,8 @@ Hvis `x ** 2 + y ** 2 <= 1`, øker du `inne` med 1.
 Andelen inne er `inne / antall`.
 Returner `round(4 * inne / antall, 3)`.
         """
+
+        parsons_solution = True
 
         def solution(self):
             def anslag_pi(antall: int):
@@ -715,6 +727,8 @@ Inni løkken ganger du `belop` med `faktor`.
 Skriv ut årstallet og `round(belop, 2)` på samme linje.
         """
 
+        parsons_solution = True
+
         def solution(self, belop: int, rente: int, aar: int):
             faktor = 1 + rente / 100
             for i in range(1, aar + 1):
@@ -775,6 +789,8 @@ I samme runde øker du `aar` med 1.
 Etter løkken skriver du ut `aar`.
         """
 
+        parsons_solution = True
+
         def solution(self, rente: int):
             belop = 1000
             aar = 0
@@ -796,7 +812,7 @@ Etter løkken skriver du ut `aar`.
 
     class smittemodell(VerbatimStep):
         """
-Mange tommelfingerregler sier at doblingstiden er omtrent `72 / rente` år. Sjekk med `rente = 5`!
+En tommelfingerregel sier at doblingstiden er omtrent `72 / rente` år. Sjekk med `rente = 5`!
 
 Penger kan vokse i det uendelige, men en sykdom på en skole kan ikke smitte flere elever enn det finnes. Da passer en *logistisk modell* bedre:
 
@@ -838,6 +854,8 @@ Bruk `for _ in range(dager):`.
 Inni løkken regner du ut `smittet = smittet + 0.5 * smittet * (1 - smittet / elever)`.
 Etter løkken skriver du ut `round(smittet)`.
         """
+
+        parsons_solution = True
 
         def solution(self, elever: int, dager: int):
             smittet = 1

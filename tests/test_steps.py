@@ -39,6 +39,7 @@ def test_steps():
         response = check_entry(entry, callback, runner)
         response["output_parts"] = output_parts
         normalise_response(response, is_message, substep)
+        response = normalise_all(response)
 
         transcript_item = dict(
             program=program.splitlines(),
@@ -76,8 +77,18 @@ def test_steps():
 
 
 def normalise_output(s):
-    s = re.sub(r" at 0x\w+>", " at 0xABC>", s)
+    s = re.sub(r" at 0x\w+(>|&gt;)", r" at 0xABC\1", s)
     return s
+
+
+def normalise_all(value):
+    if isinstance(value, str):
+        return normalise_output(value)
+    if isinstance(value, list):
+        return [normalise_all(v) for v in value]
+    if isinstance(value, dict):
+        return {k: normalise_all(v) for k, v in value.items()}
+    return value
 
 
 def normalise_response(response, is_message, substep):

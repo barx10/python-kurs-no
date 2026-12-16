@@ -175,7 +175,7 @@ Gemini kan starte på manus 14 med en gang, siden malen har et eget eksempel. Ma
 2. Claude leser manus og skriver tilbakemelding hvis noe må endres før koding.
 3. Claude gjør manus om til en kapittelfil i `core/chapters/`.
 4. Claude kjører `./scripts/generate.sh`. Stegtestene oppdaterer `tests/golden_files/no/test_transcript.json`.
-5. Claude tester kapitlet i nettleseren: hint, Parsons, forutsigelse av utskrift.
+5. Claude tester kapitlet i nettleseren med `scripts/nettlesertest/`: alle steg, hint, Parsons og forutsigelse av utskrift. Nye øvinger med minst fire linjer i fasiten (fem for funksjoner) får `parsons_solution = True`.
 6. Gemini går gjennom det ferdige kapitlet og skriver lærerveiledningen.
 
 ## Endringer på nettsidene

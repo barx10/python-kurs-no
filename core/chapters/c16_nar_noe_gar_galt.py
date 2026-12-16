@@ -239,12 +239,14 @@ og inndataene `fire` skal gi:
 
         hints = """
 Les inn svaret med `tekst = input()`.
-Selve gjøringen om til tall, `int(tekst)`, er det som kan gå galt.
+Det er `int(tekst)` som kan gå galt.
 Legg den inn i en `try`-blokk.
 Utskriften av det dobbelte kan stå i samme `try`-blokk, rett under.
 Etter `try`-blokken skriver du `except ValueError:`.
 Under `except` skriver du ut `Det var ikke et helt tall.`.
         """
+
+        parsons_solution = True
 
         def solution(self):
             tekst = input()
@@ -296,6 +298,8 @@ Hvis det går bra, legger du tallet til summen i samme `try`-blokk.
 Under `except ValueError:` vil du bare gå videre til neste bit. Det kan du gjøre med `continue`, som du lærte i kapittel 13.
 Returner summen etter løkken, uten innrykk under `for`.
         """
+
+        parsons_solution = True
 
         def solution(self):
             def summer_tall(linje: str):
@@ -373,6 +377,8 @@ Den ene er `except ValueError:` og skriver ut `Det var ikke et tall.`.
 Den andre er `except ZeroDivisionError:` og skriver ut `Kan ikke dele på null.`.
         """
 
+        parsons_solution = True
+
         def solution(self):
             tekst1 = input()
             tekst2 = input()
@@ -449,7 +455,7 @@ __program_indented__
 
     class terningvalg(Oving):
         """
-Legg merke til hvor `break` står: rett etter `int(tekst)`, inne i `try`-blokken. Python kommer bare dit når gjøringen om til tall gikk bra. Gikk den galt, hopper Python til `except`, og løkken går en runde til.
+Legg merke til hvor `break` står: rett etter `int(tekst)`, inne i `try`-blokken. Python kommer bare dit når `int(tekst)` gikk bra. Gikk den galt, hopper Python til `except`, og løkken går en runde til.
 
 Skriv et program som ber brukeren velge et tall på en terning. Programmet skal spørre igjen helt til brukeren skriver et helt tall fra 1 til 6.
 
@@ -476,6 +482,8 @@ Hvis tallet er gyldig, avslutter du løkken med `break`.
 Ellers skriver du ut `Tallet må være fra 1 til 6.`.
 Etter løkken skriver du ut hvilket tall brukeren valgte.
         """
+
+        parsons_solution = True
 
         def solution(self):
             while True:
@@ -561,6 +569,8 @@ Under `except ValueError:` skriver du ut `Ugyldig:` og linjen med en f-streng.
 Etter løkken sjekker du om listen er tom med `len(...)`.
 Hvis den ikke er tom, regner du ut `sum(...) / len(...)` og runder av med `round(..., 2)`.
         """
+
+        parsons_solution = True
 
         def solution(self):
             tall = []

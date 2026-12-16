@@ -8406,7 +8406,7 @@
             "passed": true,
             "result": [
                 {
-                    "text": "5\n",
+                    "text": "2\n",
                     "type": "stdout"
                 }
             ]
@@ -8975,7 +8975,7 @@
             "    return round(antall_elever / gruppestorrelse)"
         ],
         "response": {
-            "message": "<p><code>round</code> runder opp n\u00e5r desimalen er 0,5 eller h\u00f8yere. Med 23 elever og grupper p\u00e5 4 har vi bare nok til 5 hele grupper, ikke 6. Bruk <code>math.floor</code>.</p>",
+            "message": "<p><code>round</code> runder til n\u00e6rmeste heltall, s\u00e5 <code>5.75</code> blir <code>6</code>. Med 23 elever og grupper p\u00e5 4 har vi bare nok til 5 hele grupper, ikke 6. Bruk <code>math.floor</code>.</p>",
             "passed": false,
             "result": []
         },
@@ -13352,7 +13352,7 @@
             "passed": true,
             "result": [
                 {
-                    "text": "0.8674460865911353\n0.0303595700569137\n",
+                    "text": "0.7896769623327976\n0.8770916221941035\n",
                     "type": "stdout"
                 }
             ]
@@ -13883,7 +13883,7 @@
                                     "variables": [
                                         {
                                             "name": "<span class=\"n\">elev</span>\n",
-                                            "value": "&lt;__main__.Elev object at 0x7f26c8300410&gt;"
+                                            "value": "&lt;__main__.Elev object at 0xABC&gt;"
                                         }
                                     ]
                                 }
