@@ -80,7 +80,7 @@ export const TableOfContents = () => {
             {newLevel && <h2 className="toc-level" id={"niva-" + chapter.level.toLowerCase()}>{chapter.level}</h2>}
             <article className="toc-chapter">
               <header className="toc-chapter-head">
-                <span className="toc-chapter-number">{chapterIndex + 1}</span>
+                <span className="toc-chapter-number">{chapter.number || chapterIndex + 1}</span>
                 <div>
                   <h2>{chapter.title}</h2>
                   <p>{chapterDone} av {chapter.pages.length} sider fullført</p>
