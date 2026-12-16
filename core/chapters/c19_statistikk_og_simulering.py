@@ -8,6 +8,9 @@ from typing import List
 
 from core.text import MessageStep, ExerciseStep, Oving, VerbatimStep, Page
 
+TITTEL = "Statistikk og simulering"
+NIVAA = "Viderekommende"
+
 
 def tilfeldige_tall(minst=1, mest=9):
     return [randint(1, 10) for _ in range(randint(minst, mest))]

@@ -433,7 +433,7 @@ Lag en teller `antall = 0` før løkken starter.
 Du kan enten sette `terning = 0` og bruke `while terning != 6:`, eller bruke `while True:` og `break` når du får `6`.
 Inni løkken henter du et nytt terningkast med `random.randint(1, 6)`.
 Husk å øke `antall` med `1` for hvert kast inni løkken.
-Når løkken er ferdig (fordi `terning` ble `6`), returnerer du `antall`.
+Når du har fått en sekser og løkken er ferdig, returnerer du `antall` etter løkken. Med `while True:` må du øke `antall` før `break`, ellers blir sekseren ikke talt med.
         """
 
         parsons_solution = True
