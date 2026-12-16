@@ -133,6 +133,8 @@ Bruk `if`, `elif` og `else` for å sjekke hvilken regneart brukeren skrev, for e
 Under hver betingelse skriver du ut svaret, for eksempel `print(tall1 + tall2)`.
         """
 
+        parsons_solution = True
+
         def solution(self):
             tall1 = float(input())
             regneart = input()
@@ -252,6 +254,8 @@ Lagre det ryddede svaret i en variabel, for eksempel `svar = input().strip().low
 Sjekk med `if svar == "ja":`.
 Bruk `else` for alle andre svar.
         """
+
+        parsons_solution = True
 
         def solution(self):
             svar = input().strip().lower()
@@ -480,6 +484,8 @@ Gå gjennom ordene med en `for`-løkke.
 Returner telleren.
         """
 
+        parsons_solution = True
+
         def solution(self):
             def tell_ord(tekst: str, ordet: str):
                 antall = 0
@@ -607,6 +613,8 @@ Gjennomsnittet er `sum(tall) / len(tall)`.
 Skriv ut svaret med `round(..., 2)`.
         """
 
+        parsons_solution = True
+
         def solution(self):
             linje = input()
             tall = []
@@ -652,6 +660,8 @@ Det største tallet finner du med `max(tall)`.
 Det minste tallet finner du med `min(tall)`.
 Skriv ut svarene med f-strenger, for eksempel `print(f"Største: {max(tall)}")`.
         """
+
+        parsons_solution = True
 
         def solution(self):
             linje = input()

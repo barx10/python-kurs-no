@@ -75,6 +75,8 @@ Linjen med `print('Avgang!')` skal derfor ikke ha innrykk.
 
         disallowed = Disallowed(ast.For, label="`for`")
 
+        parsons_solution = True
+
         def solution(self, start: int):
             while start > 0:
                 print(start)
@@ -116,6 +118,8 @@ Inne i løkken dobler du tallet med `tall = tall * 2`.
 I samme runde øker du telleren med 1.
 Etter løkken skriver du ut telleren.
         """
+
+        parsons_solution = True
 
         def solution(self, grense: int):
             tall = 1
@@ -203,6 +207,8 @@ Til slutt inne i løkken leser du inn neste tall på samme måte som før løkke
 Etter løkken skriver du ut summen.
         """
 
+        parsons_solution = True
+
         def solution(self):
             summen = 0
             tall = int(input())
@@ -287,6 +293,8 @@ Hvis det er riktig, skriver du ut meldingen med en f-streng og avslutter løkken
 Hvis ikke, bruker du `if` og `else` for å skrive ut `For lavt` eller `For høyt`.
 Pass på at `break` står inne i den samme `if`-blokken som skriver ut `Riktig!`.
         """
+
+        parsons_solution = True
 
         def solution(self, hemmelig: int):
             forsok = 0
@@ -505,6 +513,8 @@ I hver runde ganger du prisen med antallet.
 Legg produktet til totalen.
 Skriv ut totalen etter løkken.
         """
+
+        parsons_solution = True
 
         def solution(self, priser: List[int], antall: List[int]):
             total = 0

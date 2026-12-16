@@ -305,6 +305,8 @@ Inni løkken legger du til `k ** 2` i `summen`.
 Returner `summen` etter løkken.
         """
 
+        parsons_solution = True
+
         def solution(self):
             def sum_kvadrater(n: int):
                 summen = 0
@@ -366,11 +368,13 @@ For eksempel skal `aritmetisk_folge(2, 3, 5)` returnere `[2, 5, 8, 11, 14]`.
 
         hints = """
 Lag en tom liste `folge = []` og en variabel `ledd` som starter på `a1`.
-Bruk en `for`-løkke som går `n` ganger, for eksempel `for _ in range(n):`.
+Bruk en `for`-løkke som går `n` ganger, for eksempel `for _ in range(n):`. Navnet `_` er vanlig for en variabel du ikke trenger å bruke.
 Inni løkken legger du `ledd` til i listen med `.append(...)`.
 Etterpå øker du `ledd` med `d`.
 Returner listen etter løkken.
         """
+
+        parsons_solution = True
 
         def solution(self):
             def aritmetisk_folge(a1: int, d: int, n: int):
@@ -430,6 +434,8 @@ Inni løkken legger du til `1 / 2 ** k`.
 Python regner ut `2 ** k` før delingen, så du trenger ingen ekstra parentes.
 Rund av med `round(summen, 6)` når du returnerer.
         """
+
+        parsons_solution = True
 
         def solution(self):
             def delsum(n: int):
@@ -495,6 +501,8 @@ Inni løkken øker du først `n` med 1.
 Deretter legger du `1 / n` til summen.
 Etter løkken skriver du ut `n`.
         """
+
+        parsons_solution = True
 
         def solution(self, grense: int):
             summen = 0
@@ -593,6 +601,8 @@ Bruk `for x in range(start, slutt):`. Da blir `x + 1` aldri større enn `slutt`.
 Inni løkken sjekker du om `f(x) * f(x + 1) < 0`.
 Hvis det er sant, skriver du ut `x` og `x + 1` med `print(x, x + 1)`.
         """
+
+        parsons_solution = True
 
         def solution(self, start: int, slutt: int):
             def f(x):
@@ -714,6 +724,8 @@ Hvis `f(a) * f(m) < 0`, setter du `b = m`. Ellers setter du `a = m`.
 Etter løkken skriver du ut `round((a + b) / 2, 4)`.
         """
 
+        parsons_solution = True
+
         def solution(self, a: float, b: float):
             def f(x):
                 return x ** 2 - 2
@@ -802,6 +814,8 @@ Da er `f(x) = x ** 3 + x - 5`.
 Resten av programmet er det samme som i forrige oppgave.
 Du kan kopiere løkken og bare bytte ut funksjonen.
         """
+
+        parsons_solution = True
 
         def solution(self, a: float, b: float):
             def f(x):
@@ -930,6 +944,8 @@ Etter løkken returnerer du `round(x, 6)`.
             message="Målet er å regne ut kvadratroten med Newtons metode. Ikke bruk `sqrt` eller `** 0.5`.",
         )
 
+        parsons_solution = True
+
         def solution(self):
             def kvadratrot(a: int):
                 x = a
@@ -993,6 +1009,8 @@ Bruk `while abs(f(x)) > 0.000001:`.
 Inni løkken skriver du `x = x - f(x) / fder(x)`.
 Etter løkken skriver du ut `round(x, 4)`.
         """
+
+        parsons_solution = True
 
         def solution(self, x0: int):
             def f(x):
@@ -1207,6 +1225,8 @@ Regn ut `(f(a + h) - f(a - h)) / (2 * h)`.
 Husk parentes rundt `2 * h`. Ellers deler du på 2 og ganger med `h`.
 Skriv ut svaret med `round(..., 4)`.
         """
+
+        parsons_solution = True
 
         def solution(self, a: int):
             import math

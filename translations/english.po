@@ -38857,13 +38857,13 @@ msgstr "Inni hakeparentesene skriver du hva som skal inn i den nye listen, og de
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.doble_tall
 msgid "pages.Listeforstaaelse.steps.doble_tall.hints.3.text"
-msgstr "For å doble hvert tall skriver du `x * 2` først."
+msgstr "Det som skal inn i den nye listen, er det dobbelte av `x`."
 
 #. https://futurecoder.io/course/#Listeforstaaelse
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.doble_tall
 msgid "pages.Listeforstaaelse.steps.doble_tall.hints.4.text"
-msgstr "Returner `[x * 2 for x in tall]`."
+msgstr "Husk `return` foran listeforståelsen."
 
 #. https://futurecoder.io/course/#Listeforstaaelse
 #. 
@@ -38910,7 +38910,7 @@ msgstr "Skriv `[x for x in tall if ...]` og sett inn betingelsen for partall."
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.filtrer_partall
 msgid "pages.Listeforstaaelse.steps.filtrer_partall.hints.4.text"
-msgstr "Returner `[x for x in tall if x % 2 == 0]`."
+msgstr "Husk `return` foran listeforståelsen."
 
 #. https://futurecoder.io/course/#Listeforstaaelse
 #. 
@@ -38935,7 +38935,9 @@ msgid "pages.Listeforstaaelse.steps.filtrer_partall.text"
 msgstr ""
 "Skriv en funksjon `bare_partall(tall)` som tar imot en liste med heltall og returnerer en ny liste med bare partallene, i samme rekkefølge.\n"
 "\n"
-"For eksempel skal `bare_partall([1, 4, 7, 8, 10, 3])` returnere `[4, 8, 10]`."
+"For eksempel skal `bare_partall([1, 4, 7, 8, 10, 3])` returnere `[4, 8, 10]`.\n"
+"\n"
+"Operatoren `%` gir resten ved heltallsdivisjon. For eksempel er `7 % 2` lik `1`, og `8 % 2` lik `0`."
 
 #. https://futurecoder.io/course/#Listeforstaaelse
 msgid "pages.Listeforstaaelse.steps.final_text.text"
@@ -39038,7 +39040,7 @@ msgstr "For å gjøre et ord om til store bokstaver skriver du `ordet.upper()`."
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.Listeforstaaelse.steps.store_ord
 msgid "pages.Listeforstaaelse.steps.store_ord.hints.4.text"
-msgstr "Returner `[ordet.upper() for ordet in ordliste if len(ordet) >= min_lengde]`."
+msgstr "Rekkefølgen inni hakeparentesene er: det som skal inn i listen, så `for`, så `if`."
 
 #. https://futurecoder.io/course/#Listeforstaaelse
 #. 
@@ -40170,7 +40172,7 @@ msgstr "Returner resultatet med `return`."
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MatematikkMedMath.steps.hele_grupper
 msgid "pages.MatematikkMedMath.steps.hele_grupper.messages.brukte_round.text"
 msgstr ""
-"`round` runder opp når desimalen er 0,5 eller høyere. Med 23 elever og grupper på 4 har vi bare nok til 5 hele "
+"`round` runder til nærmeste heltall, så `5.75` blir `6`. Med 23 elever og grupper på 4 har vi bare nok til 5 hele "
 "grupper, ikke 6. Bruk `math.floor`."
 
 #. https://futurecoder.io/course/#MatematikkMedMath
@@ -40395,7 +40397,7 @@ msgstr "Bruk `sorted(...)` rundt resultatet for å få en sortert liste."
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.felles_elever
 msgid "pages.MengderOgDuplikater.steps.felles_elever.hints.4.text"
-msgstr "Returner `sorted(set(liste1) & set(liste2))`."
+msgstr "Husk `return` foran hele uttrykket."
 
 #. https://futurecoder.io/course/#MengderOgDuplikater
 #. 
@@ -40430,7 +40432,7 @@ msgid "pages.MengderOgDuplikater.steps.forste_mengde.text"
 msgstr ""
 "En *mengde* (`set`) er en samling der hver verdi bare kan finnes én gang. Duplikater blir automatisk fjernet, og elementene har ingen fast rekkefølge.\n"
 "\n"
-"En mengde skrives med krøllparenteser `{...}` uten kolon mellom nøkkel og verdi. Siden rekkefølgen i en mengde ikke er garantert, bruker vi `len(...)` og `sorted(...)` når vi vil se innholdet. Hva skriver programmet ut?\n"
+"En mengde skrives med krøllparenteser `{...}`, som en ordbok, men med bare verdier og ingen kolon. Siden rekkefølgen i en mengde ikke er garantert, bruker vi `len(...)` og `sorted(...)` når vi vil se innholdet. Hva skriver programmet ut?\n"
 "\n"
 "__program_indented__"
 
@@ -40539,7 +40541,7 @@ msgstr "Sorter de unike ordene til en liste med `sorted(...)`."
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.MengderOgDuplikater.steps.unike_ord
 msgid "pages.MengderOgDuplikater.steps.unike_ord.hints.5.text"
-msgstr "Returner `sorted(set(tekst.lower().split()))`."
+msgstr "Du kan gjøre alt på én linje ved å sette funksjonene inni hverandre. Den innerste kjøres først."
 
 #. https://futurecoder.io/course/#MengderOgDuplikater
 #. 
@@ -42728,7 +42730,7 @@ msgstr ""
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.QuizProsjekt.steps.mattequiz
 msgid "pages.QuizProsjekt.steps.mattequiz.hints.0.text"
-msgstr "Bygg videre på quizen fra forrige oppgave."
+msgstr "Bygg videre på quizen fra forrige oppgave, og gå gjennom oppgavene med `for o in oppgaver:`."
 
 #. https://futurecoder.io/course/#QuizProsjekt
 #. 
@@ -43834,7 +43836,7 @@ msgstr "For å få lengste ord først legger du også til `reverse=True`."
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SorteringMedKey.steps.sortere_ord_etter_lengde
 msgid "pages.SorteringMedKey.steps.sortere_ord_etter_lengde.hints.4.text"
-msgstr "Returner `sorted(ordliste, key=len, reverse=True)`."
+msgstr "Argumentene til `sorted` skilles med komma, og listen skal stå først."
 
 #. https://futurecoder.io/course/#SorteringMedKey
 #. 
@@ -44022,7 +44024,7 @@ msgstr ""
 #. https://futurecoder.io/course/#SporIgjen
 msgid "pages.SporIgjen.steps.terningvalg.text"
 msgstr ""
-"Legg merke til hvor `break` står: rett etter `int(tekst)`, inne i `try`-blokken. Python kommer bare dit når gjøringen om til tall gikk bra. Gikk den galt, hopper Python til `except`, og løkken går en runde til.\n"
+"Legg merke til hvor `break` står: rett etter `int(tekst)`, inne i `try`-blokken. Python kommer bare dit når `int(tekst)` gikk bra. Gikk den galt, hopper Python til `except`, og løkken går en runde til.\n"
 "\n"
 "Skriv et program som ber brukeren velge et tall på en terning. Programmet skal spørre igjen helt til brukeren skriver et helt tall fra 1 til 6.\n"
 "\n"
@@ -44247,7 +44249,9 @@ msgstr "Lag en tom liste `folge = []` og en variabel `ledd` som starter på `a1`
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.SummerOgFolger.steps.aritmetisk_folge
 msgid "pages.SummerOgFolger.steps.aritmetisk_folge.hints.1.text"
-msgstr "Bruk en `for`-løkke som går `n` ganger, for eksempel `for _ in range(n):`."
+msgstr ""
+"Bruk en `for`-løkke som går `n` ganger, for eksempel `for _ in range(n):`. Navnet `_` er vanlig for en variabel du "
+"ikke trenger å bruke."
 
 #. https://futurecoder.io/course/#SummerOgFolger
 #. 
@@ -46158,7 +46162,7 @@ msgstr "Les inn svaret med `tekst = input()`."
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TryOgExcept.steps.dobbelt_tall
 msgid "pages.TryOgExcept.steps.dobbelt_tall.hints.1.text"
-msgstr "Selve gjøringen om til tall, `int(tekst)`, er det som kan gå galt."
+msgstr "Det er `int(tekst)` som kan gå galt."
 
 #. https://futurecoder.io/course/#TryOgExcept
 #. 
@@ -46467,13 +46471,13 @@ msgstr "Du kan finne det største tallet med `max(tall)`."
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.finn_min_og_maks
 msgid "pages.TuplerOgUtpakking.steps.finn_min_og_maks.hints.3.text"
-msgstr "Lag en tuppel av de to verdiene med parenteser og komma: `(min(tall), max(tall))`."
+msgstr "Lag en tuppel av de to verdiene med parenteser og komma, slik som `(\"Nora\", 15)`."
 
 #. https://futurecoder.io/course/#TuplerOgUtpakking
 #. 
 #. https://poeditor.com/projects/view_terms?id=490053&search=pages.TuplerOgUtpakking.steps.finn_min_og_maks
 msgid "pages.TuplerOgUtpakking.steps.finn_min_og_maks.hints.4.text"
-msgstr "Returner tuppelen med `return (min(tall), max(tall))`."
+msgstr "Pass på rekkefølgen: det minste tallet skal stå først i tuppelen."
 
 #. https://futurecoder.io/course/#TuplerOgUtpakking
 #. 
@@ -47947,7 +47951,7 @@ msgstr ""
 #. https://futurecoder.io/course/#Vekstmodeller
 msgid "pages.Vekstmodeller.steps.smittemodell.text"
 msgstr ""
-"Mange tommelfingerregler sier at doblingstiden er omtrent `72 / rente` år. Sjekk med `rente = 5`!\n"
+"En tommelfingerregel sier at doblingstiden er omtrent `72 / rente` år. Sjekk med `rente = 5`!\n"
 "\n"
 "Penger kan vokse i det uendelige, men en sykdom på en skole kan ikke smitte flere elever enn det finnes. Da passer en *logistisk modell* bedre:\n"
 "\n"

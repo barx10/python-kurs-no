@@ -307,6 +307,8 @@ Legg hvert terningkast til i listen med metoden `.append(...)`.
 Returner listen med `return` etter at løkken er ferdig (pass på innrykket).
         """
 
+        parsons_solution = True
+
         def solution(self):
             def kast_terninger(antall: int):
                 kast = []
@@ -372,6 +374,8 @@ Hvis kastet er `6`, øker du telleren med `1`.
 Etter løkken returnerer du telleren med `return`.
         """
 
+        parsons_solution = True
+
         def solution(self):
             def tell_seksere(antall_kast: int):
                 seksere = 0
@@ -431,6 +435,8 @@ Inni løkken henter du et nytt terningkast med `random.randint(1, 6)`.
 Husk å øke `antall` med `1` for hvert kast inni løkken.
 Når løkken er ferdig (fordi `terning` ble `6`), returnerer du `antall`.
         """
+
+        parsons_solution = True
 
         def solution(self):
             def kast_til_sekser():
@@ -510,6 +516,8 @@ Sett variabelen inn i en f-streng som starter med `"Neste ut er "` og slutter me
 Sjekk at stor forbokstav, mellomrom og utropstegn stemmer nøyaktig med `"Neste ut er <navn>!"`.
 Bruk `return` for å returnere strengen fra funksjonen.
         """
+
+        parsons_solution = True
 
         def solution(self):
             def trekk_elev(elever: List[str]):
@@ -605,6 +613,8 @@ Husk at nummereringen i utskriften skal starte på `1`.
 Skriv ut nummeret, et punktum, et mellomrom og elevnavnet med en f-streng.
         """
 
+        parsons_solution = True
+
         def solution(self):
             def skriv_rekkefolge(elever: List[str]):
                 kopi = list(elever)
@@ -679,6 +689,8 @@ Bruk en `for`-løkke med `range(antall)` for å hente ut de første `antall` ele
 Inni løkken legger du til `kopi[i]` i `gruppe` med `.append(...)`.
 Returner `gruppe` etter løkken.
         """
+
+        parsons_solution = True
 
         def solution(self):
             def trekk_gruppe(elever: List[str], antall: int):
@@ -916,7 +928,7 @@ Returner resultatet med `return`.
 
         class brukte_round(MessageStep, ExerciseStep):
             """
-`round` runder opp når desimalen er 0,5 eller høyere. Med 23 elever og grupper på 4 har vi bare nok til 5 hele grupper, ikke 6. Bruk `math.floor`.
+`round` runder til nærmeste heltall, så `5.75` blir `6`. Med 23 elever og grupper på 4 har vi bare nok til 5 hele grupper, ikke 6. Bruk `math.floor`.
             """
 
             def solution(self):
@@ -1189,6 +1201,8 @@ Sammenlign avstanden til den nåværende gjetningen med avstanden til `beste`.
 Hvis `abs(gjetning - maal)` er mindre enn `abs(beste - maal)`, oppdaterer du `beste` til den nye gjetningen.
 Etter løkken returnerer du `beste`.
         """
+
+        parsons_solution = True
 
         def solution(self):
             def naermest_maal(gjetninger: List[int], maal: int):

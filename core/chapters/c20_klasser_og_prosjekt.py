@@ -152,6 +152,8 @@ Etter klassen lager du objektet med `bok = Bok(tittel, forfatter, sider)`.
 Skriv ut med en f-streng som bruker `bok.tittel`, `bok.forfatter` og `bok.sider`.
         """
 
+        parsons_solution = True
+
         def solution(self, tittel: str, forfatter: str, sider: int):
             class Bok:
                 def __init__(self, tittel, forfatter, sider):
@@ -280,6 +282,8 @@ Hvis det er sant, skriver du ut `Ikke nok penger.`. Ellers trekker du fra beløp
 Etter klassen lager du kontoen med `konto = Konto()`.
 Kall `konto.sett_inn(innskudd)` og `konto.ta_ut(uttak)`, og skriv ut `konto.saldo`.
         """
+
+        parsons_solution = True
 
         def solution(self, innskudd: int, uttak: int):
             class Konto:
@@ -465,6 +469,8 @@ Hvis en elev har flere poeng enn `beste`, setter du `beste` til den eleven.
 Skriv til slutt ut `Best: ... med ... poeng.` med attributtene til `beste`.
         """
 
+        parsons_solution = True
+
         def solution(self, navn: List[str], poeng: List[int]):
             class Elev:
                 def __init__(self, navn, poeng):
@@ -575,6 +581,8 @@ Gå gjennom `rangert` med `for i, elev in enumerate(rangert):`.
 Plassen er `i + 1`, fordi `enumerate` begynner å telle på `0`.
 Skriv ut `f"{i + 1}. {elev.navn} {elev.poeng}"`.
         """
+
+        parsons_solution = True
 
         def solution(self, navn: List[str], poeng: List[int]):
             class Elev:
@@ -756,6 +764,8 @@ Ellers skriver du ut `f"Feil. Svaret er {s['svar']}."`.
 Etter løkken skriver du ut `f"Du fikk {poeng} av {len(sporsmal)} poeng."`.
         """
 
+        parsons_solution = True
+
         def solution(self, sporsmal: List[dict]):
             poeng = 0
             for s in sporsmal:
@@ -869,13 +879,15 @@ Programmet skal starte med `oppgaver`.
         """
 
         hints = """
-Bygg videre på quizen fra forrige oppgave.
+Bygg videre på quizen fra forrige oppgave, og gå gjennom oppgavene med `for o in oppgaver:`.
 Etter at du har skrevet ut oppgaveteksten, trenger du en `while True:`-løkke.
 Inni løkken prøver du `svar = int(input())` i en `try`-blokk, og avslutter med `break` når det gikk bra.
 Under `except ValueError:` skriver du ut `Skriv et helt tall.`.
 Etter `while`-løkken sammenligner du `svar` med `o["svar"]`. Begge er nå tall.
 Husk poengtelleren og den siste utskriften etter `for`-løkken.
         """
+
+        parsons_solution = True
 
         def solution(self, oppgaver: List[dict]):
             poeng = 0

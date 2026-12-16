@@ -147,3 +147,4 @@ translations/codes.json
 .DS_Store
 translations/chunks/
 translations/friendly_traceback/*.mo
+nettlesertest-resultat/

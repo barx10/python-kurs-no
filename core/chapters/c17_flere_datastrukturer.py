@@ -166,8 +166,8 @@ For eksempel skal `min_og_maks([4, 1, 9, 2])` returnere `(1, 9)`.
 Start funksjonen med `def min_og_maks(tall):`.
 Du kan finne det minste tallet med `min(tall)`.
 Du kan finne det største tallet med `max(tall)`.
-Lag en tuppel av de to verdiene med parenteser og komma: `(min(tall), max(tall))`.
-Returner tuppelen med `return (min(tall), max(tall))`.
+Lag en tuppel av de to verdiene med parenteser og komma, slik som `("Nora", 15)`.
+Pass på rekkefølgen: det minste tallet skal stå først i tuppelen.
         """
 
         def solution(self):
@@ -224,7 +224,7 @@ class MengderOgDuplikater(Page):
         """
 En *mengde* (`set`) er en samling der hver verdi bare kan finnes én gang. Duplikater blir automatisk fjernet, og elementene har ingen fast rekkefølge.
 
-En mengde skrives med krøllparenteser `{...}` uten kolon mellom nøkkel og verdi. Siden rekkefølgen i en mengde ikke er garantert, bruker vi `len(...)` og `sorted(...)` når vi vil se innholdet. Hva skriver programmet ut?
+En mengde skrives med krøllparenteser `{...}`, som en ordbok, men med bare verdier og ingen kolon. Siden rekkefølgen i en mengde ikke er garantert, bruker vi `len(...)` og `sorted(...)` når vi vil se innholdet. Hva skriver programmet ut?
 
 __program_indented__
         """
@@ -304,7 +304,7 @@ Gjør hele teksten om til små bokstaver med `tekst.lower()`.
 Del teksten opp i en liste med ord ved å skrive `tekst.lower().split()`.
 Fjern duplikater ved å pakke listen inn i `set(...)`.
 Sorter de unike ordene til en liste med `sorted(...)`.
-Returner `sorted(set(tekst.lower().split()))`.
+Du kan gjøre alt på én linje ved å sette funksjonene inni hverandre. Den innerste kjøres først.
         """
 
         def solution(self):
@@ -386,7 +386,7 @@ Start funksjonen med `def felles_elever(liste1, liste2):`.
 Gjør begge listene om til mengder med `set(liste1)` og `set(liste2)`.
 Finn navnene som er i begge mengdene med `&`: `set(liste1) & set(liste2)`.
 Bruk `sorted(...)` rundt resultatet for å få en sortert liste.
-Returner `sorted(set(liste1) & set(liste2))`.
+Husk `return` foran hele uttrykket.
         """
 
         def solution(self):
@@ -491,7 +491,7 @@ Start funksjonen med `def sorter_etter_lengde(ordliste):`.
 Bruk `sorted(...)` for å lage en ny sortert liste uten å endre `ordliste`.
 For å sortere etter lengde på ordene legger du til `key=len`.
 For å få lengste ord først legger du også til `reverse=True`.
-Returner `sorted(ordliste, key=len, reverse=True)`.
+Argumentene til `sorted` skilles med komma, og listen skal stå først.
         """
 
         def solution(self):
@@ -570,6 +570,8 @@ Lag en tom liste `navn_liste = []`.
 Bruk en `for`-løkke til å gå gjennom `rangert` og legg til `elev[0]` i `navn_liste` med `.append(...)`.
 Returner `navn_liste`.
         """
+
+        parsons_solution = True
 
         def solution(self):
             def toppliste(elever: List[Tuple[str, int]]):
@@ -713,8 +715,8 @@ For eksempel skal `doble_alle([3, -1, 5])` returnere `[6, -2, 10]`.
 Start funksjonen med `def doble_alle(tall):`.
 En listeforståelse starter og slutter med hakeparenteser `[...]`.
 Inni hakeparentesene skriver du hva som skal inn i den nye listen, og deretter `for x in tall`.
-For å doble hvert tall skriver du `x * 2` først.
-Returner `[x * 2 for x in tall]`.
+Det som skal inn i den nye listen, er det dobbelte av `x`.
+Husk `return` foran listeforståelsen.
         """
 
         def solution(self):
@@ -772,6 +774,8 @@ __program_indented__
 Skriv en funksjon `bare_partall(tall)` som tar imot en liste med heltall og returnerer en ny liste med bare partallene, i samme rekkefølge.
 
 For eksempel skal `bare_partall([1, 4, 7, 8, 10, 3])` returnere `[4, 8, 10]`.
+
+Operatoren `%` gir resten ved heltallsdivisjon. For eksempel er `7 % 2` lik `1`, og `8 % 2` lik `0`.
         """
 
         ikke_endre_argumenter = True
@@ -782,7 +786,7 @@ Start funksjonen med `def bare_partall(tall):`.
 Et heltall `x` er et partall hvis resten ved deling på `2` er `0`, altså `x % 2 == 0`.
 Bruk en listeforståelse med `if` på slutten.
 Skriv `[x for x in tall if ...]` og sett inn betingelsen for partall.
-Returner `[x for x in tall if x % 2 == 0]`.
+Husk `return` foran listeforståelsen.
         """
 
         def solution(self):
@@ -841,7 +845,7 @@ Start funksjonen med `def lange_ord_i_store(ordliste, min_lengde):`.
 Bruk en listeforståelse med både `.upper()` foran `for` og `if` etter `for`.
 Betingelsen for at et ord har minst `min_lengde` tegn er `len(ordet) >= min_lengde`.
 For å gjøre et ord om til store bokstaver skriver du `ordet.upper()`.
-Returner `[ordet.upper() for ordet in ordliste if len(ordet) >= min_lengde]`.
+Rekkefølgen inni hakeparentesene er: det som skal inn i listen, så `for`, så `if`.
         """
 
         def solution(self):
