@@ -70,7 +70,9 @@ Kort tekst som vises når siste steg er løst.
 * **Kilde:** `skall` for én linje som kjøres i skallet, `editor` for program over flere linjer.
 * **Kode i Øving:** fasiten. Gi den som et helt program, eller som en funksjon hvis eleven skal skrive en funksjon. Skriv da `Funksjon: navn` på egen linje over koden.
 * **Tester:** for programmer er inndata det brukeren skriver i `input()`, én linje per kall, skilt med `/`. For funksjoner er inndata argumentene, og utskriften er returverdien.
-* **Tester med `random`:** skriv `Frø: 42` over tabellen, eller erstatt tabellen med en liste over egenskaper sjekken skal teste.
+* **Tester med `random`:** skriv `Frø: 42` over tabellen og oppgi bare inndata. Sjekken setter samme frø før fasiten og elevens kode kjøres og sammenligner svarene, så forventet utskrift regnes ut automatisk. Oppgaveteksten må si hvilken funksjon eleven skal bruke, for eksempel `random.randint(1, 6)`, ellers trekker eleven andre tall enn fasiten.
+* **Import i programoppgaver:** når eleven får gitte variabler, må koden starte med dem. `import` står da rett under variablene.
+* **Uendelige løkker:** lag ikke typiske feil som gir en løkke som aldri stopper. De kan ikke testes.
 * **Typiske feil:** konkrete gale programmer som mange elever vil skrive, med en kort melding som peker i riktig retning.
 
 ## Eksempel
@@ -117,10 +119,9 @@ For eksempel skal `a = 3` og `b = 4` gi:
 
 Kode:
 ```python
-import math
-
 a = 3
 b = 4
+import math
 print(round(math.sqrt(a ** 2 + b ** 2), 2))
 ```
 
@@ -144,7 +145,10 @@ Hint:
 Typiske feil:
 - Feil kode:
   ```python
-  print(math.sqrt(a + b) ** 2)
+  a = 3
+  b = 4
+  import math
+  print(round(math.sqrt(a + b) ** 2, 2))
   ```
   Melding: Pass på rekkefølgen. Hvert katet skal opphøyes i andre før du legger dem sammen.
 

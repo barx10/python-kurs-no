@@ -186,7 +186,7 @@ Gemini kan starte på manus 14 med en gang, siden malen har et eget eksempel. Ma
 
 ## Rekkefølge og milepæler
 
-Status: milepæl 1 og 2 er ferdige.
+Status: milepæl 1, 2 og 3 er ferdige. Kapittel 14 er kodet fra Geminis manus.
 
 | Milepæl | Innhold | Hvorfor i denne rekkefølgen |
 | --- | --- | --- |

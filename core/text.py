@@ -10,6 +10,7 @@ from functools import cached_property, cache
 from importlib import import_module
 from io import StringIO
 from pathlib import Path
+import random as _random
 from random import shuffle
 from textwrap import indent
 from tokenize import Untokenizer, generate_tokens
@@ -90,6 +91,10 @@ def clean_program(program, cls):
 
     if cls.is_function_exercise:
         cls.show_solution_program = ast.get_source_segment(source, func_node)
+        if importer := getattr(cls, "importer", ""):
+            # Importlinjen skal vises øverst i løsningen og i Parsons-oppgaven.
+            cls.show_solution_program = importer + "\n\n" + cls.show_solution_program
+            program = importer + "\n\n" + program
     else:
         lines = lines[func_node.body[0].lineno - 1 :]
         cls.show_solution_program = program = clean_spaces(lines)
@@ -199,6 +204,8 @@ def clean_step_class(cls):
         inner_cls.generate_inputs = getattr(cls, "generate_inputs", None)
         inner_cls.page = cls.page
         inner_cls.text_msgid = t.message_step_text(cls, inner_cls)
+        if getattr(cls, "importer", "") and not getattr(inner_cls, "importer", ""):
+            inner_cls.importer = cls.importer
         clean_step_class(inner_cls)
 
         original_inner_cls = inner_cls
@@ -810,6 +817,64 @@ class MessageStep(Step, ABC):
     @classmethod
     def check_message(cls, step):
         return cls(*step.args).clean_check()
+
+
+class _Testresultat:
+    def __init__(self, nummer, verdi):
+        self.nummer = nummer
+        self.verdi = verdi
+
+
+class Oving(ExerciseStep):
+    """Øving for kapitlene som er skrevet på norsk.
+
+    fro: settes for oppgaver med tilfeldige tall. Før hver test settes det samme
+        frøet både når fasiten og når elevens kode kjøres, så de trekker de samme tallene.
+        Forventet resultat regnes da ut fra fasiten, og resultatene i tests skal være None.
+    importer: importlinjen som vises øverst i løsningen, for eksempel "import random".
+    ikke_endre_argumenter: gir feil hvis elevens funksjon endrer en liste den får inn.
+
+    Feilmeldinger for typiske feil skrives som indre klasser (MessageStep, ExerciseStep)
+    med en gal fasit. Forventet resultat for dem regnes ut fra den gale fasiten.
+    """
+
+    fro = None
+    importer = ""
+    ikke_endre_argumenter = False
+
+    @classmethod
+    def test_values(cls):
+        for i, (inputs, result) in enumerate(super().test_values()):
+            if cls.fro is not None or issubclass(cls, MessageStep):
+                if cls.fro is not None:
+                    _random.seed(cls.fro + i)
+                result = cls.solution(**deepcopy(inputs))
+            elif result is None:
+                raise ValueError(f"{cls} mangler forventet resultat i tests")
+            yield inputs, _Testresultat(i, result)
+
+    @classmethod
+    def check_result(cls, func, inputs, result):
+        # Programoppgaver legger til en test for elevens egne startverdier uten nummer.
+        i, result = (result.nummer, result.verdi) if isinstance(result, _Testresultat) else (0, result)
+        for_kall = {k: v for k, v in inputs.items() if k != "stdin_input"}
+        for_kall = deepcopy(for_kall)
+        if cls.fro is not None:
+            _random.seed(cls.fro + i)
+        test_result = check_result(func, inputs, result)[0]
+        if (
+            test_result["passed"]
+            and cls.ikke_endre_argumenter
+            and not issubclass(cls, MessageStep)
+        ):
+            for navn, verdi in for_kall.items():
+                if inputs.get(navn) != verdi:
+                    return dict(
+                        passed=False,
+                        message=f"Funksjonen din endrer `{navn}`. "
+                                f"Den skal ikke endre det den får inn. Lag en kopi først.",
+                    )
+        return test_result
 
 
 def search_ast(node, template, predicate=lambda n: True):
