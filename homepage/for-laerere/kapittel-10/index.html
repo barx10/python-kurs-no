@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <!-- Laget av scripts/lag_veiledninger.py. Rediger plan/laerer/ i stedet. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lærerveiledning for kapittel 10: Python-kurset</title>
+  <meta name="description" content="Lærerveiledning for kapittel 10, Boolske operatorer, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:title" content="Lærerveiledning for kapittel 10: Python-kurset">
+  <meta property="og:description" content="Lærerveiledning for kapittel 10, Boolske operatorer, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/static/logo/favicon_32px.png">
+  <link rel="stylesheet" href="/static/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold-hoved">Hopp til hovedinnholdet</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+          <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+        </svg>
+        <span>Python-kurset</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="/#innhold">Innhold</a>
+        <a class="nav-link" href="/for-laerere/" aria-current="page">For lærere</a>
+        <a class="nav-link" href="/personvern/">Personvern</a>
+        <a class="nav-link" href="/om/">Om</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-header" href="/course/">Start kurset</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobil-meny"
+          aria-label="Åpne meny"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobil-meny" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="/#innhold">Innhold</a></li>
+        <li><a class="mobile-nav-link" href="/for-laerere/" aria-current="page">For lærere</a></li>
+        <li><a class="mobile-nav-link" href="/personvern/">Personvern</a></li>
+        <li><a class="mobile-nav-link" href="/om/">Om</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innhold-hoved">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker"><a href="/for-laerere/#veiledninger">Lærerveiledning</a></p>
+        <h1 class="page-title">Kapittel 10: Boolske operatorer</h1>
+        <p class="page-lead">
+          Veiledning for læreren. <a href="/course/#IntroducingOr">Åpne kapitlet i kurset</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <div class="container">
+        <article class="prose veiledning">
+<h2>Kort om kapitlet</h2>
+<p>Kapitlet innfører de boolske operatorene <code>or</code>, <code>and</code> og <code>not</code>, hvilken rekkefølge de beregnes i, og hvordan en lang setning kan deles over flere linjer. Eleven skriver korte funksjoner som returnerer <code>True</code> eller <code>False</code> og tester dem med <code>assert_equal</code>. Kapitlet bygger på <code>if</code> og sammenligninger fra kapittel 5 og funksjoner og tester fra kapittel 9.</p>
+<h2>Sider i kapitlet</h2>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Innhold</th>
+<th>Antall steg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/course/#IntroducingOr">Introduksjon til <code>or</code></a></td>
+<td>Sannhetsverdier for <code>or</code>, returnere en betingelse direkte, vanlig feil med <code>or</code></td>
+<td>9</td>
+</tr>
+<tr>
+<td><a href="/course/#IntroducingAnd">Introduksjon til <code>and</code></a></td>
+<td>Sannhetsverdier for <code>and</code>, gyldig prosent og tre like elementer</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="/course/#MultiLineExpressions">Setninger over flere linjer</a></td>
+<td>Dele lange linjer med <code>\</code> eller parenteser</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="/course/#CombiningAndAndOr">Kombinere <code>and</code> og <code>or</code></a></td>
+<td><code>and</code> beregnes før <code>or</code>, vinner på diagonalen</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="/course/#IntroducingNotPage">Introduksjon til <code>not</code></a></td>
+<td><code>not</code>, rekkefølge med <code>and</code> og <code>or</code>, ugyldig bildefil</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Mål</h2>
+<ul>
+<li>Eleven kan forutsi verdien av uttrykk med <code>or</code>, <code>and</code> og <code>not</code>.</li>
+<li>Eleven kan skrive sammensatte betingelser som <code>x &lt; 0 or x &gt; 100</code> og <code>0 &lt;= x &lt;= 100</code>.</li>
+<li>Eleven kan returnere en betingelse direkte i stedet for å bruke <code>if</code> med <code>return True</code> og <code>return False</code>.</li>
+<li>Eleven kan forklare hvorfor <code>name == &quot;Alice&quot; or &quot;Bob&quot;</code> ikke virker.</li>
+<li>Eleven kan bruke parenteser til å styre rekkefølgen og dele lange uttrykk over flere linjer.</li>
+</ul>
+<h2>Kompetansemål i LK20</h2>
+<h3>Matematikk 10. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«lese og forklare tekstbasert programkode i Python»</p>
+<p>Eleven forutsier verdien av <code>True or False</code>, <code>True and False</code> og <code>not b or b</code> før koden kjøres.</p>
+</li>
+<li>
+<p>«utforske matematiske egenskaper og sammenhenger ved å bruke programmering»</p>
+<p>Eleven skriver intervallet fra 0 til 100 både som <code>x &lt; 0 or x &gt; 100</code> og som <code>0 &lt;= x &lt;= 100</code> og ser at det ene er det motsatte av det andre.</p>
+</li>
+</ul>
+<h3>Valgfaget programmering, <code>PRG01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prg01-02/kompetansemaal-og-vurdering/kv304?lang=nob">Læreplan i valgfaget programmering</a></p>
+<ul>
+<li>
+<p>«bruke grunnleggende prinsipper i programmering, slik som variabler, løkker, vilkår og funksjoner, og reflektere over bruken av disse»</p>
+<p>Eleven skriver om <code>is_friend</code> og <code>is_valid_percentage</code> til kortere funksjoner og vurderer hvilken versjon som er lettest å lese.</p>
+</li>
+</ul>
+<h3>Informasjonsteknologi 1, <code>INF01-03</code></h3>
+<p><a href="https://www.udir.no/lk20/inf01-03/kompetansemaal-og-vurdering/kv977?lang=nob">Læreplan i informasjonsteknologi</a></p>
+<ul>
+<li>
+<p>«utforske, strukturere og kommentere programkode»</p>
+<p>Siden «Setninger over flere linjer» viser hvordan et langt uttrykk kan deles opp, og <code>diagonal_winner</code> gir eleven trening i å strukturere en lang betingelse.</p>
+</li>
+</ul>
+<h2>Tidsbruk</h2>
+<p>Bruk <strong>1,5 til 2 skoletimer</strong> à 45 minutter. Raske elever kan bli ferdige på én skoletime.</p>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Anslag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Introduksjon til <code>or</code></td>
+<td>20 til 25 minutter</td>
+</tr>
+<tr>
+<td>Introduksjon til <code>and</code></td>
+<td>15 til 20 minutter</td>
+</tr>
+<tr>
+<td>Setninger over flere linjer</td>
+<td>5 minutter</td>
+</tr>
+<tr>
+<td>Kombinere <code>and</code> og <code>or</code></td>
+<td>10 til 15 minutter</td>
+</tr>
+<tr>
+<td>Introduksjon til <code>not</code></td>
+<td>10 til 15 minutter</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sett av 10 minutter til å lage sannhetstabeller for <code>or</code> og <code>and</code> på tavla.</p>
+<h2>Vanlige feil</h2>
+<ol>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>return name == &quot;Alice&quot; or &quot;Bob&quot;</code>.<br />
+<strong>Hvorfor det skjer:</strong> Det leses riktig på norsk, men Python sammenligner bare med <code>&quot;Alice&quot;</code>. Kurset viser feilen med <code>birdseye</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva er verdien av <code>&quot;Bob&quot;</code> alene, og hva sammenlignes den med?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>if x &gt; 0 or x &lt; 100:</code> for å sjekke om <code>x</code> er mellom 0 og 100.<br />
+<strong>Hvorfor det skjer:</strong> Eleven blander <code>or</code> og <code>and</code>. Betingelsen blir sann for alle tall.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Finn et tall som gjør betingelsen usann. Finnes det noe?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>x &lt;= 0</code> og <code>x &gt;= 100</code> og får feil for grenseverdiene.<br />
+<strong>Hvorfor det skjer:</strong> Eleven glemmer at 0 og 100 skal være gyldige.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva skal funksjonen svare for akkurat 0 og akkurat 100?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>if betingelse: return True else: return False</code> når én <code>return</code>-linje holder.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at betingelsen selv allerede er <code>True</code> eller <code>False</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken verdi har betingelsen når du kommer til <code>return True</code>?»</li>
+<li><strong>Hva eleven gjør:</strong> I <code>NotPriority</code> skriver eleven <code>not filename.endswith(&quot;.png&quot;) or filename.endswith(&quot;.jpg&quot;)</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tror <code>not</code> gjelder hele resten av linjen, men den beregnes før <code>or</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva gjelder <code>not</code> for her? Hvordan får du den til å gjelde hele uttrykket?»</li>
+<li><strong>Hva eleven gjør:</strong> Deler en lang betingelse over to linjer uten parenteser og får syntaksfeil.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at Python leser hver linje som en egen setning.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvordan kan Python vite at linjen ikke er ferdig?»</li>
+</ol>
+<h2>Uten maskin</h2>
+<h3>Oppgave 1: Les koden</h3>
+<p>Hva skrives ut?</p>
+<pre><code class="language-python">alder = 15
+print(alder &gt; 12 and alder &lt; 20)
+print(alder &lt; 13 or alder &gt; 19)
+print(not alder == 15)
+print(True or False and False)
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-text">True
+False
+False
+True
+</code></pre>
+<p>Den siste linjen blir <code>True</code> fordi <code>and</code> beregnes før <code>or</code>.</p>
+<h3>Oppgave 2: Skriv koden</h3>
+<p>Skriv en funksjon <code>er_tenaaring(alder)</code> som returnerer <code>True</code> hvis alderen er fra og med 13 til og med 19, og <code>False</code> ellers. Funksjonen skal bare ha én linje i kroppen.</p>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-python">def er_tenaaring(alder):
+    return 13 &lt;= alder &lt;= 19
+
+
+print(er_tenaaring(12))
+print(er_tenaaring(13))
+print(er_tenaaring(19))
+print(er_tenaaring(20))
+</code></pre>
+<p>Utskriften blir <code>False</code>, <code>True</code>, <code>True</code> og <code>False</code>.</p>
+<h2>Utvidelser</h2>
+<ol>
+<li>
+<p><strong>Helg.</strong> Skriv en funksjon <code>er_helg(dag)</code> som returnerer <code>True</code> for <code>'lørdag'</code> og <code>'søndag'</code>.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def er_helg(dag):
+    return dag == 'lørdag' or dag == 'søndag'
+
+
+print(er_helg('lørdag'))
+print(er_helg('mandag'))
+</code></pre>
+<p>Utskriften blir <code>True</code> og deretter <code>False</code>.</p>
+</li>
+<li>
+<p><strong>Kan kjøre bil.</strong> Skriv en funksjon <code>kan_kjore(alder, har_lappen)</code> som returnerer <code>True</code> bare hvis personen er minst 18 år og har førerkort.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def kan_kjore(alder, har_lappen):
+    return alder &gt;= 18 and har_lappen
+
+
+print(kan_kjore(18, True))
+print(kan_kjore(17, True))
+print(kan_kjore(30, False))
+</code></pre>
+<p>Utskriften blir <code>True</code>, <code>False</code> og <code>False</code>.</p>
+</li>
+<li>
+<p><strong>Gyldig rute på brettet.</strong> Skriv en funksjon <code>gyldig_rute(rad, kolonne, storrelse)</code> som returnerer <code>True</code> hvis både rad og kolonne er gyldige indekser på et kvadratisk brett.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def gyldig_rute(rad, kolonne, storrelse):
+    return 0 &lt;= rad &lt; storrelse and 0 &lt;= kolonne &lt; storrelse
+
+
+print(gyldig_rute(0, 2, 3))
+print(gyldig_rute(3, 0, 3))
+print(gyldig_rute(1, -1, 3))
+</code></pre>
+<p>Utskriften blir <code>True</code>, <code>False</code> og <code>False</code>.</p>
+</li>
+</ol>
+<h2>Til læreren</h2>
+<ul>
+<li>Sannhetstabeller passer godt sammen med logikk i matematikken. Sammenlign <code>and</code> med «og» og <code>or</code> med «eller» i hverdagsspråket, der «eller» ofte betyr «enten eller».</li>
+<li>Feilen <code>name == &quot;Alice&quot; or &quot;Bob&quot;</code> er så vanlig at den bør tas felles. Vis den i <code>birdseye</code>.</li>
+<li>Øvingene <code>TicTacToeWinningRow</code> og <code>AndHasHigherPriority</code> forbereder prosjektet i kapittel 11. Si det til elevene.</li>
+<li>Utvidelse 3 kan brukes som ekstra kontroll i tre på rad-spillet i kapittel 11.</li>
+</ul>
+
+          <nav class="veiledning-nav" aria-label="Andre veiledninger">
+            <a class="veiledning-forrige" href="/for-laerere/kapittel-9/">Forrige: kapittel 9, Funksjoner</a>
+            <a class="veiledning-neste" href="/for-laerere/kapittel-11/">Neste: kapittel 11, Prosjekt: Tre på rad</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+              <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+            </svg>
+            <span>Python-kurset</span>
+          </a>
+          <p>Gratis og interaktivt Python-kurs på bokmål for elever på ungdomsskole og videregående.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Bunnmeny">
+          <a class="footer-link" href="/course/">Start kurset</a>
+          <a class="footer-link" href="/for-laerere/" aria-current="page">For lærere</a>
+          <a class="footer-link" href="/personvern/">Personvern</a>
+          <a class="footer-link" href="/om/">Om</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a class="footer-link" href="https://www.laererliv.no/">Lærerliv</a> · Python-kurset er en gratis læringsressurs på norsk</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal-bar">
+    <span>© 2026 <a href="https://www.laererliv.no/">Lærerliv</a></span>
+  </div>
+
+  <script src="/static/js/site.js" defer></script>
+</body>
+</html>

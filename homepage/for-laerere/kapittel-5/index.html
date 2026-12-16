@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <!-- Laget av scripts/lag_veiledninger.py. Rediger plan/laerer/ i stedet. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lærerveiledning for kapittel 5: Python-kurset</title>
+  <meta name="description" content="Lærerveiledning for kapittel 5, If-setninger, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:title" content="Lærerveiledning for kapittel 5: Python-kurset">
+  <meta property="og:description" content="Lærerveiledning for kapittel 5, If-setninger, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/static/logo/favicon_32px.png">
+  <link rel="stylesheet" href="/static/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold-hoved">Hopp til hovedinnholdet</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+          <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+        </svg>
+        <span>Python-kurset</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="/#innhold">Innhold</a>
+        <a class="nav-link" href="/for-laerere/" aria-current="page">For lærere</a>
+        <a class="nav-link" href="/personvern/">Personvern</a>
+        <a class="nav-link" href="/om/">Om</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-header" href="/course/">Start kurset</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobil-meny"
+          aria-label="Åpne meny"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobil-meny" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="/#innhold">Innhold</a></li>
+        <li><a class="mobile-nav-link" href="/for-laerere/" aria-current="page">For lærere</a></li>
+        <li><a class="mobile-nav-link" href="/personvern/">Personvern</a></li>
+        <li><a class="mobile-nav-link" href="/om/">Om</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innhold-hoved">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker"><a href="/for-laerere/#veiledninger">Lærerveiledning</a></p>
+        <h1 class="page-title">Kapittel 5: If-setninger</h1>
+        <p class="page-lead">
+          Veiledning for læreren. <a href="/course/#IntroducingIfStatements">Åpne kapitlet i kurset</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <div class="container">
+        <article class="prose veiledning">
+<h2>Kort om kapitlet</h2>
+<p>Kapitlet innfører boolske verdier, <code>if</code>, <code>else</code> og <code>elif</code>, sammenligningene <code>==</code>, <code>!=</code>, <code>&lt;</code> og <code>&gt;</code>, og verktøyet <code>snoop</code> for å følge et program linje for linje. Mange øvinger kombinerer <code>if</code> med <code>for</code>-løkker over strenger. Kapitlet bygger på løkkene og strengoppbyggingen fra kapittel 4.</p>
+<h2>Sider i kapitlet</h2>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Innhold</th>
+<th>Antall steg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/course/#IntroducingIfStatements">Introduksjon til if-setninger</a></td>
+<td><code>True</code>, <code>False</code> og første <code>if</code>, øving med <code>excited</code> og <code>confused</code></td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="/course/#CombiningCompoundStatements">Kombinere sammensatte setninger</a></td>
+<td><code>for</code> inni <code>if</code></td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="/course/#UnderstandingProgramsWithSnoop">Forstå programmer med <code>snoop</code></a></td>
+<td>Følge variabler med <code>snoop</code>, skrive ut bare første tegn</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="/course/#IfAndElse"><code>if</code> og <code>else</code></a></td>
+<td><code>else</code>, <code>upper</code> og <code>lower</code>, stor forbokstav og annenhver stor bokstav</td>
+<td>8</td>
+</tr>
+<tr>
+<td><a href="/course/#TheEqualityOperator">Likhetsoperatoren</a></td>
+<td><code>==</code> mot <code>=</code>, bytte ut tegn i et navn</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="/course/#IntroducingElif">Introduksjon til <code>elif</code></a></td>
+<td>Motsatt DNA-tråd, <code>if</code> inni <code>else</code> og <code>elif</code></td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="/course/#OtherComparisonOperators">Andre sammenligningsoperatorer</a></td>
+<td><code>!=</code>, <code>&lt;</code>, <code>&gt;</code>, sammenligne strenger, karakterer og minste av tre tall</td>
+<td>6</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Mål</h2>
+<ul>
+<li>Eleven kan bruke <code>if</code>, <code>else</code> og <code>elif</code> til å velge hvilken kode som kjøres.</li>
+<li>Eleven kan skille mellom tilordning <code>=</code> og sammenligning <code>==</code>.</li>
+<li>Eleven kan bruke <code>!=</code>, <code>&lt;</code> og <code>&gt;</code> i betingelser.</li>
+<li>Eleven kan bruke en boolsk variabel som bryter i en løkke, som i <code>capitalise</code> og <code>spongebob</code>.</li>
+<li>Eleven kan bruke <code>snoop</code> til å følge verdiene til variablene mens programmet kjører.</li>
+</ul>
+<h2>Kompetansemål i LK20</h2>
+<h3>Matematikk 8. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1027?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«utforske hvordan algoritmer kan skapes, testes og forbedres ved hjelp av programmering»</p>
+<p>I <code>min_three_exercise</code> lager eleven en algoritme som finner det minste av tre tall, og tester den med tall i ulik rekkefølge.</p>
+</li>
+</ul>
+<h3>Matematikk 10. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«lese og forklare tekstbasert programkode i Python»</p>
+<p>Med <code>snoop</code> leser eleven loggen linje for linje og forklarer hvorfor linje 7 hoppes over i første runde.</p>
+</li>
+</ul>
+<h3>Valgfaget programmering, <code>PRG01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prg01-02/kompetansemaal-og-vurdering/kv304?lang=nob">Læreplan i valgfaget programmering</a></p>
+<ul>
+<li>
+<p>«bruke grunnleggende prinsipper i programmering, slik som variabler, løkker, vilkår og funksjoner, og reflektere over bruken av disse»</p>
+<p>Eleven kombinerer vilkår og løkker i alle øvingene og sammenligner <code>if</code> inni <code>else</code> med <code>elif</code> i DNA-eksempelet.</p>
+</li>
+<li>
+<p>«utvikle og feilsøke dataprogram som løser definerte problemer, inkludert kontrollering eller simulering av fysiske objekter»</p>
+<p>I <code>else_full_stop</code> og <code>dna_example_with_else</code> retter eleven programmer som gir feil, og bruker <code>snoop</code> til å finne hvor det går galt.</p>
+</li>
+</ul>
+<h2>Tidsbruk</h2>
+<p>Bruk <strong>2 til 3 skoletimer</strong> à 45 minutter. Kapitlet har 8 øvinger. Raske elever kan bli ferdige på 1 skoletime.</p>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Anslag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Introduksjon til if-setninger</td>
+<td>15 til 20 minutter</td>
+</tr>
+<tr>
+<td>Kombinere sammensatte setninger</td>
+<td>5 minutter</td>
+</tr>
+<tr>
+<td>Forstå programmer med <code>snoop</code></td>
+<td>10 til 15 minutter</td>
+</tr>
+<tr>
+<td><code>if</code> og <code>else</code></td>
+<td>25 til 35 minutter</td>
+</tr>
+<tr>
+<td>Likhetsoperatoren</td>
+<td>10 til 15 minutter</td>
+</tr>
+<tr>
+<td>Introduksjon til <code>elif</code></td>
+<td>10 til 15 minutter</td>
+</tr>
+<tr>
+<td>Andre sammenligningsoperatorer</td>
+<td>15 til 25 minutter</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sett av 10 minutter til å vise <code>snoop</code> på tavla, gjerne på programmet fra siden «Forstå programmer med <code>snoop</code>».</p>
+<h2>Vanlige feil</h2>
+<ol>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>if c = 's':</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven bruker likhetstegnet fra matematikken og blander tilordning og sammenligning.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Vil du gi <code>c</code> en ny verdi her, eller spørre om den er lik <code>'s'</code>?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>if excited == 'True':</code> eller <code>excited = 'False'</code> med anførselstegn.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at <code>True</code> og <code>False</code> er egne verdier, ikke strenger.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken farge får <code>True</code> i editoren, og hvilken farge får en streng?»</li>
+<li><strong>Hva eleven gjør:</strong> Glemmer kolon etter <code>else</code> eller rykker ikke inn kroppen.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at <code>else</code> også er starten på en sammensatt setning.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilke linjer hører til <code>else</code>, og hvordan ser Python det?»</li>
+<li><strong>Hva eleven gjør:</strong> I DNA-oppgaven skriver eleven to <code>if</code>-setninger etter hverandre, slik at <code>A</code> først blir <code>T</code> og så <code>A</code> igjen.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tenker at bare én av betingelsene kan slå til.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva er <code>char</code> når Python kommer til den andre <code>if</code>-setningen?»</li>
+<li><strong>Hva eleven gjør:</strong> I <code>capitalise</code> setter eleven <code>upper = False</code> inni <code>if upper:</code> og glemmer <code>else</code>, eller setter <code>upper = True</code> før løkken på feil sted.<br />
+<strong>Hvorfor det skjer:</strong> Eleven har ikke sett at bryteren skal være sann bare for første tegn.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken verdi skal <code>upper</code> ha i første runde, og hvilken i alle de andre?»</li>
+<li><strong>Hva eleven gjør:</strong> I <code>min_three_exercise</code> sammenligner eleven bare <code>x1</code> med <code>x2</code> og glemmer <code>x3</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tester bare med eksempeltallene <code>30</code>, <code>10</code> og <code>20</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva skriver programmet ditt ut hvis <code>x3</code> er minst?»</li>
+<li><strong>Hva eleven gjør:</strong> Får <code>NameError</code> fordi <code>char</code> bare får verdi inni <code>if</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at variabelen mangler når betingelsen er usann. Dette er utgangspunktet for <code>else_full_stop</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken verdi har <code>char</code> når <code>excited</code> er <code>False</code>?»</li>
+</ol>
+<h2>Uten maskin</h2>
+<h3>Oppgave 1: Les koden</h3>
+<p>Hva skrives ut?</p>
+<pre><code class="language-python">frukt = 'banan'
+ny = ''
+for tegn in frukt:
+    if tegn == 'a':
+        ny += 'A'
+    else:
+        ny += tegn
+print(ny)
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-text">bAnAn
+</code></pre>
+<h3>Oppgave 2: Skriv koden</h3>
+<p>Skriv et program som bruker <code>if</code>, <code>elif</code> og <code>else</code> og variabelen <code>alder</code>. Programmet skal skrive ut <code>Barn</code> hvis alderen er under 13, <code>Ungdom</code> hvis den er under 18, og <code>Voksen</code> ellers.</p>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-python">alder = 15
+if alder &lt; 13:
+    print('Barn')
+elif alder &lt; 18:
+    print('Ungdom')
+else:
+    print('Voksen')
+</code></pre>
+<p>Med <code>alder = 15</code> blir utskriften <code>Ungdom</code>.</p>
+<h2>Utvidelser</h2>
+<ol>
+<li>
+<p><strong>Fjern mellomrom.</strong> Skriv et program som lager en ny streng uten mellomrom.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">setning = 'Hei på deg'
+ny = ''
+for tegn in setning:
+    if tegn != ' ':
+        ny += tegn
+print(ny)
+</code></pre>
+<p>Utskriften blir <code>Heipådeg</code>.</p>
+</li>
+<li>
+<p><strong>Tell en bokstav.</strong> Tell hvor mange ganger <code>e</code> forekommer i en tekst, med en tellervariabel som starter på <code>0</code>.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">tekst = 'det regner i dag'
+antall = 0
+for tegn in tekst:
+    if tegn == 'e':
+        antall += 1
+print(antall)
+</code></pre>
+<p>Utskriften blir <code>3</code>.</p>
+</li>
+<li>
+<p><strong>Annenhver stor bokstav uten mellomrom.</strong> Lag en variant av <code>spongebob</code> der mellomrom ikke teller med, slik at hvert ord fortsetter mønsteret.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">setning = 'en til'
+stor = True
+ny = ''
+for tegn in setning:
+    if tegn == ' ':
+        ny += tegn
+    elif stor:
+        ny += tegn.upper()
+        stor = False
+    else:
+        ny += tegn.lower()
+        stor = True
+print(ny)
+</code></pre>
+<p>Utskriften blir <code>En TiL</code>.</p>
+</li>
+</ol>
+<h2>Til læreren</h2>
+<ul>
+<li><code>snoop</code> er nyttig resten av kurset. Vis knappen og loggen felles, og be elevene bruke den før de spør om hjelp.</li>
+<li>Øvingene <code>capitalise</code> og <code>spongebob</code> bruker en boolsk variabel som bryter. Tegn bryteren som en lysbryter på tavla og la elevene vippe den for hvert tegn.</li>
+<li>DNA-eksempelet egner seg for samarbeid med naturfag. Elevene kan sjekke svaret med baseparingsreglene.</li>
+<li>Karaktereksempelet på siden «Andre sammenligningsoperatorer» bruker bokstavkarakterer. Lag gjerne en norsk variant med tallkarakterer fra 1 til 6.</li>
+</ul>
+
+          <nav class="veiledning-nav" aria-label="Andre veiledninger">
+            <a class="veiledning-forrige" href="/for-laerere/kapittel-4/">Forrige: kapittel 4, For-løkker</a>
+            <a class="veiledning-neste" href="/for-laerere/kapittel-6/">Neste: kapittel 6, Lister</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+              <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+            </svg>
+            <span>Python-kurset</span>
+          </a>
+          <p>Gratis og interaktivt Python-kurs på bokmål for elever på ungdomsskole og videregående.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Bunnmeny">
+          <a class="footer-link" href="/course/">Start kurset</a>
+          <a class="footer-link" href="/for-laerere/" aria-current="page">For lærere</a>
+          <a class="footer-link" href="/personvern/">Personvern</a>
+          <a class="footer-link" href="/om/">Om</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a class="footer-link" href="https://www.laererliv.no/">Lærerliv</a> · Python-kurset er en gratis læringsressurs på norsk</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal-bar">
+    <span>© 2026 <a href="https://www.laererliv.no/">Lærerliv</a></span>
+  </div>
+
+  <script src="/static/js/site.js" defer></script>
+</body>
+</html>

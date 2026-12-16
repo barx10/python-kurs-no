@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <!-- Laget av scripts/lag_veiledninger.py. Rediger plan/laerer/ i stedet. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lærerveiledning for kapittel 12: Python-kurset</title>
+  <meta name="description" content="Lærerveiledning for kapittel 12, Ordbøker, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:title" content="Lærerveiledning for kapittel 12: Python-kurset">
+  <meta property="og:description" content="Lærerveiledning for kapittel 12, Ordbøker, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/static/logo/favicon_32px.png">
+  <link rel="stylesheet" href="/static/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold-hoved">Hopp til hovedinnholdet</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+          <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+        </svg>
+        <span>Python-kurset</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="/#innhold">Innhold</a>
+        <a class="nav-link" href="/for-laerere/" aria-current="page">For lærere</a>
+        <a class="nav-link" href="/personvern/">Personvern</a>
+        <a class="nav-link" href="/om/">Om</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-header" href="/course/">Start kurset</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobil-meny"
+          aria-label="Åpne meny"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobil-meny" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="/#innhold">Innhold</a></li>
+        <li><a class="mobile-nav-link" href="/for-laerere/" aria-current="page">For lærere</a></li>
+        <li><a class="mobile-nav-link" href="/personvern/">Personvern</a></li>
+        <li><a class="mobile-nav-link" href="/om/">Om</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innhold-hoved">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker"><a href="/for-laerere/#veiledninger">Lærerveiledning</a></p>
+        <h1 class="page-title">Kapittel 12: Ordbøker</h1>
+        <p class="page-lead">
+          Veiledning for læreren. <a href="/course/#IntroducingDictionaries">Åpne kapitlet i kurset</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <div class="container">
+        <article class="prose veiledning">
+<h2>Kort om kapitlet</h2>
+<p>Kapitlet innfører ordbøker, der en nøkkel slår opp en verdi. Eleven bruker ordbøker til priser i en handlekurv, til å bytte ut bokstaver i en DNA-tråd og til oversettelse mellom språk. Til slutt legger eleven til nye nøkkel-verdi-par og bytter om nøkler og verdier. Kapitlet bygger på lister og løkker fra kapittel 6 og funksjoner og tester fra kapittel 9.</p>
+<h2>Sider i kapitlet</h2>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Innhold</th>
+<th>Antall steg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/course/#IntroducingDictionaries">Introduksjon til ordbøker</a></td>
+<td>Ordboken <code>french</code>, slå opp med nøkkel, nøkkel mot verdi</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="/course/#UsingDictionaries">Bruke ordbøker i praksis</a></td>
+<td>Totalpris i handlekurv, antall per vare, DNA med ordbok</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="/course/#DictionaryKeysAndValues">Iterere over nøkler i en ordbok</a></td>
+<td><code>.keys()</code>, løkke over nøkler, oversette til flere språk, nøstede ordbøker</td>
+<td>7</td>
+</tr>
+<tr>
+<td><a href="/course/#CreatingKeyValuePairs">Lage nøkkel-verdi-par</a></td>
+<td>Legge til par, totalpris per vare, lage og snu ordbøker</td>
+<td>10</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Mål</h2>
+<ul>
+<li>Eleven kan lage en ordbok og slå opp en verdi med en nøkkel.</li>
+<li>Eleven kan forklare forskjellen på en liste, der man slår opp med indeks, og en ordbok, der man slår opp med nøkkel.</li>
+<li>Eleven kan gå gjennom alle nøklene i en ordbok med en <code>for</code>-løkke.</li>
+<li>Eleven kan legge til eller endre et nøkkel-verdi-par med <code>d[nokkel] = verdi</code>.</li>
+<li>Eleven kan lage en ny ordbok ut fra en eller flere andre ordbøker i en funksjon.</li>
+<li>Eleven kan forklare hvorfor data kan gå tapt når nøkler og verdier byttes om.</li>
+</ul>
+<h2>Kompetansemål i LK20</h2>
+<h3>Matematikk 10. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«lese og forklare tekstbasert programkode i Python»</p>
+<p>På siden «Lage nøkkel-verdi-par» forutsier eleven hva programmene skriver ut, også når to engelske ord har samme franske oversettelse.</p>
+</li>
+</ul>
+<h3>Valgfaget programmering, <code>PRG01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prg01-02/kompetansemaal-og-vurdering/kv304?lang=nob">Læreplan i valgfaget programmering</a></p>
+<ul>
+<li>
+<p>«analysere problemer, gjøre dem om til delproblemer og gjøre rede for hvordan noen av delproblemene kan løses med programmering»</p>
+<p>Handlekurven bygges opp i flere steg, fra én pris per vare til antall per vare og til slutt totalpris per vare.</p>
+</li>
+</ul>
+<h3>Informasjonsteknologi 1, <code>INF01-03</code></h3>
+<p><a href="https://www.udir.no/lk20/inf01-03/kompetansemaal-og-vurdering/kv977?lang=nob">Læreplan i informasjonsteknologi</a></p>
+<ul>
+<li>
+<p>«gjøre rede for og vurdere hvordan ulike typer informasjon kan representeres digitalt og struktureres ved hjelp av ulike datalagringsmetoder»</p>
+<p>Eleven lagrer priser, antall og oversettelser i ordbøker og vurderer på siden «Iterere over nøkler i en ordbok» når en nøstet ordbok er bedre enn to separate.</p>
+</li>
+<li>
+<p>«utvikle prosedyreorienterte programmer med prosedyrer med og uten parametre og returverdier»</p>
+<p>Eleven skriver funksjoner som returnerer nye ordbøker, som <code>total_cost_per_item</code> og <code>swap_keys_values</code>, og funksjoner som endrer en ordbok, som <code>buy_quantity</code>.</p>
+</li>
+</ul>
+<h2>Tidsbruk</h2>
+<p>Bruk <strong>2 til 3 skoletimer</strong> à 45 minutter. Kapitlet har 10 øvinger. Raske elever kan bli ferdige på 1,5 skoletimer.</p>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Anslag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Introduksjon til ordbøker</td>
+<td>10 til 15 minutter</td>
+</tr>
+<tr>
+<td>Bruke ordbøker i praksis</td>
+<td>25 til 30 minutter</td>
+</tr>
+<tr>
+<td>Iterere over nøkler i en ordbok</td>
+<td>25 til 30 minutter</td>
+</tr>
+<tr>
+<td>Lage nøkkel-verdi-par</td>
+<td>35 til 45 minutter</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sett av 10 minutter til å sammenligne en ordbok med en vanlig ordbok eller en prisliste i butikken.</p>
+<h2>Vanlige feil</h2>
+<ol>
+<li><strong>Hva eleven gjør:</strong> Prøver <code>french[0]</code> for å hente første oversettelse.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tenker på ordboken som en liste med indekser.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva bruker du for å slå opp i en ordbok, en plass eller en nøkkel?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>french['pomme']</code> og venter <code>'apple'</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven tror oppslaget virker begge veier. Kurset viser feilen med vilje.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Er <code>'pomme'</code> en nøkkel eller en verdi i denne ordboken?»</li>
+<li><strong>Hva eleven gjør:</strong> Skriver <code>price = prices['item']</code> med anførselstegn.<br />
+<strong>Hvorfor det skjer:</strong> Eleven blander variabelen <code>item</code> med strengen <code>'item'</code>.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Vil du slå opp ordet <em>item</em>, eller verdien som ligger i variabelen <code>item</code>?»</li>
+<li><strong>Hva eleven gjør:</strong> Går gjennom <code>prices</code> i stedet for <code>quantities</code> i <code>cleanup_shopping_cart</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at prislisten har varer kunden ikke har kjøpt.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken ordbok inneholder bare det kunden har kjøpt?»</li>
+<li><strong>Hva eleven gjør:</strong> I <code>total_cost_per_item_exercise</code> returnerer eleven en ordbok inni løkken eller lager <code>totals = {}</code> inni løkken.<br />
+<strong>Hvorfor det skjer:</strong> Eleven har ikke sett mønsteret med tom startverdi før løkken, som i kapittel 4 og 6.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvor mange ordbøker skal funksjonen lage, og hvor mange ganger skal den legge til et par?»</li>
+<li><strong>Hva eleven gjør:</strong> I <code>swap_keys_values</code> skriver eleven <code>new_dict[key] = value</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven kopierer ordboken i stedet for å snu den.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva skal være nøkkelen i den nye ordboken?»</li>
+<li><strong>Hva eleven gjør:</strong> Blir overrasket over at bare én av <code>'avocado'</code> og <code>'lawyer'</code> blir igjen når ordboken snus.<br />
+<strong>Hvorfor det skjer:</strong> Eleven vet ikke at en nøkkel bare kan finnes én gang.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva skjer når du gir den samme nøkkelen en ny verdi?»</li>
+</ol>
+<h2>Uten maskin</h2>
+<h3>Oppgave 1: Les koden</h3>
+<p>Hva skrives ut?</p>
+<pre><code class="language-python">lager = {'eple': 3, 'banan': 5}
+lager['eple'] = lager['eple'] + 2
+lager['kiwi'] = 1
+for frukt in lager:
+    print(f'{frukt}: {lager[frukt]}')
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-text">eple: 5
+banan: 5
+kiwi: 1
+</code></pre>
+<h3>Oppgave 2: Skriv koden</h3>
+<p>Skriv en funksjon <code>lag_prisliste(varer, priser)</code> som tar imot to like lange lister og returnerer en ordbok der hver vare er nøkkel og prisen er verdi.</p>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-python">def lag_prisliste(varer, priser):
+    prisliste = {}
+    for i in range(len(varer)):
+        prisliste[varer[i]] = priser[i]
+    return prisliste
+
+
+print(lag_prisliste(['melk', 'brød'], [25, 39]))
+</code></pre>
+<p>Utskriften blir <code>{'melk': 25, 'brød': 39}</code>.</p>
+<h2>Utvidelser</h2>
+<ol>
+<li>
+<p><strong>Dyreste vare.</strong> Skriv en funksjon <code>dyreste(priser)</code> som returnerer navnet på den dyreste varen.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def dyreste(priser):
+    beste = ''
+    hoyeste = 0
+    for vare in priser:
+        if priser[vare] &gt; hoyeste:
+            hoyeste = priser[vare]
+            beste = vare
+    return beste
+
+
+print(dyreste({'melk': 25, 'ost': 89, 'brød': 39}))
+</code></pre>
+<p>Utskriften blir <code>ost</code>.</p>
+</li>
+<li>
+<p><strong>Stemmetelling.</strong> Skriv en funksjon <code>tell_stemmer(kandidater, stemmer)</code> som returnerer en ordbok med antall stemmer per kandidat. Lag først en nøkkel med verdien <code>0</code> for hver kandidat.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def tell_stemmer(kandidater, stemmer):
+    resultat = {}
+    for navn in kandidater:
+        resultat[navn] = 0
+    for stemme in stemmer:
+        resultat[stemme] += 1
+    return resultat
+
+
+print(tell_stemmer(['Ola', 'Kari'], ['Kari', 'Ola', 'Kari']))
+</code></pre>
+<p>Utskriften blir <code>{'Ola': 1, 'Kari': 2}</code>.</p>
+</li>
+<li>
+<p><strong>Prisøkning.</strong> Skriv en funksjon <code>ny_prisliste(priser, okning)</code> som returnerer en ny ordbok der alle prisene har økt med <code>okning</code> kroner. Den opprinnelige ordboken skal ikke endres.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def ny_prisliste(priser, okning):
+    nye = {}
+    for vare in priser:
+        nye[vare] = priser[vare] + okning
+    return nye
+
+
+gamle = {'melk': 25, 'brød': 39}
+print(ny_prisliste(gamle, 5))
+print(gamle)
+</code></pre>
+<p>Utskriften blir <code>{'melk': 30, 'brød': 44}</code> og deretter <code>{'melk': 25, 'brød': 39}</code>.</p>
+</li>
+</ol>
+<h2>Til læreren</h2>
+<ul>
+<li>Ordene i kurset er engelske og franske. Lag gjerne en norsk-engelsk ordbok i klassen som felles eksempel.</li>
+<li>DNA-oppgaven <code>dna_part2</code> viser at en ordbok kan erstatte en lang kjede av <code>elif</code>. Sammenlign med løsningen fra kapittel 5.</li>
+<li>Siden «Lage nøkkel-verdi-par» har flere steg med <code>input()</code>. Vis felles hvor inndata skrives.</li>
+<li>Eksempelet med «avocat» egner seg for en samtale om hvorfor maskinoversettelse kan bli feil.</li>
+</ul>
+
+          <nav class="veiledning-nav" aria-label="Andre veiledninger">
+            <a class="veiledning-forrige" href="/for-laerere/kapittel-11/">Forrige: kapittel 11, Prosjekt: Tre på rad</a>
+            <a class="veiledning-neste" href="/for-laerere/kapittel-13/">Neste: kapittel 13, Mer om løkker</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+              <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+            </svg>
+            <span>Python-kurset</span>
+          </a>
+          <p>Gratis og interaktivt Python-kurs på bokmål for elever på ungdomsskole og videregående.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Bunnmeny">
+          <a class="footer-link" href="/course/">Start kurset</a>
+          <a class="footer-link" href="/for-laerere/" aria-current="page">For lærere</a>
+          <a class="footer-link" href="/personvern/">Personvern</a>
+          <a class="footer-link" href="/om/">Om</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a class="footer-link" href="https://www.laererliv.no/">Lærerliv</a> · Python-kurset er en gratis læringsressurs på norsk</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal-bar">
+    <span>© 2026 <a href="https://www.laererliv.no/">Lærerliv</a></span>
+  </div>
+
+  <script src="/static/js/site.js" defer></script>
+</body>
+</html>

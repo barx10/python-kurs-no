@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <!-- Laget av scripts/lag_veiledninger.py. Rediger plan/laerer/ i stedet. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lærerveiledning for kapittel 11: Python-kurset</title>
+  <meta name="description" content="Lærerveiledning for kapittel 11, Prosjekt: Tre på rad, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:title" content="Lærerveiledning for kapittel 11: Python-kurset">
+  <meta property="og:description" content="Lærerveiledning for kapittel 11, Prosjekt: Tre på rad, i Python-kurset: mål, kompetansemål, tidsbruk, vanlige feil og oppgaver.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nb_NO">
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="alternate icon" type="image/png" href="/static/logo/favicon_32px.png">
+  <link rel="stylesheet" href="/static/css/home.css">
+</head>
+<body>
+  <a class="skip-link" href="#innhold-hoved">Hopp til hovedinnholdet</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" width="32" height="32" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+          <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+        </svg>
+        <span>Python-kurset</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hovedmeny">
+        <a class="nav-link" href="/#innhold">Innhold</a>
+        <a class="nav-link" href="/for-laerere/" aria-current="page">For lærere</a>
+        <a class="nav-link" href="/personvern/">Personvern</a>
+        <a class="nav-link" href="/om/">Om</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-header" href="/course/">Start kurset</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobil-meny"
+          aria-label="Åpne meny"
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobil-meny" class="mobile-nav" aria-label="Mobilmeny" hidden>
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="/#innhold">Innhold</a></li>
+        <li><a class="mobile-nav-link" href="/for-laerere/" aria-current="page">For lærere</a></li>
+        <li><a class="mobile-nav-link" href="/personvern/">Personvern</a></li>
+        <li><a class="mobile-nav-link" href="/om/">Om</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="innhold-hoved">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker"><a href="/for-laerere/#veiledninger">Lærerveiledning</a></p>
+        <h1 class="page-title">Kapittel 11: Prosjekt: Tre på rad</h1>
+        <p class="page-lead">
+          Veiledning for læreren. <a href="/course/#IntroducingTicTacToe">Åpne kapitlet i kurset</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <div class="container">
+        <article class="prose veiledning">
+<h2>Kort om kapitlet</h2>
+<p>Kapitlet er et prosjekt der eleven bygger et tre på rad-spill bit for bit: funksjoner som finner en vinner, en funksjon som lager brettet som tekst, typer og typekonvertering, inndata med <code>input()</code>, trekk i en nøstet liste og til slutt hele spillet. Kapitlet bruker nesten alt fra kapittel 4 til 10, særlig nøstede lister fra kapittel 8, funksjoner fra kapittel 9 og <code>and</code> og <code>or</code> fra kapittel 10.</p>
+<h2>Sider i kapitlet</h2>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Innhold</th>
+<th>Antall steg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/course/#IntroducingTicTacToe">Sjekke brettet for vinnere</a></td>
+<td>Vinner på rad, kolonne og diagonal, samlet i <code>winner</code></td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="/course/#NewlinesAndFormatBoard">Linjeskifttegnet, <code>format_board</code></a></td>
+<td>Strenger over flere linjer, <code>\n</code>, brettet som tekst med og uten streker</td>
+<td>7</td>
+</tr>
+<tr>
+<td><a href="/course/#Types">Typer</a></td>
+<td><code>str</code>, <code>int</code>, <code>float</code>, <code>bool</code> og <code>list</code>, <code>type()</code>, <code>int()</code> og <code>str()</code>, brett med nummer</td>
+<td>9</td>
+</tr>
+<tr>
+<td><a href="/course/#InteractiveProgramsWithInput">Interaktive programmer med <code>input()</code></a></td>
+<td>Lese inndata og gjøre dem om til tall</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="/course/#NestedListAssignment">Tilordning i nøstede lister: å gjøre trekk på brettet</a></td>
+<td>Endre brettet i en funksjon, <code>play_move</code> med <code>input()</code></td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="/course/#MakingTheBoard">Lage brettet</a></td>
+<td>Feil når samme rad brukes flere ganger, riktig <code>make_board</code></td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="/course/#TheFullTicTacToeGame">Hele tre på rad-spillet</a></td>
+<td>Sette sammen <code>play_game</code> med vinner og uavgjort</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Mål</h2>
+<ul>
+<li>Eleven kan dele et større program i funksjoner som hver løser én del av problemet.</li>
+<li>Eleven kan gå gjennom rader, kolonner og diagonaler i en nøstet liste.</li>
+<li>Eleven kan bruke <code>\n</code> og <code>join</code> til å lage en streng over flere linjer.</li>
+<li>Eleven kan forklare forskjellen på <code>'5'</code> og <code>5</code> og gjøre om med <code>int()</code> og <code>str()</code>.</li>
+<li>Eleven kan lese inndata med <code>input()</code> og endre en nøstet liste i en funksjon.</li>
+<li>Eleven kan forklare hvorfor <code>board.append(row)</code> med samme <code>row</code> flere ganger gir feil.</li>
+</ul>
+<h2>Kompetansemål i LK20</h2>
+<h3>Matematikk 10. trinn, <code>MAT01-06</code></h3>
+<p><a href="https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurdering/kv1029?lang=nob">Læreplan i matematikk 1 til 10</a></p>
+<ul>
+<li>
+<p>«lese og forklare tekstbasert programkode i Python»</p>
+<p>På siden «Lage brettet» leser eleven en funksjon med en skjult feil og forklarer hvorfor ett trekk havner i alle radene.</p>
+</li>
+</ul>
+<h3>Valgfaget programmering, <code>PRG01-02</code></h3>
+<p><a href="https://www.udir.no/lk20/prg01-02/kompetansemaal-og-vurdering/kv304?lang=nob">Læreplan i valgfaget programmering</a></p>
+<ul>
+<li>
+<p>«analysere problemer, gjøre dem om til delproblemer og gjøre rede for hvordan noen av delproblemene kan løses med programmering»</p>
+<p>Spillet deles i vinnersjekk, visning av brettet, trekk, lage brettet og selve spillet, og hver del er en egen øving.</p>
+</li>
+<li>
+<p>«planlegge og skape et digitalt produkt og vurdere dette med tanke på brukervennlighet»</p>
+<p>Eleven lager et spill som kan spilles av to personer, og ser i <code>format_board_with_numbers</code> hvordan rad- og kolonnenummer gjør spillet enklere å bruke.</p>
+</li>
+<li>
+<p>«utvikle og feilsøke dataprogram som løser definerte problemer, inkludert kontrollering eller simulering av fysiske objekter»</p>
+<p>Eleven retter <code>fixing_type_errors_with_conversion</code>, <code>convert_input_to_int</code> og <code>fix_make_board</code>, som alle har feil som må finnes.</p>
+</li>
+</ul>
+<h3>Informasjonsteknologi 1, <code>INF01-03</code></h3>
+<p><a href="https://www.udir.no/lk20/inf01-03/kompetansemaal-og-vurdering/kv977?lang=nob">Læreplan i informasjonsteknologi</a></p>
+<ul>
+<li>
+<p>«utvikle prosedyreorienterte programmer med prosedyrer med og uten parametre og returverdier»</p>
+<p>Spillet består av funksjoner som returnerer verdier, som <code>winner</code> og <code>format_board</code>, og funksjoner som endrer brettet, som <code>play_move</code>.</p>
+</li>
+<li>
+<p>«bruke algoritmisk tenkning og programmering for å utforske en problemstilling og presentere resultatet»</p>
+<p>Eleven utforsker hvordan en vinner kan oppdages på brett av alle størrelser og presenterer brettet som tekst.</p>
+</li>
+</ul>
+<h2>Tidsbruk</h2>
+<p>Bruk <strong>4 til 6 skoletimer</strong> à 45 minutter. Kapitlet har 12 øvinger, og flere av dem er krevende. Raske elever kan bli ferdige på 3 skoletimer.</p>
+<div class="table-wrap"><table class="veiledning-tabell">
+<thead>
+<tr>
+<th>Side</th>
+<th>Anslag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sjekke brettet for vinnere</td>
+<td>45 til 60 minutter</td>
+</tr>
+<tr>
+<td>Linjeskifttegnet, <code>format_board</code></td>
+<td>30 til 45 minutter</td>
+</tr>
+<tr>
+<td>Typer</td>
+<td>30 til 40 minutter</td>
+</tr>
+<tr>
+<td>Interaktive programmer med <code>input()</code></td>
+<td>10 til 15 minutter</td>
+</tr>
+<tr>
+<td>Tilordning i nøstede lister: å gjøre trekk på brettet</td>
+<td>15 til 20 minutter</td>
+</tr>
+<tr>
+<td>Lage brettet</td>
+<td>15 til 20 minutter</td>
+</tr>
+<tr>
+<td>Hele tre på rad-spillet</td>
+<td>20 til 30 minutter</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sett av 15 minutter til å spille tre på rad på tavla og samle elevenes forslag til hvilke deler programmet trenger.</p>
+<h2>Vanlige feil</h2>
+<ol>
+<li><strong>Hva eleven gjør:</strong> I <code>intro_row_winner</code> regner eleven en rad med bare <code>' '</code> som en vinnende rad. Kurset minner om at en tom rad ikke er en vinnende rad.<br />
+<strong>Hvorfor det skjer:</strong> Eleven sjekker bare om alle rutene er like.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Er tre tomme ruter på rad en seier?»</li>
+<li><strong>Hva eleven gjør:</strong> Returnerer <code>False</code> inni løkken så snart én rad ikke vinner.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at de andre radene ikke blir sjekket.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvis første rad ikke vinner, kan andre rad likevel vinne?»</li>
+<li><strong>Hva eleven gjør:</strong> I <code>column_winner</code> går eleven gjennom <code>board</code> som om radene var kolonner.<br />
+<strong>Hvorfor det skjer:</strong> Eleven har ikke tegnet brettet med indekser.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Skriv indeksene til alle rutene i første kolonne. Hvilken indeks er lik?»</li>
+<li><strong>Hva eleven gjør:</strong> I <code>format_board_simple</code> får eleven et ekstra linjeskift etter siste rad.<br />
+<strong>Hvorfor det skjer:</strong> Eleven legger til <code>\n</code> etter hver rad uten å tenke på den siste.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvor mange linjeskift trenger tre linjer?»</li>
+<li><strong>Hva eleven gjør:</strong> Sammenligner <code>input()</code> med et tall, som i <code>guess == super_secret_number</code>.<br />
+<strong>Hvorfor det skjer:</strong> Eleven ser ikke at <code>input()</code> alltid gir en streng.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hva gir <code>type(guess)</code>?»</li>
+<li><strong>Hva eleven gjør:</strong> Glemmer å trekke fra 1 fra rad og kolonne i <code>play_move</code>.<br />
+<strong>Hvorfor det skjer:</strong> Brukeren skriver 1 til 3, men indeksene går fra 0 til 2.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Hvilken indeks har ruten brukeren kaller rad 1?»</li>
+<li><strong>Hva eleven gjør:</strong> Lar <code>play_game</code> fortsette etter at noen har vunnet, eller bytter ikke spiller.<br />
+<strong>Hvorfor det skjer:</strong> Eleven har ikke planlagt rekkefølgen: trekk, sjekk vinner, bytt spiller.<br />
+<strong>Hvordan læreren kan hjelpe:</strong> «Skriv stegene i én runde på norsk før du skriver koden. Hva skal skje når noen vinner?»</li>
+</ol>
+<h2>Uten maskin</h2>
+<h3>Oppgave 1: Les koden</h3>
+<p>Hva skrives ut?</p>
+<pre><code class="language-python">print(type(5))
+print('3' + '4')
+print(int('3') + 4)
+print(str(3) + '4')
+print(len('12\n34'))
+</code></pre>
+<p><strong>Fasit:</strong></p>
+<pre><code class="language-text">&lt;class 'int'&gt;
+34
+7
+34
+5
+</code></pre>
+<p><code>'\n'</code> er ett tegn, derfor er lengden 5.</p>
+<h3>Oppgave 2: Ordne kodelinjene</h3>
+<p>Ordne linjene og sett inn innrykk slik at funksjonen lager et brett der hver rad er en egen liste. Det er én linje for mye.</p>
+<pre><code class="language-python">row.append(' ')
+board.append(row)
+board = []
+row = []
+return board
+for _ in range(size):
+for _ in range(size):
+def make_board(size):
+board.append(row)
+</code></pre>
+<p><strong>Fasit:</strong> Den ekstra linjen er den ene <code>board.append(row)</code>. <code>row = []</code> må stå inni den ytre løkken, slik at hver rad blir en ny liste.</p>
+<pre><code class="language-python">def make_board(size):
+    board = []
+    for _ in range(size):
+        row = []
+        for _ in range(size):
+            row.append(' ')
+        board.append(row)
+    return board
+</code></pre>
+<h2>Utvidelser</h2>
+<ol>
+<li>
+<p><strong>Tell brikker.</strong> Skriv en funksjon <code>tell_brikker(brett, brikke)</code> som returnerer hvor mange ganger brikken står på brettet.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def tell_brikker(brett, brikke):
+    antall = 0
+    for rad in brett:
+        for rute in rad:
+            if rute == brikke:
+                antall += 1
+    return antall
+
+
+brett = [['X', 'O', 'X'], [' ', 'X', 'O'], [' ', ' ', 'O']]
+print(tell_brikker(brett, 'X'))
+print(tell_brikker(brett, ' '))
+</code></pre>
+<p>Utskriften blir <code>3</code> og deretter <code>3</code>.</p>
+</li>
+<li>
+<p><strong>Ledig rute.</strong> Skriv en funksjon <code>er_ledig(brett, rad, kolonne)</code> som returnerer <code>True</code> hvis ruten er tom. Rad og kolonne er nummerert fra 1, som i spillet.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def er_ledig(brett, rad, kolonne):
+    return brett[rad - 1][kolonne - 1] == ' '
+
+
+brett = [['X', 'O', 'X'], [' ', 'X', 'O'], [' ', ' ', 'O']]
+print(er_ledig(brett, 1, 1))
+print(er_ledig(brett, 2, 1))
+</code></pre>
+<p>Utskriften blir <code>False</code> og deretter <code>True</code>.</p>
+</li>
+<li>
+<p><strong>Fullt brett.</strong> Skriv en funksjon <code>er_fullt(brett)</code> som returnerer <code>True</code> hvis ingen ruter er tomme. Bruk den til å forklare når spillet er uavgjort.</p>
+<p>Løsningsskisse:</p>
+<pre><code class="language-python">def er_fullt(brett):
+    for rad in brett:
+        if ' ' in rad:
+            return False
+    return True
+
+
+print(er_fullt([['X', 'O'], ['O', 'X']]))
+print(er_fullt([['X', ' '], ['O', 'X']]))
+</code></pre>
+<p>Utskriften blir <code>True</code> og deretter <code>False</code>. Spillet er uavgjort når brettet er fullt og <code>winner</code> er usann.</p>
+</li>
+</ol>
+<h2>Til læreren</h2>
+<ul>
+<li>Kapitlet passer som et lite prosjekt over flere økter. Avslutt med at elevene spiller hverandres spill.</li>
+<li><code>input()</code> åpner et felt i terminalen i kurset. Vis det felles, fordi elevene ellers tror programmet har stoppet.</li>
+<li>Feilen på siden «Lage brettet» er vanskelig å se. Tegn én rad-liste og tre piler til den på tavla.</li>
+<li>Startkoden i <code>the_full_game</code> bruker <code>set</code> og listeforståelse, som elevene ikke har lært. Si at de ikke skal endre de ferdige funksjonene.</li>
+<li>Elever som vil gå videre, kan legge til sjekk av ugyldige trekk. Det krever <code>while</code>, som kommer i kapittel 13.</li>
+</ul>
+
+          <nav class="veiledning-nav" aria-label="Andre veiledninger">
+            <a class="veiledning-forrige" href="/for-laerere/kapittel-10/">Forrige: kapittel 10, Boolske operatorer</a>
+            <a class="veiledning-neste" href="/for-laerere/kapittel-12/">Neste: kapittel 12, Ordbøker</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/">
+            <svg viewBox="0 0 40 40" width="28" height="28" fill="none" aria-hidden="true">
+              <rect width="40" height="40" rx="10" fill="#1D4ED8"/>
+              <path d="M11.5 13.5L19 20L11.5 26.5" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21.5 26.5H29" stroke="#FBBF24" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="26.5" cy="14.5" r="2.6" fill="#FBBF24"/>
+            </svg>
+            <span>Python-kurset</span>
+          </a>
+          <p>Gratis og interaktivt Python-kurs på bokmål for elever på ungdomsskole og videregående.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Bunnmeny">
+          <a class="footer-link" href="/course/">Start kurset</a>
+          <a class="footer-link" href="/for-laerere/" aria-current="page">For lærere</a>
+          <a class="footer-link" href="/personvern/">Personvern</a>
+          <a class="footer-link" href="/om/">Om</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <a class="footer-link" href="https://www.laererliv.no/">Lærerliv</a> · Python-kurset er en gratis læringsressurs på norsk</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal-bar">
+    <span>© 2026 <a href="https://www.laererliv.no/">Lærerliv</a></span>
+  </div>
+
+  <script src="/static/js/site.js" defer></script>
+</body>
+</html>

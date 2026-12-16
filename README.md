@@ -58,13 +58,13 @@ Resultatet havner i `dist/`: forsiden ligger i roten og kurset under `/course/`.
 
 ## Lærerveiledninger
 
-Veiledningene skrives i `plan/laerer/c13.md` til `c20.md`. Etter en endring lager du nettsidene på nytt og sjekker dem inn:
+Veiledningene skrives i `plan/laerer/c01.md` til `c20.md`. Etter en endring lager du nettsidene på nytt og sjekker dem inn:
 
 ```bash
 uv run --no-project --with markdown-it-py python scripts/lag_veiledninger.py
 ```
 
-Sidene havner i `homepage/for-laerere/kapittel-13/` til `kapittel-20/`. Topp og bunn hentes fra `homepage/for-laerere/index.html`, så kjør skriptet også når den siden endres.
+Sidene havner i `homepage/for-laerere/kapittel-1/` til `kapittel-20/`. Topp og bunn hentes fra `homepage/for-laerere/index.html`, så kjør skriptet også når den siden endres.
 
 ## Teste i nettleseren
 

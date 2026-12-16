@@ -152,7 +152,7 @@ Gemini var med på kapittel 14 og skrev manus etter malen i [manus/MAL.md](manus
 
 ## Rekkefølge og milepæler
 
-Status: alle milepælene er ferdige og publisert. Kapittel 13 til 20 ligger i `core/chapters/`, forsiden er delt i nivåene Nybegynner og Viderekommende, og lærersiden har del 4 og 5 i progresjonen og en tabell over kapitler etter fag. Kapitlene er testet i nettleseren og gjennomgått, se [gjennomgang/c13-c20.md](gjennomgang/c13-c20.md). Lærerveiledningene for kapittel 13 til 20 ligger i `plan/laerer/` og er publisert under `/for-laerere/kapittel-13/` til `/kapittel-20/`.
+Status: alle milepælene er ferdige og publisert. Kapittel 13 til 20 ligger i `core/chapters/`, forsiden er delt i nivåene Nybegynner og Viderekommende, og lærersiden har del 4 og 5 i progresjonen og en tabell over kapitler etter fag. Kapitlene er testet i nettleseren og gjennomgått, se [gjennomgang/c13-c20.md](gjennomgang/c13-c20.md). Lærerveiledningene for kapittel 1 til 20 ligger i `plan/laerer/` og er publisert under `/for-laerere/kapittel-1/` til `/kapittel-20/`.
 
 Erfaringer fra kapittel 18:
 
