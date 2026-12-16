@@ -186,7 +186,7 @@ Gemini kan starte på manus 14 med en gang, siden malen har et eget eksempel. Ma
 
 ## Rekkefølge og milepæler
 
-Status: milepæl 1, 2 og 3 er ferdige og publisert. Kapittel 13, 14, 15, 18 og 19 ligger i `core/chapters/`. Milepæl 5 er ferdig. Forsiden er delt i nivåene Nybegynner og Viderekommende, etter mønster fra eksamenstreningen (hjelpehefte-norsk-eksamen). Lærersiden i milepæl 4 gjenstår. Neste kapittel er 16 (Når noe går galt).
+Status: milepæl 1, 2 og 3 er ferdige og publisert. Kapittel 13, 14, 15, 16, 18 og 19 ligger i `core/chapters/`. Milepæl 5 er ferdig. Forsiden er delt i nivåene Nybegynner og Viderekommende, etter mønster fra eksamenstreningen (hjelpehefte-norsk-eksamen). Lærersiden i milepæl 4 gjenstår. Neste kapittel er 17 (Flere datastrukturer).
 
 **Endring i arbeidsdelingen:** Gemini er ikke lenger med. Claude skriver resten av kapitlene alene, direkte som kapittelfiler, uten manus. Bruk kapittel 14 og klassen `Oving` i `core/text.py` som mønster, og følg reglene i `plan/manus/MAL.md` (frø for tilfeldige tall, import under gitte variabler, ingen uendelige løkker i typiske feil).
 
@@ -209,6 +209,12 @@ Erfaringer fra kapittel 15:
 * En gal fasit kan ikke krasje på testverdiene (for eksempel `float("3,5")`). Velg typiske feil som gir feil svar, ikke unntak.
 * Et nytt kapittel foran et annet endrer utskriften i steg med tilfeldige tall uten frø senere i kurset. Det er ventet når transkriptet oppdateres.
 * Kapitler som ikke er skrevet ennå, vises på forsiden som «Kommer». Oppdater `homepage/index.html` når et kapittel blir ferdig.
+
+Erfaringer fra kapittel 16:
+
+* Typiske feil arver testene og `generate_inputs` fra øvingen, og forventet resultat regnes ut fra den gale fasiten. En gal fasit som krasjer på en test (for eksempel deling på null med tom liste), trenger egne `tests` uten de verdiene.
+* En funksjon som skal lage en feil med `raise`, testes med forventet resultat som tekst: `"ValueError: meldingen"`. `generate_inputs` må da bare gi gyldige verdier.
+* Programmer der spørsmål og svar veksler, trenger forventet utskrift der `<input: ...>`-linjene står mellom utskriftene. Hjelpefunksjonene `inn` og `samtale` i kapittelfilen lager dette.
 
 | Milepæl | Innhold | Hvorfor i denne rekkefølgen |
 | --- | --- | --- |

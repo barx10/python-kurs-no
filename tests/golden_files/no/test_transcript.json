@@ -10047,6 +10047,963 @@
     },
     {
         "get_solution": "program",
+        "page": "Lese en feilmelding",
+        "program": [
+            "def dobbel(tekst):",
+            "    tall = int(tekst)",
+            "    return tall * 2",
+            "",
+            "print(dobbel(\"4\"))",
+            "print(dobbel(\"fire\"))"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Feil",
+                "choices": [
+                    "8\n8",
+                    "8\nfirefire",
+                    "44\nfirefire",
+                    "8",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "8\n",
+                    "type": "stdout"
+                },
+                {
+                    "data": [
+                        {
+                            "didyoumean": [],
+                            "exception": {
+                                "message": "invalid literal for int() with base 10: 'fire'",
+                                "type": "ValueError"
+                            },
+                            "frames": [
+                                {
+                                    "filename": "/my_program.py",
+                                    "lineno": 6,
+                                    "lines": [
+                                        {
+                                            "is_current": true,
+                                            "lineno": 6,
+                                            "text": "<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n n-ExecutingNode\">dobbel</span><span class=\"p p-ExecutingNode\">(</span><span class=\"s2 s2-ExecutingNode\">&quot;fire&quot;</span><span class=\"p p-ExecutingNode\">)</span><span class=\"p\">)</span>",
+                                            "type": "line"
+                                        }
+                                    ],
+                                    "name": "<module>",
+                                    "type": "frame",
+                                    "variables": []
+                                },
+                                {
+                                    "filename": "/my_program.py",
+                                    "lineno": 2,
+                                    "lines": [
+                                        {
+                                            "is_current": true,
+                                            "lineno": 2,
+                                            "text": "<span class=\"n\">tall</span> <span class=\"o\">=</span> <span class=\"nb nb-ExecutingNode\">int</span><span class=\"p p-ExecutingNode\">(</span><span class=\"n n-ExecutingNode\">tekst</span><span class=\"p p-ExecutingNode\">)</span>",
+                                            "type": "line"
+                                        }
+                                    ],
+                                    "name": "dobbel",
+                                    "type": "frame",
+                                    "variables": [
+                                        {
+                                            "name": "<span class=\"n\">tekst</span>\n",
+                                            "value": "<span class=\"s1\">&#39;fire&#39;</span>\n"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "friendly": "<p>A <code>ValueError</code> indicates that a function or an operation\nreceived an argument of the right type, but an inappropriate value.</p>\n<p><code>'fire'</code> is an invalid argument for <code>int()</code> in base <code>10</code>.\nIn base <code>10</code>, <code>int()</code> is most often use to convert a string\ncontaining the digits <code>0</code> to <code>9</code> into an integer.\nThe following characters are not allowed: <code>f, i, r, e</code>.</p>",
+                            "tail": ""
+                        }
+                    ],
+                    "text": [
+                        "Traceback (most recent call last):",
+                        " File \"/my_program.py\", line 6, in <module>",
+                        "       5 | print(dobbel(\"4\"))",
+                        "-->    6 | print(dobbel(\"fire\"))",
+                        "                 ^^^^^^^^^^^^^^",
+                        "",
+                        " File \"/my_program.py\", line 2, in dobbel",
+                        "       1 | def dobbel(tekst):",
+                        "-->    2 |     tall = int(tekst)",
+                        "                      ^^^^^^^^^^",
+                        "tekst = 'fire'",
+                        "",
+                        "ValueError: invalid literal for int() with base 10: 'fire'"
+                    ],
+                    "type": "traceback"
+                }
+            ]
+        },
+        "step": "forste_feilmelding"
+    },
+    {
+        "get_solution": "program",
+        "page": "Lese en feilmelding",
+        "program": [
+            "poeng = [4, 7, 1]",
+            "antall = 0",
+            "print(sum(poeng) / antall)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Feil",
+                "choices": [
+                    "12",
+                    "0",
+                    "4.0",
+                    "12.0",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "data": [
+                        {
+                            "didyoumean": [],
+                            "exception": {
+                                "message": "division by zero",
+                                "type": "ZeroDivisionError"
+                            },
+                            "frames": [
+                                {
+                                    "filename": "/my_program.py",
+                                    "lineno": 3,
+                                    "lines": [
+                                        {
+                                            "is_current": true,
+                                            "lineno": 3,
+                                            "text": "<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"nb nb-ExecutingNode\">sum</span><span class=\"p p-ExecutingNode\">(</span><span class=\"n n-ExecutingNode\">poeng</span><span class=\"p p-ExecutingNode\">)</span><span class=\" -ExecutingNode\"> </span><span class=\"o o-ExecutingNode\">/</span><span class=\" -ExecutingNode\"> </span><span class=\"n n-ExecutingNode\">antall</span><span class=\"p\">)</span>",
+                                            "type": "line"
+                                        }
+                                    ],
+                                    "name": "<module>",
+                                    "type": "frame",
+                                    "variables": [
+                                        {
+                                            "name": "<span class=\"n\">antall</span>\n",
+                                            "value": "<span class=\"mi\">0</span>\n"
+                                        },
+                                        {
+                                            "name": "<span class=\"n\">poeng</span>\n",
+                                            "value": "<span class=\"p\">[</span><span class=\"mi\">4</span><span class=\"p\">,</span> <span class=\"mi\">7</span><span class=\"p\">,</span> <span class=\"mi\">1</span><span class=\"p\">]</span>\n"
+                                        },
+                                        {
+                                            "name": "<span class=\"nb\">sum</span><span class=\"p\">(</span><span class=\"n\">poeng</span><span class=\"p\">)</span>\n",
+                                            "value": "<span class=\"mi\">12</span>\n"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "friendly": "<p>A <code>ZeroDivisionError</code> occurs when you are attempting to divide a value\nby zero either directly or by using some other mathematical operation.</p>\n<p>You are dividing by the following term</p>\n<pre><code> antall\n</code></pre>\n<p>which is equal to zero.</p>",
+                            "tail": ""
+                        }
+                    ],
+                    "text": [
+                        "Traceback (most recent call last):",
+                        " File \"/my_program.py\", line 3, in <module>",
+                        "       2 | antall = 0",
+                        "-->    3 | print(sum(poeng) / antall)",
+                        "                 ^^^^^^^^^^^^^^^^^^^",
+                        "antall = 0",
+                        "poeng = [4, 7, 1]",
+                        "sum(poeng) = 12",
+                        "",
+                        "ZeroDivisionError: division by zero"
+                    ],
+                    "type": "traceback"
+                }
+            ]
+        },
+        "step": "del_paa_null"
+    },
+    {
+        "get_solution": "program",
+        "page": "Lese en feilmelding",
+        "program": [
+            "navn = [\"Ali\", \"Bo\", \"Cia\"]",
+            "print(navn[3])"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Feil",
+                "choices": [
+                    "Cia",
+                    "Bo",
+                    "None",
+                    "['Ali', 'Bo', 'Cia']",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "data": [
+                        {
+                            "didyoumean": [],
+                            "exception": {
+                                "message": "list index out of range",
+                                "type": "IndexError"
+                            },
+                            "frames": [
+                                {
+                                    "filename": "/my_program.py",
+                                    "lineno": 2,
+                                    "lines": [
+                                        {
+                                            "is_current": true,
+                                            "lineno": 2,
+                                            "text": "<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n n-ExecutingNode\">navn</span><span class=\"p p-ExecutingNode\">[</span><span class=\"mi mi-ExecutingNode\">3</span><span class=\"p p-ExecutingNode\">]</span><span class=\"p\">)</span>",
+                                            "type": "line"
+                                        }
+                                    ],
+                                    "name": "<module>",
+                                    "type": "frame",
+                                    "variables": [
+                                        {
+                                            "name": "<span class=\"n\">navn</span>\n",
+                                            "value": "<span class=\"p\">[</span><span class=\"s1\">&#39;Ali&#39;</span><span class=\"p\">,</span> <span class=\"s1\">&#39;Bo&#39;</span><span class=\"p\">,</span> <span class=\"s1\">&#39;Cia&#39;</span><span class=\"p\">]</span>\n"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "friendly": "<p>An <code>IndexError</code> occurs when you try to get an item from a list,\na tuple, or a similar object (sequence), and use an index which\ndoes not exist; typically, this happens because the index you give\nis greater than the length of the sequence.</p>\n<p>You have tried to get the item with index <code>3</code> of <code>navn</code>,\na <code>list</code> of length <code>3</code>.\nThe valid index values of <code>navn</code> are integers ranging from\n<code>-3</code> to <code>2</code>.</p>",
+                            "tail": ""
+                        }
+                    ],
+                    "text": [
+                        "Traceback (most recent call last):",
+                        " File \"/my_program.py\", line 2, in <module>",
+                        "       1 | navn = [\"Ali\", \"Bo\", \"Cia\"]",
+                        "-->    2 | print(navn[3])",
+                        "                 ^^^^^^^",
+                        "navn = ['Ali', 'Bo', 'Cia']",
+                        "",
+                        "IndexError: list index out of range"
+                    ],
+                    "type": "traceback"
+                }
+            ]
+        },
+        "step": "indeks_utenfor"
+    },
+    {
+        "get_solution": "program",
+        "page": "Lese en feilmelding",
+        "program": [
+            "def snitt(tall):",
+            "    if len(tall) == 0:",
+            "        return 0",
+            "    return sum(tall) / len(tall)"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "snitt_tom_liste"
+    },
+    {
+        "get_solution": "program",
+        "page": "Fange feil med <code>try</code> og <code>except</code>",
+        "program": [
+            "tekst = \"tre\"",
+            "try:",
+            "    tall = int(tekst)",
+            "    print(\"Dobbelt s\u00e5 mye:\", tall * 2)",
+            "except ValueError:",
+            "    print(\"Det var ikke et tall.\")",
+            "print(\"Programmet fortsetter.\")"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Det var ikke et tall.\nProgrammet fortsetter.",
+                "choices": [
+                    "Det var ikke et tall.\nProgrammet fortsetter.",
+                    "Dobbelt s\u00e5 mye: tretre\nProgrammet fortsetter.",
+                    "Det var ikke et tall.",
+                    "Dobbelt s\u00e5 mye: 6\nDet var ikke et tall.\nProgrammet fortsetter.",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "Det var ikke et tall.\nProgrammet fortsetter.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "forste_try"
+    },
+    {
+        "get_solution": "program",
+        "page": "Fange feil med <code>try</code> og <code>except</code>",
+        "program": [
+            "tekst = \"3\"",
+            "try:",
+            "    tall = int(tekst)",
+            "    print(\"Dobbelt s\u00e5 mye:\", tall * 2)",
+            "except ValueError:",
+            "    print(\"Det var ikke et tall.\")",
+            "print(\"Programmet fortsetter.\")"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Dobbelt s\u00e5 mye: 6\nProgrammet fortsetter.",
+                "choices": [
+                    "Dobbelt s\u00e5 mye: 6\nProgrammet fortsetter.",
+                    "Dobbelt s\u00e5 mye: 6\nDet var ikke et tall.\nProgrammet fortsetter.",
+                    "Dobbelt s\u00e5 mye: 33\nProgrammet fortsetter.",
+                    "Det var ikke et tall.\nProgrammet fortsetter.",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "Dobbelt s\u00e5 mye: 6\nProgrammet fortsetter.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "try_uten_feil"
+    },
+    {
+        "page": "Fange feil med <code>try</code> og <code>except</code>",
+        "program": [
+            "tekst = input()",
+            "try:",
+            "    tall = float(tekst)",
+            "    print(f\"Dobbelt s\u00e5 mye er {tall * 2}.\")",
+            "except ValueError:",
+            "    print(\"Det var ikke et helt tall.\")"
+        ],
+        "response": {
+            "message": "<p>Oppgaven ber om et <em>helt</em> tall. Bruk <code>int(...)</code>, ikke <code>float(...)</code>. Da blir <code>2.5</code> regnet som ugyldig.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 4>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Dobbelt s\u00e5 mye er 8.0.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "dobbelt_tall"
+    },
+    {
+        "get_solution": "program",
+        "page": "Fange feil med <code>try</code> og <code>except</code>",
+        "program": [
+            "tekst = input()",
+            "try:",
+            "    tall = int(tekst)",
+            "    print(f\"Dobbelt s\u00e5 mye er {tall * 2}.\")",
+            "except ValueError:",
+            "    print(\"Det var ikke et helt tall.\")"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 4>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Dobbelt s\u00e5 mye er 8.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "dobbelt_tall"
+    },
+    {
+        "get_solution": "program",
+        "page": "Fange feil med <code>try</code> og <code>except</code>",
+        "program": [
+            "def summer_tall(linje):",
+            "    summen = 0",
+            "    for bit in linje.split():",
+            "        try:",
+            "            summen = summen + int(bit)",
+            "        except ValueError:",
+            "            continue",
+            "    return summen"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "summer_tall"
+    },
+    {
+        "get_solution": "program",
+        "page": "Fange feil med <code>try</code> og <code>except</code>",
+        "program": [
+            "tekster = [\"10\", \"0\", \"tre\"]",
+            "for tekst in tekster:",
+            "    try:",
+            "        print(100 / int(tekst))",
+            "    except ValueError:",
+            "        print(\"Ikke et tall\")",
+            "    except ZeroDivisionError:",
+            "        print(\"Kan ikke dele p\u00e5 null\")"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "10.0\nKan ikke dele p\u00e5 null\nIkke et tall",
+                "choices": [
+                    "10.0\nKan ikke dele p\u00e5 null\nIkke et tall",
+                    "10.0\nIkke et tall\nIkke et tall",
+                    "10\nKan ikke dele p\u00e5 null\nIkke et tall",
+                    "10.0",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "10.0\nKan ikke dele p\u00e5 null\nIkke et tall\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "flere_except"
+    },
+    {
+        "page": "Fange feil med <code>try</code> og <code>except</code>",
+        "program": [
+            "tekst1 = input()",
+            "tekst2 = input()",
+            "try:",
+            "    svar = float(tekst1) / float(tekst2)",
+            "    print(svar)",
+            "except ValueError:",
+            "    print(\"Det var ikke et tall.\")",
+            "except ZeroDivisionError:",
+            "    print(\"Kan ikke dele p\u00e5 null.\")"
+        ],
+        "response": {
+            "message": "<p>Rund av svaret til to desimaler med <code>round(..., 2)</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 7>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 2>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "3.5\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "deling"
+    },
+    {
+        "get_solution": "program",
+        "page": "Fange feil med <code>try</code> og <code>except</code>",
+        "program": [
+            "tekst1 = input()",
+            "tekst2 = input()",
+            "try:",
+            "    svar = float(tekst1) / float(tekst2)",
+            "    print(round(svar, 2))",
+            "except ValueError:",
+            "    print(\"Det var ikke et tall.\")",
+            "except ZeroDivisionError:",
+            "    print(\"Kan ikke dele p\u00e5 null.\")"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 7>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 2>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "3.5\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "deling"
+    },
+    {
+        "get_solution": "program",
+        "page": "Sp\u00f8r igjen til svaret er gyldig",
+        "program": [
+            "while True:",
+            "    tekst = input()",
+            "    try:",
+            "        alder = int(tekst)",
+            "        break",
+            "    except ValueError:",
+            "        print(\"Skriv et helt tall.\")",
+            "print(f\"Du er {alder} \u00e5r.\")"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: femten>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Skriv et helt tall.\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 15,5>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Skriv et helt tall.\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 15>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Du er 15 \u00e5r.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "gyldig_alder"
+    },
+    {
+        "page": "Sp\u00f8r igjen til svaret er gyldig",
+        "program": [
+            "while True:",
+            "    tekst = input()",
+            "    try:",
+            "        tall = int(tekst)",
+            "        break",
+            "    except ValueError:",
+            "        print(\"Det er ikke et helt tall.\")",
+            "print(f\"Du valgte {tall}.\")"
+        ],
+        "response": {
+            "message": "<p>Programmet ditt godtar tall som <code>7</code> og <code>0</code>. Sjekk at tallet er fra 1 til 6 f\u00f8r du avslutter l\u00f8kken med <code>break</code>.</p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 4>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Du valgte 4.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "terningvalg"
+    },
+    {
+        "get_solution": "program",
+        "page": "Sp\u00f8r igjen til svaret er gyldig",
+        "program": [
+            "while True:",
+            "    tekst = input()",
+            "    try:",
+            "        tall = int(tekst)",
+            "        if tall >= 1 and tall <= 6:",
+            "            break",
+            "        print(\"Tallet m\u00e5 v\u00e6re fra 1 til 6.\")",
+            "    except ValueError:",
+            "        print(\"Det er ikke et helt tall.\")",
+            "print(f\"Du valgte {tall}.\")"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 4>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Du valgte 4.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "terningvalg"
+    },
+    {
+        "page": "Sp\u00f8r igjen til svaret er gyldig",
+        "program": [
+            "tall = []",
+            "while True:",
+            "    tekst = input()",
+            "    if tekst == \"ferdig\":",
+            "        break",
+            "    try:",
+            "        tall.append(float(tekst))",
+            "    except ValueError:",
+            "        print(f\"Ugyldig: {tekst}\")",
+            "print(f\"Snitt: {round(sum(tall) / len(tall), 2)}\")"
+        ],
+        "response": {
+            "message": "<p>Hva skjer hvis brukeren skriver <code>ferdig</code> med en gang? Da er listen tom, og du deler p\u00e5 null. Sjekk om listen er tom f\u00f8r du regner ut gjennomsnittet, og skriv i s\u00e5 fall ut <code>Ingen tall.</code></p>",
+            "passed": false,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 3>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: tre>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Ugyldig: tre\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 2.5>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: ferdig>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Snitt: 2.75\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "snitt_til_ferdig"
+    },
+    {
+        "get_solution": "program",
+        "page": "Sp\u00f8r igjen til svaret er gyldig",
+        "program": [
+            "tall = []",
+            "while True:",
+            "    tekst = input()",
+            "    if tekst == \"ferdig\":",
+            "        break",
+            "    try:",
+            "        tall.append(float(tekst))",
+            "    except ValueError:",
+            "        print(f\"Ugyldig: {tekst}\")",
+            "if len(tall) == 0:",
+            "    print(\"Ingen tall.\")",
+            "else:",
+            "    print(f\"Snitt: {round(sum(tall) / len(tall), 2)}\")"
+        ],
+        "response": {
+            "passed": true,
+            "result": [
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 3>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: tre>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Ugyldig: tre\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: 2.5>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "",
+                    "type": "input_prompt"
+                },
+                {
+                    "text": "<input: ferdig>\n",
+                    "type": "stdout"
+                },
+                {
+                    "text": "Snitt: 2.75\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "snitt_til_ferdig"
+    },
+    {
+        "get_solution": "program",
+        "page": "Lage egne feil med <code>raise</code>",
+        "program": [
+            "def sjekk_alder(alder):",
+            "    if alder < 0:",
+            "        raise ValueError(\"Alderen kan ikke v\u00e6re negativ.\")",
+            "    return alder",
+            "",
+            "print(sjekk_alder(15))",
+            "print(sjekk_alder(-3))"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Feil",
+                "choices": [
+                    "15\n-3",
+                    "15\nAlderen kan ikke v\u00e6re negativ.",
+                    "15\nNone",
+                    "15",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "15\n",
+                    "type": "stdout"
+                },
+                {
+                    "data": [
+                        {
+                            "didyoumean": [],
+                            "exception": {
+                                "message": "Alderen kan ikke v\u00e6re negativ.",
+                                "type": "ValueError"
+                            },
+                            "frames": [
+                                {
+                                    "filename": "/my_program.py",
+                                    "lineno": 7,
+                                    "lines": [
+                                        {
+                                            "is_current": true,
+                                            "lineno": 7,
+                                            "text": "<span class=\"nb\">print</span><span class=\"p\">(</span><span class=\"n n-ExecutingNode\">sjekk_alder</span><span class=\"p p-ExecutingNode\">(</span><span class=\"o o-ExecutingNode\">-</span><span class=\"mi mi-ExecutingNode\">3</span><span class=\"p p-ExecutingNode\">)</span><span class=\"p\">)</span>",
+                                            "type": "line"
+                                        }
+                                    ],
+                                    "name": "<module>",
+                                    "type": "frame",
+                                    "variables": []
+                                },
+                                {
+                                    "filename": "/my_program.py",
+                                    "lineno": 3,
+                                    "lines": [
+                                        {
+                                            "is_current": true,
+                                            "lineno": 3,
+                                            "text": "<span class=\"k\">raise</span> <span class=\"ne\">ValueError</span><span class=\"p\">(</span><span class=\"s2\">&quot;Alderen kan ikke v\u00e6re negativ.&quot;</span><span class=\"p\">)</span>",
+                                            "type": "line"
+                                        }
+                                    ],
+                                    "name": "sjekk_alder",
+                                    "type": "frame",
+                                    "variables": [
+                                        {
+                                            "name": "<span class=\"n\">alder</span>\n",
+                                            "value": "<span class=\"o\">-</span><span class=\"mi\">3</span>\n"
+                                        },
+                                        {
+                                            "name": "<span class=\"n\">alder</span> <span class=\"o\">&lt;</span> <span class=\"mi\">0</span>\n",
+                                            "value": "<span class=\"kc\">True</span>\n"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "friendly": "<p>A <code>ValueError</code> indicates that a function or an operation\nreceived an argument of the right type, but an inappropriate value.</p>\n<p>I do not recognize this error message.\nI am guessing that the problem is with the function <code>sjekk_alder</code>.\nI have no more information.</p>",
+                            "tail": ""
+                        }
+                    ],
+                    "text": [
+                        "Traceback (most recent call last):",
+                        " File \"/my_program.py\", line 7, in <module>",
+                        "       6 | print(sjekk_alder(15))",
+                        "-->    7 | print(sjekk_alder(-3))",
+                        "                 ^^^^^^^^^^^^^^^",
+                        "",
+                        " File \"/my_program.py\", line 3, in sjekk_alder",
+                        "       2 | if alder < 0:",
+                        "-->    3 |     raise ValueError(\"Alderen kan ikke v\u00e6re negativ.\")",
+                        "alder = -3",
+                        "alder < 0 = True",
+                        "",
+                        "ValueError: Alderen kan ikke v\u00e6re negativ."
+                    ],
+                    "type": "traceback"
+                }
+            ]
+        },
+        "step": "forste_raise"
+    },
+    {
+        "get_solution": "program",
+        "page": "Lage egne feil med <code>raise</code>",
+        "program": [
+            "def sjekk_alder(alder):",
+            "    if alder < 0:",
+            "        raise ValueError(\"Alderen kan ikke v\u00e6re negativ.\")",
+            "    return alder",
+            "",
+            "try:",
+            "    print(sjekk_alder(-3))",
+            "except ValueError as feil:",
+            "    print(\"Noe gikk galt:\", feil)"
+        ],
+        "response": {
+            "passed": true,
+            "prediction": {
+                "answer": "Noe gikk galt: Alderen kan ikke v\u00e6re negativ.",
+                "choices": [
+                    "Noe gikk galt: Alderen kan ikke v\u00e6re negativ.",
+                    "Noe gikk galt: ValueError",
+                    "Noe gikk galt: -3",
+                    "-3",
+                    "Feil"
+                ]
+            },
+            "result": [
+                {
+                    "text": "Noe gikk galt: Alderen kan ikke v\u00e6re negativ.\n",
+                    "type": "stdout"
+                }
+            ]
+        },
+        "step": "fange_egen_feil"
+    },
+    {
+        "page": "Lage egne feil med <code>raise</code>",
+        "program": [
+            "def pris_med_rabatt(pris, rabatt):",
+            "    if rabatt > 100:",
+            "        raise ValueError(\"Rabatten m\u00e5 v\u00e6re fra 0 til 100.\")",
+            "    return round(pris * (100 - rabatt) / 100, 2)"
+        ],
+        "response": {
+            "message": "<p>Hva med en negativ rabatt, som <code>-5</code>? Den skal ogs\u00e5 gi en feil.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "rabatt"
+    },
+    {
+        "page": "Lage egne feil med <code>raise</code>",
+        "program": [
+            "def pris_med_rabatt(pris, rabatt):",
+            "    if rabatt < 0 or rabatt > 100:",
+            "        return \"Rabatten m\u00e5 v\u00e6re fra 0 til 100.\"",
+            "    return round(pris * (100 - rabatt) / 100, 2)"
+        ],
+        "response": {
+            "message": "<p>Du returnerer meldingen som tekst. Da kan den som bruker funksjonen, tro at alt gikk bra. Bruk <code>raise ValueError(...)</code> i stedet for <code>return</code>.</p>",
+            "passed": false,
+            "result": []
+        },
+        "step": "rabatt"
+    },
+    {
+        "get_solution": "program",
+        "page": "Lage egne feil med <code>raise</code>",
+        "program": [
+            "def pris_med_rabatt(pris, rabatt):",
+            "    if rabatt < 0 or rabatt > 100:",
+            "        raise ValueError(\"Rabatten m\u00e5 v\u00e6re fra 0 til 100.\")",
+            "    return round(pris * (100 - rabatt) / 100, 2)"
+        ],
+        "response": {
+            "passed": true,
+            "result": []
+        },
+        "step": "rabatt"
+    },
+    {
+        "get_solution": "program",
         "page": "Funksjoner og verditabeller",
         "program": [
             "def f(x):",
@@ -11593,7 +12550,7 @@
             "passed": true,
             "result": [
                 {
-                    "text": "0.6171412161794838\n0.9735017005627974\n",
+                    "text": "0.3563175239147539\n0.3083723294293941\n",
                     "type": "stdout"
                 }
             ]
