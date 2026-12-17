@@ -21,3 +21,8 @@ cp -r frontend/course/* dist/course/
 # Build the CSS in the homepage folder and copy the result into the dist folder
 npx -y --package=sass -- sass homepage/static/css
 cp -r homepage/* dist/
+
+# Fyll inn nettstedets adresse i delingsbildene (Open Graph). Sett SITE_URL for eget domene.
+SITE_URL="${SITE_URL:-https://${VERCEL_PROJECT_PRODUCTION_URL:-${VERCEL_URL:-localhost}}}"
+SITE_URL="${SITE_URL%/}"
+grep -rl "__SITE_URL__" dist --include=*.html | xargs -r sed -i "s|__SITE_URL__|${SITE_URL}|g"
